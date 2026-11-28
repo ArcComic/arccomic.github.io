@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kemonomimi"
-work_count: 58
+work_count: 59
 works:
   - title: Datenshi Corruption II
     author: napo
@@ -17,6 +17,13 @@ works:
     date: '2026-07-09'
     code: 317673
     url: /works/317673/
+  - title: Granbyuru Fantasy
+    author: yozo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/350377.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 350377
+    url: /works/350377/
   - title: Megane Loli Choukyou Jugyou!! ~Otonashii Megane Lolikko ni Muriyari Dekachin
       Sounyuu~ | The Loli In Glasses' Training Lesson!! ~Force Fucking a Timid Glasses
       Wearing Loli With My Big Cock~ Ch. 1-5

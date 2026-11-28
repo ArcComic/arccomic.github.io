@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "humiliation"
-work_count: 71
+work_count: 72
 works:
   - title: Ningen Sandbag | Human Punching Bag
     author: yamahata-rian
@@ -199,6 +199,13 @@ works:
     date: '2026-11-20'
     code: 630733
     url: /works/630733/
+  - title: Houkago no Gohoubi
+    author: roki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638293.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 638293
+    url: /works/638293/
   - title: Idol no Kimi no Tonari no Boku 2
     author: negoya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640988.jpg

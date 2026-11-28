@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "clothed paizuri"
-work_count: 12
+work_count: 13
 works:
   - title: Gakkou to Bed ja Seihantai no, Okkina Kanojo. | My Big Girlfriend Acts the
       Polar Opposite in Bed and at School.
@@ -18,6 +18,13 @@ works:
     date: '2026-10-15'
     code: 321895
     url: /works/321895/
+  - title: Granbyuru Fantasy
+    author: yozo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/350377.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 350377
+    url: /works/350377/
   - title: Itabasami na Wakachi Ai 2
     author: cabin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/351440.jpg

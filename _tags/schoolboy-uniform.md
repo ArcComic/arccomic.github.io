@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 168
+work_count: 170
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -452,6 +452,13 @@ works:
     date: '2026-08-29'
     code: 589969
     url: /works/589969/
+  - title: Sensei ga Sotsugyou Sasete Ageru | Sensei Will Help You Graduate Virginity
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595955.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 595955
+    url: /works/595955/
   - title: Hitorijime Love Doll | Love Doll For Mine Only
     author: memeyu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596622.jpg
@@ -558,6 +565,13 @@ works:
     date: '2026-03-07'
     code: 634328
     url: /works/634328/
+  - title: Houkago no Gohoubi
+    author: roki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638293.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 638293
+    url: /works/638293/
   - title: TomoHaha to Onaji Yane no Shita de - Under The Same Roof With My Friend Mother
     author: takei-masaki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638764.jpg

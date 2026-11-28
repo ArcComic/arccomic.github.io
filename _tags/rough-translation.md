@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 910
+work_count: 911
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -1511,6 +1511,13 @@ works:
     date: '2026-05-05'
     code: 638218
     url: /works/638218/
+  - title: Houkago no Gohoubi
+    author: roki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638293.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 638293
+    url: /works/638293/
   - title: Himitsu no Netorase Gokko
     author: baa-chan-chi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638320.jpg

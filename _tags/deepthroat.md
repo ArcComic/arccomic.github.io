@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "deepthroat"
-work_count: 165
+work_count: 166
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -10,6 +10,13 @@ works:
     date: '2026-11-23'
     code: 235631
     url: /works/235631/
+  - title: Granbyuru Fantasy
+    author: yozo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/350377.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 350377
+    url: /works/350377/
   - title: Toshishita Chin Kui Obasan
     author: maccha-neji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387637.jpg

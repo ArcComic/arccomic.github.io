@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1025
+work_count: 1027
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -415,6 +415,13 @@ works:
     date: '2026-11-22'
     code: 349536
     url: /works/349536/
+  - title: Granbyuru Fantasy
+    author: yozo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/350377.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 350377
+    url: /works/350377/
   - title: Miboujin no Haha ・Sayoko ~Yojouhan ni Sumu Oyako no Koubi Kiroku~| Widowed
       Mother Sayoko ~Record of a Copulation of a Mother and Son Living in a Small Room~
     author: spices
@@ -2573,6 +2580,13 @@ works:
     date: '2026-08-31'
     code: 595788
     url: /works/595788/
+  - title: Sensei ga Sotsugyou Sasete Ageru | Sensei Will Help You Graduate Virginity
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595955.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 595955
+    url: /works/595955/
   - title: Karisome Immoralism | Temporary Immoralism
     author: memeyu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596275.jpg

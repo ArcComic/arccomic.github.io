@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "fox girl"
-work_count: 2
+work_count: 3
 works:
+  - title: Granbyuru Fantasy
+    author: yozo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/350377.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 350377
+    url: /works/350377/
   - title: 'Hanshoku Chuudoku Hourou Hen | Breeding Addiction : Wandering Foxian Arc'
     author: sekihaku-keu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674899.jpg

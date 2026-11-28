@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1294
+work_count: 1295
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -3339,6 +3339,13 @@ works:
     date: '2026-08-25'
     code: 595108
     url: /works/595108/
+  - title: Sensei ga Sotsugyou Sasete Ageru | Sensei Will Help You Graduate Virginity
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595955.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 595955
+    url: /works/595955/
   - title: Karisome Immoralism | Temporary Immoralism
     author: memeyu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596275.jpg

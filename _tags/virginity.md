@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 220
+work_count: 221
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -758,6 +758,13 @@ works:
     date: '2026-08-21'
     code: 593575
     url: /works/593575/
+  - title: Sensei ga Sotsugyou Sasete Ageru | Sensei Will Help You Graduate Virginity
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595955.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 595955
+    url: /works/595955/
   - title: SHAMAN'S SPECIAL SERVICE
     author: raikko9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597388.jpg

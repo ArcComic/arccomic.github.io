@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cbt"
-work_count: 12
+work_count: 13
 works:
   - title: Yuri no o saifu ni shite agemasu ne, Senpai | I'll turn you into Yuri's wallet,
       Senpai
@@ -46,6 +46,13 @@ works:
     date: '2026-10-08'
     code: 631239
     url: /works/631239/
+  - title: Houkago no Gohoubi
+    author: roki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638293.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 638293
+    url: /works/638293/
   - title: High-garden Lowlife
     author: sei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648102.jpg

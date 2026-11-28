@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "teacher"
-work_count: 131
+work_count: 132
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -327,6 +327,13 @@ works:
     date: '2026-08-25'
     code: 592307
     url: /works/592307/
+  - title: Sensei ga Sotsugyou Sasete Ageru | Sensei Will Help You Graduate Virginity
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595955.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 595955
+    url: /works/595955/
   - title: MegamiYuui ~ part 1
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611532.jpg
