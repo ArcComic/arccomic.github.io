@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "azuma makoto"
-work_count: 1
+work_count: 2
 works:
   - title: Boku no Oba-san Kansatsu
     author: azuma-makoto
@@ -10,4 +10,11 @@ works:
     date: '2026-10-29'
     code: 654701
     url: /works/654701/
+  - title: Boku no Oba-san Kansatsu Kiroku 3
+    author: azuma-makoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700863.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700863
+    url: /works/700863/
 ---

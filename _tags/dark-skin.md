@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 252
+work_count: 253
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -533,6 +533,14 @@ works:
     date: '2026-03-09'
     code: 569575
     url: /works/569575/
+  - title: Tanesaki Kaori (39), Musume no Kawari ni Doujin AV Debut | Tanesaki Kaori
+      (39) Makes Her Doujin AV Debut in Place of Her Daughter
+    author: shinjiro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/570400.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 570400
+    url: /works/570400/
   - title: Namaiki JK ga Wakaraserareru Hon | Putting a Cheeky Gyaru in Her Place
     author: onkyu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574409.jpg

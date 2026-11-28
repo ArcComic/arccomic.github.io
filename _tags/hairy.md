@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 479
+work_count: 481
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -1239,6 +1239,14 @@ works:
     date: '2026-08-19'
     code: 569375
     url: /works/569375/
+  - title: Tanesaki Kaori (39), Musume no Kawari ni Doujin AV Debut | Tanesaki Kaori
+      (39) Makes Her Doujin AV Debut in Place of Her Daughter
+    author: shinjiro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/570400.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 570400
+    url: /works/570400/
   - title: Tomo-ochi Boshisoukan | Co-Depraved Mother-Son Incest
     author: ozy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/571271.jpg
@@ -3537,4 +3545,11 @@ works:
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
+  - title: Boku no Oba-san Kansatsu Kiroku 3
+    author: azuma-makoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700863.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700863
+    url: /works/700863/
 ---

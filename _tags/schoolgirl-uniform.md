@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 515
+work_count: 516
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1733,6 +1733,13 @@ works:
     date: '2026-08-20'
     code: 639463
     url: /works/639463/
+  - title: Joshi-tachi no Warudakumi 2
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639513.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 639513
+    url: /works/639513/
   - title: Manatsu no Refrain | Midsummer's Refrain
     author: gen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639514.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hair buns"
-work_count: 60
+work_count: 61
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -174,6 +174,14 @@ works:
     date: '2026-10-12'
     code: 568871
     url: /works/568871/
+  - title: Tanesaki Kaori (39), Musume no Kawari ni Doujin AV Debut | Tanesaki Kaori
+      (39) Makes Her Doujin AV Debut in Place of Her Daughter
+    author: shinjiro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/570400.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 570400
+    url: /works/570400/
   - title: Boku no Kaa-chan 2 | My Mom 2
     author: cammy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/579339.jpg

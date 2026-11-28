@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 249
+work_count: 250
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -541,6 +541,14 @@ works:
     date: '2026-09-06'
     code: 567355
     url: /works/567355/
+  - title: Tanesaki Kaori (39), Musume no Kawari ni Doujin AV Debut | Tanesaki Kaori
+      (39) Makes Her Doujin AV Debut in Place of Her Daughter
+    author: shinjiro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/570400.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 570400
+    url: /works/570400/
   - title: Adult Game mo Ganbaru zoi | I'll Do My Best, Even if I'm Working on an Adult
       Game
     author: ootsuka-kotora

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "no penetration"
-work_count: 48
+work_count: 49
 works:
   - title: Watashi-tachi no Seikoui Tokubetsu Jisshuu -Zengi Hen-
     author: guglielmo
@@ -113,6 +113,13 @@ works:
     date: '2026-10-08'
     code: 631239
     url: /works/631239/
+  - title: Joshi-tachi no Warudakumi 2
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639513.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 639513
+    url: /works/639513/
   - title: Idol no Kimi no Tonari no Boku 2
     author: negoya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640988.jpg

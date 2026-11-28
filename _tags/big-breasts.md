@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1683
+work_count: 1686
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3348,6 +3348,14 @@ works:
     date: '2026-11-20'
     code: 570322
     url: /works/570322/
+  - title: Tanesaki Kaori (39), Musume no Kawari ni Doujin AV Debut | Tanesaki Kaori
+      (39) Makes Her Doujin AV Debut in Place of Her Daughter
+    author: shinjiro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/570400.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 570400
+    url: /works/570400/
   - title: Dekai Osananajimi-tachi ni Hasamarete Ase Daku Harem Ecchi | Harem Sex Sandwiched
       Between My Huge Childhood Friends
     author: group
@@ -5458,6 +5466,13 @@ works:
     date: '2026-08-20'
     code: 639463
     url: /works/639463/
+  - title: Joshi-tachi no Warudakumi 2
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639513.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 639513
+    url: /works/639513/
   - title: Joshiryou Kanrinin no Boku wa Gal Ryousei ni Furimawasarete masu 5
     author: cielo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639612.jpg
@@ -12453,6 +12468,13 @@ works:
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
+  - title: Boku no Oba-san Kansatsu Kiroku 3
+    author: azuma-makoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700863.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700863
+    url: /works/700863/
   - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
       3
     author: ma-kurou-madou

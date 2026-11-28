@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 243
+work_count: 244
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1820,6 +1820,13 @@ works:
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
+  - title: Boku no Oba-san Kansatsu Kiroku 3
+    author: azuma-makoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700863.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700863
+    url: /works/700863/
   - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
       3
     author: ma-kurou-madou

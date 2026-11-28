@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1393
+work_count: 1395
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -5039,6 +5039,13 @@ works:
     date: '2026-08-20'
     code: 639463
     url: /works/639463/
+  - title: Joshi-tachi no Warudakumi 2
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639513.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 639513
+    url: /works/639513/
   - title: Manatsu no Refrain | Midsummer's Refrain
     author: gen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639514.jpg
@@ -10332,6 +10339,13 @@ works:
     date: '2026-11-28'
     code: 700589
     url: /works/700589/
+  - title: Boku no Oba-san Kansatsu Kiroku 3
+    author: azuma-makoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700863.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700863
+    url: /works/700863/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

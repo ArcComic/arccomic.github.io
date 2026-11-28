@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "scanmark"
-work_count: 302
+work_count: 303
 works:
   - title: NTR Anniversary + ) [Syukurin] Mitsuha ~Netorare~ (Kimi no Na wa.) [English]
       [Colorized] by Mikaku
@@ -425,6 +425,13 @@ works:
     date: '2026-11-12'
     code: 638600
     url: /works/638600/
+  - title: Joshi-tachi no Warudakumi 2
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639513.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 639513
+    url: /works/639513/
   - title: Joshiryou Kanrinin no Boku wa Gal Ryousei ni Furimawasarete masu 5
     author: cielo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639612.jpg
