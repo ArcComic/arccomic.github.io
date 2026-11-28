@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "teacher"
-work_count: 128
+work_count: 130
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -938,6 +938,22 @@ works:
     date: '2026-11-24'
     code: 696996
     url: /works/696996/
+  - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
+    author: mokkorihan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700827
+    url: /works/700827/
+  - title: Saikai Shita Toshiue Osananajimi Onna Kyoushi ni Benkyou kara Sex made Tettei
+      Shidou Sareru Hanashi. | The Older Childhood-Friend Female Teacher I Reunited
+      With Thoroughly Instructs Me From Studying to Sex
+    author: misaki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700851.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700851
+    url: /works/700851/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 565
+work_count: 567
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -615,6 +615,13 @@ works:
     date: '2026-07-11'
     code: 499536
     url: /works/499536/
+  - title: Kishiou no Kimochi Ii Ana -Alter- | The King of Knights' Sweet Hole -Alter-
+    author: yozo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499937.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 499937
+    url: /works/499937/
   - title: Mimikyu Myth 2
     author: meowwithme
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/500102.jpg
@@ -4211,6 +4218,13 @@ works:
     date: '2026-11-27'
     code: 700021
     url: /works/700021/
+  - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
+    author: mokkorihan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700827
+    url: /works/700827/
   - title: Boku no Oba-san Kansatsu Kiroku 3
     author: azuma-makoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700863.jpg

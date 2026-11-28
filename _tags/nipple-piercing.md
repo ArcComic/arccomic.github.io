@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nipple piercing"
-work_count: 13
+work_count: 14
 works:
   - title: Iemoto no Uwaki ga Honki ni Natta Hi Zenpen | The Day the Grand Master's
       Affair Became Serious Part One
@@ -97,4 +97,11 @@ works:
     date: '2026-11-24'
     code: 696996
     url: /works/696996/
+  - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
+    author: mokkorihan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700827
+    url: /works/700827/
 ---

@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "detached sleeves"
-work_count: 9
+work_count: 10
 works:
+  - title: Kishiou no Kimochi Ii Ana -Alter- | The King of Knights' Sweet Hole -Alter-
+    author: yozo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499937.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 499937
+    url: /works/499937/
   - title: Cocoa-chan no Jiraikei Chuuihou
     author: uni-toshiki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/590068.jpg

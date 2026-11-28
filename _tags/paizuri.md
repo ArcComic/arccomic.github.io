@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 372
+work_count: 375
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -416,6 +416,13 @@ works:
     date: '2026-10-07'
     code: 497994
     url: /works/497994/
+  - title: Kishiou no Kimochi Ii Ana -Alter- | The King of Knights' Sweet Hole -Alter-
+    author: yozo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499937.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 499937
+    url: /works/499937/
   - title: Irekawatte Dotabata Ecchi! ~Aya-nee no Binkan na Karada ni Ore wa Taerarenai
       | Switch bodies and have noisy sex! I can't stand Ayanee's sensitive body 1-6
     author: suishin-tenra
@@ -2782,6 +2789,13 @@ works:
     date: '2026-11-27'
     code: 700020
     url: /works/700020/
+  - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
+    author: mokkorihan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700827
+    url: /works/700827/
   - title: Shin Mama TAXI Driver ga AV Shutsuen suru Hanashi | The Story of the Single-Mom
       TAXI Driver Who Appears in an AV
     author: masanoshita-kiyomasa
@@ -2790,4 +2804,13 @@ works:
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
+  - title: Saikai Shita Toshiue Osananajimi Onna Kyoushi ni Benkyou kara Sex made Tettei
+      Shidou Sareru Hanashi. | The Older Childhood-Friend Female Teacher I Reunited
+      With Thoroughly Instructs Me From Studying to Sex
+    author: misaki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700851.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700851
+    url: /works/700851/
 ---

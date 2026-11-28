@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "muscle"
-work_count: 192
+work_count: 193
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1439,6 +1439,15 @@ works:
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
+  - title: Saikai Shita Toshiue Osananajimi Onna Kyoushi ni Benkyou kara Sex made Tettei
+      Shidou Sareru Hanashi. | The Older Childhood-Friend Female Teacher I Reunited
+      With Thoroughly Instructs Me From Studying to Sex
+    author: misaki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700851.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700851
+    url: /works/700851/
   - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
       3
     author: ma-kurou-madou

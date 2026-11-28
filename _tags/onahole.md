@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "onahole"
-work_count: 5
+work_count: 6
 works:
   - title: My AR glasses can see various stats about my foster sister?!
     author: pz-x
@@ -40,4 +40,11 @@ works:
     date: '2026-11-12'
     code: 695157
     url: /works/695157/
+  - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
+    author: mokkorihan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700827
+    url: /works/700827/
 ---

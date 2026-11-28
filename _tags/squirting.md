@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 244
+work_count: 246
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1812,6 +1812,13 @@ works:
     date: '2026-11-27'
     code: 700225
     url: /works/700225/
+  - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
+    author: mokkorihan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700827
+    url: /works/700827/
   - title: Shin Mama TAXI Driver ga AV Shutsuen suru Hanashi | The Story of the Single-Mom
       TAXI Driver Who Appears in an AV
     author: masanoshita-kiyomasa
@@ -1820,6 +1827,15 @@ works:
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
+  - title: Saikai Shita Toshiue Osananajimi Onna Kyoushi ni Benkyou kara Sex made Tettei
+      Shidou Sareru Hanashi. | The Older Childhood-Friend Female Teacher I Reunited
+      With Thoroughly Instructs Me From Studying to Sex
+    author: misaki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700851.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700851
+    url: /works/700851/
   - title: Boku no Oba-san Kansatsu Kiroku 3
     author: azuma-makoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700863.jpg

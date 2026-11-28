@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 516
+work_count: 517
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3846,4 +3846,11 @@ works:
     date: '2026-11-28'
     code: 700589
     url: /works/700589/
+  - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
+    author: mokkorihan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700827
+    url: /works/700827/
 ---

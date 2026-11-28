@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 253
+work_count: 254
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -378,6 +378,13 @@ works:
     date: '2026-11-14'
     code: 492830
     url: /works/492830/
+  - title: Kishiou no Kimochi Ii Ana -Alter- | The King of Knights' Sweet Hole -Alter-
+    author: yozo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499937.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 499937
+    url: /works/499937/
   - title: Obedience Part 1
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/501709.jpg

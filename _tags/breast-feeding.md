@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 144
+work_count: 145
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -1087,4 +1087,13 @@ works:
     date: '2026-11-27'
     code: 700225
     url: /works/700225/
+  - title: Saikai Shita Toshiue Osananajimi Onna Kyoushi ni Benkyou kara Sex made Tettei
+      Shidou Sareru Hanashi. | The Older Childhood-Friend Female Teacher I Reunited
+      With Thoroughly Instructs Me From Studying to Sex
+    author: misaki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700851.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700851
+    url: /works/700851/
 ---
