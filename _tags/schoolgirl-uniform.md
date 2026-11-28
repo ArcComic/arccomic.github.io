@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 514
+work_count: 515
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -848,7 +848,7 @@ works:
   - title: Kawabara Hazuki no Junai Root
     author: sansyoku-amido
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/530531.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-27'
     code: 530531
     url: /works/530531/
@@ -870,7 +870,7 @@ works:
       Chapter 1
     author: kurokawa-otogi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/534357.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-27'
     code: 534357
     url: /works/534357/
@@ -3832,4 +3832,11 @@ works:
     date: '2026-11-27'
     code: 700225
     url: /works/700225/
+  - title: Senpai, Atashi no Koto Suki desu ka | Senpai, do you like me?
+    author: raoko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700589.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700589
+    url: /works/700589/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "deepthroat"
-work_count: 163
+work_count: 164
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1216,7 +1216,7 @@ works:
   - title: Please, take my little sister’s virginity 2
     author: nezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700021.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-27'
     code: 700021
     url: /works/700021/
@@ -1237,4 +1237,12 @@ works:
     date: '2026-11-27'
     code: 700225
     url: /works/700225/
+  - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
+      3
+    author: ma-kurou-madou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700897
+    url: /works/700897/
 ---

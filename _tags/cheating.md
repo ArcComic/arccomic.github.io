@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 542
+work_count: 544
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -351,6 +351,13 @@ works:
     date: '2026-10-15'
     code: 369712
     url: /works/369712/
+  - title: Amazarashi | Caught In The Rain
+    author: sugi-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 375412
+    url: /works/375412/
   - title: Dakara Ore wa Kanojo o Netori Tsuzuketa.
     author: minamihama-yoriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375962.jpg
@@ -1766,7 +1773,7 @@ works:
   - title: Hitozuma Max! Oku-sama wa Game & Sex Friend
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614968.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
@@ -3973,7 +3980,7 @@ works:
       lesson 4
     author: kurukuru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700019.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-27'
     code: 700019
     url: /works/700019/
@@ -3994,6 +4001,14 @@ works:
     date: '2026-11-27'
     code: 700225
     url: /works/700225/
+  - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
+      3
+    author: ma-kurou-madou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700897
+    url: /works/700897/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 508
+work_count: 509
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -552,6 +552,13 @@ works:
     date: '2026-09-06'
     code: 370164
     url: /works/370164/
+  - title: Amazarashi | Caught In The Rain
+    author: sugi-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 375412
+    url: /works/375412/
   - title: Fukinshin Soukan no Onna | Non Incest Woman Chapter 1
     author: nagashima-chosuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/377597.jpg
@@ -1329,7 +1336,7 @@ works:
       Chapter 1
     author: kurokawa-otogi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/534357.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-27'
     code: 534357
     url: /works/534357/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 477
+work_count: 478
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -364,6 +364,13 @@ works:
     date: '2026-09-28'
     code: 373952
     url: /works/373952/
+  - title: Amazarashi | Caught In The Rain
+    author: sugi-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 375412
+    url: /works/375412/
   - title: Fukinshin Soukan no Onna | Non Incest Woman Chapter 1
     author: nagashima-chosuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/377597.jpg
@@ -3511,7 +3518,7 @@ works:
   - title: Please, take my little sister’s virginity 2
     author: nezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700021.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-27'
     code: 700021
     url: /works/700021/

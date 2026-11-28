@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbm"
-work_count: 170
+work_count: 171
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -1260,4 +1260,12 @@ works:
     date: '2026-11-27'
     code: 700225
     url: /works/700225/
+  - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
+      3
+    author: ma-kurou-madou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700897
+    url: /works/700897/
 ---

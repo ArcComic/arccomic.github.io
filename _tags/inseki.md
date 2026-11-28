@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "inseki"
-work_count: 111
+work_count: 112
 works:
   - title: Imitation Family + Bigibo Hen
     author: tohzai
@@ -820,4 +820,12 @@ works:
     date: '2026-11-09'
     code: 695343
     url: /works/695343/
+  - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
+      3
+    author: ma-kurou-madou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700897
+    url: /works/700897/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lolicon"
-work_count: 108
+work_count: 109
 works:
   - title: A-part | Apartment
     author: zero-no-mono
@@ -787,4 +787,11 @@ works:
     date: '2026-11-14'
     code: 696966
     url: /works/696966/
+  - title: Senpai, Atashi no Koto Suki desu ka | Senpai, do you like me?
+    author: raoko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700589.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700589
+    url: /works/700589/
 ---

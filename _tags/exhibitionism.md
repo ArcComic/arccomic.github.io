@@ -176,7 +176,7 @@ works:
       Chapter 1
     author: kurokawa-otogi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/534357.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-27'
     code: 534357
     url: /works/534357/

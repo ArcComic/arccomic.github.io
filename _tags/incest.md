@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incest"
-work_count: 429
+work_count: 430
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -3140,6 +3140,14 @@ works:
     date: '2026-11-22'
     code: 699299
     url: /works/699299/
+  - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
+      3
+    author: ma-kurou-madou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700897
+    url: /works/700897/
   - title: Onee-chan no SM Kouza | Onee-chan's S&M Lecture
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/88750.jpg

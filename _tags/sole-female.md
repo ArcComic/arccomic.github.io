@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1457
+work_count: 1460
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -255,7 +255,7 @@ works:
   - title: Hayasui to Ichaicha Shitai!!
     author: saemon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/270628.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-27'
     code: 270628
     url: /works/270628/
@@ -1055,6 +1055,13 @@ works:
     date: '2026-10-12'
     code: 374589
     url: /works/374589/
+  - title: Amazarashi | Caught In The Rain
+    author: sugi-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 375412
+    url: /works/375412/
   - title: Dakara Ore wa Kanojo o Netori Tsuzuketa.
     author: minamihama-yoriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375962.jpg
@@ -10796,6 +10803,21 @@ works:
     date: '2026-11-27'
     code: 700225
     url: /works/700225/
+  - title: Senpai, Atashi no Koto Suki desu ka | Senpai, do you like me?
+    author: raoko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700589.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700589
+    url: /works/700589/
+  - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
+      3
+    author: ma-kurou-madou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700897
+    url: /works/700897/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

@@ -214,7 +214,7 @@ works:
   - title: Kawabara Hazuki no Junai Root
     author: sansyoku-amido
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/530531.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-27'
     code: 530531
     url: /works/530531/
@@ -966,7 +966,7 @@ works:
   - title: Please, take my little sister’s virginity 2
     author: nezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700021.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-27'
     code: 700021
     url: /works/700021/

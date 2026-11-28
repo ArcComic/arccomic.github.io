@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2342
+work_count: 2345
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -431,7 +431,7 @@ works:
   - title: Hayasui to Ichaicha Shitai!!
     author: saemon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/270628.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-27'
     code: 270628
     url: /works/270628/
@@ -1452,6 +1452,13 @@ works:
     date: '2026-10-12'
     code: 374589
     url: /works/374589/
+  - title: Amazarashi | Caught In The Rain
+    author: sugi-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 375412
+    url: /works/375412/
   - title: Dakara Ore wa Kanojo o Netori Tsuzuketa.
     author: minamihama-yoriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375962.jpg
@@ -4107,7 +4114,7 @@ works:
   - title: Kawabara Hazuki no Junai Root
     author: sansyoku-amido
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/530531.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-27'
     code: 530531
     url: /works/530531/
@@ -4223,7 +4230,7 @@ works:
       Chapter 1
     author: kurokawa-otogi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/534357.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-27'
     code: 534357
     url: /works/534357/
@@ -6645,7 +6652,7 @@ works:
   - title: Hitozuma Max! Oku-sama wa Game & Sex Friend
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614968.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
@@ -15429,7 +15436,7 @@ works:
   - title: Futago no Saki to Yuki
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/687403.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-27'
     code: 687403
     url: /works/687403/
@@ -17204,7 +17211,7 @@ works:
       lesson 4
     author: kurukuru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700019.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-27'
     code: 700019
     url: /works/700019/
@@ -17219,7 +17226,7 @@ works:
   - title: Please, take my little sister’s virginity 2
     author: nezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700021.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-27'
     code: 700021
     url: /works/700021/
@@ -17240,6 +17247,21 @@ works:
     date: '2026-11-27'
     code: 700225
     url: /works/700225/
+  - title: Senpai, Atashi no Koto Suki desu ka | Senpai, do you like me?
+    author: raoko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700589.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700589
+    url: /works/700589/
+  - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
+      3
+    author: ma-kurou-madou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700897
+    url: /works/700897/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

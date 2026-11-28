@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1018
+work_count: 1021
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -545,6 +545,13 @@ works:
     date: '2026-09-12'
     code: 373824
     url: /works/373824/
+  - title: Amazarashi | Caught In The Rain
+    author: sugi-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 375412
+    url: /works/375412/
   - title: Suki Araba Kareshi no Seiheki o Yugametai! ~Kimi no Aegi ga Mada Tarinai~
     author: meeko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/376189.jpg
@@ -2890,7 +2897,7 @@ works:
   - title: Hitozuma Max! Oku-sama wa Game & Sex Friend
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614968.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
@@ -7527,14 +7534,14 @@ works:
       lesson 4
     author: kurukuru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700019.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-27'
     code: 700019
     url: /works/700019/
   - title: Please, take my little sister’s virginity 2
     author: nezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700021.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-27'
     code: 700021
     url: /works/700021/
@@ -7555,6 +7562,21 @@ works:
     date: '2026-11-27'
     code: 700225
     url: /works/700225/
+  - title: Senpai, Atashi no Koto Suki desu ka | Senpai, do you like me?
+    author: raoko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700589.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700589
+    url: /works/700589/
+  - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
+      3
+    author: ma-kurou-madou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700897
+    url: /works/700897/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

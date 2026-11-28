@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1606
+work_count: 1608
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -2182,7 +2182,7 @@ works:
   - title: Kawabara Hazuki no Junai Root
     author: sansyoku-amido
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/530531.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-27'
     code: 530531
     url: /works/530531/
@@ -4110,7 +4110,7 @@ works:
   - title: Hitozuma Max! Oku-sama wa Game & Sex Friend
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614968.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
@@ -10663,7 +10663,7 @@ works:
   - title: Futago no Saki to Yuki
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/687403.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-27'
     code: 687403
     url: /works/687403/
@@ -11987,4 +11987,19 @@ works:
     date: '2026-11-27'
     code: 700225
     url: /works/700225/
+  - title: Senpai, Atashi no Koto Suki desu ka | Senpai, do you like me?
+    author: raoko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700589.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700589
+    url: /works/700589/
+  - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
+      3
+    author: ma-kurou-madou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700897
+    url: /works/700897/
 ---

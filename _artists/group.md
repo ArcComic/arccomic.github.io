@@ -108,7 +108,7 @@ works:
     url: /works/610041/
   - title: Hitozuma Max! Oku-sama wa Game & Sex Friend
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614968.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
@@ -302,7 +302,7 @@ works:
     url: /works/686422/
   - title: Futago no Saki to Yuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/687403.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-27'
     code: 687403
     url: /works/687403/
