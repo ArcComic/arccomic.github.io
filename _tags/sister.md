@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sister"
-work_count: 143
+work_count: 144
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -249,6 +249,13 @@ works:
     date: '2026-11-14'
     code: 559194
     url: /works/559194/
+  - title: Kogare Tsuma, Haha Ijiri
+    author: ohsaka-minami
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569678.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 569678
+    url: /works/569678/
   - title: Boku no Kaa-chan 2 | My Mom 2
     author: cammy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/579339.jpg

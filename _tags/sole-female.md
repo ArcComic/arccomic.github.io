@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1466
+work_count: 1468
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4498,6 +4498,13 @@ works:
     date: '2026-09-25'
     code: 610915
     url: /works/610915/
+  - title: MegamiYuui ~ part 1
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611532.jpg
+    rating: 4.4
+    date: '2026-11-28'
+    code: 611532
+    url: /works/611532/
   - title: Tannin no Meido ni Nacchatta KURO GAL 2 | The Black Gal Who Became The Homeroom
       Teacher's Maid 2
     author: ootsuka-kotora
@@ -7809,6 +7816,13 @@ works:
     date: '2026-08-23'
     code: 675048
     url: /works/675048/
+  - title: Shizuka na Natsu - Mukuchi na Oba
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675379.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 675379
+    url: /works/675379/
   - title: Boku no Mizugi ga Kakusarete | My Swimsuit Got Stolen
     author: niki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675415.jpg

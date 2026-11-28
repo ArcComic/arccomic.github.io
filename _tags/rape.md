@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 314
+work_count: 316
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -797,6 +797,13 @@ works:
     date: '2026-04-17'
     code: 567843
     url: /works/567843/
+  - title: Kogare Tsuma, Haha Ijiri
+    author: ohsaka-minami
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569678.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 569678
+    url: /works/569678/
   - title: Ojuken Mama no Tsugunai | Atonement of the Exam-Taker's Mother
     author: domon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569996.jpg
@@ -1834,6 +1841,13 @@ works:
     date: '2026-08-23'
     code: 675048
     url: /works/675048/
+  - title: Shizuka na Natsu - Mukuchi na Oba
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675379.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 675379
+    url: /works/675379/
   - title: Junai Kanjou
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676189.jpg

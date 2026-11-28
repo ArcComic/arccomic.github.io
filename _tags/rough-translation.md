@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 907
+work_count: 910
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -551,6 +551,13 @@ works:
     date: '2026-03-09'
     code: 569575
     url: /works/569575/
+  - title: Kogare Tsuma, Haha Ijiri
+    author: ohsaka-minami
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569678.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 569678
+    url: /works/569678/
   - title: Ojuken Mama no Tsugunai | Atonement of the Exam-Taker's Mother
     author: domon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569996.jpg
@@ -893,6 +900,13 @@ works:
     date: '2026-05-07'
     code: 610017
     url: /works/610017/
+  - title: MegamiYuui ~ part 1
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611532.jpg
+    rating: 4.4
+    date: '2026-11-28'
+    code: 611532
+    url: /works/611532/
   - title: TS Goods Panic ~Iritani Kyoudai no Baai~ | TS Goods Panic ~The Case of the
       Iriya's Siblings~
     author: regdic
@@ -3953,6 +3967,13 @@ works:
     date: '2026-08-23'
     code: 674984
     url: /works/674984/
+  - title: Shizuka na Natsu - Mukuchi na Oba
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675379.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 675379
+    url: /works/675379/
   - title: Boku no Mizugi ga Kakusarete | My Swimsuit Got Stolen
     author: niki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675415.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "himegoto jukujo"
-work_count: 1
+work_count: 2
 works:
   - title: Kyouiku Mama Musuko no Chinpo ni Kyouiku Sareru
     author: himegoto-jukujo
@@ -10,4 +10,11 @@ works:
     date: '2026-07-13'
     code: 663622
     url: /works/663622/
+  - title: Shizuka na Natsu - Mukuchi na Oba
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675379.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 675379
+    url: /works/675379/
 ---

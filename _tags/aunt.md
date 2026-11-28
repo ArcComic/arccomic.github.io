@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "aunt"
-work_count: 31
+work_count: 33
 works:
   - title: Oppai na Natsuyasumi 2 | The Summer Break of Boobs 2
     author: higashino-mikan
@@ -76,6 +76,13 @@ works:
     date: '2026-07-16'
     code: 561787
     url: /works/561787/
+  - title: Kogare Tsuma, Haha Ijiri
+    author: ohsaka-minami
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569678.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 569678
+    url: /works/569678/
   - title: Yuuhan no Ato wa Oba-chan to... | After Dinner, My Aunt and I...
     author: natsuzo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/594462.jpg
@@ -161,6 +168,13 @@ works:
     date: '2026-09-23'
     code: 673215
     url: /works/673215/
+  - title: Shizuka na Natsu - Mukuchi na Oba
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675379.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 675379
+    url: /works/675379/
   - title: Iiwa, Watashi no Karada Suki ni Shite
     author: shunjou-shuusuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675544.jpg

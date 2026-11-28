@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 274
+work_count: 275
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -685,6 +685,13 @@ works:
     date: '2026-04-23'
     code: 610041
     url: /works/610041/
+  - title: MegamiYuui ~ part 1
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611532.jpg
+    rating: 4.4
+    date: '2026-11-28'
+    code: 611532
+    url: /works/611532/
   - title: MegamiYuui ~ part 2
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611904.jpg

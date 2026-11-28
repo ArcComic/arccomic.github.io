@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cbt"
-work_count: 11
+work_count: 12
 works:
   - title: Yuri no o saifu ni shite agemasu ne, Senpai | I'll turn you into Yuri's wallet,
       Senpai
@@ -32,6 +32,13 @@ works:
     date: '2026-07-11'
     code: 531966
     url: /works/531966/
+  - title: MegamiYuui ~ part 1
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611532.jpg
+    rating: 4.4
+    date: '2026-11-28'
+    code: 611532
+    url: /works/611532/
   - title: Various Full & Partial English Works
     author: tokyo-mixed
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/631239.jpg

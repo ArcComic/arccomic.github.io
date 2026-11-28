@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 517
+work_count: 518
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1360,6 +1360,13 @@ works:
     date: '2026-09-25'
     code: 610915
     url: /works/610915/
+  - title: MegamiYuui ~ part 1
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611532.jpg
+    rating: 4.4
+    date: '2026-11-28'
+    code: 611532
+    url: /works/611532/
   - title: Tannin no Meido ni Nacchatta KURO GAL 2 | The Black Gal Who Became The Homeroom
       Teacher's Maid 2
     author: ootsuka-kotora

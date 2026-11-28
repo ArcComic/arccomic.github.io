@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sex toys"
-work_count: 188
+work_count: 189
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -288,6 +288,13 @@ works:
     date: '2026-04-19'
     code: 569195
     url: /works/569195/
+  - title: Kogare Tsuma, Haha Ijiri
+    author: ohsaka-minami
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569678.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 569678
+    url: /works/569678/
   - title: Ojuken Mama no Tsugunai | Atonement of the Exam-Taker's Mother
     author: domon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569996.jpg

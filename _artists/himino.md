@@ -1,8 +1,14 @@
 ---
 layout: artist
 artist_name: "himino"
-work_count: 2
+work_count: 3
 works:
+  - title: MegamiYuui ~ part 1
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611532.jpg
+    rating: 4.4
+    date: '2026-11-28'
+    code: 611532
+    url: /works/611532/
   - title: MegamiYuui ~ part 2
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611904.jpg
     rating: 4.1
