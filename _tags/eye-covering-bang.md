@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "eye-covering bang"
-work_count: 119
+work_count: 120
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -190,6 +190,13 @@ works:
     date: '2026-10-12'
     code: 568871
     url: /works/568871/
+  - title: Jiikoui Torishimarikan
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572487.jpg
+    rating: 4.1
+    date: '2026-11-28'
+    code: 572487
+    url: /works/572487/
   - title: Saimin ♥ Saimin | Hypno ♥ Hypno
     author: minamida-usuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/576398.jpg

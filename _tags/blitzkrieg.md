@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "blitzkrieg"
-work_count: 1
+work_count: 2
 works:
+  - title: Jiikoui Torishimarikan
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572487.jpg
+    rating: 4.1
+    date: '2026-11-28'
+    code: 572487
+    url: /works/572487/
   - title: Joshi-tachi no Warudakumi 2
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639513.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hidden sex"
-work_count: 137
+work_count: 138
 works:
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi
@@ -1025,4 +1025,12 @@ works:
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
+  - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(3) "Daisan Wa Aki (Imouto)" | Domestic
+      NTR ~Everyone but me was Fucking (3)~ Ep3 Aki
+    author: sharin-ya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700898.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700898
+    url: /works/700898/
 ---

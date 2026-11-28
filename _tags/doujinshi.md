@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2011
+work_count: 2014
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -881,6 +881,13 @@ works:
     date: '2026-10-11'
     code: 364923
     url: /works/364923/
+  - title: HOTEL Enbarr Sennyuusen | HOTEL Enbarr Infiltration
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365347.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 365347
+    url: /works/365347/
   - title: Yuu x Rik True After
     author: ankoman
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365667.jpg
@@ -4146,6 +4153,13 @@ works:
     date: '2026-10-30'
     code: 571119
     url: /works/571119/
+  - title: Jiikoui Torishimarikan
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572487.jpg
+    rating: 4.1
+    date: '2026-11-28'
+    code: 572487
+    url: /works/572487/
   - title: Adult Game mo Ganbaru zoi | I'll Do My Best, Even if I'm Working on an Adult
       Game
     author: ootsuka-kotora
@@ -14881,6 +14895,14 @@ works:
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
+  - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(3) "Daisan Wa Aki (Imouto)" | Domestic
+      NTR ~Everyone but me was Fucking (3)~ Ep3 Aki
+    author: sharin-ya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700898.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700898
+    url: /works/700898/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1619
+work_count: 1621
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -3089,6 +3089,13 @@ works:
     date: '2026-10-30'
     code: 571119
     url: /works/571119/
+  - title: Jiikoui Torishimarikan
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572487.jpg
+    rating: 4.1
+    date: '2026-11-28'
+    code: 572487
+    url: /works/572487/
   - title: Shasei Gamanshinai to Derarenai Burakku Kigyou | A Black Company Where You
       Have To Hold Your Ejaculation To Get Out
     author: keikouon
@@ -12084,4 +12091,12 @@ works:
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
+  - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(3) "Daisan Wa Aki (Imouto)" | Domestic
+      NTR ~Everyone but me was Fucking (3)~ Ep3 Aki
+    author: sharin-ya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700898.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700898
+    url: /works/700898/
 ---

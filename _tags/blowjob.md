@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1027
+work_count: 1028
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -7622,6 +7622,14 @@ works:
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
+  - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(3) "Daisan Wa Aki (Imouto)" | Domestic
+      NTR ~Everyone but me was Fucking (3)~ Ep3 Aki
+    author: sharin-ya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700898.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700898
+    url: /works/700898/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

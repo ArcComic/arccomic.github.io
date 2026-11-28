@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 526
+work_count: 527
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -3946,6 +3946,14 @@ works:
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
+  - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(3) "Daisan Wa Aki (Imouto)" | Domestic
+      NTR ~Everyone but me was Fucking (3)~ Ep3 Aki
+    author: sharin-ya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700898.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700898
+    url: /works/700898/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

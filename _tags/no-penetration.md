@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "no penetration"
-work_count: 51
+work_count: 52
 works:
   - title: Watashi-tachi no Seikoui Tokubetsu Jisshuu -Zengi Hen-
     author: guglielmo
@@ -39,6 +39,13 @@ works:
     date: '2026-10-10'
     code: 534937
     url: /works/534937/
+  - title: Jiikoui Torishimarikan
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572487.jpg
+    rating: 4.1
+    date: '2026-11-28'
+    code: 572487
+    url: /works/572487/
   - title: Shasei Gamanshinai to Derarenai Burakku Kigyou | A Black Company Where You
       Have To Hold Your Ejaculation To Get Out
     author: keikouon
