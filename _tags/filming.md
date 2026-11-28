@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "filming"
-work_count: 167
+work_count: 168
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -1234,4 +1234,12 @@ works:
     date: '2026-11-28'
     code: 700589
     url: /works/700589/
+  - title: Shin Mama TAXI Driver ga AV Shutsuen suru Hanashi | The Story of the Single-Mom
+      TAXI Driver Who Appears in an AV
+    author: masanoshita-kiyomasa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700850.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700850
+    url: /works/700850/
 ---

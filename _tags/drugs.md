@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "drugs"
-work_count: 60
+work_count: 61
 works:
   - title: A-part | Apartment
     author: zero-no-mono
@@ -10,6 +10,13 @@ works:
     date: '2026-09-25'
     code: 215019
     url: /works/215019/
+  - title: Megumi-san to Kozukuri Ecchi | Babymaking Sex with Megumi
+    author: saemon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/236277.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 236277
+    url: /works/236277/
   - title: Komorebi no Ori
     author: hitoi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/309899.jpg

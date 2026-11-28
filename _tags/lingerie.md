@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lingerie"
-work_count: 146
+work_count: 147
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -24,6 +24,13 @@ works:
     date: '2026-03-09'
     code: 226386
     url: /works/226386/
+  - title: Megumi-san to Kozukuri Ecchi | Babymaking Sex with Megumi
+    author: saemon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/236277.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 236277
+    url: /works/236277/
   - title: Chibo Soukan Ch.1-3
     author: natsu-no-oyatsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/238110.jpg

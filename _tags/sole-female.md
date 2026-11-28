@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1460
+work_count: 1463
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -171,6 +171,13 @@ works:
     date: '2026-11-27'
     code: 235697
     url: /works/235697/
+  - title: Megumi-san to Kozukuri Ecchi | Babymaking Sex with Megumi
+    author: saemon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/236277.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 236277
+    url: /works/236277/
   - title: Natsu dake Koibito - Summer only Lover [English] =Forbidden Fetish + Ser
       Maggot=
     author: yoshiura-kazuya
@@ -10515,6 +10522,14 @@ works:
     date: '2026-11-13'
     code: 696115
     url: /works/696115/
+  - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(2) "Daini Wa Natsuko (Ane)" | Domestic
+      NTR ~Everyone but me was Fucking (2)~ Ep2 Natsuko
+    author: sharin-ya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696243.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 696243
+    url: /works/696243/
   - title: '"Sekai no Owarix" o Shiyou | Let''s have "end-of-the-world sex."'
     author: yonayona
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696362.jpg
@@ -10810,6 +10825,14 @@ works:
     date: '2026-11-28'
     code: 700589
     url: /works/700589/
+  - title: Shin Mama TAXI Driver ga AV Shutsuen suru Hanashi | The Story of the Single-Mom
+      TAXI Driver Who Appears in an AV
+    author: masanoshita-kiyomasa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700850.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700850
+    url: /works/700850/
   - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
       3
     author: ma-kurou-madou

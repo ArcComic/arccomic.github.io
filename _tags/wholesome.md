@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 270
+work_count: 271
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -17,6 +17,13 @@ works:
     date: '2026-09-04'
     code: 210672
     url: /works/210672/
+  - title: Megumi-san to Kozukuri Ecchi | Babymaking Sex with Megumi
+    author: saemon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/236277.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 236277
+    url: /works/236277/
   - title: Virgin Chauwa! | I'm No Virgin!
     author: herio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/267270.jpg

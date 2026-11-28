@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 371
+work_count: 372
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -2782,4 +2782,12 @@ works:
     date: '2026-11-27'
     code: 700020
     url: /works/700020/
+  - title: Shin Mama TAXI Driver ga AV Shutsuen suru Hanashi | The Story of the Single-Mom
+      TAXI Driver Who Appears in an AV
+    author: masanoshita-kiyomasa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700850.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700850
+    url: /works/700850/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 461
+work_count: 462
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -3351,6 +3351,14 @@ works:
     date: '2026-11-11'
     code: 695890
     url: /works/695890/
+  - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(2) "Daini Wa Natsuko (Ane)" | Domestic
+      NTR ~Everyone but me was Fucking (2)~ Ep2 Natsuko
+    author: sharin-ya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696243.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 696243
+    url: /works/696243/
   - title: Netorase Aite wa Tsuma no Moto Kare deshita | The Netorase Partner Was My
       Wife's Ex-Boyfriend
     author: mitty

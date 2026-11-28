@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "saemon"
-work_count: 13
+work_count: 14
 works:
   - title: Dekoboko Complex
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/125637.jpg
@@ -21,6 +21,12 @@ works:
     date: '2026-11-27'
     code: 235697
     url: /works/235697/
+  - title: Megumi-san to Kozukuri Ecchi | Babymaking Sex with Megumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/236277.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 236277
+    url: /works/236277/
   - title: Suzuya to IchaIcha kkusu! | Flirty Lovin' with Suzuya!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268319.jpg
     rating: 4.7

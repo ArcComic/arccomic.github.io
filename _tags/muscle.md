@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "muscle"
-work_count: 189
+work_count: 191
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1323,6 +1323,14 @@ works:
     date: '2026-11-11'
     code: 695891
     url: /works/695891/
+  - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(2) "Daini Wa Natsuko (Ane)" | Domestic
+      NTR ~Everyone but me was Fucking (2)~ Ep2 Natsuko
+    author: sharin-ya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696243.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 696243
+    url: /works/696243/
   - title: Karume no Kanojo ga NTRreru made
     author: bear-red-blue-soda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696502.jpg
@@ -1415,6 +1423,14 @@ works:
     date: '2026-11-27'
     code: 700223
     url: /works/700223/
+  - title: Shin Mama TAXI Driver ga AV Shutsuen suru Hanashi | The Story of the Single-Mom
+      TAXI Driver Who Appears in an AV
+    author: masanoshita-kiyomasa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700850.jpg
+    rating: 0.0
+    date: '2026-11-28'
+    code: 700850
+    url: /works/700850/
   - title: Kyonyuu na Gibo, Nyuuyoku Chuu 3 | My Busty Stepmother In The Bath, Part
       3
     author: ma-kurou-madou
