@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story arc"
-work_count: 297
+work_count: 298
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -233,6 +233,13 @@ works:
     date: '2026-09-30'
     code: 437443
     url: /works/437443/
+  - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
+    author: hatakeyama-tohya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 441820
+    url: /works/441820/
   - title: Yaoyorozu Sex – My Virginity Was Taken by Japanese Gods
     author: prhs
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/442084.jpg

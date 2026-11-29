@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kimono"
-work_count: 76
+work_count: 77
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -69,6 +69,13 @@ works:
     date: '2026-09-29'
     code: 437583
     url: /works/437583/
+  - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
+    author: hatakeyama-tohya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 441820
+    url: /works/441820/
   - title: Tsumaduki | With a Wife
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/446716.jpg

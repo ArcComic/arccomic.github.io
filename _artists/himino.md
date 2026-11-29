@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "himino"
-work_count: 9
+work_count: 10
 works:
   - title: Bijin Joshi Ana no Irojikake ~Aru Oomono Rookie no Hametsu~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/323398.jpg
@@ -15,6 +15,12 @@ works:
     date: '2026-11-29'
     code: 331805
     url: /works/331805/
+  - title: Gaikoku Club ni Ki o Tsukete | Watch Out For Foreign Clubs
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/400364.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 400364
+    url: /works/400364/
   - title: Joshi-tachi no Warudakumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453266.jpg
     rating: 4.1

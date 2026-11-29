@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 368
+work_count: 369
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -247,6 +247,13 @@ works:
     date: '2026-03-07'
     code: 431578
     url: /works/431578/
+  - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
+    author: hatakeyama-tohya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 441820
+    url: /works/441820/
   - title: Zoku NTR Nindou | The NTR Ninja Way 2
     author: tokie-hirohito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441828.jpg

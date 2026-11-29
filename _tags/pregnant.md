@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pregnant"
-work_count: 95
+work_count: 96
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -98,6 +98,13 @@ works:
     date: '2026-11-21'
     code: 426827
     url: /works/426827/
+  - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
+    author: hatakeyama-tohya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 441820
+    url: /works/441820/
   - title: Yofukashi no Tsuma ~Murakami Kozue~ | Late-Night Wife ~Murakami Kozue~
     author: oobayashi-mori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453749.jpg

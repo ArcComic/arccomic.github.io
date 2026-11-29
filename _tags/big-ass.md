@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big ass"
-work_count: 443
+work_count: 444
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -2645,6 +2645,13 @@ works:
     date: '2026-10-20'
     code: 688608
     url: /works/688608/
+  - title: The Tall, Tomboyish Childhood Friend Wants to Be Cuddled 2
+    author: misaoka
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690262.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 690262
+    url: /works/690262/
   - title: 'Fuufu Seikatsu no Tame ni Dakareru Tsuma | Bedsheet Duty: A Wife Taken for
       the Sake of Marriage'
     author: mitty

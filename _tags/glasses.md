@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 392
+work_count: 393
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2635,6 +2635,13 @@ works:
     date: '2026-10-29'
     code: 688935
     url: /works/688935/
+  - title: The Tall, Tomboyish Childhood Friend Wants to Be Cuddled 2
+    author: misaoka
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690262.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 690262
+    url: /works/690262/
   - title: Coin Laundry Edition
     author: aino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690340.jpg

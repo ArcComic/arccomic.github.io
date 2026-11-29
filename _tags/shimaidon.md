@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shimaidon"
-work_count: 33
+work_count: 34
 works:
   - title: Watashito Iikoto Shiyo? | Will You Have Sex With Me?
     author: asagi-ryu-amano-miki
@@ -18,6 +18,13 @@ works:
     date: '2026-11-21'
     code: 426827
     url: /works/426827/
+  - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
+    author: hatakeyama-tohya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 441820
+    url: /works/441820/
   - title: 1/5 no Renai Kanjou | A Fifth of Romance
     author: chicke-iii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/568871.jpg

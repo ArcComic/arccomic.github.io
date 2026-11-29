@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "humiliation"
-work_count: 73
+work_count: 74
 works:
   - title: Ningen Sandbag | Human Punching Bag
     author: yamahata-rian
@@ -17,6 +17,13 @@ works:
     date: '2026-11-29'
     code: 323398
     url: /works/323398/
+  - title: Gaikoku Club ni Ki o Tsukete | Watch Out For Foreign Clubs
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/400364.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 400364
+    url: /works/400364/
   - title: Doushia (Terasu MC)] Dorei Gazoku
     author: terasu-mc
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/427676.jpg

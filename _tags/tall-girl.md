@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tall girl"
-work_count: 71
+work_count: 72
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -465,6 +465,13 @@ works:
     date: '2026-10-18'
     code: 688582
     url: /works/688582/
+  - title: The Tall, Tomboyish Childhood Friend Wants to Be Cuddled 2
+    author: misaoka
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690262.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 690262
+    url: /works/690262/
   - title: Boku no Seishun wa Inaka no Okaa-san Datta Ni | My Sexual Youth Was the Country
       Mother, Part 2
     author: nusmusbim

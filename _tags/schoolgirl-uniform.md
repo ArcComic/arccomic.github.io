@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 523
+work_count: 524
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3506,6 +3506,13 @@ works:
     date: '2026-10-26'
     code: 690244
     url: /works/690244/
+  - title: The Tall, Tomboyish Childhood Friend Wants to Be Cuddled 2
+    author: misaoka
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690262.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 690262
+    url: /works/690262/
   - title: Otaku-kun ni mo Yarasete kureru Yowayowa Chikubi no Kyonyuu Gal Sudou-san
       | Sudou-san the Busty Gyaru with Weak Nipples Who Lets Even an Otaku Do It
     author: shishamon

@@ -1,8 +1,14 @@
 ---
 layout: artist
 artist_name: "hatakeyama-tohya"
-work_count: 2
+work_count: 3
 works:
+  - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 441820
+    url: /works/441820/
   - title: Watashi sae Gaman Sureba...
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/553061.jpg
     rating: 4.6

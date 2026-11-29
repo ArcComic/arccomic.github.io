@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pixie cut"
-work_count: 138
+work_count: 139
 works:
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
@@ -945,6 +945,13 @@ works:
     date: '2026-11-17'
     code: 689306
     url: /works/689306/
+  - title: The Tall, Tomboyish Childhood Friend Wants to Be Cuddled 2
+    author: misaoka
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690262.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 690262
+    url: /works/690262/
   - title: Joshi Kou no Sei Shori Gakari ni Ninmei Sareru Hanashi | The Story Where
       I Was Assigned to Sexual Relief Duty at a Girls' School
     author: pirukusu
