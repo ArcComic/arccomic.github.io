@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shotacon"
-work_count: 201
+work_count: 202
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -305,6 +305,13 @@ works:
     date: '2026-11-10'
     code: 469644
     url: /works/469644/
+  - title: Natsu Gasshuku Innocence | Summer School Innocence
+    author: sunaba-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/479555.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 479555
+    url: /works/479555/
   - title: Osananajimi wa Owari｜End of a Childhood Friendship
     author: henkuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491312.jpg

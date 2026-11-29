@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 320
+work_count: 321
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -433,6 +433,13 @@ works:
     date: '2026-04-14'
     code: 478446
     url: /works/478446/
+  - title: Natsu Gasshuku Innocence | Summer School Innocence
+    author: sunaba-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/479555.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 479555
+    url: /works/479555/
   - title: 'Revenge Massage: Moan More & Beg for Me!'
     author: aono-akira
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/481671.jpg

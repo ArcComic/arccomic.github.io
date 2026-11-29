@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "handjob"
-work_count: 242
+work_count: 243
 works:
   - title: Rin to P
     author: simon
@@ -262,6 +262,13 @@ works:
     date: '2026-11-22'
     code: 473752
     url: /works/473752/
+  - title: Natsu Gasshuku Innocence | Summer School Innocence
+    author: sunaba-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/479555.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 479555
+    url: /works/479555/
   - title: Hiyoko-san wa Sewazuki | Hiyoko is a Busybody
     author: maeda-momo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/480065.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blackmail"
-work_count: 213
+work_count: 214
 works:
   - title: Birthday
     author: hashiba-yachi
@@ -298,6 +298,13 @@ works:
     date: '2026-04-14'
     code: 478446
     url: /works/478446/
+  - title: Natsu Gasshuku Innocence | Summer School Innocence
+    author: sunaba-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/479555.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 479555
+    url: /works/479555/
   - title: Anoko wa Boku ga Suki ja Nai Boku dake ga Kizuiteta Hazu no Loli Kyonyuu
       Jimikei Bungaku Shoujo | She Doesn't Like Me ~ I thought I was the only one~ Plain
       Busty Bookworm Girl

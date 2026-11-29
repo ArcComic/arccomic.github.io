@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 284
+work_count: 285
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -335,6 +335,13 @@ works:
     date: '2026-10-05'
     code: 475840
     url: /works/475840/
+  - title: Natsu Gasshuku Innocence | Summer School Innocence
+    author: sunaba-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/479555.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 479555
+    url: /works/479555/
   - title: Meguri Ai | Fateful Encounter  (COMIC Anthurium 2023-12) [English] =NSS=
     author: nagareboshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/485905.jpg

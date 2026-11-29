@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 472
+work_count: 474
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -643,6 +643,13 @@ works:
     date: '2026-07-17'
     code: 477784
     url: /works/477784/
+  - title: Natsu Gasshuku Innocence | Summer School Innocence
+    author: sunaba-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/479555.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 479555
+    url: /works/479555/
   - title: Onnajoushi wa Ikiwakareta Haha | My Female Boss is My Estranged Mother
     author: kumo-no-ito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/480098.jpg
@@ -1702,6 +1709,13 @@ works:
     date: '2026-09-19'
     code: 629027
     url: /works/629027/
+  - title: My boyfriend doesn’t treat me like an onahole
+    author: boole
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/630957.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 630957
+    url: /works/630957/
   - title: Boku no Daisuki na Kaa-san to Omou Zonbun Sex Dekiru Hi 3 | My Fabulous Fuck
       Day with My Amazing Mommy 3
     author: higehurai
