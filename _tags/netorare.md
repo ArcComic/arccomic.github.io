@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 621
+work_count: 622
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -2389,6 +2389,14 @@ works:
     date: '2026-09-12'
     code: 646022
     url: /works/646022/
+  - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Kohen)
+      | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 646191
+    url: /works/646191/
   - title: My beloved family—I gave them up.
     author: nt-robo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646731.jpg

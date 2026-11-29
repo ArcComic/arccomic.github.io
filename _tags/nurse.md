@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nurse"
-work_count: 30
+work_count: 31
 works:
   - title: Chibo Soukan Ch.1-3
     author: natsu-no-oyatsu
@@ -217,6 +217,14 @@ works:
     date: '2026-11-17'
     code: 697734
     url: /works/697734/
+  - title: Chijoi Aoi Haruka no Cosplay Saimin Ryouhou | The Nymphomaniac Doctor Haruka
+      Aoi's Cosplay Hypnotherapy
+    author: midoh-tsukasa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701341.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701341
+    url: /works/701341/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

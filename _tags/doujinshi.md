@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2026
+work_count: 2028
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -7400,6 +7400,14 @@ works:
     date: '2026-04-27'
     code: 646146
     url: /works/646146/
+  - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Kohen)
+      | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 646191
+    url: /works/646191/
   - title: My Doggy-Like Boyfriend Becomes My Master At Night
     author: izumi-uni
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646234.jpg
@@ -14989,6 +14997,14 @@ works:
     date: '2026-11-28'
     code: 700898
     url: /works/700898/
+  - title: Chijoi Aoi Haruka no Cosplay Saimin Ryouhou | The Nymphomaniac Doctor Haruka
+      Aoi's Cosplay Hypnotherapy
+    author: midoh-tsukasa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701341.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701341
+    url: /works/701341/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ugly bastard"
-work_count: 42
+work_count: 43
 works:
   - title: A-part | Apartment
     author: zero-no-mono
@@ -93,6 +93,14 @@ works:
     date: '2026-04-27'
     code: 646146
     url: /works/646146/
+  - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Kohen)
+      | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 646191
+    url: /works/646191/
   - title: Daikirai na Yakyuubu Kantoku to Daisuki na Kaa-san no Sex wo Hitobanjuu Mita
       Yoru | The night i watched my beloved mother have sex with the baseball coach
       i hate!

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bunny girl"
-work_count: 52
+work_count: 53
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -388,6 +388,14 @@ works:
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
+  - title: Chijoi Aoi Haruka no Cosplay Saimin Ryouhou | The Nymphomaniac Doctor Haruka
+      Aoi's Cosplay Hypnotherapy
+    author: midoh-tsukasa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701341.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701341
+    url: /works/701341/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

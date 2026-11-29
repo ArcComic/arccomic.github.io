@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 380
+work_count: 381
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1329,6 +1329,14 @@ works:
     date: '2026-04-27'
     code: 646146
     url: /works/646146/
+  - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Kohen)
+      | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 646191
+    url: /works/646191/
   - title: Momoiro Kikyou Boku no Hajimete wa Toshiue Bakunyuu Soap-jou｜Pink Bellflower∶
       My First Experience with an Older Busty Soapland Lady
     author: enma

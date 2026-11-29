@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1703
+work_count: 1705
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -6160,6 +6160,14 @@ works:
     date: '2026-04-27'
     code: 646146
     url: /works/646146/
+  - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Kohen)
+      | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 646191
+    url: /works/646191/
   - title: Mujikaku na Osananajimi to Kyoumi Honi de Yatte Mitara | What Happens When
       You Sleep With Your Oblivious Childhood Friend Just Out of Curiosity Part 1
     author: gen
@@ -12605,6 +12613,14 @@ works:
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
+  - title: Chijoi Aoi Haruka no Cosplay Saimin Ryouhou | The Nymphomaniac Doctor Haruka
+      Aoi's Cosplay Hypnotherapy
+    author: midoh-tsukasa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701341.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701341
+    url: /works/701341/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

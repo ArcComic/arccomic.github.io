@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 189
+work_count: 191
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -316,6 +316,14 @@ works:
     date: '2026-04-21'
     code: 645264
     url: /works/645264/
+  - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Kohen)
+      | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 646191
+    url: /works/646191/
   - title: Momoiro Kikyou Boku no Hajimete wa Toshiue Bakunyuu Soap-jou｜Pink Bellflower∶
       My First Experience with an Older Busty Soapland Lady
     author: enma
@@ -1422,4 +1430,12 @@ works:
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
+  - title: Chijoi Aoi Haruka no Cosplay Saimin Ryouhou | The Nymphomaniac Doctor Haruka
+      Aoi's Cosplay Hypnotherapy
+    author: midoh-tsukasa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701341.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701341
+    url: /works/701341/
 ---
