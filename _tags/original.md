@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1642
+work_count: 1645
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -904,6 +904,14 @@ works:
     date: '2026-05-03'
     code: 428415
     url: /works/428415/
+  - title: Otonari-san no Muchimuchi Wakazuma to Matching Shichatta Hanashi | How I
+      Matched With My Neighbor's Plump Wife
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 428596
+    url: /works/428596/
   - title: Ashizeme Kanojo _0 | girlfriend who likes to torture with her feet _0
     author: kaoinshou-zero
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/430672.jpg
@@ -1582,6 +1590,13 @@ works:
     date: '2026-09-30'
     code: 490746
     url: /works/490746/
+  - title: Yasashii Senpai no Amai Wana | The Sweet Snare of a Gentle Senpai
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490985.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 490985
+    url: /works/490985/
   - title: Osananajimi wa Owari｜End of a Childhood Friendship
     author: henkuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491312.jpg
@@ -12244,6 +12259,13 @@ works:
     date: '2026-11-29'
     code: 701215
     url: /works/701215/
+  - title: Shirakawa Kazari wa Amaama Pudding Prince
+    author: johnny
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701218.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701218
+    url: /works/701218/
   - title: Chijoi Aoi Haruka no Cosplay Saimin Ryouhou | The Nymphomaniac Doctor Haruka
       Aoi's Cosplay Hypnotherapy
     author: midoh-tsukasa

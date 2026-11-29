@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1488
+work_count: 1491
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1547,6 +1547,14 @@ works:
     date: '2026-07-15'
     code: 427676
     url: /works/427676/
+  - title: Otonari-san no Muchimuchi Wakazuma to Matching Shichatta Hanashi | How I
+      Matched With My Neighbor's Plump Wife
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 428596
+    url: /works/428596/
   - title: Joukou Philosophy | The Philosophy of Intimacy
     author: tamabi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429514.jpg
@@ -2250,6 +2258,13 @@ works:
     date: '2026-09-26'
     code: 490633
     url: /works/490633/
+  - title: Yasashii Senpai no Amai Wana | The Sweet Snare of a Gentle Senpai
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490985.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 490985
+    url: /works/490985/
   - title: Houyuu
     author: tsukumo-nikyu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491042.jpg
@@ -11015,6 +11030,13 @@ works:
     date: '2026-11-29'
     code: 701215
     url: /works/701215/
+  - title: Shirakawa Kazari wa Amaama Pudding Prince
+    author: johnny
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701218.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701218
+    url: /works/701218/
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg

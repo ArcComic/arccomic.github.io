@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "beauty mark"
-work_count: 304
+work_count: 305
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -347,6 +347,14 @@ works:
     date: '2026-09-12'
     code: 424735
     url: /works/424735/
+  - title: Otonari-san no Muchimuchi Wakazuma to Matching Shichatta Hanashi | How I
+      Matched With My Neighbor's Plump Wife
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 428596
+    url: /works/428596/
   - title: Tonari no Ayane-san Desaki Battari Hen
     author: herio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432356.jpg

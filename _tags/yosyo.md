@@ -1,8 +1,16 @@
 ---
 layout: tag
 tag_name: "yosyo-"
-work_count: 3
+work_count: 4
 works:
+  - title: Otonari-san no Muchimuchi Wakazuma to Matching Shichatta Hanashi | How I
+      Matched With My Neighbor's Plump Wife
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 428596
+    url: /works/428596/
   - title: Keitai de Muchimuchi na Chounyuu JD ni Chinpo o Shigoki Agete Morau Hanashi
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/531191.jpg

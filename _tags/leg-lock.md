@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "leg lock"
-work_count: 144
+work_count: 145
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -125,6 +125,14 @@ works:
     date: '2026-11-09'
     code: 426060
     url: /works/426060/
+  - title: Otonari-san no Muchimuchi Wakazuma to Matching Shichatta Hanashi | How I
+      Matched With My Neighbor's Plump Wife
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 428596
+    url: /works/428596/
   - title: Mama ni Seishi Ippai Choudai, Zenpen-Chuuhen
     author: yamamoto-yoshifumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429195.jpg

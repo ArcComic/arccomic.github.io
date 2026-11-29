@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pantyhose"
-work_count: 117
+work_count: 118
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -252,6 +252,13 @@ works:
     date: '2026-11-20'
     code: 480320
     url: /works/480320/
+  - title: Yasashii Senpai no Amai Wana | The Sweet Snare of a Gentle Senpai
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490985.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 490985
+    url: /works/490985/
   - title: Datenshi no Yuuwaku -Office Angel Project- 1
     author: hiraoka-ryuichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491622.jpg

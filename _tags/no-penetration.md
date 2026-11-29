@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "no penetration"
-work_count: 56
+work_count: 57
 works:
   - title: Watashi-tachi no Seikoui Tokubetsu Jisshuu -Zengi Hen-
     author: guglielmo
@@ -53,6 +53,13 @@ works:
     date: '2026-09-08'
     code: 464903
     url: /works/464903/
+  - title: Yasashii Senpai no Amai Wana | The Sweet Snare of a Gentle Senpai
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490985.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 490985
+    url: /works/490985/
   - title: Chikubi Kando Chousa, Hajimemasu
     author: nanahamu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/528009.jpg

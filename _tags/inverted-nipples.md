@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "inverted nipples"
-work_count: 58
+work_count: 59
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -435,4 +435,11 @@ works:
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
+  - title: Shirakawa Kazari wa Amaama Pudding Prince
+    author: johnny
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701218.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701218
+    url: /works/701218/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "handjob"
-work_count: 245
+work_count: 247
 works:
   - title: Rin to P
     author: simon
@@ -216,6 +216,14 @@ works:
     date: '2026-09-24'
     code: 424575
     url: /works/424575/
+  - title: Otonari-san no Muchimuchi Wakazuma to Matching Shichatta Hanashi | How I
+      Matched With My Neighbor's Plump Wife
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 428596
+    url: /works/428596/
   - title: Musabori tsukushite! Rinko Sensei
     author: shiono-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/434238.jpg
@@ -291,6 +299,13 @@ works:
     date: '2026-10-21'
     code: 490737
     url: /works/490737/
+  - title: Yasashii Senpai no Amai Wana | The Sweet Snare of a Gentle Senpai
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490985.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 490985
+    url: /works/490985/
   - title: Senpai, Kyou Tomatte mo Ii yo ne? | Can we stay at your place tonight Senpai?
     author: shien
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496499.jpg

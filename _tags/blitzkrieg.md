@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blitzkrieg"
-work_count: 6
+work_count: 7
 works:
   - title: Hajimete no Mitsugi Maso-ka Choukyou ~Misaki Route~
     author: himino
@@ -24,6 +24,13 @@ works:
     date: '2026-11-29'
     code: 453266
     url: /works/453266/
+  - title: Yasashii Senpai no Amai Wana | The Sweet Snare of a Gentle Senpai
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490985.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 490985
+    url: /works/490985/
   - title: Jiikoui Torishimarikan
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572487.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lactation"
-work_count: 56
+work_count: 57
 works:
   - title: Torawareshi Hitomi | The captive eye
     author: kh
@@ -403,6 +403,13 @@ works:
     date: '2026-11-21'
     code: 698911
     url: /works/698911/
+  - title: Shirakawa Kazari wa Amaama Pudding Prince
+    author: johnny
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701218.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701218
+    url: /works/701218/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

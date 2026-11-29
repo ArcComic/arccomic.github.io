@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sumata"
-work_count: 47
+work_count: 48
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -74,6 +74,13 @@ works:
     date: '2026-09-09'
     code: 461537
     url: /works/461537/
+  - title: Yasashii Senpai no Amai Wana | The Sweet Snare of a Gentle Senpai
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490985.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 490985
+    url: /works/490985/
   - title: Doukyuusei Joshi no Iinari | As my female classmates says
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/515185.jpg

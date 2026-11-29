@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pixie cut"
-work_count: 139
+work_count: 140
 works:
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
@@ -1034,6 +1034,13 @@ works:
     date: '2026-11-27'
     code: 700019
     url: /works/700019/
+  - title: Shirakawa Kazari wa Amaama Pudding Prince
+    author: johnny
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701218.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701218
+    url: /works/701218/
   - title: Chijoi Aoi Haruka no Cosplay Saimin Ryouhou | The Nymphomaniac Doctor Haruka
       Aoi's Cosplay Hypnotherapy
     author: midoh-tsukasa
