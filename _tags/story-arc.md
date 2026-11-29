@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story arc"
-work_count: 296
+work_count: 297
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -432,6 +432,15 @@ works:
     date: '2026-09-10'
     code: 511803
     url: /works/511803/
+  - title: Mukuchi na Kanojo no Seikantai ~Koe wa Dasanai kedo Karada wa Shoujiki da
+      ne, Zubunure da yo 1-6 | The Quiet Girl’s Erogenous Zone - She Doesn’t Moan, but
+      Her Body is Honest, She is Wet 1-6
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523280.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 523280
+    url: /works/523280/
   - title: This Woman’s Body Tells Lies
     author: ichihara-kazuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527621.jpg

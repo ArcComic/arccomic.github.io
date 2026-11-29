@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 207
+work_count: 209
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -1537,4 +1537,18 @@ works:
     date: '2026-11-27'
     code: 700021
     url: /works/700021/
+  - title: Chichi x Yoku - Nipples and Desire
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701241.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701241
+    url: /works/701241/
+  - title: With you in the school building full of memories.
+    author: usi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701336
+    url: /works/701336/
 ---

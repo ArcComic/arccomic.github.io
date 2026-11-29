@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 364
+work_count: 365
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -714,6 +714,15 @@ works:
     date: '2026-08-18'
     code: 521812
     url: /works/521812/
+  - title: Mukuchi na Kanojo no Seikantai ~Koe wa Dasanai kedo Karada wa Shoujiki da
+      ne, Zubunure da yo 1-6 | The Quiet Girl’s Erogenous Zone - She Doesn’t Moan, but
+      Her Body is Honest, She is Wet 1-6
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523280.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 523280
+    url: /works/523280/
   - title: 'Jujutsu Kaisen: Mahito Mayhem'
     author: mayitgu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524761.jpg

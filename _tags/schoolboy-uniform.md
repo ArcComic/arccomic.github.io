@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 170
+work_count: 171
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1253,6 +1253,13 @@ works:
     date: '2026-11-27'
     code: 700223
     url: /works/700223/
+  - title: With you in the school building full of memories.
+    author: usi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701336
+    url: /works/701336/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

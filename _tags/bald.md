@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bald"
-work_count: 108
+work_count: 109
 works:
   - title: Overwrite
     author: ojo
@@ -802,4 +802,11 @@ works:
     date: '2026-11-28'
     code: 700898
     url: /works/700898/
+  - title: Chichi x Yoku - Nipples and Desire
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701241.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701241
+    url: /works/701241/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 146
+work_count: 147
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -202,6 +202,15 @@ works:
     date: '2026-09-11'
     code: 512938
     url: /works/512938/
+  - title: Mukuchi na Kanojo no Seikantai ~Koe wa Dasanai kedo Karada wa Shoujiki da
+      ne, Zubunure da yo 1-6 | The Quiet Girl’s Erogenous Zone - She Doesn’t Moan, but
+      Her Body is Honest, She is Wet 1-6
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523280.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 523280
+    url: /works/523280/
   - title: Netorareru.~ Tsuma ga Ochi Yuku Hen'ai Kairaku no Hate ni...1-5 | NETORARERU,
       A Wife's Descent Into Sinful Pleasures 1-5
     author: yuuki-ryo

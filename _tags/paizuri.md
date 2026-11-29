@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 381
+work_count: 384
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -506,6 +506,15 @@ works:
     date: '2026-09-29'
     code: 521042
     url: /works/521042/
+  - title: Mukuchi na Kanojo no Seikantai ~Koe wa Dasanai kedo Karada wa Shoujiki da
+      ne, Zubunure da yo 1-6 | The Quiet Girl’s Erogenous Zone - She Doesn’t Moan, but
+      Her Body is Honest, She is Wet 1-6
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523280.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 523280
+    url: /works/523280/
   - title: Motto♥ Okki na Saori-chan wa Fukiyou ni Eroi
     author: aramaki-echizen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524436.jpg
@@ -2857,4 +2866,18 @@ works:
     date: '2026-11-28'
     code: 700851
     url: /works/700851/
+  - title: Chichi x Yoku - Nipples and Desire
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701241.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701241
+    url: /works/701241/
+  - title: With you in the school building full of memories.
+    author: usi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701336
+    url: /works/701336/
 ---

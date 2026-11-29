@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 620
+work_count: 621
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -4653,4 +4653,11 @@ works:
     date: '2026-11-28'
     code: 700898
     url: /works/700898/
+  - title: With you in the school building full of memories.
+    author: usi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701336
+    url: /works/701336/
 ---

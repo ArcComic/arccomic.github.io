@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 514
+work_count: 517
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1309,6 +1309,15 @@ works:
     date: '2026-05-04'
     code: 519713
     url: /works/519713/
+  - title: Mukuchi na Kanojo no Seikantai ~Koe wa Dasanai kedo Karada wa Shoujiki da
+      ne, Zubunure da yo 1-6 | The Quiet Girl’s Erogenous Zone - She Doesn’t Moan, but
+      Her Body is Honest, She is Wet 1-6
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523280.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 523280
+    url: /works/523280/
   - title: Kaientojou
     author: fushoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/525330.jpg
@@ -3672,6 +3681,20 @@ works:
     date: '2026-11-23'
     code: 699541
     url: /works/699541/
+  - title: Chichi x Yoku - Nipples and Desire
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701241.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701241
+    url: /works/701241/
+  - title: With you in the school building full of memories.
+    author: usi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701336
+    url: /works/701336/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg
