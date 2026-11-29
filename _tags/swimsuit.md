@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 130
+work_count: 131
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -87,6 +87,13 @@ works:
     date: '2026-10-10'
     code: 351810
     url: /works/351810/
+  - title: Mamakko Love 1-2 | Mother and Son Love 1-2
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/360582.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 360582
+    url: /works/360582/
   - title: Akiha-sama no Present
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374589.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 431
+work_count: 432
 works:
   - title: Tsuma no Imouto no Danna ga Ie ni Kiteiruyoudesu | My Sister-In-Law's Husband
       is Over
@@ -53,6 +53,13 @@ works:
     date: '2026-09-24'
     code: 355398
     url: /works/355398/
+  - title: Mamakko Love 1-2 | Mother and Son Love 1-2
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/360582.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 360582
+    url: /works/360582/
   - title: Iro no Ie -Hitozuma ga Sex Suru Hon II- | Erotic House - Married Women Sex
       Book 2
     author: miho-rei

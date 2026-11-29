@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 222
+work_count: 223
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -205,6 +205,13 @@ works:
     date: '2026-11-08'
     code: 358620
     url: /works/358620/
+  - title: Mamakko Love 1-2 | Mother and Son Love 1-2
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/360582.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 360582
+    url: /works/360582/
   - title: Okki na Saori-chan wa Bukiyou ni Eroi
     author: aramaki-echizen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/363219.jpg
