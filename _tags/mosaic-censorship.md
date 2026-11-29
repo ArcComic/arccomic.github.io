@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 468
+work_count: 470
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -513,6 +513,13 @@ works:
     date: '2026-11-20'
     code: 449069
     url: /works/449069/
+  - title: Joshi-tachi no Warudakumi
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453266.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 453266
+    url: /works/453266/
   - title: Mild Hentai NANA
     author: zensoku-punks
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/459087.jpg
@@ -748,6 +755,13 @@ works:
     date: '2026-11-21'
     code: 501637
     url: /works/501637/
+  - title: Shinyuu no Haha wa Hatsujouki
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502080.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 502080
+    url: /works/502080/
   - title: 1 Once iku goto ni penalty 1 manen oshioki papakatsu jyoshi
     author: crimson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/503556.jpg

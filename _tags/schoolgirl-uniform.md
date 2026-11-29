@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 519
+work_count: 520
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -573,6 +573,13 @@ works:
     date: '2026-03-07'
     code: 452141
     url: /works/452141/
+  - title: Joshi-tachi no Warudakumi
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453266.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 453266
+    url: /works/453266/
   - title: VS Dekachin Ojisan
     author: bang-you-didori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453969.jpg

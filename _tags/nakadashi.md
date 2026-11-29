@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1299
+work_count: 1300
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1825,6 +1825,13 @@ works:
     date: '2026-07-11'
     code: 501709
     url: /works/501709/
+  - title: Shinyuu no Haha wa Hatsujouki
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502080.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 502080
+    url: /works/502080/
   - title: Kioku Soushitsu NTR - Kareshi no Shinyuu ni Hamerare Tsuzuketa 10-kakan -
     author: wes-heartland-smith
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502563.jpg

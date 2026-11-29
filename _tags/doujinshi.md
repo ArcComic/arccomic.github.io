@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2016
+work_count: 2019
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -80,6 +80,13 @@ works:
     date: '2026-10-09'
     code: 179622
     url: /works/179622/
+  - title: Torawareshi Hitomi | The captive eye
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/191052.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 191052
+    url: /works/191052/
   - title: Kurashiki-sensei wa Hatsujouki (Fujiyama-san wa Shishunki) | Kurashiki-sensei
       is in heat
     author: shishiji
@@ -1779,6 +1786,13 @@ works:
     date: '2026-03-07'
     code: 452141
     url: /works/452141/
+  - title: Joshi-tachi no Warudakumi
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453266.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 453266
+    url: /works/453266/
   - title: Onee-chan no Semen Server | My Big Sister's Semen Server
     author: rainbow-zou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453286.jpg
@@ -2502,6 +2516,13 @@ works:
     date: '2026-07-11'
     code: 501709
     url: /works/501709/
+  - title: Shinyuu no Haha wa Hatsujouki
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502080.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 502080
+    url: /works/502080/
   - title: Tanin ni Naru Kusuri 6 | Medicine to Become Another Person 6
     author: date
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502197.jpg

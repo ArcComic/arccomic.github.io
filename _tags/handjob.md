@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "handjob"
-work_count: 241
+work_count: 242
 works:
   - title: Rin to P
     author: simon
@@ -240,6 +240,13 @@ works:
     date: '2026-03-05'
     code: 443909
     url: /works/443909/
+  - title: Joshi-tachi no Warudakumi
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453266.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 453266
+    url: /works/453266/
   - title: Bakunyuu Hitozuma Kinpatsu Gaikokujin Jokyoushi ga Mura no Inshuu de Kasshoku
       Shota no Fudeoroshi o Suru Hanashi
     author: mifune-seijirou

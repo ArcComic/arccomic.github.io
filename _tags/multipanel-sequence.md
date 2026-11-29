@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multipanel sequence"
-work_count: 36
+work_count: 37
 works:
   - title: Nibun no Yuudou | Half Seduction
     author: chicke-iii
@@ -48,6 +48,13 @@ works:
     date: '2026-11-14'
     code: 492830
     url: /works/492830/
+  - title: Shinyuu no Haha wa Hatsujouki
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502080.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 502080
+    url: /works/502080/
   - title: Yamazaki Makie (3●-sai), Musume no Kareshi to SeFri ni Naru | Yamazaki Makie
       (3X Years Old), Becoming Fuck Buddies with her Daughter's Boyfriend
     author: ryuuta

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1623
+work_count: 1625
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -1127,6 +1127,13 @@ works:
     date: '2026-03-07'
     code: 452141
     url: /works/452141/
+  - title: Joshi-tachi no Warudakumi
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453266.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 453266
+    url: /works/453266/
   - title: Onee-chan no Semen Server | My Big Sister's Semen Server
     author: rainbow-zou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453286.jpg
@@ -1690,6 +1697,13 @@ works:
     date: '2026-07-11'
     code: 501709
     url: /works/501709/
+  - title: Shinyuu no Haha wa Hatsujouki
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502080.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 502080
+    url: /works/502080/
   - title: Tanin ni Naru Kusuri 6 | Medicine to Become Another Person 6
     author: date
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502197.jpg

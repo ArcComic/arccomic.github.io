@@ -1,8 +1,14 @@
 ---
 layout: artist
 artist_name: "himino"
-work_count: 5
+work_count: 6
 works:
+  - title: Joshi-tachi no Warudakumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453266.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 453266
+    url: /works/453266/
   - title: Jiikoui Torishimarikan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572487.jpg
     rating: 4.1
