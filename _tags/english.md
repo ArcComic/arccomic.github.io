@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2467
+work_count: 2470
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -9755,6 +9755,13 @@ works:
     date: '2026-05-26'
     code: 652471
     url: /works/652471/
+  - title: Like Miyuki Ruff (ENG) =TB=
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652496.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 652496
+    url: /works/652496/
   - title: Astra-san to Ikinuki | Yao Astra and a Little R&R
     author: mame-denkyuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652502.jpg
@@ -18121,6 +18128,13 @@ works:
     date: '2026-11-28'
     code: 700898
     url: /works/700898/
+  - title: GOOD WIFE
+    author: laliberte
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701215.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701215
+    url: /works/701215/
   - title: Chichi x Yoku - Nipples and Desire
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701241.jpg
@@ -18128,6 +18142,13 @@ works:
     date: '2026-11-29'
     code: 701241
     url: /works/701241/
+  - title: Hitozuma Hishoshitsu - Married woman Secretary's office
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701245.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701245
+    url: /works/701245/
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg

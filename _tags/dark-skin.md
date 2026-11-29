@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 257
+work_count: 258
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1904,4 +1904,11 @@ works:
     date: '2026-11-28'
     code: 700898
     url: /works/700898/
+  - title: GOOD WIFE
+    author: laliberte
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701215.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701215
+    url: /works/701215/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 918
+work_count: 919
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -6724,6 +6724,13 @@ works:
     date: '2026-11-29'
     code: 701241
     url: /works/701241/
+  - title: Hitozuma Hishoshitsu - Married woman Secretary's office
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701245.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701245
+    url: /works/701245/
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg

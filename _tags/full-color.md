@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 365
+work_count: 366
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -2670,6 +2670,13 @@ works:
     date: '2026-11-28'
     code: 700898
     url: /works/700898/
+  - title: GOOD WIFE
+    author: laliberte
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701215.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701215
+    url: /works/701215/
   - title: Chijoi Aoi Haruka no Cosplay Saimin Ryouhou | The Nymphomaniac Doctor Haruka
       Aoi's Cosplay Hypnotherapy
     author: midoh-tsukasa

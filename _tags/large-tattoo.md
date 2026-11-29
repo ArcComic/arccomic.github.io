@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "large tattoo"
-work_count: 22
+work_count: 23
 works:
   - title: NTR Nindou | The NTR Ninja Way
     author: tokie-hirohito
@@ -163,4 +163,11 @@ works:
     date: '2026-11-14'
     code: 695165
     url: /works/695165/
+  - title: GOOD WIFE
+    author: laliberte
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701215.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701215
+    url: /works/701215/
 ---

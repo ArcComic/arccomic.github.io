@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 369
+work_count: 371
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1315,6 +1315,13 @@ works:
     date: '2026-09-09'
     code: 651967
     url: /works/651967/
+  - title: Like Miyuki Ruff (ENG) =TB=
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652496.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 652496
+    url: /works/652496/
   - title: Atashi no Hou ga Tsuyoi Hazudattanoni!
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652605.jpg
@@ -2711,6 +2718,13 @@ works:
     date: '2026-11-29'
     code: 701241
     url: /works/701241/
+  - title: Hitozuma Hishoshitsu - Married woman Secretary's office
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701245.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701245
+    url: /works/701245/
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dilf"
-work_count: 263
+work_count: 265
 works:
   - title: Adoration
     author: kishizuka-kenji
@@ -1230,6 +1230,13 @@ works:
     date: '2026-05-26'
     code: 652471
     url: /works/652471/
+  - title: Like Miyuki Ruff (ENG) =TB=
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652496.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 652496
+    url: /works/652496/
   - title: REMIND ME & Beautiful Days Without You
     author: 3e
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652639.jpg
@@ -1925,4 +1932,11 @@ works:
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
+  - title: Hitozuma Hishoshitsu - Married woman Secretary's office
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701245.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701245
+    url: /works/701245/
 ---

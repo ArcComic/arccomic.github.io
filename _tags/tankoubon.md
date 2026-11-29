@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tankoubon"
-work_count: 103
+work_count: 104
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -724,6 +724,13 @@ works:
     date: '2026-11-29'
     code: 701241
     url: /works/701241/
+  - title: Hitozuma Hishoshitsu - Married woman Secretary's office
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701245.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 701245
+    url: /works/701245/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg
