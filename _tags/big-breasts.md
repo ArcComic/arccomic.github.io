@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1708
+work_count: 1710
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4849,6 +4849,14 @@ works:
     date: '2026-09-30'
     code: 624848
     url: /works/624848/
+  - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Zenpen)
+      | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625027.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 625027
+    url: /works/625027/
   - title: Watashi ga Haishin de Porori Shichau tte Uso Desu yo ne!? | It's Not True
       That My Breasts Will Be Exposed During The Live Stream, Right!?
     author: ouno
@@ -8556,6 +8564,14 @@ works:
     date: '2026-08-18'
     code: 673775
     url: /works/673775/
+  - title: Inran Uwaki Onna o Netotte Nikubenki ni shita Hanashi ~Ki no Tsuyoi Gouman
+      Hitozuma Ma Ch-2
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673781.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 673781
+    url: /works/673781/
   - title: Summer, The Countryside, Tatami and Futon, Mother
     author: takatsu-takatsu-keita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673862.jpg

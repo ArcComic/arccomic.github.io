@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 384
+work_count: 385
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1052,6 +1052,14 @@ works:
     date: '2026-09-30'
     code: 624848
     url: /works/624848/
+  - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Zenpen)
+      | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625027.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 625027
+    url: /works/625027/
   - title: Dame nante Ienai
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/628068.jpg

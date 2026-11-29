@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big ass"
-work_count: 442
+work_count: 443
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -922,6 +922,14 @@ works:
     date: '2026-11-21'
     code: 623377
     url: /works/623377/
+  - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Zenpen)
+      | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625027.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 625027
+    url: /works/625027/
   - title: The Story of How My Brain Was Destroyed After Dating Someone Who Would Grant
       Any Request
     author: jakky

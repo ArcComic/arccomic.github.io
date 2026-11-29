@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 556
+work_count: 557
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1921,6 +1921,14 @@ works:
     date: '2026-11-21'
     code: 623377
     url: /works/623377/
+  - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Zenpen)
+      | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625027.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 625027
+    url: /works/625027/
   - title: Hitozuma-tachi no Kiken na Jouji | The Housewife's Dangerous Situation
     author: homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/627722.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 531
+work_count: 532
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -1092,6 +1092,14 @@ works:
     date: '2026-05-26'
     code: 624573
     url: /works/624573/
+  - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Zenpen)
+      | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625027.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 625027
+    url: /works/625027/
   - title: Osananajimi no Himitsu 3 | My childhood friend's secret 3
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626684.jpg

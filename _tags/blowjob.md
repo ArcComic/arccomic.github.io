@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1037
+work_count: 1038
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -5345,6 +5345,14 @@ works:
     date: '2026-08-18'
     code: 673775
     url: /works/673775/
+  - title: Inran Uwaki Onna o Netotte Nikubenki ni shita Hanashi ~Ki no Tsuyoi Gouman
+      Hitozuma Ma Ch-2
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673781.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 673781
+    url: /works/673781/
   - title: Summer, The Countryside, Tatami and Futon, Mother
     author: takatsu-takatsu-keita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673862.jpg

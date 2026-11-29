@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2028
+work_count: 2031
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -5699,6 +5699,14 @@ works:
     date: '2026-09-30'
     code: 624848
     url: /works/624848/
+  - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Zenpen)
+      | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625027.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 625027
+    url: /works/625027/
   - title: Watashi ga Haishin de Porori Shichau tte Uso Desu yo ne!? | It's Not True
       That My Breasts Will Be Exposed During The Live Stream, Right!?
     author: ouno
@@ -8452,6 +8460,13 @@ works:
     date: '2026-08-25'
     code: 655205
     url: /works/655205/
+  - title: Boku no Oba-san Kansatsu Kiroku | MY AUNT OBSERVATION RECORD
+    author: toshiue-onee-san-tengoku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655232.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 655232
+    url: /works/655232/
   - title: Haha to Osake Nondara erai Kotoninarimashita
     author: matsumoto-jikyuuryoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655291.jpg
@@ -10149,6 +10164,14 @@ works:
     date: '2026-08-18'
     code: 673775
     url: /works/673775/
+  - title: Inran Uwaki Onna o Netotte Nikubenki ni shita Hanashi ~Ki no Tsuyoi Gouman
+      Hitozuma Ma Ch-2
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673781.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 673781
+    url: /works/673781/
   - title: A Mother Who Had Sex With Her Daughter's Boyfriend
     author: cammy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673900.jpg

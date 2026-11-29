@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "scanmark"
-work_count: 304
+work_count: 306
 works:
   - title: NTR Anniversary + ) [Syukurin] Mitsuha ~Netorare~ (Kimi no Na wa.) [English]
       [Colorized] by Mikaku
@@ -762,6 +762,13 @@ works:
     date: '2026-08-25'
     code: 655205
     url: /works/655205/
+  - title: Boku no Oba-san Kansatsu Kiroku | MY AUNT OBSERVATION RECORD
+    author: toshiue-onee-san-tengoku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655232.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 655232
+    url: /works/655232/
   - title: Haha to Osake Nondara erai Kotoninarimashita
     author: matsumoto-jikyuuryoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655291.jpg
@@ -1210,6 +1217,14 @@ works:
     date: '2026-08-18'
     code: 673775
     url: /works/673775/
+  - title: Inran Uwaki Onna o Netotte Nikubenki ni shita Hanashi ~Ki no Tsuyoi Gouman
+      Hitozuma Ma Ch-2
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673781.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 673781
+    url: /works/673781/
   - title: Kaho-chan wa Oshioki Shitai
     author: serakichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674298.jpg

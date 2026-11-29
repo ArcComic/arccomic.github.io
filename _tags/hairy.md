@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 493
+work_count: 494
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -2161,6 +2161,13 @@ works:
     date: '2026-09-24'
     code: 654645
     url: /works/654645/
+  - title: Boku no Oba-san Kansatsu Kiroku | MY AUNT OBSERVATION RECORD
+    author: toshiue-onee-san-tengoku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655232.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 655232
+    url: /works/655232/
   - title: Watashi wa Tsuma de Haha de, Tada no Mesu 2
     author: kakyuu-bushi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655416.jpg
