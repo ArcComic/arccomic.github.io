@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "beauty mark"
-work_count: 300
+work_count: 301
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -53,6 +53,13 @@ works:
     date: '2026-11-20'
     code: 267270
     url: /works/267270/
+  - title: Kyonyuu Mama no Onayami Kaiketsu Saku!?
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/273817.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 273817
+    url: /works/273817/
   - title: Watashi no Producer-san
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/288439.jpg

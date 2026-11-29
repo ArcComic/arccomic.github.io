@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1412
+work_count: 1414
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -251,6 +251,13 @@ works:
     date: '2026-04-13'
     code: 272352
     url: /works/272352/
+  - title: Kyonyuu Mama no Onayami Kaiketsu Saku!?
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/273817.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 273817
+    url: /works/273817/
   - title: Colorful Ritsuko
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/275768.jpg
@@ -851,7 +858,7 @@ works:
   - title: Mamakko Love 1-2 | Mother and Son Love 1-2
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/360582.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-29'
     code: 360582
     url: /works/360582/
@@ -4603,7 +4610,7 @@ works:
   - title: My boyfriend doesn’t treat me like an onahole
     author: boole
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/630957.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-29'
     code: 630957
     url: /works/630957/
@@ -5974,6 +5981,13 @@ works:
     date: '2026-10-11'
     code: 649357
     url: /works/649357/
+  - title: Imouto no Shojo, Moratte Agete yo | Please, take my sister's virginity.
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649721.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 649721
+    url: /works/649721/
   - title: Umi no Ie, Hitozuma Tenchou Makanai Koubiroku | A Record Of Having Sex With
       A Married Woman At A Beach House
     author: nezumi

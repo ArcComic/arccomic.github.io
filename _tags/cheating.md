@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 553
+work_count: 554
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -110,6 +110,13 @@ works:
     date: '2026-02-28'
     code: 265933
     url: /works/265933/
+  - title: Kyonyuu Mama no Onayami Kaiketsu Saku!?
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/273817.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 273817
+    url: /works/273817/
   - title: Tsutomesaki no Musume-san o Oishiku Itadaku Hon Minshuku Hen
     author: aya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/284573.jpg
@@ -317,7 +324,7 @@ works:
   - title: Mamakko Love 1-2 | Mother and Son Love 1-2
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/360582.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-29'
     code: 360582
     url: /works/360582/

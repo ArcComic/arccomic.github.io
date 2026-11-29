@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "machine translation"
-work_count: 45
+work_count: 46
 works:
   - title: My part-time coworker ran away from home and came to work here, but she was
       too sexy...
@@ -63,6 +63,13 @@ works:
     date: '2026-10-11'
     code: 649357
     url: /works/649357/
+  - title: Imouto no Shojo, Moratte Agete yo | Please, take my sister's virginity.
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649721.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 649721
+    url: /works/649721/
   - title: Tomodachi no Mama ga Boku no Dekachin de Ikimakutta Omoide
     author: rk-2
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650138.jpg

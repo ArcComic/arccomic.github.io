@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 188
+work_count: 189
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -369,6 +369,13 @@ works:
     date: '2026-05-10'
     code: 649039
     url: /works/649039/
+  - title: Imouto no Shojo, Moratte Agete yo | Please, take my sister's virginity.
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649721.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 649721
+    url: /works/649721/
   - title: Umi no Ie, Hitozuma Tenchou Makanai Koubiroku | A Record Of Having Sex With
       A Married Woman At A Beach House
     author: nezumi

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 223
+work_count: 224
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -208,7 +208,7 @@ works:
   - title: Mamakko Love 1-2 | Mother and Son Love 1-2
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/360582.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-29'
     code: 360582
     url: /works/360582/
@@ -1121,6 +1121,13 @@ works:
     date: '2026-05-10'
     code: 649039
     url: /works/649039/
+  - title: Imouto no Shojo, Moratte Agete yo | Please, take my sister's virginity.
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649721.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 649721
+    url: /works/649721/
   - title: Manatsu no Refrain + Byotou no Fermata | Midsummer's Refrain + Fermata at
       the End of Winter
     author: gen

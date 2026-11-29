@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sister"
-work_count: 144
+work_count: 145
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -496,6 +496,13 @@ works:
     date: '2026-05-07'
     code: 648460
     url: /works/648460/
+  - title: Imouto no Shojo, Moratte Agete yo | Please, take my sister's virginity.
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649721.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 649721
+    url: /works/649721/
   - title: Sister Contrast 1.5
     author: 92m
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652555.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sex toys"
-work_count: 189
+work_count: 190
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -10,6 +10,13 @@ works:
     date: '2026-10-10'
     code: 209822
     url: /works/209822/
+  - title: Kyonyuu Mama no Onayami Kaiketsu Saku!?
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/273817.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 273817
+    url: /works/273817/
   - title: Ayami Hypno
     author: yasuhiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/306363.jpg
