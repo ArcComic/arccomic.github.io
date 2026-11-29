@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blitzkrieg"
-work_count: 2
+work_count: 3
 works:
   - title: Jiikoui Torishimarikan
     author: himino
@@ -10,10 +10,17 @@ works:
     date: '2026-11-28'
     code: 572487
     url: /works/572487/
+  - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 603592
+    url: /works/603592/
   - title: Joshi-tachi no Warudakumi 2
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639513.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 639513
     url: /works/639513/

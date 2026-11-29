@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 617
+work_count: 618
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -843,7 +843,7 @@ works:
   - title: Kishiou no Kimochi Ii Ana -Alter- | The King of Knights' Sweet Hole -Alter-
     author: yozo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499937.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 499937
     url: /works/499937/
@@ -1005,6 +1005,13 @@ works:
     date: '2026-02-25'
     code: 519421
     url: /works/519421/
+  - title: Casablanca
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/519769.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 519769
+    url: /works/519769/
   - title: Niizuma Nanaka no Roshutsu Satsuei
     author: fukurou-naru-tori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/520363.jpg
@@ -1390,7 +1397,7 @@ works:
   - title: Kogare Tsuma, Haha Ijiri
     author: ohsaka-minami
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569678.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 569678
     url: /works/569678/
@@ -1428,7 +1435,7 @@ works:
       (39) Makes Her Doujin AV Debut in Place of Her Daughter
     author: shinjiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/570400.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-28'
     code: 570400
     url: /works/570400/
@@ -4346,7 +4353,7 @@ works:
       NTR ~Everyone but me was Fucking (2)~ Ep2 Natsuko
     author: sharin-ya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696243.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-28'
     code: 696243
     url: /works/696243/
@@ -4548,7 +4555,7 @@ works:
       NTR ~Everyone but me was Fucking (3)~ Ep3 Aki
     author: sharin-ya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700898.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-28'
     code: 700898
     url: /works/700898/

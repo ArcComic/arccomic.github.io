@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tomgirl"
-work_count: 30
+work_count: 31
 works:
   - title: Nettori Netorare Ch. 1, 4-9
     author: sena-youtarou
@@ -33,6 +33,13 @@ works:
     date: '2026-10-21'
     code: 559479
     url: /works/559479/
+  - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 603592
+    url: /works/603592/
   - title: Otoko no Ko otodokeshimasu! ~Itsumo kuru Haitatsuin-san ga masaka no Otoko
       no Ko dattakedo mayowazu hameta~
     author: mitsujirou

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 282
+work_count: 284
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -52,6 +52,13 @@ works:
     date: '2026-03-04'
     code: 292454
     url: /works/292454/
+  - title: Moteamashi Zuma Ch. 1-2
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293233.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 293233
+    url: /works/293233/
   - title: Maid no Oshigoto. II | Maid's Work II
     author: alexi-laiho
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/296282.jpg
@@ -710,6 +717,13 @@ works:
     date: '2026-04-23'
     code: 599910
     url: /works/599910/
+  - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 603592
+    url: /works/603592/
   - title: Hitoban Tomete yo, Otaku-kun | Let Me Stay For the Night, Otaku-kun
     author: danimaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606166.jpg
@@ -2084,7 +2098,7 @@ works:
       3
     author: ma-kurou-madou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 700897
     url: /works/700897/

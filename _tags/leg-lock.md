@@ -58,7 +58,7 @@ works:
   - title: Amazarashi | Caught In The Rain
     author: sugi-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 375412
     url: /works/375412/
@@ -1076,7 +1076,7 @@ works:
       With Thoroughly Instructs Me From Studying to Sex
     author: misaki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700851.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-28'
     code: 700851
     url: /works/700851/

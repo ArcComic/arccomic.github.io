@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1470
+work_count: 1473
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -174,7 +174,7 @@ works:
   - title: Megumi-san to Kozukuri Ecchi | Babymaking Sex with Megumi
     author: saemon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/236277.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-28'
     code: 236277
     url: /works/236277/
@@ -392,6 +392,13 @@ works:
     date: '2026-03-04'
     code: 292454
     url: /works/292454/
+  - title: Moteamashi Zuma Ch. 1-2
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293233.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 293233
+    url: /works/293233/
   - title: Kimi to Itami wo Wakachi "AI" tai | I Want to Share Your Pain
     author: betty
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/294902.jpg
@@ -973,7 +980,7 @@ works:
   - title: HOTEL Enbarr Sennyuusen | HOTEL Enbarr Infiltration
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365347.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 365347
     url: /works/365347/
@@ -1072,7 +1079,7 @@ works:
   - title: Amazarashi | Caught In The Rain
     author: sugi-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 375412
     url: /works/375412/
@@ -2334,7 +2341,7 @@ works:
   - title: Kishiou no Kimochi Ii Ana -Alter- | The King of Knights' Sweet Hole -Alter-
     author: yozo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499937.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 499937
     url: /works/499937/
@@ -2701,6 +2708,13 @@ works:
     date: '2026-11-06'
     code: 519746
     url: /works/519746/
+  - title: Casablanca
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/519769.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 519769
+    url: /works/519769/
   - title: Kore wa Fukakouryoku desu node
     author: shiba-aya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/519927.jpg
@@ -3595,7 +3609,7 @@ works:
       (39) Makes Her Doujin AV Debut in Place of Her Daughter
     author: shinjiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/570400.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-28'
     code: 570400
     url: /works/570400/
@@ -4145,7 +4159,7 @@ works:
   - title: Sensei ga Sotsugyou Sasete Ageru | Sensei Will Help You Graduate Virginity
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595955.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-28'
     code: 595955
     url: /works/595955/
@@ -4321,6 +4335,13 @@ works:
     date: '2026-10-11'
     code: 603141
     url: /works/603141/
+  - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 603592
+    url: /works/603592/
   - title: Metsuki no Warui Kidaruge na Kouhai ni Shiboritorareru | Squeezed Up By My
       Junior Girl Who Is Gloomy
     author: oburigakko
@@ -7833,7 +7854,7 @@ works:
   - title: Shizuka na Natsu - Mukuchi na Oba
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675379.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 675379
     url: /works/675379/
@@ -10569,7 +10590,7 @@ works:
       NTR ~Everyone but me was Fucking (2)~ Ep2 Natsuko
     author: sharin-ya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696243.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-28'
     code: 696243
     url: /works/696243/
@@ -10864,7 +10885,7 @@ works:
   - title: Senpai, Atashi no Koto Suki desu ka | Senpai, do you like me?
     author: raoko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700589.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 700589
     url: /works/700589/
@@ -10872,7 +10893,7 @@ works:
       TAXI Driver Who Appears in an AV
     author: masanoshita-kiyomasa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700850.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
@@ -10881,7 +10902,7 @@ works:
       With Thoroughly Instructs Me From Studying to Sex
     author: misaki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700851.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-28'
     code: 700851
     url: /works/700851/
@@ -10889,7 +10910,7 @@ works:
       3
     author: ma-kurou-madou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 700897
     url: /works/700897/

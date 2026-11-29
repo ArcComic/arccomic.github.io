@@ -860,7 +860,7 @@ works:
       With Thoroughly Instructs Me From Studying to Sex
     author: misaki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700851.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-28'
     code: 700851
     url: /works/700851/
@@ -868,7 +868,7 @@ works:
       3
     author: ma-kurou-madou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
@@ -876,7 +876,7 @@ works:
       NTR ~Everyone but me was Fucking (3)~ Ep3 Aki
     author: sharin-ya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700898.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-28'
     code: 700898
     url: /works/700898/

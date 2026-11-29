@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "handjob"
-work_count: 240
+work_count: 241
 works:
   - title: Rin to P
     author: simon
@@ -100,7 +100,7 @@ works:
   - title: Granbyuru Fantasy
     author: yozo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/350377.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 350377
     url: /works/350377/
@@ -548,6 +548,13 @@ works:
     date: '2026-04-23'
     code: 599910
     url: /works/599910/
+  - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 603592
+    url: /works/603592/
   - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko | Serious Land Mine Vibes
       but Deep Down She Seems Sweet
     author: 7zu7
@@ -1785,7 +1792,7 @@ works:
   - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
     author: mokkorihan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 700827
     url: /works/700827/
@@ -1794,7 +1801,7 @@ works:
       With Thoroughly Instructs Me From Studying to Sex
     author: misaki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700851.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-28'
     code: 700851
     url: /works/700851/

@@ -678,7 +678,7 @@ works:
   - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
     author: mokkorihan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 700827
     url: /works/700827/
@@ -686,7 +686,7 @@ works:
       NTR ~Everyone but me was Fucking (3)~ Ep3 Aki
     author: sharin-ya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700898.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-28'
     code: 700898
     url: /works/700898/

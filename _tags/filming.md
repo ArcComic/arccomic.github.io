@@ -328,7 +328,7 @@ works:
       (39) Makes Her Doujin AV Debut in Place of Her Daughter
     author: shinjiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/570400.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-28'
     code: 570400
     url: /works/570400/
@@ -1238,7 +1238,7 @@ works:
   - title: Senpai, Atashi no Koto Suki desu ka | Senpai, do you like me?
     author: raoko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700589.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 700589
     url: /works/700589/
@@ -1246,14 +1246,14 @@ works:
       TAXI Driver Who Appears in an AV
     author: masanoshita-kiyomasa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700850.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
   - title: Boku no Oba-san Kansatsu Kiroku 3
     author: azuma-makoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700863.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-28'
     code: 700863
     url: /works/700863/

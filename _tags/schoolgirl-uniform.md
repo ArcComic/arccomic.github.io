@@ -1721,7 +1721,7 @@ works:
   - title: Houkago no Gohoubi
     author: roki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638293.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 638293
     url: /works/638293/
@@ -1750,7 +1750,7 @@ works:
   - title: Joshi-tachi no Warudakumi 2
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639513.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 639513
     url: /works/639513/
@@ -3856,14 +3856,14 @@ works:
   - title: Senpai, Atashi no Koto Suki desu ka | Senpai, do you like me?
     author: raoko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700589.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 700589
     url: /works/700589/
   - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
     author: mokkorihan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 700827
     url: /works/700827/

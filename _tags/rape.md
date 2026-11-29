@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 316
+work_count: 319
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -563,6 +563,13 @@ works:
     date: '2026-02-25'
     code: 519421
     url: /works/519421/
+  - title: Casablanca
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/519769.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 519769
+    url: /works/519769/
   - title: Dai Kirai na Haha wo Zenra Kaseifu ni Shita Hanashi
     author: kumo-no-ito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/520272.jpg
@@ -800,7 +807,7 @@ works:
   - title: Kogare Tsuma, Haha Ijiri
     author: ohsaka-minami
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569678.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 569678
     url: /works/569678/
@@ -815,7 +822,7 @@ works:
       (39) Makes Her Doujin AV Debut in Place of Her Daughter
     author: shinjiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/570400.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-28'
     code: 570400
     url: /works/570400/
@@ -922,6 +929,13 @@ works:
     date: '2026-07-13'
     code: 598010
     url: /works/598010/
+  - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 603592
+    url: /works/603592/
   - title: Kanojo no Bad Luck ~Oya no Saikon, Dekita Gikei wa Seijuu Datta~
     author: yokoshima
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/608868.jpg
@@ -1844,7 +1858,7 @@ works:
   - title: Shizuka na Natsu - Mukuchi na Oba
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675379.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 675379
     url: /works/675379/
@@ -2298,10 +2312,17 @@ works:
     date: '2026-11-27'
     code: 700225
     url: /works/700225/
+  - title: Senpai, Atashi no Koto Suki desu ka | Senpai, do you like me?
+    author: raoko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700589.jpg
+    rating: 4.5
+    date: '2026-11-28'
+    code: 700589
+    url: /works/700589/
   - title: Boku no Oba-san Kansatsu Kiroku 3
     author: azuma-makoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700863.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-28'
     code: 700863
     url: /works/700863/
@@ -2309,7 +2330,7 @@ works:
       3
     author: ma-kurou-madou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 700897
     url: /works/700897/

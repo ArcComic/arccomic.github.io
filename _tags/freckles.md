@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "freckles"
-work_count: 13
+work_count: 14
 works:
+  - title: Moteamashi Zuma Ch. 1-2
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293233.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 293233
+    url: /works/293233/
   - title: Kanojo no Amai Jiraishuu
     author: jirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/352215.jpg

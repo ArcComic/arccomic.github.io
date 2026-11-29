@@ -20,7 +20,7 @@ works:
   - title: Sensei ga Sotsugyou Sasete Ageru | Sensei Will Help You Graduate Virginity
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595955.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-28'
     code: 595955
     url: /works/595955/

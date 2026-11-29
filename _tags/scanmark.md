@@ -428,7 +428,7 @@ works:
   - title: Joshi-tachi no Warudakumi 2
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639513.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 639513
     url: /works/639513/
@@ -1331,7 +1331,7 @@ works:
   - title: Shizuka na Natsu - Mukuchi na Oba
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675379.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 675379
     url: /works/675379/

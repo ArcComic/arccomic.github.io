@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "kh"
-work_count: 2
+work_count: 3
 works:
+  - title: Moteamashi Zuma Ch. 1-2
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293233.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 293233
+    url: /works/293233/
   - title: Utahime-sama wa Ijimekko
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/363690.jpg
@@ -13,7 +20,7 @@ works:
   - title: HOTEL Enbarr Sennyuusen | HOTEL Enbarr Infiltration
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365347.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 365347
     url: /works/365347/

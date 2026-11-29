@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 277
+work_count: 278
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -670,6 +670,13 @@ works:
     date: '2026-11-10'
     code: 597906
     url: /works/597906/
+  - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 603592
+    url: /works/603592/
   - title: Okki na Kanojo ni Amaetai ~Kanojo nanoni Mama~ | I Want to be Pampered By
       a Girl of Generous Girth ~My Mommy-Like Girlfriend~
     author: higashino-mikan
@@ -877,7 +884,7 @@ works:
   - title: Houkago no Gohoubi
     author: roki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638293.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 638293
     url: /works/638293/
@@ -898,7 +905,7 @@ works:
   - title: Joshi-tachi no Warudakumi 2
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639513.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 639513
     url: /works/639513/

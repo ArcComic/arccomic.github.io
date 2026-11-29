@@ -1378,7 +1378,7 @@ works:
   - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
     author: mokkorihan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 700827
     url: /works/700827/
@@ -1386,7 +1386,7 @@ works:
       TAXI Driver Who Appears in an AV
     author: masanoshita-kiyomasa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700850.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
@@ -1395,7 +1395,7 @@ works:
       With Thoroughly Instructs Me From Studying to Sex
     author: misaki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700851.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-28'
     code: 700851
     url: /works/700851/
@@ -1403,7 +1403,7 @@ works:
       3
     author: ma-kurou-madou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 700897
     url: /works/700897/

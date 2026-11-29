@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 221
+work_count: 222
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -229,7 +229,7 @@ works:
   - title: Amazarashi | Caught In The Rain
     author: sugi-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 375412
     url: /works/375412/
@@ -761,7 +761,7 @@ works:
   - title: Sensei ga Sotsugyou Sasete Ageru | Sensei Will Help You Graduate Virginity
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595955.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-28'
     code: 595955
     url: /works/595955/
@@ -800,6 +800,13 @@ works:
     date: '2026-10-11'
     code: 603141
     url: /works/603141/
+  - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 603592
+    url: /works/603592/
   - title: Hitoban Tomete yo, Otaku-kun | Let Me Stay For the Night, Otaku-kun
     author: danimaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606166.jpg

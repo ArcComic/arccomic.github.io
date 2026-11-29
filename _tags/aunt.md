@@ -79,7 +79,7 @@ works:
   - title: Kogare Tsuma, Haha Ijiri
     author: ohsaka-minami
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569678.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 569678
     url: /works/569678/
@@ -171,7 +171,7 @@ works:
   - title: Shizuka na Natsu - Mukuchi na Oba
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675379.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 675379
     url: /works/675379/
@@ -237,7 +237,7 @@ works:
   - title: Boku no Oba-san Kansatsu Kiroku 3
     author: azuma-makoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700863.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-28'
     code: 700863
     url: /works/700863/

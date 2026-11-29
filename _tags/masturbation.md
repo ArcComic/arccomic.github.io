@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 237
+work_count: 238
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -45,6 +45,13 @@ works:
     date: '2026-11-21'
     code: 292439
     url: /works/292439/
+  - title: Moteamashi Zuma Ch. 1-2
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293233.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 293233
+    url: /works/293233/
   - title: Ayami Hypno
     author: yasuhiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/306363.jpg
@@ -448,7 +455,7 @@ works:
   - title: Kogare Tsuma, Haha Ijiri
     author: ohsaka-minami
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569678.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 569678
     url: /works/569678/
@@ -1742,14 +1749,14 @@ works:
   - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
     author: mokkorihan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 700827
     url: /works/700827/
   - title: Boku no Oba-san Kansatsu Kiroku 3
     author: azuma-makoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700863.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-28'
     code: 700863
     url: /works/700863/
@@ -1757,7 +1764,7 @@ works:
       3
     author: ma-kurou-madou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
@@ -1765,7 +1772,7 @@ works:
       NTR ~Everyone but me was Fucking (3)~ Ep3 Aki
     author: sharin-ya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700898.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-28'
     code: 700898
     url: /works/700898/

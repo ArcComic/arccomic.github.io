@@ -17,7 +17,7 @@ works:
     url: /works/246753/
   - title: Amazarashi | Caught In The Rain
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 375412
     url: /works/375412/

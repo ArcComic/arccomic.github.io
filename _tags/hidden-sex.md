@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hidden sex"
-work_count: 138
+work_count: 139
 works:
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi
@@ -18,6 +18,13 @@ works:
     date: '2026-09-25'
     code: 284573
     url: /works/284573/
+  - title: Moteamashi Zuma Ch. 1-2
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293233.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 293233
+    url: /works/293233/
   - title: Netorare Shuugaku Ryokou
     author: milkholic
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/310857.jpg
@@ -193,7 +200,7 @@ works:
   - title: Kishiou no Kimochi Ii Ana -Alter- | The King of Knights' Sweet Hole -Alter-
     author: yozo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499937.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 499937
     url: /works/499937/
@@ -1013,7 +1020,7 @@ works:
   - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
     author: mokkorihan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 700827
     url: /works/700827/
@@ -1021,7 +1028,7 @@ works:
       TAXI Driver Who Appears in an AV
     author: masanoshita-kiyomasa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700850.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
@@ -1029,7 +1036,7 @@ works:
       NTR ~Everyone but me was Fucking (3)~ Ep3 Aki
     author: sharin-ya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700898.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-28'
     code: 700898
     url: /works/700898/

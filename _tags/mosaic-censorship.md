@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 466
+work_count: 468
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -881,6 +881,13 @@ works:
     date: '2026-02-25'
     code: 519421
     url: /works/519421/
+  - title: Casablanca
+    author: himegoto-jukujo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/519769.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 519769
+    url: /works/519769/
   - title: Dai Kirai na Haha wo Zenra Kaseifu ni Shita Hanashi
     author: kumo-no-ito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/520272.jpg
@@ -1424,7 +1431,7 @@ works:
   - title: Sensei ga Sotsugyou Sasete Ageru | Sensei Will Help You Graduate Virginity
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595955.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-28'
     code: 595955
     url: /works/595955/
@@ -1460,6 +1467,13 @@ works:
     date: '2026-07-13'
     code: 598010
     url: /works/598010/
+  - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 603592
+    url: /works/603592/
   - title: Bokushika Shiranai, Cool na Haha no Ura no Kao. | The Secret Face of My Cool
       Mother Only I Know.
     author: makoto-shiyaka
@@ -1848,7 +1862,7 @@ works:
   - title: Joshi-tachi no Warudakumi 2
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/639513.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 639513
     url: /works/639513/
@@ -3376,7 +3390,7 @@ works:
       NTR ~Everyone but me was Fucking (2)~ Ep2 Natsuko
     author: sharin-ya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696243.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-28'
     code: 696243
     url: /works/696243/
@@ -3451,7 +3465,7 @@ works:
       NTR ~Everyone but me was Fucking (3)~ Ep3 Aki
     author: sharin-ya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700898.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-28'
     code: 700898
     url: /works/700898/

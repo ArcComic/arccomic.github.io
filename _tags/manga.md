@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 510
+work_count: 511
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -283,6 +283,13 @@ works:
     date: '2026-04-25'
     code: 289094
     url: /works/289094/
+  - title: Moteamashi Zuma Ch. 1-2
+    author: kh
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293233.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 293233
+    url: /works/293233/
   - title: Kimi to Itami wo Wakachi "AI" tai | I Want to Share Your Pain
     author: betty
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/294902.jpg
@@ -555,7 +562,7 @@ works:
   - title: Amazarashi | Caught In The Rain
     author: sugi-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 375412
     url: /works/375412/
@@ -1523,7 +1530,7 @@ works:
   - title: Kogare Tsuma, Haha Ijiri
     author: ohsaka-minami
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569678.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 569678
     url: /works/569678/

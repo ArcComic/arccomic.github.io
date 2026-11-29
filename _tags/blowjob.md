@@ -418,7 +418,7 @@ works:
   - title: Granbyuru Fantasy
     author: yozo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/350377.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 350377
     url: /works/350377/
@@ -555,7 +555,7 @@ works:
   - title: Amazarashi | Caught In The Rain
     author: sugi-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 375412
     url: /works/375412/
@@ -1408,7 +1408,7 @@ works:
   - title: Kishiou no Kimochi Ii Ana -Alter- | The King of Knights' Sweet Hole -Alter-
     author: yozo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499937.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 499937
     url: /works/499937/
@@ -2583,7 +2583,7 @@ works:
   - title: Sensei ga Sotsugyou Sasete Ageru | Sensei Will Help You Graduate Virginity
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595955.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-28'
     code: 595955
     url: /works/595955/
@@ -7586,14 +7586,14 @@ works:
   - title: Senpai, Atashi no Koto Suki desu ka | Senpai, do you like me?
     author: raoko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700589.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 700589
     url: /works/700589/
   - title: Zoku Owakon Gakuen ~Tousatsu Kyoushi VS Joshikousei no Maki~
     author: mokkorihan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700827.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-28'
     code: 700827
     url: /works/700827/
@@ -7601,7 +7601,7 @@ works:
       TAXI Driver Who Appears in an AV
     author: masanoshita-kiyomasa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700850.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
@@ -7610,7 +7610,7 @@ works:
       With Thoroughly Instructs Me From Studying to Sex
     author: misaki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700851.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-28'
     code: 700851
     url: /works/700851/
@@ -7618,7 +7618,7 @@ works:
       3
     author: ma-kurou-madou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700897.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
@@ -7626,7 +7626,7 @@ works:
       NTR ~Everyone but me was Fucking (3)~ Ep3 Aki
     author: sharin-ya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700898.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-28'
     code: 700898
     url: /works/700898/
