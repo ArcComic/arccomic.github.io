@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal"
-work_count: 235
+work_count: 236
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -832,6 +832,14 @@ works:
     date: '2026-05-10'
     code: 649114
     url: /works/649114/
+  - title: Umi no Ie, Hitozuma Tenchou Makanai Koubiroku | A Record Of Having Sex With
+      A Married Woman At A Beach House
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649872.jpg
+    rating: 4.3
+    date: '2026-11-29'
+    code: 649872
+    url: /works/649872/
   - title: Namaiki Gal o Succubus ni Shite Oshioki Shitatta Ken 2 | The Case Where I
       Turned a Bratty Gal Into a Succubus and Punished Her 2
     author: takurowo

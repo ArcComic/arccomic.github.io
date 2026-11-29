@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 278
+work_count: 279
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -244,7 +244,7 @@ works:
   - title: Joshi-tachi no Warudakumi
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453266.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 453266
     url: /works/453266/
@@ -1005,6 +1005,14 @@ works:
     date: '2026-09-22'
     code: 649307
     url: /works/649307/
+  - title: Umi no Ie, Hitozuma Tenchou Makanai Koubiroku | A Record Of Having Sex With
+      A Married Woman At A Beach House
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649872.jpg
+    rating: 4.3
+    date: '2026-11-29'
+    code: 649872
+    url: /works/649872/
   - title: Ally-san wa Doko Demo Ikitai!! 3
     author: inukami-inoji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650926.jpg

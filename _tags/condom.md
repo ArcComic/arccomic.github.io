@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "condom"
-work_count: 339
+work_count: 340
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -670,7 +670,7 @@ works:
   - title: Shinyuu no Haha wa Hatsujouki
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502080.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 502080
     url: /works/502080/
@@ -1591,6 +1591,14 @@ works:
     date: '2026-05-10'
     code: 649033
     url: /works/649033/
+  - title: Umi no Ie, Hitozuma Tenchou Makanai Koubiroku | A Record Of Having Sex With
+      A Married Woman At A Beach House
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649872.jpg
+    rating: 4.3
+    date: '2026-11-29'
+    code: 649872
+    url: /works/649872/
   - title: Onee-san to Ecchi na Koto o Ippai suru Hanashi | The Story of How I End up
       Having Lots of Sex with an Older Girl
     author: sanshoku-nerune

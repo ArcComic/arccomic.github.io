@@ -530,7 +530,7 @@ works:
   - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-29'
     code: 603592
     url: /works/603592/
@@ -588,7 +588,7 @@ works:
       Wives
     author: kisaragi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622210.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 622210
     url: /works/622210/

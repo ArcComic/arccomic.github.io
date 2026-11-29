@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 255
+work_count: 256
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1040,6 +1040,14 @@ works:
     date: '2026-09-24'
     code: 649317
     url: /works/649317/
+  - title: Umi no Ie, Hitozuma Tenchou Makanai Koubiroku | A Record Of Having Sex With
+      A Married Woman At A Beach House
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649872.jpg
+    rating: 4.3
+    date: '2026-11-29'
+    code: 649872
+    url: /works/649872/
   - title: Sukebe Gal no Cosplayer to Offpako Shiteru Hanashi
     author: inu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650302.jpg

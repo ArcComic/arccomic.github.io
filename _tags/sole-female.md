@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1477
+work_count: 1478
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -125,7 +125,7 @@ works:
   - title: Torawareshi Hitomi | The captive eye
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/191052.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 191052
     url: /works/191052/
@@ -402,7 +402,7 @@ works:
   - title: Moteamashi Zuma Ch. 1-2
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293233.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 293233
     url: /works/293233/
@@ -1493,7 +1493,7 @@ works:
   - title: Isekai no Onnatachi 2.0 [English] =LWB=
     author: butachang
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/422644.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-29'
     code: 422644
     url: /works/422644/
@@ -2401,7 +2401,7 @@ works:
   - title: Shinyuu no Haha wa Hatsujouki
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502080.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 502080
     url: /works/502080/
@@ -2732,7 +2732,7 @@ works:
   - title: Casablanca
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/519769.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-29'
     code: 519769
     url: /works/519769/
@@ -4359,7 +4359,7 @@ works:
   - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-29'
     code: 603592
     url: /works/603592/
@@ -4778,7 +4778,7 @@ works:
       Wives
     author: kisaragi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622210.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 622210
     url: /works/622210/
@@ -6214,6 +6214,14 @@ works:
     date: '2026-10-11'
     code: 649357
     url: /works/649357/
+  - title: Umi no Ie, Hitozuma Tenchou Makanai Koubiroku | A Record Of Having Sex With
+      A Married Woman At A Beach House
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649872.jpg
+    rating: 4.3
+    date: '2026-11-29'
+    code: 649872
+    url: /works/649872/
   - title: Tomodachi no Mama ga Boku no Dekachin de Ikimakutta Omoide
     author: rk-2
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650138.jpg

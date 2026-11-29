@@ -21,7 +21,7 @@ works:
   - title: Moteamashi Zuma Ch. 1-2
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293233.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 293233
     url: /works/293233/
@@ -207,7 +207,7 @@ works:
   - title: Shinyuu no Haha wa Hatsujouki
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502080.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 502080
     url: /works/502080/

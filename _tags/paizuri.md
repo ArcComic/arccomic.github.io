@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 378
+work_count: 379
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -48,7 +48,7 @@ works:
   - title: Moteamashi Zuma Ch. 1-2
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293233.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 293233
     url: /works/293233/
@@ -98,7 +98,7 @@ works:
   - title: Bijin Joshi Ana no Irojikake ~Aru Oomono Rookie no Hametsu~
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/323398.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-29'
     code: 323398
     url: /works/323398/
@@ -1401,6 +1401,14 @@ works:
     date: '2026-05-10'
     code: 648952
     url: /works/648952/
+  - title: Umi no Ie, Hitozuma Tenchou Makanai Koubiroku | A Record Of Having Sex With
+      A Married Woman At A Beach House
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649872.jpg
+    rating: 4.3
+    date: '2026-11-29'
+    code: 649872
+    url: /works/649872/
   - title: Tomodachi no Mama ga Boku no Dekachin de Ikimakutta Omoide
     author: rk-2
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650138.jpg

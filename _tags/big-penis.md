@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 430
+work_count: 431
 works:
   - title: Tsuma no Imouto no Danna ga Ie ni Kiteiruyoudesu | My Sister-In-Law's Husband
       is Over
@@ -359,7 +359,7 @@ works:
   - title: Casablanca
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/519769.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-29'
     code: 519769
     url: /works/519769/
@@ -860,7 +860,7 @@ works:
       Wives
     author: kisaragi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622210.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 622210
     url: /works/622210/
@@ -1302,6 +1302,14 @@ works:
     date: '2026-10-11'
     code: 649357
     url: /works/649357/
+  - title: Umi no Ie, Hitozuma Tenchou Makanai Koubiroku | A Record Of Having Sex With
+      A Married Woman At A Beach House
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649872.jpg
+    rating: 4.3
+    date: '2026-11-29'
+    code: 649872
+    url: /works/649872/
   - title: Sukebe Gal no Cosplayer to Offpako Shiteru Hanashi
     author: inu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650302.jpg

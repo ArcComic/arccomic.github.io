@@ -243,7 +243,7 @@ works:
   - title: Joshi-tachi no Warudakumi
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453266.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 453266
     url: /works/453266/
@@ -558,7 +558,7 @@ works:
   - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-29'
     code: 603592
     url: /works/603592/

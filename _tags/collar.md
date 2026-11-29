@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "collar"
-work_count: 150
+work_count: 151
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -46,6 +46,13 @@ works:
     date: '2026-04-23'
     code: 329551
     url: /works/329551/
+  - title: Hajimete no Mitsugi Maso-ka Choukyou ~Misaki Route~
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/331805.jpg
+    rating: 4.3
+    date: '2026-11-29'
+    code: 331805
+    url: /works/331805/
   - title: Aniki ni Tabetsukusareta Ore no Kanojo. | My Older Brother Fucked My Girlfriend
       Like Crazy
     author: sekai-ichii

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pantyhose"
-work_count: 115
+work_count: 116
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -91,7 +91,7 @@ works:
   - title: Bijin Joshi Ana no Irojikake ~Aru Oomono Rookie no Hametsu~
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/323398.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-29'
     code: 323398
     url: /works/323398/
@@ -109,6 +109,13 @@ works:
     date: '2026-10-15'
     code: 327421
     url: /works/327421/
+  - title: Hajimete no Mitsugi Maso-ka Choukyou ~Misaki Route~
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/331805.jpg
+    rating: 4.3
+    date: '2026-11-29'
+    code: 331805
+    url: /works/331805/
   - title: Majimeni Yarimasu (Seitokaichou) Ch. 1-3
     author: ikumo-taisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346416.jpg

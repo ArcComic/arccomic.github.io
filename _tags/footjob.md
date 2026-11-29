@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "footjob"
-work_count: 66
+work_count: 67
 works:
   - title: Sei no Kenryoku | The Power of Sex
     author: tomohiro-kai
@@ -38,6 +38,13 @@ works:
     date: '2026-10-15'
     code: 322481
     url: /works/322481/
+  - title: Hajimete no Mitsugi Maso-ka Choukyou ~Misaki Route~
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/331805.jpg
+    rating: 4.3
+    date: '2026-11-29'
+    code: 331805
+    url: /works/331805/
   - title: Mesukko Okami Wakarase Shuzai Kiroku
     author: airandou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/354384.jpg

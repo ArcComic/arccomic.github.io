@@ -55,7 +55,7 @@ works:
   - title: Moteamashi Zuma Ch. 1-2
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293233.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 293233
     url: /works/293233/
@@ -720,7 +720,7 @@ works:
   - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-29'
     code: 603592
     url: /works/603592/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multipanel sequence"
-work_count: 37
+work_count: 38
 works:
   - title: Nibun no Yuudou | Half Seduction
     author: chicke-iii
@@ -51,7 +51,7 @@ works:
   - title: Shinyuu no Haha wa Hatsujouki
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502080.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 502080
     url: /works/502080/
@@ -165,6 +165,14 @@ works:
     date: '2026-05-07'
     code: 648522
     url: /works/648522/
+  - title: Umi no Ie, Hitozuma Tenchou Makanai Koubiroku | A Record Of Having Sex With
+      A Married Woman At A Beach House
+    author: nezumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649872.jpg
+    rating: 4.3
+    date: '2026-11-29'
+    code: 649872
+    url: /works/649872/
   - title: Akogare no Tomo Mama to Matching Shita Ken | The Time I Matched With My Admired
       Friend's Mom
     author: shimofuri

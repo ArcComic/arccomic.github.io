@@ -20,7 +20,7 @@ works:
   - title: Bijin Joshi Ana no Irojikake ~Aru Oomono Rookie no Hametsu~
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/323398.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-29'
     code: 323398
     url: /works/323398/
@@ -71,7 +71,7 @@ works:
   - title: Joshi-tachi no Warudakumi
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453266.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 453266
     url: /works/453266/
