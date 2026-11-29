@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 319
+work_count: 320
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -294,6 +294,13 @@ works:
     date: '2026-09-25'
     code: 420017
     url: /works/420017/
+  - title: Isekai no Onnatachi 2.0 [English] =LWB=
+    author: butachang
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/422644.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 422644
+    url: /works/422644/
   - title: Mesu Kagura -Fate Hen 1-
     author: ishigaki-takashi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/431558.jpg

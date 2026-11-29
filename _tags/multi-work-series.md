@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 568
+work_count: 569
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -325,6 +325,13 @@ works:
     date: '2026-10-29'
     code: 422128
     url: /works/422128/
+  - title: Isekai no Onnatachi 2.0 [English] =LWB=
+    author: butachang
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/422644.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 422644
+    url: /works/422644/
   - title: Mama wa SeFri - Boku wa Tomodachi no Okaa-san to Sex o Suru | Fuck-Buddy
       Mom — I have Sex with my Friend's Mom Part 1
     author: goya

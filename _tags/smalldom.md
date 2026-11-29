@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "smalldom"
-work_count: 44
+work_count: 45
 works:
+  - title: Isekai no Onnatachi 2.0 [English] =LWB=
+    author: butachang
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/422644.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 422644
+    url: /works/422644/
   - title: Oshi ni Yowai Kanojo ni Netorase nante Tanomanakereba Yokatta... | I Wish
       I Had Never Begged My Pushover Girlfriend To Cuck Me...
     author: kasumi-kaori

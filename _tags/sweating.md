@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 251
+work_count: 252
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -293,6 +293,13 @@ works:
     date: '2026-05-05'
     code: 419017
     url: /works/419017/
+  - title: Isekai no Onnatachi 2.0 [English] =LWB=
+    author: butachang
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/422644.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 422644
+    url: /works/422644/
   - title: Mama wa SeFri - Boku wa Tomodachi no Okaa-san to Sex o Suru | Fuck-Buddy
       Mom — I have Sex with my Friend's Mom Part 1
     author: goya

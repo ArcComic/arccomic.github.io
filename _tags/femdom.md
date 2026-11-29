@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 280
+work_count: 281
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -124,6 +124,13 @@ works:
     date: '2026-07-09'
     code: 317673
     url: /works/317673/
+  - title: Bijin Joshi Ana no Irojikake ~Aru Oomono Rookie no Hametsu~
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/323398.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 323398
+    url: /works/323398/
   - title: My Only Princess
     author: mackgee
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/335960.jpg

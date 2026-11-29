@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2019
+work_count: 2021
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -566,6 +566,13 @@ works:
     date: '2026-10-15'
     code: 322481
     url: /works/322481/
+  - title: Bijin Joshi Ana no Irojikake ~Aru Oomono Rookie no Hametsu~
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/323398.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 323398
+    url: /works/323398/
   - title: Yayoi to Issho 4
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/323523.jpg
@@ -1425,6 +1432,13 @@ works:
     date: '2026-10-29'
     code: 422128
     url: /works/422128/
+  - title: Isekai no Onnatachi 2.0 [English] =LWB=
+    author: butachang
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/422644.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 422644
+    url: /works/422644/
   - title: Mama wa SeFri - Boku wa Tomodachi no Okaa-san to Sex o Suru | Fuck-Buddy
       Mom — I have Sex with my Friend's Mom Part 1
     author: goya
