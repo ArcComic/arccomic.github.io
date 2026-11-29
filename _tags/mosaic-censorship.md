@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 471
+work_count: 472
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1657,6 +1657,14 @@ works:
     date: '2026-10-26'
     code: 618565
     url: /works/618565/
+  - title: Ryoushi Machi no Hitozuma Jijou | The Secret Affairs of the Fishing Village
+      Wives
+    author: kisaragi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622210.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 622210
+    url: /works/622210/
   - title: ShotaOne Reality
     author: uyuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622211.jpg

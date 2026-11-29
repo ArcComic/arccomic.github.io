@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2448
+work_count: 2449
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -7202,6 +7202,14 @@ works:
     date: '2026-09-19'
     code: 622161
     url: /works/622161/
+  - title: Ryoushi Machi no Hitozuma Jijou | The Secret Affairs of the Fishing Village
+      Wives
+    author: kisaragi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622210.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 622210
+    url: /works/622210/
   - title: ShotaOne Reality
     author: uyuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622211.jpg

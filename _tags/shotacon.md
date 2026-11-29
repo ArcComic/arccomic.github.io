@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shotacon"
-work_count: 200
+work_count: 201
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -584,6 +584,14 @@ works:
     date: '2026-07-17'
     code: 615538
     url: /works/615538/
+  - title: Ryoushi Machi no Hitozuma Jijou | The Secret Affairs of the Fishing Village
+      Wives
+    author: kisaragi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622210.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 622210
+    url: /works/622210/
   - title: ShotaOne Reality
     author: uyuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622211.jpg

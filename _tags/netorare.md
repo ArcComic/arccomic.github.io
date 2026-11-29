@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 619
+work_count: 620
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1850,6 +1850,14 @@ works:
     date: '2026-09-19'
     code: 622161
     url: /works/622161/
+  - title: Ryoushi Machi no Hitozuma Jijou | The Secret Affairs of the Fishing Village
+      Wives
+    author: kisaragi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622210.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 622210
+    url: /works/622210/
   - title: Kareshi Mochi no Mei wa Shinjiteta Oji-san ni Okasareru | My Niece, Who had
       a Boyfriend, Was Raped by Her Uncle, Whom She Trusted
     author: ichinomiya-yuu

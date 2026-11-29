@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 527
+work_count: 528
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -1076,6 +1076,14 @@ works:
     date: '2026-09-19'
     code: 622161
     url: /works/622161/
+  - title: Ryoushi Machi no Hitozuma Jijou | The Secret Affairs of the Fishing Village
+      Wives
+    author: kisaragi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622210.jpg
+    rating: 0.0
+    date: '2026-11-29'
+    code: 622210
+    url: /works/622210/
   - title: Igumox - Muramata-san no Himitsu & Aijou - Muramata-san's Secret & Affection
       COMPLETE
     author: igumox
