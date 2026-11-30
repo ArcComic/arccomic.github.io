@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 477
+work_count: 478
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -3527,6 +3527,13 @@ works:
     date: '2026-11-28'
     code: 700898
     url: /works/700898/
+  - title: Maison Kanrinin-san Matome Hon
+    author: kikuichi-monji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701406.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701406
+    url: /works/701406/
   - title: I Tried to Stop the Cuckolding - To Protect My Wife, Who Has an Arousal-Inducing
       Constitution, Tonight I Will Do Public SEX
     author: inumori-shirou

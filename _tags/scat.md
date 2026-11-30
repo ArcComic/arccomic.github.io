@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "scat"
-work_count: 12
+work_count: 13
 works:
   - title: Ryoujoku Gakuen
     author: motchie
@@ -89,4 +89,11 @@ works:
     date: '2026-11-17'
     code: 697744
     url: /works/697744/
+  - title: Maison Kanrinin-san Matome Hon
+    author: kikuichi-monji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701406.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701406
+    url: /works/701406/
 ---

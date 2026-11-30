@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exposed clothing"
-work_count: 39
+work_count: 40
 works:
   - title: Kazoku De Musuko O Fudeoroshi Suru Narawashi Ga Sonzai Suru Kakei | A family
       with a tradition of taking their son's virginity
@@ -293,4 +293,11 @@ works:
     date: '2026-11-28'
     code: 700827
     url: /works/700827/
+  - title: Oideyo! Mizuryu Kei Land - the 10th Day
+    author: mizuryu-kei
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701640.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701640
+    url: /works/701640/
 ---

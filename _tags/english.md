@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2485
+work_count: 2488
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -18210,6 +18210,13 @@ works:
     date: '2026-11-29'
     code: 701218
     url: /works/701218/
+  - title: Sanshimai ShowTime -Moshi Ore ga 10-nen Mae no Sugata de Seishun Yarinaosetara-
+    author: takuwan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701222.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701222
+    url: /works/701222/
   - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
@@ -18246,6 +18253,13 @@ works:
     date: '2026-11-29'
     code: 701341
     url: /works/701341/
+  - title: Maison Kanrinin-san Matome Hon
+    author: kikuichi-monji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701406.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701406
+    url: /works/701406/
   - title: The Easily Swayed Gravure Idol's Weakness Is Her Breasts
     author: r-man
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701408.jpg
@@ -18275,6 +18289,13 @@ works:
     date: '2026-11-30'
     code: 701590
     url: /works/701590/
+  - title: Oideyo! Mizuryu Kei Land - the 10th Day
+    author: mizuryu-kei
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701640.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701640
+    url: /works/701640/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

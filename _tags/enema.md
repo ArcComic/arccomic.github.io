@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "enema"
-work_count: 7
+work_count: 8
 works:
   - title: Kugisaki Anal Otoshi
     author: ishigaki-takashi
@@ -55,4 +55,11 @@ works:
     date: '2026-11-20'
     code: 696513
     url: /works/696513/
+  - title: Maison Kanrinin-san Matome Hon
+    author: kikuichi-monji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701406.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701406
+    url: /works/701406/
 ---

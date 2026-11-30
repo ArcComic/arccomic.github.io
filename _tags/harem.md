@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "harem"
-work_count: 70
+work_count: 71
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -497,6 +497,13 @@ works:
     date: '2026-11-21'
     code: 698891
     url: /works/698891/
+  - title: Sanshimai ShowTime -Moshi Ore ga 10-nen Mae no Sugata de Seishun Yarinaosetara-
+    author: takuwan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701222.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701222
+    url: /works/701222/
   - title: Chichi x Yoku - Nipples and Desire
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701241.jpg
