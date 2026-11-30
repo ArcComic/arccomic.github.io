@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defloration"
-work_count: 341
+work_count: 342
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -2535,4 +2535,11 @@ works:
     date: '2026-11-28'
     code: 700589
     url: /works/700589/
+  - title: Natsu to Hako
+    author: doumou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701590.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701590
+    url: /works/701590/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 923
+work_count: 924
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -6775,4 +6775,11 @@ works:
     date: '2026-11-30'
     code: 701409
     url: /works/701409/
+  - title: Natsu to Hako
+    author: doumou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701590.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701590
+    url: /works/701590/
 ---

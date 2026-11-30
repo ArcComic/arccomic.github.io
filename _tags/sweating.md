@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 258
+work_count: 259
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -1933,4 +1933,11 @@ works:
     date: '2026-11-29'
     code: 701336
     url: /works/701336/
+  - title: Natsu to Hako
+    author: doumou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701590.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701590
+    url: /works/701590/
 ---

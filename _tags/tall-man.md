@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tall man"
-work_count: 54
+work_count: 55
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -405,4 +405,11 @@ works:
     date: '2026-11-28'
     code: 700898
     url: /works/700898/
+  - title: Fumitsuki Sou] 1LDK+JK Ikinari Doukyo? Mitchaku!? Hatsu Ecchi!!? Ch. 61-62
+    author: fumitsuki-sou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701414.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701414
+    url: /works/701414/
 ---

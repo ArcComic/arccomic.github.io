@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "low shotacon"
-work_count: 9
+work_count: 10
 works:
   - title: Komorebi no Ori
     author: hitoi
@@ -68,4 +68,11 @@ works:
     date: '2026-10-01'
     code: 685231
     url: /works/685231/
+  - title: Natsu to Hako
+    author: doumou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701590.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701590
+    url: /works/701590/
 ---

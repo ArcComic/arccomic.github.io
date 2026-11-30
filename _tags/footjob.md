@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "footjob"
-work_count: 69
+work_count: 70
 works:
   - title: Sei no Kenryoku | The Power of Sex
     author: tomohiro-kai
@@ -500,6 +500,13 @@ works:
     date: '2026-11-23'
     code: 699541
     url: /works/699541/
+  - title: Natsu to Hako
+    author: doumou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701590.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701590
+    url: /works/701590/
   - title: Onee-chan no SM Kouza | Onee-chan's S&M Lecture
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/88750.jpg
