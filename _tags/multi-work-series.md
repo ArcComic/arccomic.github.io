@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 571
+work_count: 572
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -68,6 +68,13 @@ works:
     date: '2026-10-08'
     code: 287467
     url: /works/287467/
+  - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 292136
+    url: /works/292136/
   - title: Oppai na Natsuyasumi 2 | The Summer Break of Boobs 2
     author: higashino-mikan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292454.jpg
@@ -822,7 +829,7 @@ works:
       Her Body is Honest, She is Wet 1-6
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523280.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-29'
     code: 523280
     url: /works/523280/
@@ -2180,7 +2187,7 @@ works:
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 646191
     url: /works/646191/

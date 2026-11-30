@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2038
+work_count: 2039
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -331,6 +331,13 @@ works:
     date: '2026-11-11'
     code: 289930
     url: /works/289930/
+  - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 292136
+    url: /works/292136/
   - title: Novum Chaldea no Kyuuketsushu-san
     author: umihotaru-harumare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292294.jpg
@@ -1203,7 +1210,7 @@ works:
   - title: Gaikoku Club ni Ki o Tsukete | Watch Out For Foreign Clubs
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/400364.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 400364
     url: /works/400364/
@@ -1509,7 +1516,7 @@ works:
       Matched With My Neighbor's Plump Wife
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
@@ -2346,7 +2353,7 @@ works:
   - title: Yasashii Senpai no Amai Wana | The Sweet Snare of a Gentle Senpai
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490985.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-29'
     code: 490985
     url: /works/490985/
@@ -5725,7 +5732,7 @@ works:
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625027.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 625027
     url: /works/625027/
@@ -7434,7 +7441,7 @@ works:
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 646191
     url: /works/646191/
@@ -7912,7 +7919,7 @@ works:
   - title: Imouto no Shojo, Moratte Agete yo | Please, take my sister's virginity.
     author: nezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649721.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-29'
     code: 649721
     url: /works/649721/
@@ -8118,7 +8125,7 @@ works:
   - title: Like Miyuki Ruff (ENG) =TB=
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652496.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-29'
     code: 652496
     url: /works/652496/
@@ -8492,7 +8499,7 @@ works:
   - title: Boku no Oba-san Kansatsu Kiroku | MY AUNT OBSERVATION RECORD
     author: toshiue-onee-san-tengoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655232.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-29'
     code: 655232
     url: /works/655232/
@@ -10197,7 +10204,7 @@ works:
       Hitozuma Ma Ch-2
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673781.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-29'
     code: 673781
     url: /works/673781/
@@ -13792,7 +13799,7 @@ works:
   - title: The Tall, Tomboyish Childhood Friend Wants to Be Cuddled 2
     author: misaoka
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690262.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-29'
     code: 690262
     url: /works/690262/
@@ -15059,14 +15066,14 @@ works:
   - title: GOOD WIFE
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701215.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 701215
     url: /works/701215/
   - title: Shirakawa Kazari wa Amaama Pudding Prince
     author: johnny
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701218.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-29'
     code: 701218
     url: /works/701218/
@@ -15074,7 +15081,7 @@ works:
       Aoi's Cosplay Hypnotherapy
     author: midoh-tsukasa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701341.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-29'
     code: 701341
     url: /works/701341/

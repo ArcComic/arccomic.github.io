@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "facesitting"
-work_count: 49
+work_count: 50
 works:
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
@@ -18,6 +18,13 @@ works:
     date: '2026-07-17'
     code: 289523
     url: /works/289523/
+  - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 292136
+    url: /works/292136/
   - title: Oshiete Sensei! | Teach Me, Sensei
     author: kinomoto-anzu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/302021.jpg
@@ -367,7 +374,7 @@ works:
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701336
     url: /works/701336/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 255
+work_count: 257
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -319,7 +319,7 @@ works:
       Matched With My Neighbor's Plump Wife
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
@@ -689,6 +689,14 @@ works:
     date: '2026-07-16'
     code: 605410
     url: /works/605410/
+  - title: DeliHeal Yondara Kinjo no Oku-san datta Ken Nitsuite | When I Called For
+      Delivery Heath My Neighbor's Wife Showed Up
+    author: unagimaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605765.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 605765
+    url: /works/605765/
   - title: Zako Manko SeFri no Kurosaki-san
     author: uni-toshiki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606170.jpg
@@ -1903,10 +1911,17 @@ works:
     date: '2026-11-28'
     code: 700898
     url: /works/700898/
+  - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701239
+    url: /works/701239/
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701336
     url: /works/701336/

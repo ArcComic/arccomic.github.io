@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dilf"
-work_count: 265
+work_count: 266
 works:
   - title: Adoration
     author: kishizuka-kenji
@@ -831,6 +831,14 @@ works:
     date: '2026-10-17'
     code: 598715
     url: /works/598715/
+  - title: DeliHeal Yondara Kinjo no Oku-san datta Ken Nitsuite | When I Called For
+      Delivery Heath My Neighbor's Wife Showed Up
+    author: unagimaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605765.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 605765
+    url: /works/605765/
   - title: My Wife, On the Other Side of The Peep Room…
     author: nekome-koi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/609714.jpg
@@ -1082,7 +1090,7 @@ works:
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 646191
     url: /works/646191/
@@ -1233,7 +1241,7 @@ works:
   - title: Like Miyuki Ruff (ENG) =TB=
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652496.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-29'
     code: 652496
     url: /works/652496/
@@ -1935,7 +1943,7 @@ works:
   - title: Hitozuma Hishoshitsu - Married woman Secretary's office
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701245.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701245
     url: /works/701245/

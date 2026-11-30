@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fingering"
-work_count: 311
+work_count: 312
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -108,7 +108,7 @@ works:
       Matched With My Neighbor's Plump Wife
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
@@ -444,7 +444,7 @@ works:
       Her Body is Honest, She is Wet 1-6
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523280.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-29'
     code: 523280
     url: /works/523280/
@@ -783,6 +783,14 @@ works:
     date: '2026-10-29'
     code: 605269
     url: /works/605269/
+  - title: DeliHeal Yondara Kinjo no Oku-san datta Ken Nitsuite | When I Called For
+      Delivery Heath My Neighbor's Wife Showed Up
+    author: unagimaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605765.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 605765
+    url: /works/605765/
   - title: Hitoban Tomete yo, Otaku-kun | Let Me Stay For the Night, Otaku-kun
     author: danimaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606166.jpg
@@ -2319,7 +2327,7 @@ works:
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701336
     url: /works/701336/

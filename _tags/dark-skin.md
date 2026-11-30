@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 258
+work_count: 260
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -52,6 +52,13 @@ works:
     date: '2026-07-16'
     code: 288292
     url: /works/288292/
+  - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 292136
+    url: /works/292136/
   - title: Makai Kishi Ingrid ni Nakadashi Dekiru Soapland | A Soapland Where You Can
       Creampie Dark Knight Ingrid
     author: maguro-teikoku
@@ -1651,7 +1658,7 @@ works:
   - title: The Tall, Tomboyish Childhood Friend Wants to Be Cuddled 2
     author: misaoka
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690262.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-29'
     code: 690262
     url: /works/690262/
@@ -1907,8 +1914,15 @@ works:
   - title: GOOD WIFE
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701215.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 701215
     url: /works/701215/
+  - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701239
+    url: /works/701239/
 ---

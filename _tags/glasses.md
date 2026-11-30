@@ -2638,7 +2638,7 @@ works:
   - title: The Tall, Tomboyish Childhood Friend Wants to Be Cuddled 2
     author: misaoka
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690262.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-29'
     code: 690262
     url: /works/690262/
@@ -2876,14 +2876,14 @@ works:
   - title: Hitozuma Hishoshitsu - Married woman Secretary's office
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701245.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701245
     url: /works/701245/
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701336
     url: /works/701336/

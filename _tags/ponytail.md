@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 281
+work_count: 283
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -17,6 +17,13 @@ works:
     date: '2026-09-08'
     code: 287208
     url: /works/287208/
+  - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 292136
+    url: /works/292136/
   - title: Novum Chaldea no Kyuuketsushu-san
     author: umihotaru-harumare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292294.jpg
@@ -926,7 +933,7 @@ works:
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 646191
     url: /works/646191/
@@ -2083,4 +2090,11 @@ works:
     date: '2026-11-28'
     code: 700827
     url: /works/700827/
+  - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701239
+    url: /works/701239/
 ---

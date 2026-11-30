@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "closed eyes"
-work_count: 11
+work_count: 12
 works:
   - title: Sokukan Delivery
     author: ice
@@ -20,7 +20,7 @@ works:
   - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
     author: hatakeyama-tohya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 441820
     url: /works/441820/
@@ -45,6 +45,14 @@ works:
     date: '2026-11-25'
     code: 558742
     url: /works/558742/
+  - title: DeliHeal Yondara Kinjo no Oku-san datta Ken Nitsuite | When I Called For
+      Delivery Heath My Neighbor's Wife Showed Up
+    author: unagimaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605765.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 605765
+    url: /works/605765/
   - title: Ottori Itome no Oba o Odoshite Hamete Iinari Onaho-ka Keikaku | Gentle Slit-Eyed
       Aunty Blackmail & Obedient Fuckhole Training Project
     author: ginen

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 386
+work_count: 387
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -34,7 +34,7 @@ works:
   - title: Kyonyuu Mama no Onayami Kaiketsu Saku!?
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/273817.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-29'
     code: 273817
     url: /works/273817/
@@ -263,7 +263,7 @@ works:
       Matched With My Neighbor's Plump Wife
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
@@ -519,7 +519,7 @@ works:
       Her Body is Honest, She is Wet 1-6
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523280.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-29'
     code: 523280
     url: /works/523280/
@@ -1064,7 +1064,7 @@ works:
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625027.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 625027
     url: /works/625027/
@@ -1358,7 +1358,7 @@ works:
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 646191
     url: /works/646191/
@@ -2882,17 +2882,24 @@ works:
     date: '2026-11-28'
     code: 700851
     url: /works/700851/
+  - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701239
+    url: /works/701239/
   - title: Chichi x Yoku - Nipples and Desire
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701241.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 701241
     url: /works/701241/
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701336
     url: /works/701336/

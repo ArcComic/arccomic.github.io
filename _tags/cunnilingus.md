@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 286
+work_count: 287
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -485,7 +485,7 @@ works:
       Her Body is Honest, She is Wet 1-6
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523280.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-29'
     code: 523280
     url: /works/523280/
@@ -2118,4 +2118,11 @@ works:
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
+  - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701239
+    url: /works/701239/
 ---

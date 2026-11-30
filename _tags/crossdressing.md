@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "crossdressing"
-work_count: 31
+work_count: 32
 works:
   - title: Dochira o Onozomi desu ka? ~Shitsuji Hen~ | Which Do You Desire? ~Butler
       Edition~
@@ -227,10 +227,17 @@ works:
     date: '2026-11-14'
     code: 696693
     url: /works/696693/
+  - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701239
+    url: /works/701239/
   - title: Chichi x Yoku - Nipples and Desire
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701241.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 701241
     url: /works/701241/

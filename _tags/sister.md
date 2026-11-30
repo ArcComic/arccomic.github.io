@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sister"
-work_count: 146
+work_count: 147
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -123,7 +123,7 @@ works:
   - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
     author: hatakeyama-tohya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 441820
     url: /works/441820/
@@ -506,7 +506,7 @@ works:
   - title: Imouto no Shojo, Moratte Agete yo | Please, take my sister's virginity.
     author: nezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649721.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-29'
     code: 649721
     url: /works/649721/
@@ -1067,6 +1067,13 @@ works:
     date: '2026-11-21'
     code: 698998
     url: /works/698998/
+  - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701239
+    url: /works/701239/
   - title: Onee-chan no SM Kouza | Onee-chan's S&M Lecture
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/88750.jpg

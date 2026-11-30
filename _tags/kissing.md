@@ -342,7 +342,7 @@ works:
       Matched With My Neighbor's Plump Wife
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
@@ -2344,7 +2344,7 @@ works:
   - title: Imouto no Shojo, Moratte Agete yo | Please, take my sister's virginity.
     author: nezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649721.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-29'
     code: 649721
     url: /works/649721/
@@ -4664,7 +4664,7 @@ works:
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701336
     url: /works/701336/

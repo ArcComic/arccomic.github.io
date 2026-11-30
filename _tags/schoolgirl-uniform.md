@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 524
+work_count: 525
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -124,6 +124,13 @@ works:
     date: '2026-07-17'
     code: 289523
     url: /works/289523/
+  - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 292136
+    url: /works/292136/
   - title: Kuro Gal Shojo wa Ochinpo Chuudoku | The Dark Virgin Gal is Addicted to Cocks
     author: naitou-haruto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/298512.jpg
@@ -1510,7 +1517,7 @@ works:
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625027.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 625027
     url: /works/625027/
@@ -2027,7 +2034,7 @@ works:
   - title: Imouto no Shojo, Moratte Agete yo | Please, take my sister's virginity.
     author: nezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649721.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-29'
     code: 649721
     url: /works/649721/
@@ -3509,7 +3516,7 @@ works:
   - title: The Tall, Tomboyish Childhood Friend Wants to Be Cuddled 2
     author: misaoka
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690262.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-29'
     code: 690262
     url: /works/690262/
@@ -3899,7 +3906,7 @@ works:
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701336
     url: /works/701336/

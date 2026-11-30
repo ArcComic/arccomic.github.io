@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1491
+work_count: 1492
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -283,7 +283,7 @@ works:
   - title: Kyonyuu Mama no Onayami Kaiketsu Saku!?
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/273817.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-29'
     code: 273817
     url: /works/273817/
@@ -1551,7 +1551,7 @@ works:
       Matched With My Neighbor's Plump Wife
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
@@ -2261,7 +2261,7 @@ works:
   - title: Yasashii Senpai no Amai Wana | The Sweet Snare of a Gentle Senpai
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490985.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-29'
     code: 490985
     url: /works/490985/
@@ -4431,6 +4431,14 @@ works:
     date: '2026-09-30'
     code: 604775
     url: /works/604775/
+  - title: DeliHeal Yondara Kinjo no Oku-san datta Ken Nitsuite | When I Called For
+      Delivery Heath My Neighbor's Wife Showed Up
+    author: unagimaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605765.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 605765
+    url: /works/605765/
   - title: TS Shita Ore no Shiawase na Mesu Ochi Kekkon | My Happy Marriage After Being
       TS'd and Falling to the Female Side
     author: joushi
@@ -4844,7 +4852,7 @@ works:
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625027.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 625027
     url: /works/625027/
@@ -6430,7 +6438,7 @@ works:
   - title: Like Miyuki Ruff (ENG) =TB=
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652496.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-29'
     code: 652496
     url: /works/652496/
@@ -6655,7 +6663,7 @@ works:
   - title: Boku no Oba-san Kansatsu Kiroku | MY AUNT OBSERVATION RECORD
     author: toshiue-onee-san-tengoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655232.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-29'
     code: 655232
     url: /works/655232/
@@ -10108,7 +10116,7 @@ works:
   - title: The Tall, Tomboyish Childhood Friend Wants to Be Cuddled 2
     author: misaoka
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690262.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-29'
     code: 690262
     url: /works/690262/
@@ -11026,21 +11034,21 @@ works:
   - title: GOOD WIFE
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701215.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 701215
     url: /works/701215/
   - title: Shirakawa Kazari wa Amaama Pudding Prince
     author: johnny
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701218.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-29'
     code: 701218
     url: /works/701218/
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701336
     url: /works/701336/

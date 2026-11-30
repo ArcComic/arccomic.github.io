@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 211
+work_count: 213
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -38,6 +38,13 @@ works:
     date: '2026-10-09'
     code: 262169
     url: /works/262169/
+  - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 292136
+    url: /works/292136/
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/304307.jpg
@@ -105,7 +112,7 @@ works:
   - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
     author: hatakeyama-tohya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 441820
     url: /works/441820/
@@ -1544,24 +1551,31 @@ works:
     date: '2026-11-27'
     code: 700021
     url: /works/700021/
+  - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701239
+    url: /works/701239/
   - title: Chichi x Yoku - Nipples and Desire
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701241.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 701241
     url: /works/701241/
   - title: Hitozuma Hishoshitsu - Married woman Secretary's office
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701245.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701245
     url: /works/701245/
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701336
     url: /works/701336/

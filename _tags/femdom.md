@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 285
+work_count: 286
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -81,6 +81,13 @@ works:
     date: '2026-07-17'
     code: 289523
     url: /works/289523/
+  - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 292136
+    url: /works/292136/
   - title: Ningen Sandbag | Human Punching Bag
     author: yamahata-rian
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/296585.jpg
@@ -284,7 +291,7 @@ works:
   - title: Gaikoku Club ni Ki o Tsukete | Watch Out For Foreign Clubs
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/400364.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 400364
     url: /works/400364/
@@ -422,7 +429,7 @@ works:
   - title: Yasashii Senpai no Amai Wana | The Sweet Snare of a Gentle Senpai
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490985.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-29'
     code: 490985
     url: /works/490985/

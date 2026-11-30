@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "blitzkrieg"
-work_count: 7
+work_count: 8
 works:
+  - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 292136
+    url: /works/292136/
   - title: Hajimete no Mitsugi Maso-ka Choukyou ~Misaki Route~
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/331805.jpg
@@ -13,7 +20,7 @@ works:
   - title: Gaikoku Club ni Ki o Tsukete | Watch Out For Foreign Clubs
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/400364.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 400364
     url: /works/400364/
@@ -27,7 +34,7 @@ works:
   - title: Yasashii Senpai no Amai Wana | The Sweet Snare of a Gentle Senpai
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490985.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-29'
     code: 490985
     url: /works/490985/

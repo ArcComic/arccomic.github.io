@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 685
+work_count: 687
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -190,7 +190,7 @@ works:
   - title: Kyonyuu Mama no Onayami Kaiketsu Saku!?
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/273817.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-29'
     code: 273817
     url: /works/273817/
@@ -700,7 +700,7 @@ works:
       Matched With My Neighbor's Plump Wife
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
@@ -772,7 +772,7 @@ works:
   - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
     author: hatakeyama-tohya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 441820
     url: /works/441820/
@@ -2204,6 +2204,14 @@ works:
     date: '2026-09-28'
     code: 605633
     url: /works/605633/
+  - title: DeliHeal Yondara Kinjo no Oku-san datta Ken Nitsuite | When I Called For
+      Delivery Heath My Neighbor's Wife Showed Up
+    author: unagimaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605765.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 605765
+    url: /works/605765/
   - title: Saimin Mama, Warugaki Musuko to Issho!
     author: katano-chika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606648.jpg
@@ -2869,7 +2877,7 @@ works:
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 646191
     url: /works/646191/
@@ -3119,7 +3127,7 @@ works:
   - title: Boku no Oba-san Kansatsu Kiroku | MY AUNT OBSERVATION RECORD
     author: toshiue-onee-san-tengoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655232.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-29'
     code: 655232
     url: /works/655232/
@@ -5003,21 +5011,28 @@ works:
   - title: Shirakawa Kazari wa Amaama Pudding Prince
     author: johnny
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701218.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-29'
     code: 701218
     url: /works/701218/
+  - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
+    author: zen9
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701239
+    url: /works/701239/
   - title: Chichi x Yoku - Nipples and Desire
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701241.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 701241
     url: /works/701241/
   - title: Hitozuma Hishoshitsu - Married woman Secretary's office
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701245.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701245
     url: /works/701245/

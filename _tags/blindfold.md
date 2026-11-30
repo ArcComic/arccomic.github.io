@@ -42,7 +42,7 @@ works:
   - title: Gaikoku Club ni Ki o Tsukete | Watch Out For Foreign Clubs
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/400364.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-11-29'
     code: 400364
     url: /works/400364/
@@ -73,7 +73,7 @@ works:
       Her Body is Honest, She is Wet 1-6
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523280.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-29'
     code: 523280
     url: /works/523280/

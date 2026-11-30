@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "footjob"
-work_count: 67
+work_count: 68
 works:
   - title: Sei no Kenryoku | The Power of Sex
     author: tomohiro-kai
@@ -17,6 +17,13 @@ works:
     date: '2026-10-08'
     code: 228426
     url: /works/228426/
+  - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 292136
+    url: /works/292136/
   - title: Ningen Sandbag | Human Punching Bag
     author: yamahata-rian
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/296585.jpg

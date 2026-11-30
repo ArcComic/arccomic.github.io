@@ -6,7 +6,7 @@ works:
   - title: Otonari-san no Muchimuchi Wakazuma to Matching Shichatta Hanashi | How I
       Matched With My Neighbor's Plump Wife
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428596.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
@@ -19,14 +19,14 @@ works:
   - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Zenpen)
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625027.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-29'
     code: 625027
     url: /works/625027/
   - title: Hatsuiku ga Yokute Oshi ni Yowai Osananajimi ga Ki ni Natte Shikatanai (Kohen)
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 646191
     url: /works/646191/

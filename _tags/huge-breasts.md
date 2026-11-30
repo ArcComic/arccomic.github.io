@@ -320,7 +320,7 @@ works:
       | I Can't Stop Thinking About My Childhood Friend Who’s Such a Pushover.
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646191.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 646191
     url: /works/646191/
@@ -380,7 +380,7 @@ works:
   - title: Imouto no Shojo, Moratte Agete yo | Please, take my sister's virginity.
     author: nezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649721.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-11-29'
     code: 649721
     url: /works/649721/
@@ -1433,14 +1433,14 @@ works:
   - title: Shirakawa Kazari wa Amaama Pudding Prince
     author: johnny
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701218.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-29'
     code: 701218
     url: /works/701218/
   - title: With you in the school building full of memories.
     author: usi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701336.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 701336
     url: /works/701336/
@@ -1448,7 +1448,7 @@ works:
       Aoi's Cosplay Hypnotherapy
     author: midoh-tsukasa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701341.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-29'
     code: 701341
     url: /works/701341/

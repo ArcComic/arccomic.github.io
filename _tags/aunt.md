@@ -27,7 +27,7 @@ works:
   - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
     author: hatakeyama-tohya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-29'
     code: 441820
     url: /works/441820/
@@ -136,7 +136,7 @@ works:
   - title: Boku no Oba-san Kansatsu Kiroku | MY AUNT OBSERVATION RECORD
     author: toshiue-onee-san-tengoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655232.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-29'
     code: 655232
     url: /works/655232/
