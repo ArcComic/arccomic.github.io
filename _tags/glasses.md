@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 396
+work_count: 398
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -66,6 +66,13 @@ works:
     date: '2026-04-17'
     code: 161690
     url: /works/161690/
+  - title: Mumyou no Uzu Ch. 1-7
+    author: takasugi-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/174949.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 174949
+    url: /works/174949/
   - title: Hitozuma Hyakka
     author: hase-tsubura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/190410.jpg
@@ -2901,6 +2908,14 @@ works:
     date: '2026-11-30'
     code: 701408
     url: /works/701408/
+  - title: I Tried to Stop the Cuckolding - To Protect My Wife, Who Has an Arousal-Inducing
+      Constitution, Tonight I Will Do Public SEX
+    author: inumori-shirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701409.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701409
+    url: /works/701409/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

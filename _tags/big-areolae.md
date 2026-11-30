@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big areolae"
-work_count: 177
+work_count: 178
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1356,4 +1356,12 @@ works:
     date: '2026-11-30'
     code: 701408
     url: /works/701408/
+  - title: I Tried to Stop the Cuckolding - To Protect My Wife, Who Has an Arousal-Inducing
+      Constitution, Tonight I Will Do Public SEX
+    author: inumori-shirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701409.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701409
+    url: /works/701409/
 ---

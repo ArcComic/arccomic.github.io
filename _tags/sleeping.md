@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sleeping"
-work_count: 80
+work_count: 81
 works:
   - title: Kurashiki-sensei wa Hatsujouki (Fujiyama-san wa Shishunki) | Kurashiki-sensei
       is in heat
@@ -585,4 +585,12 @@ works:
     date: '2026-11-17'
     code: 697894
     url: /works/697894/
+  - title: I Tried to Stop the Cuckolding - To Protect My Wife, Who Has an Arousal-Inducing
+      Constitution, Tonight I Will Do Public SEX
+    author: inumori-shirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701409.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701409
+    url: /works/701409/
 ---

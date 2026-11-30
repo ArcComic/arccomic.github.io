@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exhibitionism"
-work_count: 132
+work_count: 133
 works:
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
@@ -973,4 +973,12 @@ works:
     date: '2026-11-29'
     code: 701336
     url: /works/701336/
+  - title: I Tried to Stop the Cuckolding - To Protect My Wife, Who Has an Arousal-Inducing
+      Constitution, Tonight I Will Do Public SEX
+    author: inumori-shirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701409.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701409
+    url: /works/701409/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 324
+work_count: 325
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -39,6 +39,14 @@ works:
     date: '2026-11-23'
     code: 235631
     url: /works/235631/
+  - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
+      Kanryou de Rankou Hamemakuri
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258910.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 258910
+    url: /works/258910/
   - title: Tsuma no Imouto no Danna ga Ie ni Kiteiruyoudesu | My Sister-In-Law's Husband
       is Over
     author: arakure

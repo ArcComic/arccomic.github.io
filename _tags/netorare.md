@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 627
+work_count: 628
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -66,6 +66,14 @@ works:
     date: '2026-09-30'
     code: 246449
     url: /works/246449/
+  - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
+      Kanryou de Rankou Hamemakuri
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258910.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 258910
+    url: /works/258910/
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi
     author: edogawa-koubou

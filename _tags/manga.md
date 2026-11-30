@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 523
+work_count: 524
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -157,6 +157,13 @@ works:
     date: '2026-10-09'
     code: 167112
     url: /works/167112/
+  - title: Mumyou no Uzu Ch. 1-7
+    author: takasugi-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/174949.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 174949
+    url: /works/174949/
   - title: Hitozuma Hyakka
     author: hase-tsubura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/190410.jpg

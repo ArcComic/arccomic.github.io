@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 132
+work_count: 133
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -17,6 +17,14 @@ works:
     date: '2026-11-10'
     code: 232437
     url: /works/232437/
+  - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
+      Kanryou de Rankou Hamemakuri
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258910.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 258910
+    url: /works/258910/
   - title: Datenshi Corruption II
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/275471.jpg

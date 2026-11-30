@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1722
+work_count: 1724
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -87,6 +87,13 @@ works:
     date: '2026-04-19'
     code: 163039
     url: /works/163039/
+  - title: Mumyou no Uzu Ch. 1-7
+    author: takasugi-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/174949.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 174949
+    url: /works/174949/
   - title: Konna ni mo Itooshii Zero
     author: nohito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/179622.jpg
@@ -12748,6 +12755,14 @@ works:
     date: '2026-11-30'
     code: 701408
     url: /works/701408/
+  - title: I Tried to Stop the Cuckolding - To Protect My Wife, Who Has an Arousal-Inducing
+      Constitution, Tonight I Will Do Public SEX
+    author: inumori-shirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701409.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701409
+    url: /works/701409/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

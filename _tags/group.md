@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 373
+work_count: 374
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -66,6 +66,14 @@ works:
     date: '2026-11-23'
     code: 246753
     url: /works/246753/
+  - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
+      Kanryou de Rankou Hamemakuri
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258910.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 258910
+    url: /works/258910/
   - title: Ami Mami Mind 5
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/262169.jpg

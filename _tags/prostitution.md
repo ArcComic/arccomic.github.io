@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "prostitution"
-work_count: 114
+work_count: 115
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -10,6 +10,13 @@ works:
     date: '2026-10-08'
     code: 157644
     url: /works/157644/
+  - title: Mumyou no Uzu Ch. 1-7
+    author: takasugi-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/174949.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 174949
+    url: /works/174949/
   - title: Yuri no o saifu ni shite agemasu ne, Senpai | I'll turn you into Yuri's wallet,
       Senpai
     author: doskoinpo
