@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "teruterugirl"
-work_count: 1
+work_count: 2
 works:
   - title: Insectarium - How I Supported My Sister
     author: amano-teru
@@ -10,4 +10,12 @@ works:
     date: '2026-10-17'
     code: 688166
     url: /works/688166/
+  - title: A story about a massive amount of cockroaches coming out from the drain and
+      getting all over your body
+    author: amano-teru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701699.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701699
+    url: /works/701699/
 ---

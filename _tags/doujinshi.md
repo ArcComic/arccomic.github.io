@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2045
+work_count: 2048
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -5090,6 +5090,13 @@ works:
     date: '2026-10-11'
     code: 603141
     url: /works/603141/
+  - title: Keitai de Muchimuchi na Chounyuu JD ni Chinpo o Shigoki Agete Morau Hanashi
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603482.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 603482
+    url: /works/603482/
   - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg
@@ -5655,6 +5662,13 @@ works:
     date: '2026-09-09'
     code: 620889
     url: /works/620889/
+  - title: The Inshouhaten
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 620990
+    url: /works/620990/
   - title: Countryside Married Women[Heartless _MTL] English
     author: tadano-mezashi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621436.jpg
@@ -15129,6 +15143,14 @@ works:
     date: '2026-11-30'
     code: 701640
     url: /works/701640/
+  - title: A story about a massive amount of cockroaches coming out from the drain and
+      getting all over your body
+    author: amano-teru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701699.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701699
+    url: /works/701699/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

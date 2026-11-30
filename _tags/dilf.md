@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dilf"
-work_count: 269
+work_count: 270
 works:
   - title: Adoration
     author: kishizuka-kenji
@@ -927,6 +927,13 @@ works:
     date: '2026-09-09'
     code: 620889
     url: /works/620889/
+  - title: The Inshouhaten
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 620990
+    url: /works/620990/
   - title: Countryside Married Women[Heartless _MTL] English
     author: tadano-mezashi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621436.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "clothed male nude female"
-work_count: 15
+work_count: 16
 works:
   - title: Watashi-tachi no Seikoui Tokubetsu Jisshuu -Zengi Hen-
     author: guglielmo
@@ -64,6 +64,13 @@ works:
     date: '2026-07-07'
     code: 583391
     url: /works/583391/
+  - title: The Inshouhaten
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 620990
+    url: /works/620990/
   - title: Onanie Daisuki Honoka-chan wa Katekyo Chinpo o Benkyou Shitai! | Professional
       Shliker Honoka-san Wanna Study Up On Her Tutor's Cock!
     author: henreader

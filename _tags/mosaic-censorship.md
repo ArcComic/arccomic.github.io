@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 478
+work_count: 479
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1679,6 +1679,13 @@ works:
     date: '2026-10-26'
     code: 618565
     url: /works/618565/
+  - title: The Inshouhaten
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 620990
+    url: /works/620990/
   - title: Ryoushi Machi no Hitozuma Jijou | The Secret Affairs of the Fishing Village
       Wives
     author: kisaragi

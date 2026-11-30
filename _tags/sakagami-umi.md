@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sakagami umi"
-work_count: 3
+work_count: 4
 works:
   - title: GalPa!
     author: sakagami-umi
@@ -25,4 +25,11 @@ works:
     date: '2026-04-19'
     code: 398854
     url: /works/398854/
+  - title: The Inshouhaten
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 620990
+    url: /works/620990/
 ---
