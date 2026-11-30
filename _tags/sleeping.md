@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sleeping"
-work_count: 79
+work_count: 80
 works:
   - title: Kurashiki-sensei wa Hatsujouki (Fujiyama-san wa Shishunki) | Kurashiki-sensei
       is in heat
@@ -121,6 +121,13 @@ works:
     date: '2026-10-07'
     code: 451660
     url: /works/451660/
+  - title: Nemureru Boniku
+    author: gaden
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/454735.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 454735
+    url: /works/454735/
   - title: Provoking Men 1-8
     author: pororivista
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458903.jpg

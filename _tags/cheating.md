@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 562
+work_count: 563
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -691,6 +691,13 @@ works:
     date: '2026-11-21'
     code: 454233
     url: /works/454233/
+  - title: Nemureru Boniku
+    author: gaden
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/454735.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 454735
+    url: /works/454735/
   - title: Haha ⇒ umi ⇒ Nanpa ⇒ Rankou ⇒ Nikuana. Haha, Ochiru.
     author: rin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/455844.jpg

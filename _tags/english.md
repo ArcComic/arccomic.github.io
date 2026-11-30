@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2476
+work_count: 2477
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2707,6 +2707,13 @@ works:
     date: '2026-11-21'
     code: 454233
     url: /works/454233/
+  - title: Nemureru Boniku
+    author: gaden
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/454735.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 454735
+    url: /works/454735/
   - title: Haha ⇒ umi ⇒ Nanpa ⇒ Rankou ⇒ Nikuana. Haha, Ochiru.
     author: rin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/455844.jpg

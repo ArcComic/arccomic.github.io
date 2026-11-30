@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "impregnation"
-work_count: 234
+work_count: 235
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -329,6 +329,13 @@ works:
     date: '2026-04-19'
     code: 453749
     url: /works/453749/
+  - title: Nemureru Boniku
+    author: gaden
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/454735.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 454735
+    url: /works/454735/
   - title: Bakunyuu Hitozuma Kinpatsu Gaikokujin Jokyoushi ga Mura no Inshuu de Kasshoku
       Shota no Fudeoroshi o Suru Hanashi
     author: mifune-seijirou

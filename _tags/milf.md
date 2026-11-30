@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 687
+work_count: 688
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -823,6 +823,13 @@ works:
     date: '2026-11-21'
     code: 454233
     url: /works/454233/
+  - title: Nemureru Boniku
+    author: gaden
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/454735.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 454735
+    url: /works/454735/
   - title: Haha ⇒ umi ⇒ Nanpa ⇒ Rankou ⇒ Nikuana. Haha, Ochiru.
     author: rin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/455844.jpg
