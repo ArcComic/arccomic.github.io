@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 148
+work_count: 149
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -210,6 +210,15 @@ works:
     date: '2026-09-11'
     code: 512938
     url: /works/512938/
+  - title: Katei Kyoushi no Yuuwaku Sex "Gomu... Nakunaru made Tsukaou ne" 1 | My Private
+      Tutor's Tempting Sex - "Let's Do It To Our Hearts' Content Until We Run Out Of
+      Condoms" 1
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517106.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 517106
+    url: /works/517106/
   - title: Mukuchi na Kanojo no Seikantai ~Koe wa Dasanai kedo Karada wa Shoujiki da
       ne, Zubunure da yo 1-6 | The Quiet Girl’s Erogenous Zone - She Doesn’t Moan, but
       Her Body is Honest, She is Wet 1-6

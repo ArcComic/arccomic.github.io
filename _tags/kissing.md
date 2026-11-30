@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 622
+work_count: 624
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -31,6 +31,13 @@ works:
     date: '2026-09-25'
     code: 215019
     url: /works/215019/
+  - title: Seifuku no Mama Aishinasai! – Love in school uniform
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 219225
+    url: /works/219225/
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/235631.jpg
@@ -735,6 +742,15 @@ works:
     date: '2026-08-20'
     code: 510022
     url: /works/510022/
+  - title: Katei Kyoushi no Yuuwaku Sex "Gomu... Nakunaru made Tsukaou ne" 1 | My Private
+      Tutor's Tempting Sex - "Let's Do It To Our Hearts' Content Until We Run Out Of
+      Condoms" 1
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517106.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 517106
+    url: /works/517106/
   - title: Jackal to Pomeranian no Car Sex Suru Hon | The Jackal And The Pomeranian
       Have Some Car Sex
     author: igedoaha

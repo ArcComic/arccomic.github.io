@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru"
-work_count: 213
+work_count: 214
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -17,6 +17,13 @@ works:
     date: '2026-03-07'
     code: 208522
     url: /works/208522/
+  - title: Seifuku no Mama Aishinasai! – Love in school uniform
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 219225
+    url: /works/219225/
   - title: Kuro Gal Shojo wa Ochinpo Chuudoku | The Dark Virgin Gal is Addicted to Cocks
     author: naitou-haruto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/298512.jpg

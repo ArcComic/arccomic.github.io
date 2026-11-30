@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "condom"
-work_count: 342
+work_count: 345
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -38,6 +38,13 @@ works:
     date: '2026-09-04'
     code: 210672
     url: /works/210672/
+  - title: Seifuku no Mama Aishinasai! – Love in school uniform
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 219225
+    url: /works/219225/
   - title: Kizashi
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/226386.jpg
@@ -705,6 +712,15 @@ works:
     date: '2026-11-13'
     code: 515185
     url: /works/515185/
+  - title: Katei Kyoushi no Yuuwaku Sex "Gomu... Nakunaru made Tsukaou ne" 1 | My Private
+      Tutor's Tempting Sex - "Let's Do It To Our Hearts' Content Until We Run Out Of
+      Condoms" 1
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517106.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 517106
+    url: /works/517106/
   - title: Jackal to Pomeranian no Car Sex Suru Hon | The Jackal And The Pomeranian
       Have Some Car Sex
     author: igedoaha
@@ -2536,6 +2552,13 @@ works:
     date: '2026-11-28'
     code: 700851
     url: /works/700851/
+  - title: The Easily Swayed Gravure Idol's Weakness Is Her Breasts
+    author: r-man
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701408.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701408
+    url: /works/701408/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

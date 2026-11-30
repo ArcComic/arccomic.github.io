@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2477
+work_count: 2480
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -291,6 +291,13 @@ works:
     date: '2026-09-25'
     code: 215019
     url: /works/215019/
+  - title: Seifuku no Mama Aishinasai! – Love in school uniform
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 219225
+    url: /works/219225/
   - title: Kizashi
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/226386.jpg
@@ -3935,6 +3942,15 @@ works:
     date: '2026-11-10'
     code: 516219
     url: /works/516219/
+  - title: Katei Kyoushi no Yuuwaku Sex "Gomu... Nakunaru made Tsukaou ne" 1 | My Private
+      Tutor's Tempting Sex - "Let's Do It To Our Hearts' Content Until We Run Out Of
+      Condoms" 1
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517106.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 517106
+    url: /works/517106/
   - title: Onanie Supporter Hanako |  Handjob Helper Hanako
     author: inu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517766.jpg
@@ -18215,6 +18231,13 @@ works:
     date: '2026-11-29'
     code: 701341
     url: /works/701341/
+  - title: The Easily Swayed Gravure Idol's Weakness Is Her Breasts
+    author: r-man
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701408.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701408
+    url: /works/701408/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

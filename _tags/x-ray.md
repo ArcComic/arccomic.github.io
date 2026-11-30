@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 560
+work_count: 561
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -24,6 +24,13 @@ works:
     date: '2026-10-09'
     code: 179622
     url: /works/179622/
+  - title: Seifuku no Mama Aishinasai! – Love in school uniform
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 219225
+    url: /works/219225/
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/235631.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tutor"
-work_count: 20
+work_count: 21
 works:
   - title: Sensei wa Shougakusei ga Suki | Sensei Loves Elementary Schoolers
     author: fuyuno-mikan
@@ -55,6 +55,15 @@ works:
     date: '2026-11-22'
     code: 471769
     url: /works/471769/
+  - title: Katei Kyoushi no Yuuwaku Sex "Gomu... Nakunaru made Tsukaou ne" 1 | My Private
+      Tutor's Tempting Sex - "Let's Do It To Our Hearts' Content Until We Run Out Of
+      Condoms" 1
+    author: himino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517106.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 517106
+    url: /works/517106/
   - title: Suki datta Onnanoko ga Hentai Kusuguri Choukyou de Maso ni Sareteita Hanashi
       | The girl who was trying to get him to come to her house was a hentai heroine
     author: avis

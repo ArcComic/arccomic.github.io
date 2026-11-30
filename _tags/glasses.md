@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 394
+work_count: 396
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -88,6 +88,13 @@ works:
     date: '2026-10-10'
     code: 209822
     url: /works/209822/
+  - title: Seifuku no Mama Aishinasai! – Love in school uniform
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 219225
+    url: /works/219225/
   - title: Kizashi
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/226386.jpg
@@ -2887,6 +2894,13 @@ works:
     date: '2026-11-29'
     code: 701336
     url: /works/701336/
+  - title: The Easily Swayed Gravure Idol's Weakness Is Her Breasts
+    author: r-man
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701408.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 701408
+    url: /works/701408/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

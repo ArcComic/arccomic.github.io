@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "sakagami-umi"
-work_count: 2
+work_count: 3
 works:
   - title: GalPa!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/208522.jpg
@@ -9,6 +9,12 @@ works:
     date: '2026-03-07'
     code: 208522
     url: /works/208522/
+  - title: Seifuku no Mama Aishinasai! – Love in school uniform
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 219225
+    url: /works/219225/
   - title: Netorase ~Tsuma no Ichiban Kirei na Hi~ | Netorase - My wife's most beautiful
       day
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/398854.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 171
+work_count: 172
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -59,6 +59,13 @@ works:
     date: '2026-09-04'
     code: 210672
     url: /works/210672/
+  - title: Seifuku no Mama Aishinasai! – Love in school uniform
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
+    rating: 0.0
+    date: '2026-11-30'
+    code: 219225
+    url: /works/219225/
   - title: Kurokawa-San to no Yasumi Jikan
     author: saemon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/235697.jpg
