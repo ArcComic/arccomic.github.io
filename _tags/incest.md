@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incest"
-work_count: 437
+work_count: 439
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -74,6 +74,13 @@ works:
     date: '2026-11-21'
     code: 286003
     url: /works/286003/
+  - title: Swap!
+    author: mikami-cannon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/286934.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 286934
+    url: /works/286934/
   - title: Hikki Mother Fucker
     author: otochichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/287208.jpg
@@ -3027,6 +3034,14 @@ works:
     date: '2026-10-20'
     code: 688613
     url: /works/688613/
+  - title: Kinjo Yuuwaku Shiro Soubi Oba-san no Himeta,,, 5 - Yokkyuu Fuman Hen | Neighborhood
+      Seduction White Rose - The Aunt's Secret 5 - Frustration Arc
+    author: hyji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689668.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 689668
+    url: /works/689668/
   - title: Inaka de Oba-san to Mechamecha Sex Shita Hanashi | THE STORY OF HOW I HAD
     author: pairesshu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691443.jpg

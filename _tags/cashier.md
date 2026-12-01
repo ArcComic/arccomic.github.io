@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "cashier"
-work_count: 4
+work_count: 5
 works:
+  - title: Getsumatsu Daikanshasai | End of the Month Appreciation Event
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/393266.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 393266
+    url: /works/393266/
   - title: Reji-ka no Kanojo ~Kareshi no Tame ni Hataraite ita Watashi ga Tenchou no
       Seiganku ni natta Riyuu~ | My Cashier Girlfriend ~The Reason I, Who Was Working
       for My Boyfriend’s Sake, Became the Store Manager’s Sex Toy~

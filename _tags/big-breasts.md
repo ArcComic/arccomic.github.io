@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1732
+work_count: 1735
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -305,6 +305,13 @@ works:
     date: '2026-10-02'
     code: 284270
     url: /works/284270/
+  - title: Swap!
+    author: mikami-cannon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/286934.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 286934
+    url: /works/286934/
   - title: Hikki Mother Fucker
     author: otochichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/287208.jpg
@@ -989,6 +996,13 @@ works:
     date: '2026-11-10'
     code: 392556
     url: /works/392556/
+  - title: Getsumatsu Daikanshasai | End of the Month Appreciation Event
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/393266.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 393266
+    url: /works/393266/
   - title: Boshi Chika Resort | Mother and Son Underground Resort
     author: emori-uki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/395483.jpg
@@ -11501,6 +11515,14 @@ works:
     date: '2026-11-27'
     code: 689371
     url: /works/689371/
+  - title: Kinjo Yuuwaku Shiro Soubi Oba-san no Himeta,,, 5 - Yokkyuu Fuman Hen | Neighborhood
+      Seduction White Rose - The Aunt's Secret 5 - Frustration Arc
+    author: hyji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689668.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 689668
+    url: /works/689668/
   - title: Hikikomori Hime no Odekake Date | Taking Hikkikomori Hime on a Date
     author: umihotaru-harumare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689934.jpg

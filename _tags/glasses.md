@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 399
+work_count: 400
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -151,6 +151,13 @@ works:
     date: '2026-10-12'
     code: 285110
     url: /works/285110/
+  - title: Swap!
+    author: mikami-cannon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/286934.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 286934
+    url: /works/286934/
   - title: Novum Chaldea no Kyuuketsushu-san
     author: umihotaru-harumare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292294.jpg

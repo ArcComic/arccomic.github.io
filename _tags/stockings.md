@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 345
+work_count: 346
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -101,6 +101,13 @@ works:
     date: '2026-11-10'
     code: 275471
     url: /works/275471/
+  - title: Swap!
+    author: mikami-cannon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/286934.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 286934
+    url: /works/286934/
   - title: Yuri no o saifu ni shite agemasu ne, Senpai | I'll turn you into Yuri's wallet,
       Senpai
     author: doskoinpo

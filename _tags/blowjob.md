@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1043
+work_count: 1044
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -6855,6 +6855,14 @@ works:
     date: '2026-11-17'
     code: 689306
     url: /works/689306/
+  - title: Kinjo Yuuwaku Shiro Soubi Oba-san no Himeta,,, 5 - Yokkyuu Fuman Hen | Neighborhood
+      Seduction White Rose - The Aunt's Secret 5 - Frustration Arc
+    author: hyji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689668.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 689668
+    url: /works/689668/
   - title: Hikikomori Hime no Odekake Date | Taking Hikkikomori Hime on a Date
     author: umihotaru-harumare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689934.jpg

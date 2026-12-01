@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 500
+work_count: 501
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -3188,6 +3188,14 @@ works:
     date: '2026-10-29'
     code: 689170
     url: /works/689170/
+  - title: Kinjo Yuuwaku Shiro Soubi Oba-san no Himeta,,, 5 - Yokkyuu Fuman Hen | Neighborhood
+      Seduction White Rose - The Aunt's Secret 5 - Frustration Arc
+    author: hyji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689668.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 689668
+    url: /works/689668/
   - title: Coin Laundry Edition
     author: aino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690340.jpg
