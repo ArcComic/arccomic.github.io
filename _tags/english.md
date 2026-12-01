@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2515
+work_count: 2517
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -18467,6 +18467,13 @@ works:
     date: '2026-11-30'
     code: 701699
     url: /works/701699/
+  - title: Soredemo Ashita mo Kareshi ga ii - Chapter 1-31
+    author: miike-kei
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701892.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701892
+    url: /works/701892/
   - title: A Story About Breeding My Downer Gal Fiancée All Night Long | Iinazuke ni
       natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
     author: comichi-pota
@@ -18482,6 +18489,13 @@ works:
     date: '2026-12-01'
     code: 701910
     url: /works/701910/
+  - title: Smoking Hypnosis Season 02
+    author: dr-stein
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701922
+    url: /works/701922/
   - title: Ritsuka Fujimaru's Secret Medical Record case. Egg-Laying Fate/Grand Order)
     author: ruri-rarako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701942.jpg

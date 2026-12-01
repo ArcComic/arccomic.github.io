@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal"
-work_count: 240
+work_count: 241
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -1760,6 +1760,13 @@ works:
     date: '2026-11-29'
     code: 701341
     url: /works/701341/
+  - title: Smoking Hypnosis Season 02
+    author: dr-stein
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701922
+    url: /works/701922/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

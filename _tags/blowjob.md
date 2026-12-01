@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1051
+work_count: 1053
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -7785,6 +7785,13 @@ works:
     date: '2026-11-30'
     code: 701409
     url: /works/701409/
+  - title: Soredemo Ashita mo Kareshi ga ii - Chapter 1-31
+    author: miike-kei
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701892.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701892
+    url: /works/701892/
   - title: A Story About Breeding My Downer Gal Fiancée All Night Long | Iinazuke ni
       natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
     author: comichi-pota
@@ -7800,6 +7807,13 @@ works:
     date: '2026-12-01'
     code: 701910
     url: /works/701910/
+  - title: Smoking Hypnosis Season 02
+    author: dr-stein
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701922
+    url: /works/701922/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

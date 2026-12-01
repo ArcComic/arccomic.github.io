@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "drugs"
-work_count: 63
+work_count: 64
 works:
   - title: A-part | Apartment
     author: zero-no-mono
@@ -463,6 +463,13 @@ works:
     date: '2026-11-21'
     code: 698681
     url: /works/698681/
+  - title: Smoking Hypnosis Season 02
+    author: dr-stein
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701922
+    url: /works/701922/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

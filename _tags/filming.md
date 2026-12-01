@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "filming"
-work_count: 172
+work_count: 173
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -1271,4 +1271,11 @@ works:
     date: '2026-11-30'
     code: 701408
     url: /works/701408/
+  - title: Smoking Hypnosis Season 02
+    author: dr-stein
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701922
+    url: /works/701922/
 ---

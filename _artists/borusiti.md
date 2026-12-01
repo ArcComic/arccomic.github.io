@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "borusiti"
-work_count: 4
+work_count: 5
 works:
   - title: Nekura Kyonyuu no Onee-chan wa, Saiminshite de mo Otouto Chinpo o Netoritai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/438138.jpg
@@ -21,6 +21,12 @@ works:
     date: '2026-09-29'
     code: 602074
     url: /works/602074/
+  - title: Shadow Misunderstanding Yuko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/637478.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 637478
+    url: /works/637478/
   - title: Drip Coffee→From♡You |
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/670438.jpg
     rating: 4.4

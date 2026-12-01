@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorase"
-work_count: 67
+work_count: 68
 works:
   - title: Boku no Netorase Seiheki ni Tsukiatte kureru Kanojo | A Girlfriend Who Plays
       Along with My Cuckold Fetish
@@ -493,4 +493,11 @@ works:
     date: '2026-11-23'
     code: 699541
     url: /works/699541/
+  - title: Soredemo Ashita mo Kareshi ga ii - Chapter 1-31
+    author: miike-kei
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701892.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701892
+    url: /works/701892/
 ---

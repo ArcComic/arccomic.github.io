@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 538
+work_count: 540
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3845,6 +3845,20 @@ works:
     date: '2026-11-30'
     code: 701590
     url: /works/701590/
+  - title: Soredemo Ashita mo Kareshi ga ii - Chapter 1-31
+    author: miike-kei
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701892.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701892
+    url: /works/701892/
+  - title: Smoking Hypnosis Season 02
+    author: dr-stein
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701922
+    url: /works/701922/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg
