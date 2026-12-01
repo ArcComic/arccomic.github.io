@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "handjob"
-work_count: 251
+work_count: 252
 works:
   - title: Rin to P
     author: simon
@@ -175,6 +175,13 @@ works:
     date: '2026-09-12'
     code: 373824
     url: /works/373824/
+  - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 374514
+    url: /works/374514/
   - title: Shiraishi-san Wa Yokkyu Fuman | Shiraishi-san's Frustrated
     author: carburetor
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/392617.jpg

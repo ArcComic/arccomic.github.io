@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 564
+work_count: 565
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -236,6 +236,13 @@ works:
     date: '2026-09-06'
     code: 370164
     url: /works/370164/
+  - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 374514
+    url: /works/374514/
   - title: Tsuma no Fuyugomori  Kashidasareta Karada
     author: nanashi-novel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/376671.jpg

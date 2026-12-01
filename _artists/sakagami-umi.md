@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "sakagami-umi"
-work_count: 4
+work_count: 5
 works:
   - title: GalPa!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/208522.jpg
@@ -22,6 +22,12 @@ works:
     date: '2026-04-19'
     code: 398854
     url: /works/398854/
+  - title: Onegai! Minamo-Sensei
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/412854.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 412854
+    url: /works/412854/
   - title: The Inshouhaten
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg
     rating: 4.1

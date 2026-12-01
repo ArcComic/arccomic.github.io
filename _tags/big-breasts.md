@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1736
+work_count: 1739
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -859,6 +859,13 @@ works:
     date: '2026-09-12'
     code: 373824
     url: /works/373824/
+  - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 374514
+    url: /works/374514/
   - title: Amazarashi | Caught In The Rain
     author: sugi-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg
@@ -1148,6 +1155,13 @@ works:
     date: '2026-11-21'
     code: 412584
     url: /works/412584/
+  - title: Onegai! Minamo-Sensei
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/412854.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 412854
+    url: /works/412854/
   - title: Anmoku no Ryoukai de Oba-san to H Shita Hanashi | The Story of an Unspoken
       Sex Agreement With Oba-San
     author: pairesshu
@@ -1216,6 +1230,13 @@ works:
     date: '2026-04-27'
     code: 416883
     url: /works/416883/
+  - title: Hito to shite | As An Adult
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/417573.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 417573
+    url: /works/417573/
   - title: No Pants Day Kanojo
     author: plum
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/417687.jpg

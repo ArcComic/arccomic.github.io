@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "teacher"
-work_count: 138
+work_count: 140
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -118,6 +118,20 @@ works:
     date: '2026-11-21'
     code: 412584
     url: /works/412584/
+  - title: Onegai! Minamo-Sensei
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/412854.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 412854
+    url: /works/412854/
+  - title: Hito to shite | As An Adult
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/417573.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 417573
+    url: /works/417573/
   - title: Sono Onna Kyoushi Shumi Nozoki
     author: zenmai-kourogi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/426060.jpg

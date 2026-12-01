@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mind break"
-work_count: 96
+work_count: 97
 works:
   - title: Birthday
     author: hashiba-yachi
@@ -60,6 +60,13 @@ works:
     date: '2026-11-24'
     code: 366626
     url: /works/366626/
+  - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 374514
+    url: /works/374514/
   - title: Seigi no Mikata o Otosu Houhou | How To Subvert an Ally of Justice
     author: fuka
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/384737.jpg

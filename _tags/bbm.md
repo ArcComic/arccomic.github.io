@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbm"
-work_count: 176
+work_count: 177
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -108,6 +108,13 @@ works:
     date: '2026-11-21'
     code: 373617
     url: /works/373617/
+  - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 374514
+    url: /works/374514/
   - title: Miboujin to musume to Joukyuu Kokumin
     author: kusayarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/398240.jpg

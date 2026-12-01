@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "slave"
-work_count: 25
+work_count: 26
 works:
   - title: Komorebi no Ori
     author: hitoi
@@ -17,6 +17,13 @@ works:
     date: '2026-04-23'
     code: 329551
     url: /works/329551/
+  - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 374514
+    url: /works/374514/
   - title: Isekai no Onnatachi 2.0 [English] =LWB=
     author: butachang
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/422644.jpg

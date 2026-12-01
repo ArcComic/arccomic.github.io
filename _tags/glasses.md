@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 401
+work_count: 402
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -438,6 +438,13 @@ works:
     date: '2026-09-06'
     code: 417221
     url: /works/417221/
+  - title: Hito to shite | As An Adult
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/417573.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 417573
+    url: /works/417573/
   - title: The Time My Friend Turned Me Into His Girl Lover and Plaything
     author: menoko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/424735.jpg

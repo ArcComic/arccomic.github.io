@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "ryuuta"
-work_count: 7
+work_count: 8
 works:
   - title: Kindan no Hatemitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/163039.jpg
@@ -21,6 +21,12 @@ works:
     date: '2026-12-01'
     code: 393266
     url: /works/393266/
+  - title: Hito to shite | As An Adult
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/417573.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 417573
+    url: /works/417573/
   - title: Sesshoku | Contact
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/433732.jpg
     rating: 4.2

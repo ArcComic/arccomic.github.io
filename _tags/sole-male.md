@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1433
+work_count: 1435
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1319,6 +1319,13 @@ works:
     date: '2026-10-20'
     code: 412668
     url: /works/412668/
+  - title: Onegai! Minamo-Sensei
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/412854.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 412854
+    url: /works/412854/
   - title: Anmoku no Ryoukai de Oba-san to H Shita Hanashi | The Story of an Unspoken
       Sex Agreement With Oba-San
     author: pairesshu
@@ -1388,6 +1395,13 @@ works:
     date: '2026-09-06'
     code: 417221
     url: /works/417221/
+  - title: Hito to shite | As An Adult
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/417573.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 417573
+    url: /works/417573/
   - title: Gojou-kun no Koto ga Daishuki Sugite Yona Yona Hakadotte Ita Koto ga Bareta
       Ken
     author: naganeko

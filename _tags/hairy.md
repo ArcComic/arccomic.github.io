@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 502
+work_count: 503
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -494,6 +494,13 @@ works:
     date: '2026-10-20'
     code: 412668
     url: /works/412668/
+  - title: Onegai! Minamo-Sensei
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/412854.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 412854
+    url: /works/412854/
   - title: Kaachan wa Ore no... | Mom is My...  Chapter 1-3
     author: jirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/415046.jpg

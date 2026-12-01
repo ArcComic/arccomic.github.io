@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 261
+work_count: 262
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -173,6 +173,13 @@ works:
     date: '2026-11-20'
     code: 353720
     url: /works/353720/
+  - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 374514
+    url: /works/374514/
   - title: Aniki ni Tabetsukusareta Ore no Kanojo. | My Older Brother Fucked My Girlfriend
       Like Crazy
     author: sekai-ichii

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hair buns"
-work_count: 62
+work_count: 63
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -66,6 +66,13 @@ works:
     date: '2026-09-13'
     code: 404458
     url: /works/404458/
+  - title: Hito to shite | As An Adult
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/417573.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 417573
+    url: /works/417573/
   - title: Provoking Men 1-8
     author: pororivista
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458903.jpg
