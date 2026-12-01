@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cowgirl"
-work_count: 29
+work_count: 30
 works:
   - title: Homestay-chu no Doitsu Musume ga Issho ni Furo ni Haitte Kuru Wake | The
       Reason Why a German Girl Takes a Bath Together With Me on Her Homestay
@@ -216,4 +216,11 @@ works:
     date: '2026-11-30'
     code: 701408
     url: /works/701408/
+  - title: Seeking Pleasure and Comfort | Kai to Raku o Motomeru Susuki
+    author: jjune
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701910.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701910
+    url: /works/701910/
 ---

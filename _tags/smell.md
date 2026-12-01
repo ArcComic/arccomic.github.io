@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "smell"
-work_count: 57
+work_count: 58
 works:
   - title: Natsu Jiru Ch. 1-2
     author: sena-youtarou
@@ -422,4 +422,12 @@ works:
     date: '2026-11-28'
     code: 700898
     url: /works/700898/
+  - title: A Story About Breeding My Downer Gal Fiancée All Night Long | Iinazuke ni
+      natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
+    author: comichi-pota
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701909.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701909
+    url: /works/701909/
 ---

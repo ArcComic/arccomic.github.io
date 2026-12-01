@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1659
+work_count: 1661
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -12377,4 +12377,19 @@ works:
     date: '2026-11-30'
     code: 701699
     url: /works/701699/
+  - title: A Story About Breeding My Downer Gal Fiancée All Night Long | Iinazuke ni
+      natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
+    author: comichi-pota
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701909.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701909
+    url: /works/701909/
+  - title: Seeking Pleasure and Comfort | Kai to Raku o Motomeru Susuki
+    author: jjune
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701910.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701910
+    url: /works/701910/
 ---

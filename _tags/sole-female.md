@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1511
+work_count: 1512
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -11190,6 +11190,14 @@ works:
     date: '2026-11-30'
     code: 701590
     url: /works/701590/
+  - title: A Story About Breeding My Downer Gal Fiancée All Night Long | Iinazuke ni
+      natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
+    author: comichi-pota
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701909.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701909
+    url: /works/701909/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

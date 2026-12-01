@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "deepthroat"
-work_count: 170
+work_count: 171
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1289,4 +1289,11 @@ works:
     date: '2026-11-29'
     code: 701336
     url: /works/701336/
+  - title: Seeking Pleasure and Comfort | Kai to Raku o Motomeru Susuki
+    author: jjune
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701910.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701910
+    url: /works/701910/
 ---

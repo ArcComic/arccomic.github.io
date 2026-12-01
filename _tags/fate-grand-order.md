@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fate grand order"
-work_count: 17
+work_count: 18
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -123,4 +123,11 @@ works:
     date: '2026-11-25'
     code: 689934
     url: /works/689934/
+  - title: Ritsuka Fujimaru's Secret Medical Record case. Egg-Laying Fate/Grand Order)
+    author: ruri-rarako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701942.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701942
+    url: /works/701942/
 ---

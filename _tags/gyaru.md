@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru"
-work_count: 216
+work_count: 217
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1618,4 +1618,12 @@ works:
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
+  - title: A Story About Breeding My Downer Gal Fiancée All Night Long | Iinazuke ni
+      natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
+    author: comichi-pota
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701909.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701909
+    url: /works/701909/
 ---

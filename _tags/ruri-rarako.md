@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ruri rarako"
-work_count: 1
+work_count: 2
 works:
   - title: Jinkou Rakuen 2
     author: ruri-rarako
@@ -10,4 +10,11 @@ works:
     date: '2026-12-01'
     code: 665481
     url: /works/665481/
+  - title: Ritsuka Fujimaru's Secret Medical Record case. Egg-Laying Fate/Grand Order)
+    author: ruri-rarako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701942.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701942
+    url: /works/701942/
 ---
