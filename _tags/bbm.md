@@ -74,14 +74,14 @@ works:
   - title: Kokuhaku
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/339786.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-01'
     code: 339786
     url: /works/339786/
   - title: Aoharu Buster
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 344996
     url: /works/344996/
@@ -118,7 +118,7 @@ works:
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-01'
     code: 374514
     url: /works/374514/
@@ -550,7 +550,7 @@ works:
   - title: Misshitsu-kyō ￮-Sei to Shidō 1 | Closed Room Sex Education 1
     author: tachibana-naoki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/604135.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-01'
     code: 604135
     url: /works/604135/

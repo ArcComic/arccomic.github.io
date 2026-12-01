@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bunny girl"
-work_count: 53
+work_count: 54
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -125,6 +125,13 @@ works:
     date: '2026-09-25'
     code: 625677
     url: /works/625677/
+  - title: Yamazaki Makie (3● years old), Buying Clothes
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 645550
+    url: /works/645550/
   - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki 2 | Former Magical Girl''s Family
       Story: Tsuki 2'
     author: zhen-lu

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1509
+work_count: 1511
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -69,7 +69,7 @@ works:
   - title: Gakincho Tamashii | Preteen Spirit
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/158155.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 158155
     url: /works/158155/
@@ -132,7 +132,7 @@ works:
   - title: Natsuyasumi Mae - Before the Summer Vacation
     author: hyji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/181949.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 181949
     url: /works/181949/
@@ -174,7 +174,7 @@ works:
   - title: Amayadori | Taking Shelter from the Rain
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/227666.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 227666
     url: /works/227666/
@@ -744,7 +744,7 @@ works:
   - title: Kokuhaku
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/339786.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-01'
     code: 339786
     url: /works/339786/
@@ -758,7 +758,7 @@ works:
   - title: Uyokyokusetsu Arimashita | We've Been Through a Lot
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/341360.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 341360
     url: /works/341360/
@@ -1443,7 +1443,7 @@ works:
   - title: Onegai! Minamo-Sensei
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/412854.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-01'
     code: 412854
     url: /works/412854/
@@ -1517,7 +1517,7 @@ works:
   - title: Hito to shite | As An Adult
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/417573.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 417573
     url: /works/417573/
@@ -1607,7 +1607,7 @@ works:
   - title: GalCli! GALS Clinic Ch. 3 -Super Doctor Kei-
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429236.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 429236
     url: /works/429236/
@@ -2137,7 +2137,7 @@ works:
       Ejaculation Treatment
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/477596.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-01'
     code: 477596
     url: /works/477596/
@@ -5972,6 +5972,13 @@ works:
     date: '2026-04-23'
     code: 645549
     url: /works/645549/
+  - title: Yamazaki Makie (3● years old), Buying Clothes
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 645550
+    url: /works/645550/
   - title: How I, a fighting gamer, became the heroine of a cosplay AV
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645566.jpg
@@ -7544,6 +7551,13 @@ works:
     date: '2026-09-19'
     code: 665207
     url: /works/665207/
+  - title: Jinkou Rakuen 2
+    author: ruri-rarako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665481.jpg
+    rating: 4.3
+    date: '2026-12-01'
+    code: 665481
+    url: /works/665481/
   - title: KORE HA ZENBU SENSEI NO SEIDESUKARA. + "Gouhou" deshitara... Daijoubu desu
     author: tomo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665716.jpg
@@ -10197,7 +10211,7 @@ works:
       Seduction White Rose - The Aunt's Secret 5 - Frustration Arc
     author: hyji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689668.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-01'
     code: 689668
     url: /works/689668/

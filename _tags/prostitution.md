@@ -95,7 +95,7 @@ works:
   - title: Chichi Nikurin
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387553.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 387553
     url: /works/387553/
@@ -123,7 +123,7 @@ works:
   - title: Getsumatsu Daikanshasai | End of the Month Appreciation Event
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/393266.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-01'
     code: 393266
     url: /works/393266/
@@ -138,7 +138,7 @@ works:
   - title: Seiyoku ~Sei ni Oboreru Onna-tachi~ 1-2
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/431991.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 431991
     url: /works/431991/

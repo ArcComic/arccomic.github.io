@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kemonomimi"
-work_count: 59
+work_count: 60
 works:
   - title: Datenshi Corruption II
     author: napo
@@ -109,6 +109,13 @@ works:
     date: '2026-04-12'
     code: 643375
     url: /works/643375/
+  - title: Yamazaki Makie (3● years old), Buying Clothes
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 645550
+    url: /works/645550/
   - title: Oji Saimin Soushuuhen | Hypnotized Uncle Compilation Edition
     author: tokomaya-keita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645612.jpg

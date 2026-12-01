@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pantyhose"
-work_count: 119
+work_count: 120
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -154,7 +154,7 @@ works:
   - title: Chichi Nikurin
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387553.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 387553
     url: /works/387553/
@@ -532,6 +532,13 @@ works:
     date: '2026-09-22'
     code: 642839
     url: /works/642839/
+  - title: Yamazaki Makie (3● years old), Buying Clothes
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 645550
+    url: /works/645550/
   - title: Venom Invasion VII 【Part 1】
     author: blackftos
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647563.jpg

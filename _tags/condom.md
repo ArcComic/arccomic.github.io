@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "condom"
-work_count: 347
+work_count: 348
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -55,7 +55,7 @@ works:
   - title: Amayadori | Taking Shelter from the Rain
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/227666.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 227666
     url: /works/227666/
@@ -205,7 +205,7 @@ works:
   - title: Uyokyokusetsu Arimashita | We've Been Through a Lot
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/341360.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 341360
     url: /works/341360/
@@ -1517,6 +1517,13 @@ works:
     date: '2026-04-23'
     code: 645549
     url: /works/645549/
+  - title: Yamazaki Makie (3● years old), Buying Clothes
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 645550
+    url: /works/645550/
   - title: 'Hanketsu, Hikokunin wa Watashi no Dildo Kei ni Shosuru | Verdict: The defendant
       is sentenced to my dildo punishment.'
     author: chotto-b-sen

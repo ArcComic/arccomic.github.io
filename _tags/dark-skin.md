@@ -176,7 +176,7 @@ works:
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-01'
     code: 374514
     url: /works/374514/
@@ -233,7 +233,7 @@ works:
   - title: GalCli! -GALS Clinic-
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/423908.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 423908
     url: /works/423908/
@@ -247,7 +247,7 @@ works:
   - title: GalCli! GALS Clinic Ch. 3 -Super Doctor Kei-
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429236.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 429236
     url: /works/429236/

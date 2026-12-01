@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 575
+work_count: 577
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -2170,6 +2170,13 @@ works:
     date: '2026-04-23'
     code: 645549
     url: /works/645549/
+  - title: Yamazaki Makie (3● years old), Buying Clothes
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 645550
+    url: /works/645550/
   - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki 2 | Former Magical Girl''s Family
       Story: Tsuki 2'
     author: zhen-lu
@@ -2806,6 +2813,13 @@ works:
     date: '2026-07-16'
     code: 664845
     url: /works/664845/
+  - title: Jinkou Rakuen 2
+    author: ruri-rarako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665481.jpg
+    rating: 4.3
+    date: '2026-12-01'
+    code: 665481
+    url: /works/665481/
   - title: 'Mom Friend Harem 2 ~Lewd Hot Spring Trip: Filled to the Brim with Cum~'
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/666748.jpg
@@ -3951,7 +3965,7 @@ works:
       Seduction White Rose - The Aunt's Secret 5 - Frustration Arc
     author: hyji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689668.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-01'
     code: 689668
     url: /works/689668/

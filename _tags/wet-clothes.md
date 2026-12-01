@@ -6,14 +6,14 @@ works:
   - title: Natsuyasumi Mae - Before the Summer Vacation
     author: hyji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/181949.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 181949
     url: /works/181949/
   - title: Amayadori | Taking Shelter from the Rain
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/227666.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 227666
     url: /works/227666/

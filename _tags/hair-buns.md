@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hair buns"
-work_count: 63
+work_count: 64
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -69,7 +69,7 @@ works:
   - title: Hito to shite | As An Adult
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/417573.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 417573
     url: /works/417573/
@@ -327,6 +327,13 @@ works:
     date: '2026-07-16'
     code: 664626
     url: /works/664626/
+  - title: Jinkou Rakuen 2
+    author: ruri-rarako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665481.jpg
+    rating: 4.3
+    date: '2026-12-01'
+    code: 665481
+    url: /works/665481/
   - title: Chibi Gal Marmalade
     author: agetama
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/681990.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 929
+work_count: 930
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -3413,6 +3413,13 @@ works:
     date: '2026-09-19'
     code: 665207
     url: /works/665207/
+  - title: Jinkou Rakuen 2
+    author: ruri-rarako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665481.jpg
+    rating: 4.3
+    date: '2026-12-01'
+    code: 665481
+    url: /works/665481/
   - title: Erosugiru Jiraikei Kateikyoushi ni Kimochi Ii Koto mo Zenbu Oshiete Morau
       Hanashi
     author: menbou
@@ -6806,7 +6813,7 @@ works:
   - title: Mashiro-sama
     author: amano-teru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701698.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-01'
     code: 701698
     url: /works/701698/

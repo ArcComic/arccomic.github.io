@@ -20,7 +20,7 @@ works:
   - title: Gakincho Tamashii | Preteen Spirit
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/158155.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 158155
     url: /works/158155/
@@ -193,7 +193,7 @@ works:
   - title: Kokuhaku
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/339786.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-01'
     code: 339786
     url: /works/339786/
@@ -207,7 +207,7 @@ works:
   - title: Aoharu Buster
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 344996
     url: /works/344996/
@@ -343,7 +343,7 @@ works:
   - title: GalCli! GALS Clinic Ch. 3 -Super Doctor Kei-
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429236.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 429236
     url: /works/429236/
@@ -877,7 +877,7 @@ works:
   - title: Misshitsu-kyō ￮-Sei to Shidō 1 | Closed Room Sex Education 1
     author: tachibana-naoki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/604135.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-01'
     code: 604135
     url: /works/604135/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 700
+work_count: 701
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -83,7 +83,7 @@ works:
   - title: Natsuyasumi Mae - Before the Summer Vacation
     author: hyji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/181949.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 181949
     url: /works/181949/
@@ -125,7 +125,7 @@ works:
   - title: Amayadori | Taking Shelter from the Rain
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/227666.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 227666
     url: /works/227666/
@@ -226,7 +226,7 @@ works:
   - title: Swap!
     author: mikami-cannon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/286934.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 286934
     url: /works/286934/
@@ -490,7 +490,7 @@ works:
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-01'
     code: 374514
     url: /works/374514/
@@ -539,7 +539,7 @@ works:
   - title: Chichi Nikurin
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387553.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 387553
     url: /works/387553/
@@ -719,7 +719,7 @@ works:
   - title: GalCli! -GALS Clinic-
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/423908.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 423908
     url: /works/423908/
@@ -785,7 +785,7 @@ works:
   - title: Seiyoku ~Sei ni Oboreru Onna-tachi~ 1-2
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/431991.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 431991
     url: /works/431991/
@@ -2901,6 +2901,13 @@ works:
     date: '2026-04-23'
     code: 645549
     url: /works/645549/
+  - title: Yamazaki Makie (3● years old), Buying Clothes
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 645550
+    url: /works/645550/
   - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki 2 | Former Magical Girl''s Family
       Story: Tsuki 2'
     author: zhen-lu
@@ -4705,7 +4712,7 @@ works:
       Seduction White Rose - The Aunt's Secret 5 - Frustration Arc
     author: hyji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689668.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-01'
     code: 689668
     url: /works/689668/

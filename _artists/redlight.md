@@ -5,19 +5,19 @@ work_count: 4
 works:
   - title: Gakincho Tamashii | Preteen Spirit
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/158155.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 158155
     url: /works/158155/
   - title: Aoharu Buster
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 344996
     url: /works/344996/
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-01'
     code: 374514
     url: /works/374514/

@@ -34,7 +34,7 @@ works:
   - title: Gakincho Tamashii | Preteen Spirit
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/158155.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 158155
     url: /works/158155/
@@ -188,7 +188,7 @@ works:
   - title: Aoharu Buster
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 344996
     url: /works/344996/
@@ -348,7 +348,7 @@ works:
   - title: Seiyoku ~Sei ni Oboreru Onna-tachi~ 1-2
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/431991.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 431991
     url: /works/431991/

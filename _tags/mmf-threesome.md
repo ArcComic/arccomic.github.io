@@ -48,21 +48,21 @@ works:
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-01'
     code: 374514
     url: /works/374514/
   - title: Chichi Nikurin
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387553.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 387553
     url: /works/387553/
   - title: Getsumatsu Daikanshasai | End of the Month Appreciation Event
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/393266.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-01'
     code: 393266
     url: /works/393266/
