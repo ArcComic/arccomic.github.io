@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 630
+work_count: 631
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -517,6 +517,13 @@ works:
     date: '2026-02-28'
     code: 429669
     url: /works/429669/
+  - title: Seiyoku ~Sei ni Oboreru Onna-tachi~ 1-2
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/431991.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 431991
+    url: /works/431991/
   - title: netoraretekite, ii desu yo.
     author: nt-robo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432513.jpg

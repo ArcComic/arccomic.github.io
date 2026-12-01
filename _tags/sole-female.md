@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1507
+work_count: 1509
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -171,6 +171,13 @@ works:
     date: '2026-09-04'
     code: 210672
     url: /works/210672/
+  - title: Amayadori | Taking Shelter from the Rain
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/227666.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 227666
+    url: /works/227666/
   - title: One Night Show Time
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/228426.jpg
@@ -748,6 +755,13 @@ works:
     date: '2026-09-15'
     code: 339953
     url: /works/339953/
+  - title: Uyokyokusetsu Arimashita | We've Been Through a Lot
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/341360.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 341360
+    url: /works/341360/
   - title: Boku wa Tsuma ga Netorare Nando mo Ikasareru Sugata o Mitsuzuketa. | I Kept
       Watching While a Man Made My Wife Cum Over and Over
     author: sanku

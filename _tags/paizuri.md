@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 392
+work_count: 393
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -116,6 +116,13 @@ works:
     date: '2026-11-21'
     code: 329864
     url: /works/329864/
+  - title: Uyokyokusetsu Arimashita | We've Been Through a Lot
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/341360.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 341360
+    url: /works/341360/
   - title: Saikin, Musuko no Yousu ga Hen nan desu | Lately my son has been acting Strangly
     author: matsumoto-jikyuuryoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342639.jpg

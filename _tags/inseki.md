@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "inseki"
-work_count: 114
+work_count: 115
 works:
   - title: Imitation Family + Bigibo Hen
     author: tohzai
@@ -90,6 +90,13 @@ works:
     date: '2026-02-28'
     code: 429669
     url: /works/429669/
+  - title: Seiyoku ~Sei ni Oboreru Onna-tachi~ 1-2
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/431991.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 431991
+    url: /works/431991/
   - title: Tonari no Onee-san no Shitagi o Nusundara Kiseki ga Okita Hanashi o Shiyou
       |  Let’s Talk About the Story of A Miracle that Happened When I Stole the Underwear
       of the Lady Next Door

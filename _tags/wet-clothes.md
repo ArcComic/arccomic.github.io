@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wet clothes"
-work_count: 10
+work_count: 11
 works:
   - title: Natsuyasumi Mae - Before the Summer Vacation
     author: hyji
@@ -10,6 +10,13 @@ works:
     date: '2026-12-01'
     code: 181949
     url: /works/181949/
+  - title: Amayadori | Taking Shelter from the Rain
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/227666.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 227666
+    url: /works/227666/
   - title: Amazarashi | Caught In The Rain
     author: sugi-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg

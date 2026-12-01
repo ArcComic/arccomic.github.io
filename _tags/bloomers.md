@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bloomers"
-work_count: 16
+work_count: 17
 works:
   - title: Tsuki ga Noboru | Moonrise
     author: rocket-monkey
@@ -24,6 +24,13 @@ works:
     date: '2026-11-21'
     code: 329864
     url: /works/329864/
+  - title: Uyokyokusetsu Arimashita | We've Been Through a Lot
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/341360.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 341360
+    url: /works/341360/
   - title: Kannou no Triangle | Sensual Love Triangle
     author: sena-youtarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/538176.jpg

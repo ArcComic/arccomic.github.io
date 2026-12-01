@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sister"
-work_count: 150
+work_count: 151
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -127,6 +127,13 @@ works:
     date: '2026-11-21'
     code: 426827
     url: /works/426827/
+  - title: Seiyoku ~Sei ni Oboreru Onna-tachi~ 1-2
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/431991.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 431991
+    url: /works/431991/
   - title: Nekura Kyonyuu no Onee-chan wa, Saiminshite de mo Otouto Chinpo o Netoritai
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/438138.jpg
