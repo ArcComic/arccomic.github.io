@@ -11,7 +11,7 @@ works:
     url: /works/208522/
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 219225
     url: /works/219225/
@@ -24,7 +24,7 @@ works:
     url: /works/398854/
   - title: The Inshouhaten
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-30'
     code: 620990
     url: /works/620990/

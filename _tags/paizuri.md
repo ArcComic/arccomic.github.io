@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 388
+work_count: 389
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -123,6 +123,13 @@ works:
     date: '2026-08-24'
     code: 342639
     url: /works/342639/
+  - title: Aoharu Buster
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 344996
+    url: /works/344996/
   - title: Granbyuru Fantasy
     author: yozo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/350377.jpg
@@ -2885,7 +2892,7 @@ works:
   - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-11-30'
     code: 701239
     url: /works/701239/
@@ -2907,7 +2914,7 @@ works:
       Constitution, Tonight I Will Do Public SEX
     author: inumori-shirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701409.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-30'
     code: 701409
     url: /works/701409/

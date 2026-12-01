@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 563
+work_count: 564
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -27,7 +27,7 @@ works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 219225
     url: /works/219225/
@@ -187,6 +187,13 @@ works:
     date: '2026-09-15'
     code: 339953
     url: /works/339953/
+  - title: Aoharu Buster
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 344996
+    url: /works/344996/
   - title: Nettori Netorare Ch. 1, 4-9
     author: sena-youtarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/353720.jpg
@@ -4202,7 +4209,7 @@ works:
   - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-11-30'
     code: 701239
     url: /works/701239/
@@ -4210,14 +4217,14 @@ works:
       Constitution, Tonight I Will Do Public SEX
     author: inumori-shirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701409.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-30'
     code: 701409
     url: /works/701409/
   - title: Natsu to Hako
     author: doumou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701590.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701590
     url: /works/701590/

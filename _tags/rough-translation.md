@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 928
+work_count: 929
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -799,7 +799,7 @@ works:
   - title: Keitai de Muchimuchi na Chounyuu JD ni Chinpo o Shigoki Agete Morau Hanashi
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603482.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-30'
     code: 603482
     url: /works/603482/
@@ -1096,7 +1096,7 @@ works:
   - title: The Inshouhaten
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-30'
     code: 620990
     url: /works/620990/
@@ -6741,14 +6741,14 @@ works:
   - title: Sanshimai ShowTime -Moshi Ore ga 10-nen Mae no Sugata de Seishun Yarinaosetara-
     author: takuwan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701222.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-30'
     code: 701222
     url: /works/701222/
   - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-11-30'
     code: 701239
     url: /works/701239/
@@ -6784,7 +6784,7 @@ works:
   - title: The Easily Swayed Gravure Idol's Weakness Is Her Breasts
     author: r-man
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701408.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701408
     url: /works/701408/
@@ -6792,22 +6792,29 @@ works:
       Constitution, Tonight I Will Do Public SEX
     author: inumori-shirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701409.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-30'
     code: 701409
     url: /works/701409/
   - title: Natsu to Hako
     author: doumou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701590.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701590
     url: /works/701590/
+  - title: Mashiro-sama
+    author: amano-teru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701698.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701698
+    url: /works/701698/
   - title: A story about a massive amount of cockroaches coming out from the drain and
       getting all over your body
     author: amano-teru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701699.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701699
     url: /works/701699/

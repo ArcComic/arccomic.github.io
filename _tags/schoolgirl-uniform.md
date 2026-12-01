@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 528
+work_count: 529
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -69,7 +69,7 @@ works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 219225
     url: /works/219225/
@@ -98,7 +98,7 @@ works:
       Kanryou de Rankou Hamemakuri
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258910.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 258910
     url: /works/258910/
@@ -142,7 +142,7 @@ works:
   - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-30'
     code: 292136
     url: /works/292136/
@@ -267,6 +267,13 @@ works:
     date: '2026-04-23'
     code: 342540
     url: /works/342540/
+  - title: Aoharu Buster
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 344996
+    url: /works/344996/
   - title: Kanojo Face | Girlfriend Face
     author: mashiro-shirako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346126.jpg
@@ -1508,7 +1515,7 @@ works:
   - title: The Inshouhaten
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-30'
     code: 620990
     url: /works/620990/

@@ -18,7 +18,7 @@ works:
     url: /works/531191/
   - title: Keitai de Muchimuchi na Chounyuu JD ni Chinpo o Shigoki Agete Morau Hanashi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603482.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-30'
     code: 603482
     url: /works/603482/

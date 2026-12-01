@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2491
+work_count: 2493
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -216,7 +216,7 @@ works:
   - title: Mumyou no Uzu Ch. 1-7
     author: takasugi-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/174949.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-30'
     code: 174949
     url: /works/174949/
@@ -301,7 +301,7 @@ works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 219225
     url: /works/219225/
@@ -401,7 +401,7 @@ works:
       Kanryou de Rankou Hamemakuri
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258910.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 258910
     url: /works/258910/
@@ -629,7 +629,7 @@ works:
   - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-30'
     code: 292136
     url: /works/292136/
@@ -1139,6 +1139,13 @@ works:
     date: '2026-08-22'
     code: 344851
     url: /works/344851/
+  - title: Aoharu Buster
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 344996
+    url: /works/344996/
   - title: Kanojo Face | Girlfriend Face
     author: mashiro-shirako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346126.jpg
@@ -2732,7 +2739,7 @@ works:
   - title: Nemureru Boniku
     author: gaden
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/454735.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-30'
     code: 454735
     url: /works/454735/
@@ -3962,7 +3969,7 @@ works:
       Condoms" 1
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517106.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-30'
     code: 517106
     url: /works/517106/
@@ -6587,7 +6594,7 @@ works:
   - title: Keitai de Muchimuchi na Chounyuu JD ni Chinpo o Shigoki Agete Morau Hanashi
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603482.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-30'
     code: 603482
     url: /works/603482/
@@ -6657,7 +6664,7 @@ works:
       Delivery Heath My Neighbor's Wife Showed Up
     author: unagimaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605765.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-30'
     code: 605765
     url: /works/605765/
@@ -7294,7 +7301,7 @@ works:
   - title: The Inshouhaten
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-30'
     code: 620990
     url: /works/620990/
@@ -18227,14 +18234,14 @@ works:
   - title: Sanshimai ShowTime -Moshi Ore ga 10-nen Mae no Sugata de Seishun Yarinaosetara-
     author: takuwan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701222.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-30'
     code: 701222
     url: /works/701222/
   - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-11-30'
     code: 701239
     url: /works/701239/
@@ -18270,14 +18277,14 @@ works:
   - title: Maison Kanrinin-san Matome Hon
     author: kikuichi-monji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701406.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 701406
     url: /works/701406/
   - title: The Easily Swayed Gravure Idol's Weakness Is Her Breasts
     author: r-man
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701408.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701408
     url: /works/701408/
@@ -18285,36 +18292,43 @@ works:
       Constitution, Tonight I Will Do Public SEX
     author: inumori-shirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701409.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-30'
     code: 701409
     url: /works/701409/
   - title: Fumitsuki Sou] 1LDK+JK Ikinari Doukyo? Mitchaku!? Hatsu Ecchi!!? Ch. 61-62
     author: fumitsuki-sou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701414.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-11-30'
     code: 701414
     url: /works/701414/
   - title: Natsu to Hako
     author: doumou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701590.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701590
     url: /works/701590/
   - title: Oideyo! Mizuryu Kei Land - the 10th Day
     author: mizuryu-kei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701640.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-30'
     code: 701640
     url: /works/701640/
+  - title: Mashiro-sama
+    author: amano-teru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701698.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701698
+    url: /works/701698/
   - title: A story about a massive amount of cockroaches coming out from the drain and
       getting all over your body
     author: amano-teru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701699.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701699
     url: /works/701699/

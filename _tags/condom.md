@@ -41,7 +41,7 @@ works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 219225
     url: /works/219225/
@@ -717,7 +717,7 @@ works:
       Condoms" 1
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517106.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-30'
     code: 517106
     url: /works/517106/
@@ -2555,7 +2555,7 @@ works:
   - title: The Easily Swayed Gravure Idol's Weakness Is Her Breasts
     author: r-man
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701408.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701408
     url: /works/701408/

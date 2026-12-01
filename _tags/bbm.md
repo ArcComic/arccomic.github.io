@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbm"
-work_count: 174
+work_count: 175
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -22,7 +22,7 @@ works:
       Kanryou de Rankou Hamemakuri
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258910.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 258910
     url: /works/258910/
@@ -71,6 +71,13 @@ works:
     date: '2026-03-04'
     code: 315693
     url: /works/315693/
+  - title: Aoharu Buster
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 344996
+    url: /works/344996/
   - title: Adlescence 06 Nozomi [English] =NSS=
     author: aoten
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/349379.jpg
@@ -1286,7 +1293,7 @@ works:
   - title: The Easily Swayed Gravure Idol's Weakness Is Her Breasts
     author: r-man
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701408.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701408
     url: /works/701408/

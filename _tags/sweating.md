@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 259
+work_count: 260
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -50,7 +50,7 @@ works:
       Kanryou de Rankou Hamemakuri
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258910.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 258910
     url: /works/258910/
@@ -178,6 +178,13 @@ works:
     date: '2026-10-26'
     code: 338006
     url: /works/338006/
+  - title: Aoharu Buster
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 344996
+    url: /works/344996/
   - title: Hito no Tsuma | Someone's Wife
     author: yumi-ichirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/349247.jpg
@@ -701,7 +708,7 @@ works:
       Delivery Heath My Neighbor's Wife Showed Up
     author: unagimaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605765.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-11-30'
     code: 605765
     url: /works/605765/
@@ -1922,7 +1929,7 @@ works:
   - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-11-30'
     code: 701239
     url: /works/701239/
@@ -1936,7 +1943,7 @@ works:
   - title: Natsu to Hako
     author: doumou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701590.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701590
     url: /works/701590/

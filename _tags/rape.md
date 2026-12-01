@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 325
+work_count: 326
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -43,7 +43,7 @@ works:
       Kanryou de Rankou Hamemakuri
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258910.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 258910
     url: /works/258910/
@@ -133,6 +133,13 @@ works:
     date: '2026-04-23'
     code: 342540
     url: /works/342540/
+  - title: Aoharu Buster
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 344996
+    url: /works/344996/
   - title: Hito no Tsuma | Someone's Wife
     author: yumi-ichirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/349247.jpg
@@ -364,7 +371,7 @@ works:
   - title: Nemureru Boniku
     author: gaden
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/454735.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-30'
     code: 454735
     url: /works/454735/
@@ -2373,7 +2380,7 @@ works:
   - title: The Easily Swayed Gravure Idol's Weakness Is Her Breasts
     author: r-man
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701408.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701408
     url: /works/701408/

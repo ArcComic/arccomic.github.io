@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 376
+work_count: 377
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -70,7 +70,7 @@ works:
       Kanryou de Rankou Hamemakuri
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258910.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 258910
     url: /works/258910/
@@ -106,7 +106,7 @@ works:
   - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-30'
     code: 292136
     url: /works/292136/
@@ -159,6 +159,13 @@ works:
     date: '2026-11-25'
     code: 339457
     url: /works/339457/
+  - title: Aoharu Buster
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 344996
+    url: /works/344996/
   - title: Nettori Netorare Ch. 1, 4-9
     author: sena-youtarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/353720.jpg
@@ -2729,14 +2736,14 @@ works:
   - title: Sanshimai ShowTime -Moshi Ore ga 10-nen Mae no Sugata de Seishun Yarinaosetara-
     author: takuwan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701222.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-30'
     code: 701222
     url: /works/701222/
   - title: Miki-kun wa Amae Jouzu? - Miki-kun are you a spoiled?
     author: zen9
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701239.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-11-30'
     code: 701239
     url: /works/701239/
@@ -2764,7 +2771,7 @@ works:
   - title: Oideyo! Mizuryu Kei Land - the 10th Day
     author: mizuryu-kei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701640.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-30'
     code: 701640
     url: /works/701640/

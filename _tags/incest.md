@@ -41,7 +41,7 @@ works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 219225
     url: /works/219225/
@@ -399,7 +399,7 @@ works:
   - title: Nemureru Boniku
     author: gaden
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/454735.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-30'
     code: 454735
     url: /works/454735/

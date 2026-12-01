@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 479
+work_count: 480
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -56,7 +56,7 @@ works:
       Kanryou de Rankou Hamemakuri
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258910.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 258910
     url: /works/258910/
@@ -87,7 +87,7 @@ works:
   - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-30'
     code: 292136
     url: /works/292136/
@@ -189,6 +189,13 @@ works:
     date: '2026-08-24'
     code: 342639
     url: /works/342639/
+  - title: Aoharu Buster
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 344996
+    url: /works/344996/
   - title: Kakkou no Hi -Takuran sareta Tsuma-
     author: nanashi-novel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/349536.jpg
@@ -1682,7 +1689,7 @@ works:
   - title: The Inshouhaten
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-30'
     code: 620990
     url: /works/620990/
@@ -3537,7 +3544,7 @@ works:
   - title: Maison Kanrinin-san Matome Hon
     author: kikuichi-monji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701406.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 701406
     url: /works/701406/
@@ -3545,7 +3552,7 @@ works:
       Constitution, Tonight I Will Do Public SEX
     author: inumori-shirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701409.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-30'
     code: 701409
     url: /works/701409/

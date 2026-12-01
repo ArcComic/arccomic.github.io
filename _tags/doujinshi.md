@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2048
+work_count: 2050
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -156,7 +156,7 @@ works:
       Kanryou de Rankou Hamemakuri
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258910.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 258910
     url: /works/258910/
@@ -342,7 +342,7 @@ works:
   - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292136.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-30'
     code: 292136
     url: /works/292136/
@@ -725,6 +725,13 @@ works:
     date: '2026-08-22'
     code: 344851
     url: /works/344851/
+  - title: Aoharu Buster
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 344996
+    url: /works/344996/
   - title: Gal to InCha no Kousai Shuukan. | A Week-Long Relation Between a Gyaru and
       an Introvert.
     author: tamabi
@@ -1868,7 +1875,7 @@ works:
   - title: Nemureru Boniku
     author: gaden
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/454735.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-30'
     code: 454735
     url: /works/454735/
@@ -5093,7 +5100,7 @@ works:
   - title: Keitai de Muchimuchi na Chounyuu JD ni Chinpo o Shigoki Agete Morau Hanashi
     author: yosyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603482.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-11-30'
     code: 603482
     url: /works/603482/
@@ -5665,7 +5672,7 @@ works:
   - title: The Inshouhaten
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-11-30'
     code: 620990
     url: /works/620990/
@@ -15117,14 +15124,14 @@ works:
   - title: Maison Kanrinin-san Matome Hon
     author: kikuichi-monji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701406.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-11-30'
     code: 701406
     url: /works/701406/
   - title: The Easily Swayed Gravure Idol's Weakness Is Her Breasts
     author: r-man
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701408.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701408
     url: /works/701408/
@@ -15132,22 +15139,29 @@ works:
       Constitution, Tonight I Will Do Public SEX
     author: inumori-shirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701409.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-11-30'
     code: 701409
     url: /works/701409/
   - title: Oideyo! Mizuryu Kei Land - the 10th Day
     author: mizuryu-kei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701640.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-11-30'
     code: 701640
     url: /works/701640/
+  - title: Mashiro-sama
+    author: amano-teru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701698.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701698
+    url: /works/701698/
   - title: A story about a massive amount of cockroaches coming out from the drain and
       getting all over your body
     author: amano-teru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701699.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-11-30'
     code: 701699
     url: /works/701699/
