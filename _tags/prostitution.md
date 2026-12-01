@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "prostitution"
-work_count: 118
+work_count: 119
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -85,6 +85,13 @@ works:
     date: '2026-03-09'
     code: 361032
     url: /works/361032/
+  - title: Joshi Kōsei Rich Thots
+    author: sky
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/372263.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 372263
+    url: /works/372263/
   - title: Tsuma no Fuyugomori  Kashidasareta Karada
     author: nanashi-novel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/376671.jpg

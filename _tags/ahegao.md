@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 545
+work_count: 546
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -4057,6 +4057,14 @@ works:
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
+  - title: 'Crack Titty Delivery: Himari After ~Swimsuit Chapter~ | Oppai Delivery Himari
+      After Mizugi Hen'
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701908.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701908
+    url: /works/701908/
   - title: A Story About Breeding My Downer Gal Fiancée All Night Long | Iinazuke ni
       natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
     author: comichi-pota

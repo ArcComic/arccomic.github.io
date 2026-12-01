@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2440
+work_count: 2443
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1565,6 +1565,13 @@ works:
     date: '2026-09-06'
     code: 370164
     url: /works/370164/
+  - title: Joshi Kōsei Rich Thots
+    author: sky
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/372263.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 372263
+    url: /works/372263/
   - title: Hypnotized Princess
     author: gomu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/373617.jpg
@@ -16871,6 +16878,13 @@ works:
     date: '2026-11-04'
     code: 694049
     url: /works/694049/
+  - title: Solo Play Guidance Lesbian Salon ~First-Time Trial Session~
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694376.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 694376
+    url: /works/694376/
   - title: LeveChi na Swapping 1 ~Seiheki ni Mezameru Otto Hen~
     author: hikitogu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694479.jpg
@@ -17922,6 +17936,14 @@ works:
     date: '2026-12-01'
     code: 701892
     url: /works/701892/
+  - title: 'Crack Titty Delivery: Himari After ~Swimsuit Chapter~ | Oppai Delivery Himari
+      After Mizugi Hen'
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701908.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701908
+    url: /works/701908/
   - title: A Story About Breeding My Downer Gal Fiancée All Night Long | Iinazuke ni
       natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
     author: comichi-pota

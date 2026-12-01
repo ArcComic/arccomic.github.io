@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1750
+work_count: 1752
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -866,6 +866,13 @@ works:
     date: '2026-09-06'
     code: 370164
     url: /works/370164/
+  - title: Joshi Kōsei Rich Thots
+    author: sky
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/372263.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 372263
+    url: /works/372263/
   - title: Motto Amaete | Get Spoiled Even More
     author: yuzuki-n-dash
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/373824.jpg
@@ -12912,6 +12919,14 @@ works:
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
+  - title: 'Crack Titty Delivery: Himari After ~Swimsuit Chapter~ | Oppai Delivery Himari
+      After Mizugi Hen'
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701908.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701908
+    url: /works/701908/
   - title: A Story About Breeding My Downer Gal Fiancée All Night Long | Iinazuke ni
       natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
     author: comichi-pota

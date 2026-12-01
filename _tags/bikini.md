@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bikini"
-work_count: 133
+work_count: 134
 works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
@@ -1007,4 +1007,12 @@ works:
     date: '2026-11-30'
     code: 701408
     url: /works/701408/
+  - title: 'Crack Titty Delivery: Himari After ~Swimsuit Chapter~ | Oppai Delivery Himari
+      After Mizugi Hen'
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701908.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701908
+    url: /works/701908/
 ---

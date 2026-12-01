@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 215
+work_count: 216
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -66,6 +66,13 @@ works:
     date: '2026-10-18'
     code: 336370
     url: /works/336370/
+  - title: Joshi Kōsei Rich Thots
+    author: sky
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/372263.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 372263
+    url: /works/372263/
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "beauty mark"
-work_count: 308
+work_count: 309
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -267,6 +267,13 @@ works:
     date: '2026-09-13'
     code: 369139
     url: /works/369139/
+  - title: Joshi Kōsei Rich Thots
+    author: sky
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/372263.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 372263
+    url: /works/372263/
   - title: Amazarashi | Caught In The Rain
     author: sugi-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/375412.jpg

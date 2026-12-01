@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 244
+work_count: 246
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -151,6 +151,13 @@ works:
     date: '2026-11-24'
     code: 366626
     url: /works/366626/
+  - title: Joshi Kōsei Rich Thots
+    author: sky
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/372263.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 372263
+    url: /works/372263/
   - title: meido no michi ni ou ha nashi | Maids Could Never Be Queens
     author: kawauchi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/377019.jpg
@@ -1591,6 +1598,13 @@ works:
     date: '2026-11-04'
     code: 694049
     url: /works/694049/
+  - title: Solo Play Guidance Lesbian Salon ~First-Time Trial Session~
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694376.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 694376
+    url: /works/694376/
   - title: A Frustrated Housewife Can't Resist Her Exhibitionist Impulses
     author: comichi-pota
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694971.jpg
