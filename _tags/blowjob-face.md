@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob face"
-work_count: 119
+work_count: 120
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -180,6 +180,14 @@ works:
     date: '2026-10-20'
     code: 620544
     url: /works/620544/
+  - title: Rabuho de Dēto Kabe-Goshi ni Oyako to Sorezore Rei Rei Suru Hon [zenpen]
+      - A Book About Dating In a Love Hotel With Mother And Daughter Through The Wall
+    author: matsuka
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/627750.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 627750
+    url: /works/627750/
   - title: Haha ni Muketa Seiyoku
     author: maccha-neji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/632534.jpg

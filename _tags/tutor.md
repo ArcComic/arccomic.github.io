@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tutor"
-work_count: 21
+work_count: 22
 works:
   - title: Sensei wa Shougakusei ga Suki | Sensei Loves Elementary Schoolers
     author: fuyuno-mikan
@@ -79,6 +79,14 @@ works:
     date: '2026-10-09'
     code: 614032
     url: /works/614032/
+  - title: Rabuho de Dēto Kabe-Goshi ni Oyako to Sorezore Rei Rei Suru Hon [zenpen]
+      - A Book About Dating In a Love Hotel With Mother And Daughter Through The Wall
+    author: matsuka
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/627750.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 627750
+    url: /works/627750/
   - title: Aitsu, Kotowarenai kara.. Remake-ban no Tsuzuki dewa Arimasu ga, Konsaku
       wa Yakinaoshi ja Nai yo. Settei Igai wa Sinsaku da yo. Sonna Kanji no Vol. 2 desu
     author: haruharudo

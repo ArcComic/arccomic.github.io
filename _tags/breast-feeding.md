@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 150
+work_count: 151
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -1063,6 +1063,13 @@ works:
     date: '2026-11-14'
     code: 696617
     url: /works/696617/
+  - title: Yuurei-san ni Semerareru 2 | Touched by a Female Ghost 2
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/697252.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 697252
+    url: /works/697252/
   - title: Deco x Deco - Decoration x Decorative
     author: metsubushi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698640.jpg

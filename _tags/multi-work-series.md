@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 578
+work_count: 579
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -4202,6 +4202,13 @@ works:
     date: '2026-11-21'
     code: 697200
     url: /works/697200/
+  - title: Yuurei-san ni Semerareru 2 | Touched by a Female Ghost 2
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/697252.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 697252
+    url: /works/697252/
   - title: Soredemo Ashita mo Kareshi ga ii - Chapter 1-27
     author: miike-kei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/697733.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 138
+work_count: 139
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -345,6 +345,14 @@ works:
     date: '2026-09-09'
     code: 620889
     url: /works/620889/
+  - title: Rabuho de Dēto Kabe-Goshi ni Oyako to Sorezore Rei Rei Suru Hon [zenpen]
+      - A Book About Dating In a Love Hotel With Mother And Daughter Through The Wall
+    author: matsuka
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/627750.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 627750
+    url: /works/627750/
   - title: Umi no Ie ni wa Kiken ga Ippai Class no Ano Ko no Oppai Porori
     author: p-and-i
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/628126.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 284
+work_count: 285
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -697,6 +697,14 @@ works:
     date: '2026-09-04'
     code: 625933
     url: /works/625933/
+  - title: Rabuho de Dēto Kabe-Goshi ni Oyako to Sorezore Rei Rei Suru Hon [zenpen]
+      - A Book About Dating In a Love Hotel With Mother And Daughter Through The Wall
+    author: matsuka
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/627750.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 627750
+    url: /works/627750/
   - title: 'Taihai Tsuma: Taihaikei Hitotsuma o Yachin Kawari ni Koki Tsukaeru Hanashi
       | Slutty Wife!'
     author: kametaro

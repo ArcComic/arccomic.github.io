@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fingering"
-work_count: 321
+work_count: 322
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2220,6 +2220,13 @@ works:
     date: '2026-11-14'
     code: 696730
     url: /works/696730/
+  - title: Yuurei-san ni Semerareru 2 | Touched by a Female Ghost 2
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/697252.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 697252
+    url: /works/697252/
   - title: Soredemo Ashita mo Kareshi ga ii - Chapter 1-27
     author: miike-kei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/697733.jpg

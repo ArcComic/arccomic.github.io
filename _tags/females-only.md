@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "females only"
-work_count: 46
+work_count: 47
 works:
   - title: Himitsu no Kamiura san | The Mysterious Kamiura-san
     author: takeshisu
@@ -333,4 +333,11 @@ works:
     date: '2026-12-01'
     code: 694376
     url: /works/694376/
+  - title: Yuurei-san ni Semerareru 2 | Touched by a Female Ghost 2
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/697252.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 697252
+    url: /works/697252/
 ---
