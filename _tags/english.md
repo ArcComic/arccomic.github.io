@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2517
+work_count: 2520
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -8266,6 +8266,13 @@ works:
     date: '2026-09-12'
     code: 637252
     url: /works/637252/
+  - title: Shadow Misunderstanding Yuko
+    author: borusiti
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/637478.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 637478
+    url: /works/637478/
   - title: Practice H with your mom!
     author: natsume-benkei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/637655.jpg
@@ -18467,6 +18474,13 @@ works:
     date: '2026-11-30'
     code: 701699
     url: /works/701699/
+  - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
+    author: ya-ki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701877
+    url: /works/701877/
   - title: Soredemo Ashita mo Kareshi ga ii - Chapter 1-31
     author: miike-kei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701892.jpg
@@ -18489,6 +18503,13 @@ works:
     date: '2026-12-01'
     code: 701910
     url: /works/701910/
+  - title: Summer Break 2026 | Daigaku no Natsuyasumi 2026
+    author: dokuneko-noil
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701911.jpg
+    rating: 4.0
+    date: '2026-12-01'
+    code: 701911
+    url: /works/701911/
   - title: Smoking Hypnosis Season 02
     author: dr-stein
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg

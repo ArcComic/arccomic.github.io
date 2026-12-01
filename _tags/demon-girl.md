@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "demon girl"
-work_count: 17
+work_count: 18
 works:
   - title: Kono Smapho Appli de Sex wa Risouka Sareru! ~Kozakura Kumaneko Full Color
       Sakuhinshuu~
@@ -18,6 +18,13 @@ works:
     date: '2026-03-09'
     code: 635795
     url: /works/635795/
+  - title: Shadow Misunderstanding Yuko
+    author: borusiti
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/637478.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 637478
+    url: /works/637478/
   - title: Succubus Seitokai Shiko Shiko Shikkoubu 2 NOA ver. | Succubus Student Council
       Milking Club 2 Version NOA
     author: michiking

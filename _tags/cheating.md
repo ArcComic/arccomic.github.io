@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 570
+work_count: 571
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4192,6 +4192,13 @@ works:
     date: '2026-11-29'
     code: 701245
     url: /works/701245/
+  - title: Summer Break 2026 | Daigaku no Natsuyasumi 2026
+    author: dokuneko-noil
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701911.jpg
+    rating: 4.0
+    date: '2026-12-01'
+    code: 701911
+    url: /works/701911/
   - title: Smoking Hypnosis Season 02
     author: dr-stein
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg

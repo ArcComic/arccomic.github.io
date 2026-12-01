@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 632
+work_count: 634
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1918,6 +1918,13 @@ works:
     date: '2026-05-04'
     code: 637110
     url: /works/637110/
+  - title: Shadow Misunderstanding Yuko
+    author: borusiti
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/637478.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 637478
+    url: /works/637478/
   - title: My gentle and kind friend's mom was a slut who devoured young boys' cocks.
     author: dekamatsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/637847.jpg
@@ -4713,6 +4720,13 @@ works:
     date: '2026-11-30'
     code: 701640
     url: /works/701640/
+  - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
+    author: ya-ki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701877
+    url: /works/701877/
   - title: Soredemo Ashita mo Kareshi ga ii - Chapter 1-31
     author: miike-kei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701892.jpg

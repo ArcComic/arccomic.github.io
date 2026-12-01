@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 507
+work_count: 508
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -3742,4 +3742,11 @@ works:
     date: '2026-11-30'
     code: 701414
     url: /works/701414/
+  - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
+    author: ya-ki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701877
+    url: /works/701877/
 ---

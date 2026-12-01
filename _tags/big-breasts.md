@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1748
+work_count: 1750
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -12905,6 +12905,13 @@ works:
     date: '2026-11-30'
     code: 701640
     url: /works/701640/
+  - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
+    author: ya-ki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701877
+    url: /works/701877/
   - title: A Story About Breeding My Downer Gal Fiancée All Night Long | Iinazuke ni
       natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
     author: comichi-pota
@@ -12920,6 +12927,13 @@ works:
     date: '2026-12-01'
     code: 701910
     url: /works/701910/
+  - title: Summer Break 2026 | Daigaku no Natsuyasumi 2026
+    author: dokuneko-noil
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701911.jpg
+    rating: 4.0
+    date: '2026-12-01'
+    code: 701911
+    url: /works/701911/
   - title: Smoking Hypnosis Season 02
     author: dr-stein
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg

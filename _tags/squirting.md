@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 250
+work_count: 251
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -574,6 +574,13 @@ works:
     date: '2026-03-11'
     code: 636122
     url: /works/636122/
+  - title: Shadow Misunderstanding Yuko
+    author: borusiti
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/637478.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 637478
+    url: /works/637478/
   - title: Sweetly Obsessive Guy wants to XXX with Moeko
     author: the-waidan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/637829.jpg

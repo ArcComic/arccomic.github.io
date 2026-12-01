@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "harem"
-work_count: 72
+work_count: 73
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -525,6 +525,13 @@ works:
     date: '2026-11-29'
     code: 701245
     url: /works/701245/
+  - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
+    author: ya-ki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 701877
+    url: /works/701877/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

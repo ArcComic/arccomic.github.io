@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 271
+work_count: 272
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -1070,6 +1070,13 @@ works:
     date: '2026-09-29'
     code: 636751
     url: /works/636751/
+  - title: Shadow Misunderstanding Yuko
+    author: borusiti
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/637478.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 637478
+    url: /works/637478/
   - title: Atarimae Sex ~Ane to Otouto no Nichijou~ | Natural Sex ~The Daily Life of
       an Older Sister and Younger Brother~
     author: mochichimaru

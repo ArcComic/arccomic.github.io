@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1512
+work_count: 1513
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -11198,6 +11198,13 @@ works:
     date: '2026-12-01'
     code: 701909
     url: /works/701909/
+  - title: Summer Break 2026 | Daigaku no Natsuyasumi 2026
+    author: dokuneko-noil
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701911.jpg
+    rating: 4.0
+    date: '2026-12-01'
+    code: 701911
+    url: /works/701911/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

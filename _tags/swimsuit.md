@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 136
+work_count: 137
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -1035,4 +1035,11 @@ works:
     date: '2026-11-29'
     code: 701241
     url: /works/701241/
+  - title: Summer Break 2026 | Daigaku no Natsuyasumi 2026
+    author: dokuneko-noil
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701911.jpg
+    rating: 4.0
+    date: '2026-12-01'
+    code: 701911
+    url: /works/701911/
 ---

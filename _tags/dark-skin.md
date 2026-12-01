@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 264
+work_count: 265
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1953,4 +1953,11 @@ works:
     date: '2026-11-30'
     code: 701239
     url: /works/701239/
+  - title: Summer Break 2026 | Daigaku no Natsuyasumi 2026
+    author: dokuneko-noil
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701911.jpg
+    rating: 4.0
+    date: '2026-12-01'
+    code: 701911
+    url: /works/701911/
 ---
