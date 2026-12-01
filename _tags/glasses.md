@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 405
+work_count: 406
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -116,6 +116,13 @@ works:
     date: '2026-03-09'
     code: 226386
     url: /works/226386/
+  - title: Kyonyuu Oyako Zukan ~Busty Mother and Daughter Rape~
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/23023.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 23023
+    url: /works/23023/
   - title: Watashi ni Mawashite Ura Kairanban
     author: yano-toshinori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/238471.jpg

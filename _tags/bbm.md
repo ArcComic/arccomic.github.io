@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbm"
-work_count: 178
+work_count: 179
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -18,6 +18,13 @@ works:
     date: '2026-11-21'
     code: 203238
     url: /works/203238/
+  - title: Kyonyuu Oyako Zukan ~Busty Mother and Daughter Rape~
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/23023.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 23023
+    url: /works/23023/
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
     author: group

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defloration"
-work_count: 344
+work_count: 345
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -59,6 +59,13 @@ works:
     date: '2026-11-30'
     code: 219225
     url: /works/219225/
+  - title: Kyonyuu Oyako Zukan ~Busty Mother and Daughter Rape~
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/23023.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 23023
+    url: /works/23023/
   - title: Watashi ni Mawashite Ura Kairanban
     author: yano-toshinori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/238471.jpg
