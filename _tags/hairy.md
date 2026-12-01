@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 501
+work_count: 502
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -45,6 +45,13 @@ works:
     date: '2026-10-09'
     code: 179622
     url: /works/179622/
+  - title: Natsuyasumi Mae - Before the Summer Vacation
+    author: hyji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/181949.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 181949
+    url: /works/181949/
   - title: Hitozuma Hyakka
     author: hase-tsubura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/190410.jpg

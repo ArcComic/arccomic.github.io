@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dilf"
-work_count: 272
+work_count: 273
 works:
   - title: Adoration
     author: kishizuka-kenji
@@ -17,6 +17,13 @@ works:
     date: '2026-09-25'
     code: 135719
     url: /works/135719/
+  - title: Gakincho Tamashii | Preteen Spirit
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/158155.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 158155
+    url: /works/158155/
   - title: Kindan no Hatemitsu
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/163039.jpg

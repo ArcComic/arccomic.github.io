@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 531
+work_count: 532
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -164,6 +164,13 @@ works:
     date: '2026-11-30'
     code: 174949
     url: /works/174949/
+  - title: Natsuyasumi Mae - Before the Summer Vacation
+    author: hyji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/181949.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 181949
+    url: /works/181949/
   - title: Hitozuma Hyakka
     author: hase-tsubura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/190410.jpg

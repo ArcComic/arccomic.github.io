@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 400
+work_count: 401
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -59,6 +59,13 @@ works:
     date: '2026-10-08'
     code: 157644
     url: /works/157644/
+  - title: Gakincho Tamashii | Preteen Spirit
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/158155.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 158155
+    url: /works/158155/
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/161690.jpg

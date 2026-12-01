@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1432
+work_count: 1433
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -108,6 +108,13 @@ works:
     date: '2026-10-09'
     code: 179622
     url: /works/179622/
+  - title: Natsuyasumi Mae - Before the Summer Vacation
+    author: hyji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/181949.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 181949
+    url: /works/181949/
   - title: Torawareshi Hitomi | The captive eye
     author: kh
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/191052.jpg

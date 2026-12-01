@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "lolicon"
-work_count: 109
+work_count: 110
 works:
+  - title: Gakincho Tamashii | Preteen Spirit
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/158155.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 158155
+    url: /works/158155/
   - title: A-part | Apartment
     author: zero-no-mono
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/215019.jpg

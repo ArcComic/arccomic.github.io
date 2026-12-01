@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big ass"
-work_count: 451
+work_count: 452
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -24,6 +24,13 @@ works:
     date: '2026-04-17'
     code: 161690
     url: /works/161690/
+  - title: Natsuyasumi Mae - Before the Summer Vacation
+    author: hyji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/181949.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 181949
+    url: /works/181949/
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/209822.jpg

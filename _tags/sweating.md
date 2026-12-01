@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 260
+work_count: 261
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -31,6 +31,13 @@ works:
     date: '2026-10-08'
     code: 157644
     url: /works/157644/
+  - title: Gakincho Tamashii | Preteen Spirit
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/158155.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 158155
+    url: /works/158155/
   - title: Natsu dake Koibito - Summer only Lover [English] =Forbidden Fetish + Ser
       Maggot=
     author: yoshiura-kazuya
