@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2493
+work_count: 2496
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1687,6 +1687,13 @@ works:
     date: '2026-08-21'
     code: 387365
     url: /works/387365/
+  - title: Chichi Nikurin
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387553.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 387553
+    url: /works/387553/
   - title: Netoriai -Watashi no Hou ga, Kimi ga Suki- | NTR Love -I'm The One Who Loves
       You-
     author: kuguri-oimo
@@ -3060,6 +3067,14 @@ works:
     date: '2026-07-10'
     code: 476399
     url: /works/476399/
+  - title: Paitore!~ Paizuri-shiki Sourou Kaizen-hou ~ | PaiTra Paizuri-style Premature
+      Ejaculation Treatment
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/477596.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 477596
+    url: /works/477596/
   - title: Mutsugaki Icha Love Book ~Sensei to Kakurenbo~ | MUTSUGAKI Lovey-Dovey Book
       ~Hide-and-seek with Sensei~
     author: shibame
@@ -6621,6 +6636,13 @@ works:
     date: '2026-09-29'
     code: 604050
     url: /works/604050/
+  - title: Misshitsu-kyō ￮-Sei to Shidō 1 | Closed Room Sex Education 1
+    author: tachibana-naoki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/604135.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 604135
+    url: /works/604135/
   - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko | Serious Land Mine Vibes
       but Deep Down She Seems Sweet
     author: 7zu7

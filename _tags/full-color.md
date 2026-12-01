@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 368
+work_count: 369
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -1160,6 +1160,13 @@ works:
     date: '2026-04-23'
     code: 603122
     url: /works/603122/
+  - title: Misshitsu-kyō ￮-Sei to Shidō 1 | Closed Room Sex Education 1
+    author: tachibana-naoki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/604135.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 604135
+    url: /works/604135/
   - title: Kaisha no Madonna to Lucky de Yareta Hanashi 4 ~Hamedori Ecchi Hen~ | How
       I Got Lucky and Banged the Company's Madonna 4
     author: amatani-haruka

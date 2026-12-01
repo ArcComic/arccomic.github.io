@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "ryuuta"
-work_count: 5
+work_count: 6
 works:
   - title: Kindan no Hatemitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/163039.jpg
@@ -9,6 +9,12 @@ works:
     date: '2026-04-19'
     code: 163039
     url: /works/163039/
+  - title: Chichi Nikurin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387553.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 387553
+    url: /works/387553/
   - title: Sesshoku | Contact
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/433732.jpg
     rating: 4.2

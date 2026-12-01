@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 529
+work_count: 530
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1342,6 +1342,13 @@ works:
     date: '2026-03-02'
     code: 603756
     url: /works/603756/
+  - title: Misshitsu-kyō ￮-Sei to Shidō 1 | Closed Room Sex Education 1
+    author: tachibana-naoki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/604135.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 604135
+    url: /works/604135/
   - title: Zako Manko SeFri no Kurosaki-san
     author: uni-toshiki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606170.jpg

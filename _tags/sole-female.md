@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1499
+work_count: 1500
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2077,6 +2077,14 @@ works:
     date: '2026-07-10'
     code: 476399
     url: /works/476399/
+  - title: Paitore!~ Paizuri-shiki Sourou Kaizen-hou ~ | PaiTra Paizuri-style Premature
+      Ejaculation Treatment
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/477596.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 477596
+    url: /works/477596/
   - title: Mutsugaki Icha Love Book ~Sensei to Kakurenbo~ | MUTSUGAKI Lovey-Dovey Book
       ~Hide-and-seek with Sensei~
     author: shibame

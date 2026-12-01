@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 389
+work_count: 391
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -187,6 +187,13 @@ works:
     date: '2026-09-18'
     code: 384255
     url: /works/384255/
+  - title: Chichi Nikurin
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387553.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 387553
+    url: /works/387553/
   - title: Toshishita Chin Kui Obasan
     author: maccha-neji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387637.jpg
@@ -400,6 +407,14 @@ works:
     date: '2026-10-09'
     code: 474885
     url: /works/474885/
+  - title: Paitore!~ Paizuri-shiki Sourou Kaizen-hou ~ | PaiTra Paizuri-style Premature
+      Ejaculation Treatment
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/477596.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 477596
+    url: /works/477596/
   - title: Hiyoko-san wa Sewazuki | Hiyoko is a Busybody
     author: maeda-momo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/480065.jpg

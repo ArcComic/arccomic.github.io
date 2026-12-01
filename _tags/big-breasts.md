@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1730
+work_count: 1732
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -938,6 +938,13 @@ works:
     date: '2026-10-07'
     code: 386725
     url: /works/386725/
+  - title: Chichi Nikurin
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387553.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 387553
+    url: /works/387553/
   - title: Toshishita Chin Kui Obasan
     author: maccha-neji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387637.jpg
@@ -1786,6 +1793,14 @@ works:
     date: '2026-09-29'
     code: 476145
     url: /works/476145/
+  - title: Paitore!~ Paizuri-shiki Sourou Kaizen-hou ~ | PaiTra Paizuri-style Premature
+      Ejaculation Treatment
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/477596.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 477596
+    url: /works/477596/
   - title: Asunama 9
     author: ken-1
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/477784.jpg

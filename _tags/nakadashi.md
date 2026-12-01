@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1319
+work_count: 1320
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -749,6 +749,13 @@ works:
     date: '2026-10-07'
     code: 386725
     url: /works/386725/
+  - title: Chichi Nikurin
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387553.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 387553
+    url: /works/387553/
   - title: Toshishita Chin Kui Obasan
     author: maccha-neji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387637.jpg

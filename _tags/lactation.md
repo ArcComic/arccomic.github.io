@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lactation"
-work_count: 57
+work_count: 58
 works:
   - title: Torawareshi Hitomi | The captive eye
     author: kh
@@ -60,6 +60,13 @@ works:
     date: '2026-11-25'
     code: 384017
     url: /works/384017/
+  - title: Chichi Nikurin
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387553.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 387553
+    url: /works/387553/
   - title: Kono Smapho Appli de Sex wa Risouka Sareru! ~Kozakura Kumaneko Full Color
       Sakuhinshuu~
     author: kozakura-kumaneko

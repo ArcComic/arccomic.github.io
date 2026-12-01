@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tracksuit"
-work_count: 19
+work_count: 20
 works:
   - title: Kuro Gal Shojo wa Ochinpo Chuudoku | The Dark Virgin Gal is Addicted to Cocks
     author: naitou-haruto
@@ -54,6 +54,13 @@ works:
     date: '2026-10-12'
     code: 596622
     url: /works/596622/
+  - title: Misshitsu-kyō ￮-Sei to Shidō 1 | Closed Room Sex Education 1
+    author: tachibana-naoki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/604135.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 604135
+    url: /works/604135/
   - title: Hokenshitsu no Futon no Naka de Satori Sedai JK to Naisho H!
     author: niji-teru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606725.jpg

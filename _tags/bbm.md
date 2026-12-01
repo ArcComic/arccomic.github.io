@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbm"
-work_count: 175
+work_count: 176
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -533,6 +533,13 @@ works:
     date: '2026-05-20'
     code: 600237
     url: /works/600237/
+  - title: Misshitsu-kyō ￮-Sei to Shidō 1 | Closed Room Sex Education 1
+    author: tachibana-naoki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/604135.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 604135
+    url: /works/604135/
   - title: Mugon Muhyoujou no Kasshoku Elf, Rental Shitemasu + Gojitsudan | Rent-an-Elf
       + Afterstory
     author: takurowo

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sunglasses"
-work_count: 9
+work_count: 10
 works:
   - title: Mumyou no Uzu Ch. 1-7
     author: takasugi-kou
@@ -17,6 +17,13 @@ works:
     date: '2026-04-12'
     code: 293478
     url: /works/293478/
+  - title: Chichi Nikurin
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387553.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 387553
+    url: /works/387553/
   - title: Keep Your Eyes
     author: ouji-hiyoko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/578020.jpg

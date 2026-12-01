@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tall girl"
-work_count: 73
+work_count: 74
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -67,6 +67,14 @@ works:
     date: '2026-04-27'
     code: 425528
     url: /works/425528/
+  - title: Paitore!~ Paizuri-shiki Sourou Kaizen-hou ~ | PaiTra Paizuri-style Premature
+      Ejaculation Treatment
+    author: yosyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/477596.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 477596
+    url: /works/477596/
   - title: Boku no Doutei wa Neteru Aida ni... Ubawaremashita
     author: kinntarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490633.jpg
