@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "voyeurism"
-work_count: 95
+work_count: 96
 works:
   - title: Tsutomesaki no Musume-san o Oishiku Itadaku Hon Minshuku Hen
     author: aya
@@ -31,6 +31,13 @@ works:
     date: '2026-04-23'
     code: 329551
     url: /works/329551/
+  - title: Kokuhaku
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/339786.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 339786
+    url: /works/339786/
   - title: Boku wa Tsuma ga Netorare Nando mo Ikasareru Sugata o Mitsuzuketa. | I Kept
       Watching While a Man Made My Wife Cum Over and Over
     author: sanku

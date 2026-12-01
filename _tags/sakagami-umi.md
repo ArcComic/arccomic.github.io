@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sakagami umi"
-work_count: 5
+work_count: 7
 works:
   - title: GalPa!
     author: sakagami-umi
@@ -32,6 +32,20 @@ works:
     date: '2026-12-01'
     code: 412854
     url: /works/412854/
+  - title: GalCli! -GALS Clinic-
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/423908.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 423908
+    url: /works/423908/
+  - title: GalCli! GALS Clinic Ch. 3 -Super Doctor Kei-
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429236.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 429236
+    url: /works/429236/
   - title: The Inshouhaten
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620990.jpg

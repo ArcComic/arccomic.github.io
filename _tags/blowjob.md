@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1047
+work_count: 1048
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -871,6 +871,13 @@ works:
     date: '2026-10-29'
     code: 422128
     url: /works/422128/
+  - title: GalCli! -GALS Clinic-
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/423908.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 423908
+    url: /works/423908/
   - title: Kazoku De Musuko O Fudeoroshi Suru Narawashi Ga Sonzai Suru Kakei | A family
       with a tradition of taking their son's virginity
     author: spices

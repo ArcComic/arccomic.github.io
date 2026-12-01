@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 380
+work_count: 381
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -274,6 +274,13 @@ works:
     date: '2026-10-17'
     code: 416852
     url: /works/416852/
+  - title: GalCli! -GALS Clinic-
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/423908.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 423908
+    url: /works/423908/
   - title: Kazoku De Musuko O Fudeoroshi Suru Narawashi Ga Sonzai Suru Kakei | A family
       with a tradition of taking their son's virginity
     author: spices

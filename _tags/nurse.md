@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nurse"
-work_count: 31
+work_count: 32
 works:
   - title: Chibo Soukan Ch.1-3
     author: natsu-no-oyatsu
@@ -10,6 +10,13 @@ works:
     date: '2026-09-24'
     code: 238110
     url: /works/238110/
+  - title: GalCli! -GALS Clinic-
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/423908.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 423908
+    url: /works/423908/
   - title: Kanojo wa Boku no Taieki de Ugoiteiru Phase. 05 [English] =NSS=
     author: nagareboshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/470025.jpg

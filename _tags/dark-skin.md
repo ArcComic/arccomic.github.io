@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 262
+work_count: 264
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -230,6 +230,13 @@ works:
     date: '2026-10-17'
     code: 416852
     url: /works/416852/
+  - title: GalCli! -GALS Clinic-
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/423908.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 423908
+    url: /works/423908/
   - title: Hatsujouki | Cherry Season
     author: nagareboshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/426769.jpg
@@ -237,6 +244,13 @@ works:
     date: '2026-04-15'
     code: 426769
     url: /works/426769/
+  - title: GalCli! GALS Clinic Ch. 3 -Super Doctor Kei-
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429236.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 429236
+    url: /works/429236/
   - title: Mesu Kagura -Fate Hen 1-
     author: ishigaki-takashi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/431558.jpg

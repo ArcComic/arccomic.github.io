@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tracksuit"
-work_count: 20
+work_count: 21
 works:
   - title: Kuro Gal Shojo wa Ochinpo Chuudoku | The Dark Virgin Gal is Addicted to Cocks
     author: naitou-haruto
@@ -10,6 +10,13 @@ works:
     date: '2026-11-04'
     code: 298512
     url: /works/298512/
+  - title: Kokuhaku
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/339786.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 339786
+    url: /works/339786/
   - title: Adlescence 06 Nozomi [English] =NSS=
     author: aoten
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/349379.jpg

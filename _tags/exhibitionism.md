@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exhibitionism"
-work_count: 136
+work_count: 137
 works:
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
@@ -31,6 +31,13 @@ works:
     date: '2026-10-08'
     code: 328334
     url: /works/328334/
+  - title: Kokuhaku
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/339786.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 339786
+    url: /works/339786/
   - title: Kyodou Fushin Joshi
     author: uds
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/339953.jpg

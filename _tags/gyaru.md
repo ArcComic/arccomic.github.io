@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru"
-work_count: 214
+work_count: 216
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -97,6 +97,13 @@ works:
     date: '2026-04-19'
     code: 419235
     url: /works/419235/
+  - title: GalCli! -GALS Clinic-
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/423908.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 423908
+    url: /works/423908/
   - title: Hatsujouki | Cherry Season
     author: nagareboshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/426769.jpg
@@ -112,6 +119,13 @@ works:
     date: '2026-11-25'
     code: 427301
     url: /works/427301/
+  - title: GalCli! GALS Clinic Ch. 3 -Super Doctor Kei-
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429236.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 429236
+    url: /works/429236/
   - title: Gal ni Houkago Oppai Sawatte ku? te Sasowareru Hanashi | That Time Gyarus
       Asked Me to Grope their Tits After Class
     author: ono-hiroki

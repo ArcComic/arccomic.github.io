@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbm"
-work_count: 177
+work_count: 178
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -71,6 +71,13 @@ works:
     date: '2026-03-04'
     code: 315693
     url: /works/315693/
+  - title: Kokuhaku
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/339786.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 339786
+    url: /works/339786/
   - title: Aoharu Buster
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg

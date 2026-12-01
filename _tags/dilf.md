@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dilf"
-work_count: 273
+work_count: 275
 works:
   - title: Adoration
     author: kishizuka-kenji
@@ -190,6 +190,13 @@ works:
     date: '2026-10-18'
     code: 336370
     url: /works/336370/
+  - title: Kokuhaku
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/339786.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 339786
+    url: /works/339786/
   - title: Yokkyuu Fuman na Danchizuma wa Ikenai Kairaku ni Oboreru
     author: yanagawa-rio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342500.jpg
@@ -333,6 +340,13 @@ works:
     date: '2026-11-25'
     code: 414075
     url: /works/414075/
+  - title: GalCli! GALS Clinic Ch. 3 -Super Doctor Kei-
+    author: sakagami-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429236.jpg
+    rating: 0.0
+    date: '2026-12-01'
+    code: 429236
+    url: /works/429236/
   - title: Hikage | Shade
     author: syuuen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429669.jpg
