@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1060
+work_count: 1062
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -7693,6 +7693,13 @@ works:
     date: '2026-11-23'
     code: 699605
     url: /works/699605/
+  - title: Oppai Delivery Himari After | Crack Titty Delivery ~ Himari AFTER ~
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699957.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 699957
+    url: /works/699957/
   - title: My girlfriend was stolen by a cool, cross-dressing girl—so I taught her a
       lesson 4
     author: kurukuru
@@ -7860,6 +7867,13 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Onii to Kuro Alice MTL
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 702085
+    url: /works/702085/
   - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
       2 Cosplay Hen | Creampie Affair Life 2: Cosplay H Arc With My Adored Busty Wife
       — Cumming Raw and Squirting Inside'

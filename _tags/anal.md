@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal"
-work_count: 242
+work_count: 243
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -256,6 +256,13 @@ works:
     date: '2026-11-25'
     code: 460090
     url: /works/460090/
+  - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 464696
+    url: /works/464696/
   - title: Hitozuma Kanrinin Kyoko 10 | The Perils of Married Manger Kyoko Part 10
     author: hoshino-ryuichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/465424.jpg

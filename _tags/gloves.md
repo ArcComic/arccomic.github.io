@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gloves"
-work_count: 62
+work_count: 63
 works:
   - title: Yuri no o saifu ni shite agemasu ne, Senpai | I'll turn you into Yuri's wallet,
       Senpai
@@ -85,6 +85,13 @@ works:
     date: '2026-11-17'
     code: 461751
     url: /works/461751/
+  - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 464696
+    url: /works/464696/
   - title: Genkai Drake-san DeliHeal Kaigyou Hen | Drake is at Her Limit. Starting Out
       As A Delivery Prostitute
     author: orita

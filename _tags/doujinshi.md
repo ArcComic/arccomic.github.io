@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2079
+work_count: 2081
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2046,6 +2046,13 @@ works:
     date: '2026-07-16'
     code: 464371
     url: /works/464371/
+  - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 464696
+    url: /works/464696/
   - title: Onee-chan to Torokeru Kimochi SP 2 | The Melting Feeling with Onee-chan SP
       2
     author: sky
@@ -15152,6 +15159,13 @@ works:
     date: '2026-11-23'
     code: 699605
     url: /works/699605/
+  - title: Oppai Delivery Himari After | Crack Titty Delivery ~ Himari AFTER ~
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699957.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 699957
+    url: /works/699957/
   - title: My girlfriend was stolen by a cool, cross-dressing girl—so I taught her a
       lesson 4
     author: kurukuru

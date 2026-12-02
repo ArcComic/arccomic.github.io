@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "focus anal"
-work_count: 14
+work_count: 15
 works:
+  - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 464696
+    url: /works/464696/
   - title: Iemoto no Uwaki ga Honki ni Natta Hi Zenpen | The Day the Grand Master's
       Affair Became Serious Part One
     author: rasson

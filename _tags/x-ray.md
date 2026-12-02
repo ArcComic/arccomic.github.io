@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 573
+work_count: 574
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -4157,6 +4157,13 @@ works:
     date: '2026-11-23'
     code: 699550
     url: /works/699550/
+  - title: Oppai Delivery Himari After | Crack Titty Delivery ~ Himari AFTER ~
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699957.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 699957
+    url: /works/699957/
   - title: My girlfriend was stolen by a cool, cross-dressing girl—so I taught her a
       lesson 4
     author: kurukuru

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1522
+work_count: 1525
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1990,6 +1990,13 @@ works:
     date: '2026-09-15'
     code: 463749
     url: /works/463749/
+  - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 464696
+    url: /works/464696/
   - title: Hon no Mori no Ouji-sama | Prince of the Book Forest
     author: shibasaki-syouzi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464782.jpg
@@ -11130,6 +11137,13 @@ works:
     date: '2026-11-24'
     code: 699473
     url: /works/699473/
+  - title: Oppai Delivery Himari After | Crack Titty Delivery ~ Himari AFTER ~
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699957.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 699957
+    url: /works/699957/
   - title: A story about having super lewd sex with a laid-back, "downer" type female
       friend who’ll do anything you ask.
     author: oriue-wato
@@ -11267,6 +11281,13 @@ works:
     date: '2026-12-01'
     code: 701911
     url: /works/701911/
+  - title: Onii to Kuro Alice MTL
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 702085
+    url: /works/702085/
   - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
       2 Cosplay Hen | Creampie Affair Life 2: Cosplay H Arc With My Adored Busty Wife
       — Cumming Raw and Squirting Inside'

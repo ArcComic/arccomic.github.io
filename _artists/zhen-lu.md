@@ -1,8 +1,14 @@
 ---
 layout: artist
 artist_name: "zhen-lu"
-work_count: 3
+work_count: 4
 works:
+  - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 464696
+    url: /works/464696/
   - title: Moto Mahou Shoujo no Hikikomori Seikatsu | The NEET Life of a Former Magical
       Girl
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/506303.jpg

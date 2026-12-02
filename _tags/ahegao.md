@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 548
+work_count: 551
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -376,6 +376,13 @@ works:
     date: '2026-09-09'
     code: 461537
     url: /works/461537/
+  - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 464696
+    url: /works/464696/
   - title: Hitozuma Kanrinin Kyoko 10 | The Perils of Married Manger Kyoko Part 10
     author: hoshino-ryuichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/465424.jpg
@@ -3943,6 +3950,13 @@ works:
     date: '2026-11-23'
     code: 699605
     url: /works/699605/
+  - title: Oppai Delivery Himari After | Crack Titty Delivery ~ Himari AFTER ~
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699957.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 699957
+    url: /works/699957/
   - title: My girlfriend was stolen by a cool, cross-dressing girl—so I taught her a
       lesson 4
     author: kurukuru
@@ -4102,6 +4116,13 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Onii to Kuro Alice MTL
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 702085
+    url: /works/702085/
   - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
       2 Cosplay Hen | Creampie Affair Life 2: Cosplay H Arc With My Adored Busty Wife
       — Cumming Raw and Squirting Inside'

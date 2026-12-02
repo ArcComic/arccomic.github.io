@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 408
+work_count: 409
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2987,6 +2987,13 @@ works:
     date: '2026-11-30'
     code: 701409
     url: /works/701409/
+  - title: Onii to Kuro Alice MTL
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 702085
+    url: /works/702085/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

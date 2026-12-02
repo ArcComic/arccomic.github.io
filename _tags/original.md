@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1676
+work_count: 1677
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -12315,6 +12315,13 @@ works:
     date: '2026-11-23'
     code: 699550
     url: /works/699550/
+  - title: Oppai Delivery Himari After | Crack Titty Delivery ~ Himari AFTER ~
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699957.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 699957
+    url: /works/699957/
   - title: Kendoubu Shushou de Osananajimi no Bijin de Tsuyoi Boku no Kanojo ga, Charao
       ni Assari Otosareru Wake ga Nai｜There's No Way My Childhood Friend, Who's Both
       My Girlfriend and a Gorgeous, Strong Kendo Captain, Would Fall So Easily for Some

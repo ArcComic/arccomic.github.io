@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 582
+work_count: 583
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -4347,6 +4347,13 @@ works:
     date: '2026-12-01'
     code: 701892
     url: /works/701892/
+  - title: Onii to Kuro Alice MTL
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 702085
+    url: /works/702085/
   - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
       2 Cosplay Hen | Creampie Affair Life 2: Cosplay H Arc With My Adored Busty Wife
       — Cumming Raw and Squirting Inside'
