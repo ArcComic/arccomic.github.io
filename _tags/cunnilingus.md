@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 293
+work_count: 294
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -535,6 +535,14 @@ works:
     date: '2026-08-29'
     code: 534388
     url: /works/534388/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: '"Koko Ijirareru no Sukidatta yona?" Rinjin wa, Hitozuma no Moto SeFri 1-2
       | My Neighbor Was My Former Sex Friend 1-2'
     author: icelatte
@@ -2150,7 +2158,7 @@ works:
   - title: Soredemo Ashita mo Kareshi ga ii - Chapter 1-31
     author: miike-kei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701892.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-01'
     code: 701892
     url: /works/701892/
@@ -2158,7 +2166,7 @@ works:
       After Mizugi Hen'
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701908.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 701908
     url: /works/701908/
@@ -2166,7 +2174,7 @@ works:
       natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
     author: comichi-pota
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701909.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 701909
     url: /works/701909/

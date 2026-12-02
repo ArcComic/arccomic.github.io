@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 635
+work_count: 637
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1182,6 +1182,14 @@ works:
     date: '2026-04-19'
     code: 534663
     url: /works/534663/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: 髪を切る漫画
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535911.jpg
@@ -2405,7 +2413,7 @@ works:
   - title: Yamazaki Makie (3● years old), Buying Clothes
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 645550
     url: /works/645550/
@@ -3231,6 +3239,13 @@ works:
     date: '2026-09-07'
     code: 672835
     url: /works/672835/
+  - title: Kaa-san no Otoko Asobi | My Mother's love affair
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 672989
+    url: /works/672989/
   - title: 'Natsuki no Natsu  Ore no Kyonyuu Osananajimi wa Natsu no Aida ni Otona no
       Te de Mesu ni Sareteita | Natsuki''s Summer: My Big-Busted Childhood Friend Was
       Turned Into a Woman by Adult Hands During the Summer'
@@ -4666,7 +4681,7 @@ works:
   - title: Soredemo Ashita mo Kareshi ga ii - Chapter 1-31
     author: miike-kei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701892.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-01'
     code: 701892
     url: /works/701892/
@@ -4680,7 +4695,7 @@ works:
   - title: Smoking Hypnosis Season 02
     author: dr-stein
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-01'
     code: 701922
     url: /works/701922/

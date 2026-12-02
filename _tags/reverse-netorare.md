@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "reverse netorare"
-work_count: 29
+work_count: 30
 works:
   - title: Hajimete Kanojo Ga Dekita No Ni
     author: unknown
@@ -104,6 +104,14 @@ works:
     date: '2026-04-19'
     code: 531313
     url: /works/531313/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: Watashi, Mada Suki da yo. - I still love you. ~Mukashi Futta Doukyuusei ga
       Akanuke Bakunyuu Gravia Idol ni Natte Kanojo Mochi no Ore o Yuuwaku Shitekuru
       Gyaku NTR Uwaki Sex~ | I Still Love You. ~My EX has become a Busty Gravure Idol
@@ -134,7 +142,7 @@ works:
       - A Book About Dating In a Love Hotel With Mother And Daughter Through The Wall
     author: matsuka
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/627750.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 627750
     url: /works/627750/

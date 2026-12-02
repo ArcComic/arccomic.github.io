@@ -149,7 +149,7 @@ works:
   - title: Joshi Kōsei Rich Thots
     author: sky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/372263.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 372263
     url: /works/372263/
@@ -2720,14 +2720,14 @@ works:
       natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
     author: comichi-pota
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701909.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 701909
     url: /works/701909/
   - title: Seeking Pleasure and Comfort | Kai to Raku o Motomeru Susuki
     author: jjune
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701910.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-01'
     code: 701910
     url: /works/701910/
@@ -2741,7 +2741,7 @@ works:
   - title: Smoking Hypnosis Season 02
     author: dr-stein
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-01'
     code: 701922
     url: /works/701922/

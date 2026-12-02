@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "extraneous ads"
-work_count: 13
+work_count: 14
 works:
   - title: Tomodachi, Osananajimi mo Kaa-san mo Netorareru
     author: sink
@@ -98,4 +98,12 @@ works:
     date: '2026-11-13'
     code: 695830
     url: /works/695830/
+  - title: Kusuriya Minarai Fino wa Shokushu Neneki o Saishu Shitai | Apprentice Apothecary
+      Fino Wants to Collect Tentacle Mucus
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701889.jpg
+    rating: 4.9
+    date: '2026-12-02'
+    code: 701889
+    url: /works/701889/
 ---

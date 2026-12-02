@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big ass"
-work_count: 457
+work_count: 458
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -525,6 +525,14 @@ works:
     date: '2026-11-27'
     code: 534357
     url: /works/534357/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: Dansei ga Kyokutan ni Sukunai Kono Sekai de wa, Seishi wa Kichou na Shigen
       desu. Sono 2 | In a World Where Men Are Scarce, Sperm Is a Precious Resource 2
     author: group
@@ -1289,7 +1297,7 @@ works:
   - title: Yamazaki Makie (3● years old), Buying Clothes
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 645550
     url: /works/645550/
@@ -3387,7 +3395,7 @@ works:
   - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
     author: ya-ki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
@@ -3395,7 +3403,7 @@ works:
       After Mizugi Hen'
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701908.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 701908
     url: /works/701908/
@@ -3403,7 +3411,7 @@ works:
       natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
     author: comichi-pota
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701909.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 701909
     url: /works/701909/

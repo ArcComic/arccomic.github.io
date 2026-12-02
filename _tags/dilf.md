@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dilf"
-work_count: 275
+work_count: 276
 works:
   - title: Adoration
     author: kishizuka-kenji
@@ -639,6 +639,14 @@ works:
     date: '2026-11-21'
     code: 534101
     url: /works/534101/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: Ochita Part Zuma Miura Manami Kenshuu Ryokou de Watashi no Karada wa Daikirai
       na Ano Otoko ni Nando mo Ikasaremashita... Full Color Ban
     author: tanaka-aji

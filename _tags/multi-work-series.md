@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 579
+work_count: 580
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -979,6 +979,14 @@ works:
     date: '2026-04-23'
     code: 534641
     url: /works/534641/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: Noraneko Shoujo to no Kurashikata Vol. 6
     author: shiina
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535875.jpg
@@ -2173,7 +2181,7 @@ works:
   - title: Yamazaki Makie (3● years old), Buying Clothes
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 645550
     url: /works/645550/
@@ -4205,7 +4213,7 @@ works:
   - title: Yuurei-san ni Semerareru 2 | Touched by a Female Ghost 2
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/697252.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-01'
     code: 697252
     url: /works/697252/
@@ -4327,7 +4335,7 @@ works:
   - title: Soredemo Ashita mo Kareshi ga ii - Chapter 1-31
     author: miike-kei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701892.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-01'
     code: 701892
     url: /works/701892/

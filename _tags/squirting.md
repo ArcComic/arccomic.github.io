@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 251
+work_count: 252
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -199,6 +199,14 @@ works:
     date: '2026-05-03'
     code: 534823
     url: /works/534823/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: Dansei ga Kyokutan ni Sukunai Kono Sekai de wa, Seishi wa Kichou na Shigen
       desu. Sono 2 | In a World Where Men Are Scarce, Sperm Is a Precious Resource 2
     author: group
@@ -577,7 +585,7 @@ works:
   - title: Shadow Misunderstanding Yuko
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/637478.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-01'
     code: 637478
     url: /works/637478/

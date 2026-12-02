@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2070
+work_count: 2073
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -133,7 +133,7 @@ works:
   - title: Kyonyuu Oyako Zukan ~Busty Mother and Daughter Rape~
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/23023.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-01'
     code: 23023
     url: /works/23023/
@@ -1005,7 +1005,7 @@ works:
   - title: Joshi Kōsei Rich Thots
     author: sky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/372263.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 372263
     url: /works/372263/
@@ -3445,6 +3445,14 @@ works:
     date: '2026-10-10'
     code: 534937
     url: /works/534937/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: Suieibu Shushou no Boyish Osananajimi wa Boku no Chinpo ni Dohamari Chuu
       | My Boyish Longtime Friend Who Is The Swimming Club Captain Is Addicted To My
       Dick
@@ -5946,7 +5954,7 @@ works:
       - A Book About Dating In a Love Hotel With Mother And Daughter Through The Wall
     author: matsuka
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/627750.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 627750
     url: /works/627750/
@@ -6607,7 +6615,7 @@ works:
   - title: Shadow Misunderstanding Yuko
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/637478.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-01'
     code: 637478
     url: /works/637478/
@@ -7436,7 +7444,7 @@ works:
   - title: Yamazaki Makie (3● years old), Buying Clothes
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 645550
     url: /works/645550/
@@ -10196,6 +10204,13 @@ works:
     date: '2026-09-07'
     code: 672835
     url: /works/672835/
+  - title: Kaa-san no Otoko Asobi | My Mother's love affair
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 672989
+    url: /works/672989/
   - title: 'Natsuki no Natsu  Ore no Kyonyuu Osananajimi wa Natsu no Aida ni Otona no
       Te de Mesu ni Sareteita | Natsuki''s Summer: My Big-Busted Childhood Friend Was
       Turned Into a Woman by Adult Hands During the Summer'
@@ -14346,7 +14361,7 @@ works:
   - title: Solo Play Guidance Lesbian Salon ~First-Time Trial Session~
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694376.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 694376
     url: /works/694376/
@@ -14863,7 +14878,7 @@ works:
   - title: Yuurei-san ni Semerareru 2 | Touched by a Female Ghost 2
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/697252.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-01'
     code: 697252
     url: /works/697252/
@@ -15269,15 +15284,23 @@ works:
   - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
     author: ya-ki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
+  - title: Kusuriya Minarai Fino wa Shokushu Neneki o Saishu Shitai | Apprentice Apothecary
+      Fino Wants to Collect Tentacle Mucus
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701889.jpg
+    rating: 4.9
+    date: '2026-12-02'
+    code: 701889
+    url: /works/701889/
   - title: 'Crack Titty Delivery: Himari After ~Swimsuit Chapter~ | Oppai Delivery Himari
       After Mizugi Hen'
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701908.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 701908
     url: /works/701908/
@@ -15285,14 +15308,14 @@ works:
       natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
     author: comichi-pota
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701909.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 701909
     url: /works/701909/
   - title: Seeking Pleasure and Comfort | Kai to Raku o Motomeru Susuki
     author: jjune
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701910.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-01'
     code: 701910
     url: /works/701910/
@@ -15306,7 +15329,7 @@ works:
   - title: Ritsuka Fujimaru's Secret Medical Record case. Egg-Laying Fate/Grand Order)
     author: ruri-rarako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701942.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 701942
     url: /works/701942/

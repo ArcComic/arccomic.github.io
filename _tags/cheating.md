@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 572
+work_count: 574
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1275,6 +1275,14 @@ works:
     date: '2026-08-19'
     code: 534808
     url: /works/534808/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: Ijime Bokumetsu Swapping
     author: ere-2-earo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/536072.jpg
@@ -1998,7 +2006,7 @@ works:
       - A Book About Dating In a Love Hotel With Mother And Daughter Through The Wall
     author: matsuka
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/627750.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 627750
     url: /works/627750/
@@ -2329,7 +2337,7 @@ works:
   - title: Yamazaki Makie (3● years old), Buying Clothes
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-01'
     code: 645550
     url: /works/645550/
@@ -3059,6 +3067,13 @@ works:
     date: '2026-09-07'
     code: 672835
     url: /works/672835/
+  - title: Kaa-san no Otoko Asobi | My Mother's love affair
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 672989
+    url: /works/672989/
   - title: Mrs. Shimura’s affair progression
     author: st-mya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673042.jpg
@@ -4210,7 +4225,7 @@ works:
   - title: Smoking Hypnosis Season 02
     author: dr-stein
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-01'
     code: 701922
     url: /works/701922/

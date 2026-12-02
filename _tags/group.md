@@ -48,7 +48,7 @@ works:
   - title: Kyonyuu Oyako Zukan ~Busty Mother and Daughter Rape~
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/23023.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-01'
     code: 23023
     url: /works/23023/
@@ -199,7 +199,7 @@ works:
   - title: Joshi Kōsei Rich Thots
     author: sky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/372263.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 372263
     url: /works/372263/
@@ -2820,7 +2820,7 @@ works:
   - title: Soredemo Ashita mo Kareshi ga ii - Chapter 1-31
     author: miike-kei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701892.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-01'
     code: 701892
     url: /works/701892/

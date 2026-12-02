@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mother"
-work_count: 254
+work_count: 255
 works:
   - title: Imitation Family + Bigibo Hen
     author: tohzai
@@ -1458,6 +1458,13 @@ works:
     date: '2026-08-25'
     code: 672450
     url: /works/672450/
+  - title: Kaa-san no Otoko Asobi | My Mother's love affair
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 672989
+    url: /works/672989/
   - title: Moto Gal Mama wa Musuko no Karada o Yoku Shiranai
     author: hatakeyama-tohya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673232.jpg

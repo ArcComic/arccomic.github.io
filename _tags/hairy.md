@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 508
+work_count: 510
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -1068,6 +1068,14 @@ works:
     date: '2026-04-23'
     code: 534641
     url: /works/534641/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: Beit Saki no Majime na Kouhai ga... | A Serious Part-Time Kouhai
     author: kusayarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/536423.jpg
@@ -2554,6 +2562,13 @@ works:
     date: '2026-08-19'
     code: 671657
     url: /works/671657/
+  - title: Kaa-san no Otoko Asobi | My Mother's love affair
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 672989
+    url: /works/672989/
   - title: ENG AI Translated [Hanpatsu Zokusei] Mayu-chan EP 1 - 4
     author: hanpatsu-zokusei-mejikara-scene
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673485.jpg
@@ -3745,7 +3760,7 @@ works:
   - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
     author: ya-ki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 701877
     url: /works/701877/

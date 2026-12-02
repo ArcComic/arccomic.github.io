@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 397
+work_count: 398
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -183,7 +183,7 @@ works:
   - title: Joshi Kōsei Rich Thots
     author: sky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/372263.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-01'
     code: 372263
     url: /works/372263/
@@ -606,6 +606,14 @@ works:
     date: '2026-04-23'
     code: 534641
     url: /works/534641/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: Ai wa Oshiminaku | Love is given without reservation
     author: yoshika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539377.jpg
@@ -2958,7 +2966,7 @@ works:
   - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
     author: ya-ki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
@@ -2966,14 +2974,14 @@ works:
       After Mizugi Hen'
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701908.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 701908
     url: /works/701908/
   - title: Smoking Hypnosis Season 02
     author: dr-stein
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701922.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-01'
     code: 701922
     url: /works/701922/

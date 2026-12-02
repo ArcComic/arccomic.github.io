@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1329
+work_count: 1330
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2427,6 +2427,14 @@ works:
     date: '2026-05-03'
     code: 534823
     url: /works/534823/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: Ijime Bokumetsu Swapping
     author: ere-2-earo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/536072.jpg
@@ -4122,7 +4130,7 @@ works:
       - A Book About Dating In a Love Hotel With Mother And Daughter Through The Wall
     author: matsuka
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/627750.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 627750
     url: /works/627750/
@@ -9845,7 +9853,7 @@ works:
   - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
     author: ya-ki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
@@ -9853,7 +9861,7 @@ works:
       After Mizugi Hen'
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701908.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 701908
     url: /works/701908/
@@ -9861,14 +9869,14 @@ works:
       natta Downer Gal ni Hitobanjuu Tanetsuke suru Hanashi
     author: comichi-pota
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701909.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-01'
     code: 701909
     url: /works/701909/
   - title: Seeking Pleasure and Comfort | Kai to Raku o Motomeru Susuki
     author: jjune
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701910.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-01'
     code: 701910
     url: /works/701910/

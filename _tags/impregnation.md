@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "impregnation"
-work_count: 239
+work_count: 241
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -27,7 +27,7 @@ works:
   - title: Kyonyuu Oyako Zukan ~Busty Mother and Daughter Rape~
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/23023.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-01'
     code: 23023
     url: /works/23023/
@@ -549,6 +549,14 @@ works:
     date: '2026-09-29'
     code: 528384
     url: /works/528384/
+  - title: Jimoto no Hametomo. "Kouhai no Hoikushi N" | My Hometown Fuck Buddy. Nursery
+      Teacher N's Case.
+    author: raidon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 535202
+    url: /works/535202/
   - title: Ijime Bokumetsu Swapping
     author: ere-2-earo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/536072.jpg
@@ -1763,6 +1771,14 @@ works:
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
+  - title: Kusuriya Minarai Fino wa Shokushu Neneki o Saishu Shitai | Apprentice Apothecary
+      Fino Wants to Collect Tentacle Mucus
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701889.jpg
+    rating: 4.9
+    date: '2026-12-02'
+    code: 701889
+    url: /works/701889/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

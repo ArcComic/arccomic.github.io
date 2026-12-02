@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "unknown"
-work_count: 97
+work_count: 98
 works:
   - title: Hajimete Kanojo Ga Dekita No Ni
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/316579.jpg
@@ -611,4 +611,11 @@ works:
     date: '2026-11-27'
     code: 700225
     url: /works/700225/
+  - title: Kusuriya Minarai Fino wa Shokushu Neneki o Saishu Shitai | Apprentice Apothecary
+      Fino Wants to Collect Tentacle Mucus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701889.jpg
+    rating: 4.9
+    date: '2026-12-02'
+    code: 701889
+    url: /works/701889/
 ---

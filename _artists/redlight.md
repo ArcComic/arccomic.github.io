@@ -11,7 +11,7 @@ works:
     url: /works/158155/
   - title: Kyonyuu Oyako Zukan ~Busty Mother and Daughter Rape~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/23023.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-01'
     code: 23023
     url: /works/23023/

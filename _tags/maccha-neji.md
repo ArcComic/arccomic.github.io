@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "maccha neji"
-work_count: 4
+work_count: 5
 works:
   - title: Toshishita Chin Kui Obasan
     author: maccha-neji
@@ -24,6 +24,13 @@ works:
     date: '2026-03-04'
     code: 632534
     url: /works/632534/
+  - title: Kaa-san no Otoko Asobi | My Mother's love affair
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 672989
+    url: /works/672989/
   - title: Yarasete Kureru Yuutousei
     author: maccha-neji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/687712.jpg
