@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 943
+work_count: 944
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -2847,6 +2847,14 @@ works:
     date: '2026-10-15'
     code: 660489
     url: /works/660489/
+  - title: Karui Kimochi de, Shokushu o Tsuuhan de Kattara Tomodachi to Issho ni Potehara
+      Shussan Onanie suru made Dohamari Shichatta Ken
+    author: ruri-rarako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661079.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 661079
+    url: /works/661079/
   - title: Dandan Kuse ni Naru - I like molester? .........No
     author: panda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661142.jpg

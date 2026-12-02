@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "twintails"
-work_count: 198
+work_count: 199
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -710,6 +710,14 @@ works:
     date: '2026-09-13'
     code: 659068
     url: /works/659068/
+  - title: Karui Kimochi de, Shokushu o Tsuuhan de Kattara Tomodachi to Issho ni Potehara
+      Shussan Onanie suru made Dohamari Shichatta Ken
+    author: ruri-rarako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661079.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 661079
+    url: /works/661079/
   - title: Dandan Kuse ni Naru - I like molester? .........No
     author: panda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661142.jpg

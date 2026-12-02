@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ghost"
-work_count: 10
+work_count: 11
 works:
   - title: Hairyokan de no Ero Kyoufu Taiken | A Terrifying Erotic Experience at an
       Abandoned Inn
@@ -71,6 +71,13 @@ works:
     date: '2026-09-23'
     code: 683325
     url: /works/683325/
+  - title: Yuurei-san ni Semerareru | Touched By A Female Ghost
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690778.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 690778
+    url: /works/690778/
   - title: Yuurei-san ni Semerareru 2 | Touched by a Female Ghost 2
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/697252.jpg

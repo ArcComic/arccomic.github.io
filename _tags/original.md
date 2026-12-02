@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1677
+work_count: 1679
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -7288,6 +7288,14 @@ works:
     date: '2026-07-05'
     code: 660869
     url: /works/660869/
+  - title: Karui Kimochi de, Shokushu o Tsuuhan de Kattara Tomodachi to Issho ni Potehara
+      Shussan Onanie suru made Dohamari Shichatta Ken
+    author: ruri-rarako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661079.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 661079
+    url: /works/661079/
   - title: Ane to Otouto wa 30-Nichi go ni Sex Suru. | The Big Sister and Her Little
       Brother Will Have Sex in 30 Days
     author: shamidou-maichimonji
@@ -11385,6 +11393,13 @@ works:
     date: '2026-10-26'
     code: 690570
     url: /works/690570/
+  - title: Yuurei-san ni Semerareru | Touched By A Female Ghost
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690778.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 690778
+    url: /works/690778/
   - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (2) | Wanna Do It With
       Onee-san? ~The Ecchi Card: Do What You Want!~'
     author: minato-yuu

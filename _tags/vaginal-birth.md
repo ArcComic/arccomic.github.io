@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "vaginal birth"
-work_count: 8
+work_count: 9
 works:
   - title: Jinsei Hametsu JC ~Watashi no Jinsei, Doushite Kounacchattan daro?~ | Middle
       Schooler's Life Ruined - How Did My Life Turn Out Like This [English] =TB=
@@ -19,6 +19,14 @@ works:
     date: '2026-09-27'
     code: 631572
     url: /works/631572/
+  - title: Karui Kimochi de, Shokushu o Tsuuhan de Kattara Tomodachi to Issho ni Potehara
+      Shussan Onanie suru made Dohamari Shichatta Ken
+    author: ruri-rarako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661079.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 661079
+    url: /works/661079/
   - title: Igyou Koubi Kairaku Jigoku 1 + 2
     author: allegro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668880.jpg

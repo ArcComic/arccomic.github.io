@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pregnant"
-work_count: 97
+work_count: 98
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -432,6 +432,14 @@ works:
     date: '2026-09-28'
     code: 660465
     url: /works/660465/
+  - title: Karui Kimochi de, Shokushu o Tsuuhan de Kattara Tomodachi to Issho ni Potehara
+      Shussan Onanie suru made Dohamari Shichatta Ken
+    author: ruri-rarako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661079.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 661079
+    url: /works/661079/
   - title: Love wa Gal kara Hajimaru Unmei | Love is a Destiny That Begins with a Gal
       ch.1-5
     author: nusmusbim

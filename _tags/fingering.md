@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fingering"
-work_count: 322
+work_count: 323
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1915,6 +1915,13 @@ works:
     date: '2026-11-17'
     code: 690540
     url: /works/690540/
+  - title: Yuurei-san ni Semerareru | Touched By A Female Ghost
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690778.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 690778
+    url: /works/690778/
   - title: Motokano to Dousoukai de Saikai, Shuuden Nogashite Aibeya ni. ~Otagai Kekkon
       Majika de Uwaki Sex Shite Shimaimashita~
     author: baketsu-purin

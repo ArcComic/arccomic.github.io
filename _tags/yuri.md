@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "yuri"
-work_count: 79
+work_count: 80
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -520,6 +520,13 @@ works:
     date: '2026-10-17'
     code: 688259
     url: /works/688259/
+  - title: Yuurei-san ni Semerareru | Touched By A Female Ghost
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690778.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 690778
+    url: /works/690778/
   - title: Yuri Couple ni Watte Haitte Shimatta Boku wa - Chapter 01
     author: asahiru-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/693554.jpg
