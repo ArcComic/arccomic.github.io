@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 228
+work_count: 229
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -518,6 +518,13 @@ works:
     date: '2026-03-09'
     code: 494440
     url: /works/494440/
+  - title: M-o Muke Zasshifuu Doujinshi Dokutoku no Magazine Vol. 7
+    author: kazakami-sudare
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496314.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 496314
+    url: /works/496314/
   - title: Irekawatte Dotabata Ecchi! ~Aya-nee no Binkan na Karada ni Ore wa Taerarenai
       | Switch bodies and have noisy sex! I can't stand Ayanee's sensitive body 1-6
     author: suishin-tenra

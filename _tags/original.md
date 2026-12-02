@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1674
+work_count: 1676
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -1717,6 +1717,13 @@ works:
     date: '2026-10-18'
     code: 495845
     url: /works/495845/
+  - title: M-o Muke Zasshifuu Doujinshi Dokutoku no Magazine Vol. 7
+    author: kazakami-sudare
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496314.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 496314
+    url: /works/496314/
   - title: Senpai, Kyou Tomatte mo Ii yo ne? | Can we stay at your place tonight Senpai?
     author: shien
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496499.jpg
@@ -12250,6 +12257,14 @@ works:
     date: '2026-11-22'
     code: 698402
     url: /works/698402/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (5) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698473.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 698473
+    url: /works/698473/
   - title: Your sex is due!
     author: st-mya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699062.jpg

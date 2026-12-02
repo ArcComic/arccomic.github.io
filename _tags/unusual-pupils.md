@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "unusual pupils"
-work_count: 132
+work_count: 133
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -936,6 +936,14 @@ works:
     date: '2026-11-22'
     code: 698402
     url: /works/698402/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (5) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698473.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 698473
+    url: /works/698473/
   - title: Koi 4 | Pre-Six Eyes & Limitless Satoru Gojo 5P with Yuki, Riko, Tsumiki,
       and Maki
     author: azukiko

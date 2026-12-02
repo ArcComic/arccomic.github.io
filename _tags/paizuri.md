@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 398
+work_count: 399
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -481,6 +481,13 @@ works:
     date: '2026-11-13'
     code: 494662
     url: /works/494662/
+  - title: M-o Muke Zasshifuu Doujinshi Dokutoku no Magazine Vol. 7
+    author: kazakami-sudare
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496314.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 496314
+    url: /works/496314/
   - title: I Turned Into a Sexual Relief Maid
     author: kanmuri
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/497994.jpg

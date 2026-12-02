@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 448
+work_count: 449
 works:
   - title: Tsuma no Imouto no Danna ga Ie ni Kiteiruyoudesu | My Sister-In-Law's Husband
       is Over
@@ -3067,6 +3067,14 @@ works:
     date: '2026-11-21'
     code: 698460
     url: /works/698460/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (5) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698473.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 698473
+    url: /works/698473/
   - title: Deco x Deco - Decoration x Decorative
     author: metsubushi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698640.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "latex"
-work_count: 14
+work_count: 15
 works:
   - title: Datenshi no Yuuwaku -Office Angel Project- 1
     author: hiraoka-ryuichi
@@ -10,6 +10,13 @@ works:
     date: '2026-09-30'
     code: 491622
     url: /works/491622/
+  - title: M-o Muke Zasshifuu Doujinshi Dokutoku no Magazine Vol. 7
+    author: kazakami-sudare
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496314.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 496314
+    url: /works/496314/
   - title: Tawawa de Akarui Yakyuubu Manager ga Inshitsu na Kyoushi no Wana ni... Kanketsuhen
     author: ohkura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566052.jpg

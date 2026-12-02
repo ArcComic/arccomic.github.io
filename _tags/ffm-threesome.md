@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 216
+work_count: 218
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -204,6 +204,13 @@ works:
     date: '2026-10-21'
     code: 490737
     url: /works/490737/
+  - title: M-o Muke Zasshifuu Doujinshi Dokutoku no Magazine Vol. 7
+    author: kazakami-sudare
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496314.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 496314
+    url: /works/496314/
   - title: Mayugomori 〜Nee ya to boku no midarana himegoto 〜 Ch.1-4
     author: mogiki-hayami
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/506317.jpg
@@ -1536,6 +1543,14 @@ works:
     date: '2026-11-14'
     code: 696693
     url: /works/696693/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (5) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698473.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 698473
+    url: /works/698473/
   - title: Souken Shimai ~Anetorare~
     author: neko-samurai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698880.jpg

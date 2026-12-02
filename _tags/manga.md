@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 542
+work_count: 543
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -487,6 +487,13 @@ works:
     date: '2026-04-23'
     code: 342540
     url: /works/342540/
+  - title: Eraser
+    author: kokonoki-nao
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342825.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 342825
+    url: /works/342825/
   - title: Kanojo Face | Girlfriend Face
     author: mashiro-shirako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346126.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 385
+work_count: 388
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -166,6 +166,13 @@ works:
     date: '2026-11-25'
     code: 339457
     url: /works/339457/
+  - title: Eraser
+    author: kokonoki-nao
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342825.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 342825
+    url: /works/342825/
   - title: Aoharu Buster
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/344996.jpg
@@ -481,6 +488,13 @@ works:
     date: '2026-08-31'
     code: 494172
     url: /works/494172/
+  - title: M-o Muke Zasshifuu Doujinshi Dokutoku no Magazine Vol. 7
+    author: kazakami-sudare
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496314.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 496314
+    url: /works/496314/
   - title: Mayugomori 〜Nee ya to boku no midarana himegoto 〜 Ch.1-4
     author: mogiki-hayami
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/506317.jpg
@@ -2731,6 +2745,14 @@ works:
     date: '2026-11-17'
     code: 697894
     url: /works/697894/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (5) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698473.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 698473
+    url: /works/698473/
   - title: Souken Shimai ~Anetorare~
     author: neko-samurai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698880.jpg

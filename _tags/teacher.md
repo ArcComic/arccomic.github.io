@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "teacher"
-work_count: 143
+work_count: 144
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -67,6 +67,13 @@ works:
     date: '2026-12-01'
     code: 339786
     url: /works/339786/
+  - title: Eraser
+    author: kokonoki-nao
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342825.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 342825
+    url: /works/342825/
   - title: Majimeni Yarimasu (Seitokaichou) Ch. 1-3
     author: ikumo-taisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346416.jpg

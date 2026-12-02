@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "goudoushi"
-work_count: 5
+work_count: 6
 works:
   - title: Itsutsugo-chan wa Ecchi ga Shitai | The Quintuplets Wanna Have Sex
     author: alp
@@ -10,6 +10,13 @@ works:
     date: '2026-11-20'
     code: 465718
     url: /works/465718/
+  - title: M-o Muke Zasshifuu Doujinshi Dokutoku no Magazine Vol. 7
+    author: kazakami-sudare
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496314.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 496314
+    url: /works/496314/
   - title: NIKKE Icha Love Ero Goudou "NIKKE☆Lover" | NIKKE Lovey-Dovey Ero Compendium
       "NIKKE☆Lover"
     author: kumakiti
