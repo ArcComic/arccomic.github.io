@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 705
+work_count: 708
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -2417,6 +2417,13 @@ works:
     date: '2026-09-29'
     code: 614205
     url: /works/614205/
+  - title: Hatsujou Amatoro SEX
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614941.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 614941
+    url: /works/614941/
   - title: Hitozuma Max! Oku-sama wa Game & Sex Friend
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614968.jpg
@@ -2982,6 +2989,14 @@ works:
     date: '2026-11-29'
     code: 646191
     url: /works/646191/
+  - title: Arafo-Kaachan no Ninkatsu! Donichi wa chichi to! Heijitsu wa Musuko to! -
+      A Mom in Her 40s Tries to Conceive! Weekends with Dad...
+    author: fuwatoro-opanchu-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646586.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 646586
+    url: /works/646586/
   - title: My beloved family—I gave them up.
     author: nt-robo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646731.jpg
@@ -5167,6 +5182,13 @@ works:
     date: '2026-11-30'
     code: 701409
     url: /works/701409/
+  - title: Shasei Shite mo Ii Hi Ch. 2 | A Day When It's Okay To Cum Inside 2
+    author: nishikawa-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701906.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 701906
+    url: /works/701906/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

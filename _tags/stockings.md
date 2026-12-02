@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 350
+work_count: 351
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -941,6 +941,13 @@ works:
     date: '2026-04-17'
     code: 612957
     url: /works/612957/
+  - title: Hatsujou Amatoro SEX
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614941.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 614941
+    url: /works/614941/
   - title: Osananajimi o Wasureteru Boku, Netorareteru Gal.
     author: darunekohanten
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/618033.jpg

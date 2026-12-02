@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1756
+work_count: 1758
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4789,6 +4789,13 @@ works:
     date: '2026-09-30'
     code: 614675
     url: /works/614675/
+  - title: Hatsujou Amatoro SEX
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614941.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 614941
+    url: /works/614941/
   - title: Hitozuma Max! Oku-sama wa Game & Sex Friend
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614968.jpg
@@ -12949,6 +12956,13 @@ works:
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
+  - title: Shasei Shite mo Ii Hi Ch. 2 | A Day When It's Okay To Cum Inside 2
+    author: nishikawa-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701906.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 701906
+    url: /works/701906/
   - title: 'Crack Titty Delivery: Himari After ~Swimsuit Chapter~ | Oppai Delivery Himari
       After Mizugi Hen'
     author: sasakuma-kyouta

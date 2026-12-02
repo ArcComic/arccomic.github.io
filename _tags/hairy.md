@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 510
+work_count: 511
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -1981,6 +1981,14 @@ works:
     date: '2026-04-27'
     code: 646385
     url: /works/646385/
+  - title: Arafo-Kaachan no Ninkatsu! Donichi wa chichi to! Heijitsu wa Musuko to! -
+      A Mom in Her 40s Tries to Conceive! Weekends with Dad...
+    author: fuwatoro-opanchu-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646586.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 646586
+    url: /works/646586/
   - title: Sex Between Gloomy Types is the Hottest, Ain't It?
     author: doji-ro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646757.jpg

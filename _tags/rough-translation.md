@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 937
+work_count: 940
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -972,6 +972,13 @@ works:
     date: '2026-08-25'
     code: 613739
     url: /works/613739/
+  - title: Hatsujou Amatoro SEX
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614941.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 614941
+    url: /works/614941/
   - title: Tomodachi ga Tsuretekita Oba-san 1
     author: exit-up
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615538.jpg
@@ -1934,6 +1941,14 @@ works:
     date: '2026-04-27'
     code: 646385
     url: /works/646385/
+  - title: Arafo-Kaachan no Ninkatsu! Donichi wa chichi to! Heijitsu wa Musuko to! -
+      A Mom in Her 40s Tries to Conceive! Weekends with Dad...
+    author: fuwatoro-opanchu-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646586.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 646586
+    url: /works/646586/
   - title: My beloved family—I gave them up.
     author: nt-robo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646731.jpg
@@ -6847,6 +6862,13 @@ works:
     date: '2026-12-02'
     code: 701889
     url: /works/701889/
+  - title: Shasei Shite mo Ii Hi Ch. 2 | A Day When It's Okay To Cum Inside 2
+    author: nishikawa-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701906.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 701906
+    url: /works/701906/
   - title: 'Crack Titty Delivery: Himari After ~Swimsuit Chapter~ | Oppai Delivery Himari
       After Mizugi Hen'
     author: sasakuma-kyouta

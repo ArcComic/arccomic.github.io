@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1330
+work_count: 1333
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -3861,6 +3861,13 @@ works:
     date: '2026-09-29'
     code: 614205
     url: /works/614205/
+  - title: Hatsujou Amatoro SEX
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614941.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 614941
+    url: /works/614941/
   - title: Oku-sama Shachou wa Miraretai | Madam President Wants to Be Seen
     author: minamida-usuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615333.jpg
@@ -5226,6 +5233,14 @@ works:
     date: '2026-09-19'
     code: 646501
     url: /works/646501/
+  - title: Arafo-Kaachan no Ninkatsu! Donichi wa chichi to! Heijitsu wa Musuko to! -
+      A Mom in Her 40s Tries to Conceive! Weekends with Dad...
+    author: fuwatoro-opanchu-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646586.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 646586
+    url: /works/646586/
   - title: Momoiro Kikyou Boku no Hajimete wa Toshiue Bakunyuu Soap-jou｜Pink Bellflower∶
       My First Experience with an Older Busty Soapland Lady
     author: enma
@@ -9857,6 +9872,13 @@ works:
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
+  - title: Shasei Shite mo Ii Hi Ch. 2 | A Day When It's Okay To Cum Inside 2
+    author: nishikawa-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701906.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 701906
+    url: /works/701906/
   - title: 'Crack Titty Delivery: Himari After ~Swimsuit Chapter~ | Oppai Delivery Himari
       After Mizugi Hen'
     author: sasakuma-kyouta

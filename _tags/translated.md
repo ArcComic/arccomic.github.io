@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2449
+work_count: 2452
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -7030,6 +7030,13 @@ works:
     date: '2026-09-30'
     code: 614675
     url: /works/614675/
+  - title: Hatsujou Amatoro SEX
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614941.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 614941
+    url: /works/614941/
   - title: Hitozuma Max! Oku-sama wa Game & Sex Friend
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614968.jpg
@@ -9150,6 +9157,14 @@ works:
     date: '2026-04-27'
     code: 646385
     url: /works/646385/
+  - title: Arafo-Kaachan no Ninkatsu! Donichi wa chichi to! Heijitsu wa Musuko to! -
+      A Mom in Her 40s Tries to Conceive! Weekends with Dad...
+    author: fuwatoro-opanchu-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646586.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 646586
+    url: /works/646586/
   - title: My beloved family—I gave them up.
     author: nt-robo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646731.jpg
@@ -17981,6 +17996,13 @@ works:
     date: '2026-12-01'
     code: 701892
     url: /works/701892/
+  - title: Shasei Shite mo Ii Hi Ch. 2 | A Day When It's Okay To Cum Inside 2
+    author: nishikawa-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701906.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 701906
+    url: /works/701906/
   - title: 'Crack Titty Delivery: Himari After ~Swimsuit Chapter~ | Oppai Delivery Himari
       After Mizugi Hen'
     author: sasakuma-kyouta
