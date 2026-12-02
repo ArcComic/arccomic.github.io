@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ryuuta"
-work_count: 13
+work_count: 14
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -73,6 +73,13 @@ works:
     date: '2026-04-19'
     code: 446716
     url: /works/446716/
+  - title: Ayamachi Soshite Mata Ayamachi...
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464770.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 464770
+    url: /works/464770/
   - title: Yamazaki Makie (3●-sai), Musume no Kareshi to SeFri ni Naru | Yamazaki Makie
       (3X Years Old), Becoming Fuck Buddies with her Daughter's Boyfriend
     author: ryuuta

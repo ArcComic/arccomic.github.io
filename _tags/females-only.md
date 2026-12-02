@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "females only"
-work_count: 48
+work_count: 49
 works:
   - title: Himitsu no Kamiura san | The Mysterious Kamiura-san
     author: takeshisu
@@ -304,6 +304,14 @@ works:
     date: '2026-10-05'
     code: 685989
     url: /works/685989/
+  - title: Akuyaku Reijou ni Tensei shitara Onna Shujinkou ni Sukarete shimatta Ken
+      | Reborn as the Villainess, but the Heroine Fell in Love with Me
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686279.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 686279
+    url: /works/686279/
   - title: Denryuu Massage nanka de Iku Wakenai janai desuka | I Don't Think an Electric
       Current Massage is Going to Make Me Cum
     author: hiragi-hanika

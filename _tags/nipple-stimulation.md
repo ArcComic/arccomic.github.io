@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nipple stimulation"
-work_count: 264
+work_count: 266
 works:
   - title: bust top secret
     author: plum
@@ -1388,6 +1388,14 @@ works:
     date: '2026-10-09'
     code: 686249
     url: /works/686249/
+  - title: Akuyaku Reijou ni Tensei shitara Onna Shujinkou ni Sukarete shimatta Ken
+      | Reborn as the Villainess, but the Heroine Fell in Love with Me
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686279.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 686279
+    url: /works/686279/
   - title: Watashi ni Dashinasai. | Cum for Me.
     author: iku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686369.jpg
@@ -1991,4 +1999,13 @@ works:
     date: '2026-12-01'
     code: 701909
     url: /works/701909/
+  - title: Zutto Suki datta Onee-san ga Zenshin Jiko Kaihatsu-zumi no Shojo Miboujin
+      ni natteta Hanashi 2 | The Onee-san I’ve Always Loved Became a Virgin Widow Who
+      Had Fully Cultivated Her Own Body 2
+    author: luku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702139.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 702139
+    url: /works/702139/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1766
+work_count: 1768
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1779,6 +1779,13 @@ works:
     date: '2026-12-02'
     code: 464696
     url: /works/464696/
+  - title: Ayamachi Soshite Mata Ayamachi...
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464770.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 464770
+    url: /works/464770/
   - title: Hitozuma Kanrinin Kyoko 10 | The Perils of Married Manger Kyoko Part 10
     author: hoshino-ryuichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/465424.jpg
@@ -13067,6 +13074,15 @@ works:
     date: '2026-12-02'
     code: 702100
     url: /works/702100/
+  - title: Zutto Suki datta Onee-san ga Zenshin Jiko Kaihatsu-zumi no Shojo Miboujin
+      ni natteta Hanashi 2 | The Onee-san I’ve Always Loved Became a Virgin Widow Who
+      Had Fully Cultivated Her Own Body 2
+    author: luku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702139.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 702139
+    url: /works/702139/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

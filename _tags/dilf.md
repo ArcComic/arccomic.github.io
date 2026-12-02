@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dilf"
-work_count: 278
+work_count: 279
 works:
   - title: Adoration
     author: kishizuka-kenji
@@ -447,6 +447,13 @@ works:
     date: '2026-09-09'
     code: 461537
     url: /works/461537/
+  - title: Ayamachi Soshite Mata Ayamachi...
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464770.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 464770
+    url: /works/464770/
   - title: Kinou Kantoku to Sex Shita | Yesterday, I Had Sex with the Supervisor
     author: hatch
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466685.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "drunk"
-work_count: 73
+work_count: 74
 works:
   - title: Birthday
     author: hashiba-yachi
@@ -161,6 +161,13 @@ works:
     date: '2026-11-20'
     code: 449069
     url: /works/449069/
+  - title: Ayamachi Soshite Mata Ayamachi...
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464770.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 464770
+    url: /works/464770/
   - title: Ore no Tsuma wa  Kanpeki  de Kawaii | My Wife's Cuteness is Perfect
     author: ono-kenuji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/482454.jpg

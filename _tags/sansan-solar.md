@@ -1,8 +1,16 @@
 ---
 layout: tag
 tag_name: "sansan solar"
-work_count: 3
+work_count: 4
 works:
+  - title: Akuyaku Reijou ni Tensei shitara Onna Shujinkou ni Sukarete shimatta Ken
+      | Reborn as the Villainess, but the Heroine Fell in Love with Me
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686279.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 686279
+    url: /works/686279/
   - title: Yuurei-san ni Semerareru | Touched By A Female Ghost
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690778.jpg

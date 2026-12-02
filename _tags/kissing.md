@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 639
+work_count: 641
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -3760,6 +3760,14 @@ works:
     date: '2026-10-09'
     code: 686230
     url: /works/686230/
+  - title: Akuyaku Reijou ni Tensei shitara Onna Shujinkou ni Sukarete shimatta Ken
+      | Reborn as the Villainess, but the Heroine Fell in Love with Me
+    author: sansan-solar
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686279.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 686279
+    url: /works/686279/
   - title: Your sex is due!
     author: st-mya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686291.jpg
@@ -4795,4 +4803,13 @@ works:
     date: '2026-12-02'
     code: 702100
     url: /works/702100/
+  - title: Zutto Suki datta Onee-san ga Zenshin Jiko Kaihatsu-zumi no Shojo Miboujin
+      ni natteta Hanashi 2 | The Onee-san I’ve Always Loved Became a Virgin Widow Who
+      Had Fully Cultivated Her Own Body 2
+    author: luku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702139.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 702139
+    url: /works/702139/
 ---
