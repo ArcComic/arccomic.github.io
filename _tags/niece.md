@@ -1,8 +1,16 @@
 ---
 layout: tag
 tag_name: "niece"
-work_count: 17
+work_count: 18
 works:
+  - title: Kokuhaku -Muteikou na Osananajimi- | Confession - A Childhood Friend Who
+      Has No Resistance -
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447564.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 447564
+    url: /works/447564/
   - title: Atashi ga Nuite Ageyo kka?
     author: malcorond
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/547250.jpg

@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "group"
-work_count: 55
+work_count: 56
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -10,6 +10,13 @@ works:
     date: '2026-11-30'
     code: 258910
     url: /works/258910/
+  - title: Kokuhaku -Muteikou na Osananajimi- | Confession - A Childhood Friend Who
+      Has No Resistance -
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447564.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 447564
+    url: /works/447564/
   - title: Ojou-sama to Maid o Iinazuke ni Torarete Okobore Ecchi suru Hanashi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/459385.jpg
     rating: 4.8

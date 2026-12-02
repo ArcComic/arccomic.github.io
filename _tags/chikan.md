@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "chikan"
-work_count: 34
+work_count: 35
 works:
   - title: Kyodou Fushin Joshi
     author: uds
@@ -10,6 +10,14 @@ works:
     date: '2026-09-15'
     code: 339953
     url: /works/339953/
+  - title: Kokuhaku -Muteikou na Osananajimi- | Confession - A Childhood Friend Who
+      Has No Resistance -
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447564.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 447564
+    url: /works/447564/
   - title: Imouto ga Ore no Kanojo! ? 2-Paku 3-Nichi no Ecchina Kankei 1-4 | My Sister
       is My Girlfriend!? Sexual Relationship for Two Nights and Three Days 1-4
     author: katagiri-kaneharu

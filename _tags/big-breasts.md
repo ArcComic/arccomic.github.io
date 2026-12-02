@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1758
+work_count: 1759
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -13007,6 +13007,15 @@ works:
     date: '2026-12-01'
     code: 701942
     url: /works/701942/
+  - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
+      2 Cosplay Hen | Creampie Affair Life 2: Cosplay H Arc With My Adored Busty Wife
+      — Cumming Raw and Squirting Inside'
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702100.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 702100
+    url: /works/702100/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

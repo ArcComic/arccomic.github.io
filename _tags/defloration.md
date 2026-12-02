@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defloration"
-work_count: 345
+work_count: 346
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -479,6 +479,14 @@ works:
     date: '2026-08-23'
     code: 441114
     url: /works/441114/
+  - title: Kokuhaku -Muteikou na Osananajimi- | Confession - A Childhood Friend Who
+      Has No Resistance -
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447564.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 447564
+    url: /works/447564/
   - title: Ano Hi ni Modotte Mouichido
     author: nekome-koi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447900.jpg

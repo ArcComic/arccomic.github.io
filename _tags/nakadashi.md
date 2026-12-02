@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1333
+work_count: 1335
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1280,6 +1280,14 @@ works:
     date: '2026-11-20'
     code: 446943
     url: /works/446943/
+  - title: Kokuhaku -Muteikou na Osananajimi- | Confession - A Childhood Friend Who
+      Has No Resistance -
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447564.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 447564
+    url: /works/447564/
   - title: Ano Hi ni Modotte Mouichido
     author: nekome-koi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447900.jpg
@@ -9902,6 +9910,15 @@ works:
     date: '2026-12-01'
     code: 701910
     url: /works/701910/
+  - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
+      2 Cosplay Hen | Creampie Affair Life 2: Cosplay H Arc With My Adored Busty Wife
+      — Cumming Raw and Squirting Inside'
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702100.jpg
+    rating: 0.0
+    date: '2026-12-02'
+    code: 702100
+    url: /works/702100/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg
