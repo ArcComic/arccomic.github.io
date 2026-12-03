@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2101
+work_count: 2103
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -14868,6 +14868,14 @@ works:
     date: '2026-11-13'
     code: 696116
     url: /works/696116/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (4) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696121.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 696121
+    url: /works/696121/
   - title: 'Kyuukyoku no Dinner Shokusareru Hitozuma | The Ultimate Dinner: Devoured
       Housewife'
     author: kemusi-no-bansan-kai
@@ -15496,6 +15504,14 @@ works:
     date: '2026-12-01'
     code: 701942
     url: /works/701942/
+  - title: Tomodachi no Okaa-san to SeFri ni Narimashita. 2 | I Became Fuck Buddies
+      with My Friend's Mom 2
+    author: karaage-chan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702029
+    url: /works/702029/
   - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
       2 Cosplay Hen | Creampie Affair Life 2: Cosplay H Arc With My Adored Busty Wife
       — Cumming Raw and Squirting Inside'

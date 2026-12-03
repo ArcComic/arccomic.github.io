@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1774
+work_count: 1780
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -347,6 +347,13 @@ works:
     date: '2026-10-08'
     code: 287467
     url: /works/287467/
+  - title: Ereshkigal to Luluhawa Date | Luluhawa Date with Ereshkigal
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/289689.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 289689
+    url: /works/289689/
   - title: Itadakimasu Anata-sama | I Crave You
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/289785.jpg
@@ -1719,6 +1726,13 @@ works:
     date: '2026-11-17'
     code: 458234
     url: /works/458234/
+  - title: Goblin's Slaves
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458652.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 458652
+    url: /works/458652/
   - title: Provoking Men 1-8
     author: pororivista
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458903.jpg
@@ -7887,6 +7901,14 @@ works:
     date: '2026-07-07'
     code: 662057
     url: /works/662057/
+  - title: Boku no Daisuki na Jimi Kaa-chan ga Seiyoku ni Makete Yarichin Doukyuusei
+      no Gokuaku Chinpo ni Oboreru made 1-3
+    author: mei-no-haha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662083.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 662083
+    url: /works/662083/
   - title: Kasshoku Oneesan no Fudeoroshi Ver. 6 | Brown Lady Takes His First Time Ver.
       6
     author: ahugan-sugita
@@ -12456,6 +12478,14 @@ works:
     date: '2026-11-13'
     code: 696116
     url: /works/696116/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (4) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696121.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 696121
+    url: /works/696121/
   - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(2) "Daini Wa Natsuko (Ane)" | Domestic
       NTR ~Everyone but me was Fucking (2)~ Ep2 Natsuko
     author: sharin-ya
@@ -13088,6 +13118,14 @@ works:
     date: '2026-12-01'
     code: 701942
     url: /works/701942/
+  - title: Tomodachi no Okaa-san to SeFri ni Narimashita. 2 | I Became Fuck Buddies
+      with My Friend's Mom 2
+    author: karaage-chan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702029
+    url: /works/702029/
   - title: Onii to Kuro Alice MTL
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
@@ -13120,6 +13158,13 @@ works:
     date: '2026-12-03'
     code: 702194
     url: /works/702194/
+  - title: Watashi wa Kore Shika Shiranakute |  I Only Know This.....
+    author: henkuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702670.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702670
+    url: /works/702670/
   - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
     author: tes-mel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg

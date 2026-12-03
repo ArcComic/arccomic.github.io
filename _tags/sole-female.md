@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1534
+work_count: 1536
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -10894,6 +10894,14 @@ works:
     date: '2026-11-13'
     code: 696115
     url: /works/696115/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (4) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696121.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 696121
+    url: /works/696121/
   - title: 'Kyuukyoku no Dinner Shokusareru Hitozuma | The Ultimate Dinner: Devoured
       Housewife'
     author: kemusi-no-bansan-kai
@@ -11333,6 +11341,14 @@ works:
     date: '2026-12-01'
     code: 701911
     url: /works/701911/
+  - title: Tomodachi no Okaa-san to SeFri ni Narimashita. 2 | I Became Fuck Buddies
+      with My Friend's Mom 2
+    author: karaage-chan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702029
+    url: /works/702029/
   - title: Onii to Kuro Alice MTL
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
