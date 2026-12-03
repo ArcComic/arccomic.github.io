@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2478
+work_count: 2479
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -18227,6 +18227,13 @@ works:
     date: '2026-12-03'
     code: 702670
     url: /works/702670/
+  - title: Human Toilet Idol So Ye-jin
+    author: luxsumildo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702674.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702674
+    url: /works/702674/
   - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
     author: tes-mel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg

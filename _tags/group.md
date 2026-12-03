@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 393
+work_count: 394
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -376,6 +376,13 @@ works:
     date: '2026-11-20'
     code: 450085
     url: /works/450085/
+  - title: Goblin's Slaves
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458652.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 458652
+    url: /works/458652/
   - title: Ojou-sama to Maid o Iinazuke ni Torarete Okobore Ecchi suru Hanashi
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/459385.jpg

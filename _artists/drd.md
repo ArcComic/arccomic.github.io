@@ -1,8 +1,14 @@
 ---
 layout: artist
 artist_name: "drd"
-work_count: 1
+work_count: 2
 works:
+  - title: Goblin's Slaves
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458652.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 458652
+    url: /works/458652/
   - title: Monster Mother Exorcists 1
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504150.jpg
     rating: 0.0
