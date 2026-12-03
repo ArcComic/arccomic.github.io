@@ -213,7 +213,7 @@ works:
   - title: Yuurei-san ni Semerareru | Touched By A Female Ghost
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690778.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-02'
     code: 690778
     url: /works/690778/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "eye-covering bang"
-work_count: 123
+work_count: 125
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -66,7 +66,7 @@ works:
   - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-02'
     code: 464696
     url: /works/464696/
@@ -888,6 +888,14 @@ works:
     date: '2026-11-12'
     code: 696030
     url: /works/696030/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (4) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696121.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 696121
+    url: /works/696121/
   - title: Netori Otoko o Mesu ni suru
     author: yonayona
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696684.jpg
@@ -913,7 +921,7 @@ works:
       Onee-san? ~The Ecchi Card: Do What You Want!~'
     author: minato-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698473.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 698473
     url: /works/698473/
@@ -932,4 +940,12 @@ works:
     date: '2026-11-28'
     code: 700850
     url: /works/700850/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (6) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701884.jpg
+    rating: 5.0
+    date: '2026-12-03'
+    code: 701884
+    url: /works/701884/
 ---

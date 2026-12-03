@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal"
-work_count: 244
+work_count: 246
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -210,6 +210,13 @@ works:
     date: '2026-09-08'
     code: 415046
     url: /works/415046/
+  - title: Hana Yori Tsubomi
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/41962.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 41962
+    url: /works/41962/
   - title: Kanojo to no Kekkon Houkoku ni Kiseishita noni Gimai to Yarimakuri no Suujitsukan
       ga Hajimatteshimatta | I visited my in-laws to announce my marriage and ended
       up fucking my girlfriend's little sister silly!
@@ -259,7 +266,7 @@ works:
   - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-02'
     code: 464696
     url: /works/464696/
@@ -971,7 +978,7 @@ works:
       Shussan Onanie suru made Dohamari Shichatta Ken
     author: ruri-rarako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661079.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 661079
     url: /works/661079/
@@ -1790,6 +1797,13 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
+    author: tes-mel
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702677
+    url: /works/702677/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

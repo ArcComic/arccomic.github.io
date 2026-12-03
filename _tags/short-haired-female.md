@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "short-haired female"
-work_count: 75
+work_count: 76
 works:
   - title: Virgin Chauwa! | I'm No Virgin!
     author: herio
@@ -41,6 +41,13 @@ works:
     date: '2026-04-27'
     code: 357965
     url: /works/357965/
+  - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
+    author: tomohiro-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387790.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 387790
+    url: /works/387790/
   - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko | A Girl Who Is Very
       Sexy But Will Ruin Me If I Ask Her Out
     author: 7zu7

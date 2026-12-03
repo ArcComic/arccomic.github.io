@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cowgirl"
-work_count: 30
+work_count: 31
 works:
   - title: Homestay-chu no Doitsu Musume ga Issho ni Furo ni Haitte Kuru Wake | The
       Reason Why a German Girl Takes a Bath Together With Me on Her Homestay
@@ -223,4 +223,11 @@ works:
     date: '2026-12-01'
     code: 701910
     url: /works/701910/
+  - title: Watashi wa Kore Shika Shiranakute |  I Only Know This.....
+    author: henkuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702670.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702670
+    url: /works/702670/
 ---

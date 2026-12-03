@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "horns"
-work_count: 30
+work_count: 31
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -222,4 +222,11 @@ works:
     date: '2026-11-11'
     code: 695467
     url: /works/695467/
+  - title: Watashi wa Kore Shika Shiranakute |  I Only Know This.....
+    author: henkuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702670.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702670
+    url: /works/702670/
 ---

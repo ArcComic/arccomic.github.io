@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbw"
-work_count: 92
+work_count: 93
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -677,4 +677,12 @@ works:
     date: '2026-11-23'
     code: 699550
     url: /works/699550/
+  - title: Tomodachi no Okaa-san to SeFri ni Narimashita. 2 | I Became Fuck Buddies
+      with My Friend's Mom 2
+    author: karaage-chan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702029
+    url: /works/702029/
 ---

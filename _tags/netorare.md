@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 640
+work_count: 645
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -586,7 +586,7 @@ works:
       Has No Resistance -
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447564.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 447564
     url: /works/447564/
@@ -682,7 +682,7 @@ works:
   - title: Ayamachi Soshite Mata Ayamachi...
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464770.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 464770
     url: /works/464770/
@@ -1201,7 +1201,7 @@ works:
       Teacher N's Case.
     author: raidon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-02'
     code: 535202
     url: /works/535202/
@@ -2621,6 +2621,14 @@ works:
     date: '2026-11-29'
     code: 649872
     url: /works/649872/
+  - title: Tsuma no Tame ni Tameta Kozukuri Seishi o Gimai no JK Manko ni Nagashikondeshimatta
+      Boku.
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649879.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 649879
+    url: /works/649879/
   - title: Smoking Hypnosis Season 01
     author: dr-stein
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650361.jpg
@@ -2877,6 +2885,14 @@ works:
     date: '2026-07-07'
     code: 662057
     url: /works/662057/
+  - title: Boku no Daisuki na Jimi Kaa-chan ga Seiyoku ni Makete Yarichin Doukyuusei
+      no Gokuaku Chinpo ni Oboreru made 1-3
+    author: mei-no-haha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662083.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 662083
+    url: /works/662083/
   - title: Even though I was supposed to sing that love first!
     author: densuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662094.jpg
@@ -3257,7 +3273,7 @@ works:
   - title: Kaa-san no Otoko Asobi | My Mother's love affair
     author: maccha-neji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-02'
     code: 672989
     url: /works/672989/
@@ -4269,6 +4285,13 @@ works:
     date: '2026-10-20'
     code: 688613
     url: /works/688613/
+  - title: Anshin shite Nani mo Sarenakatta kara
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/688635.jpg
+    rating: 4.8
+    date: '2026-12-03'
+    code: 688635
+    url: /works/688635/
   - title: 'Fuufu Seikatsu no Tame ni Dakareru Tsuma | Bedsheet Duty: A Wife Taken for
       the Sake of Marriage'
     author: mitty
@@ -4469,6 +4492,14 @@ works:
     date: '2026-11-13'
     code: 696116
     url: /works/696116/
+  - title: 'Kyuukyoku no Dinner Shokusareru Hitozuma | The Ultimate Dinner: Devoured
+      Housewife'
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696240.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 696240
+    url: /works/696240/
   - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(2) "Daini Wa Natsuko (Ane)" | Domestic
       NTR ~Everyone but me was Fucking (2)~ Ep2 Natsuko
     author: sharin-ya
@@ -4703,7 +4734,7 @@ works:
   - title: Shasei Shite mo Ii Hi Ch. 2 | A Day When It's Okay To Cum Inside 2
     author: nishikawa-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701906.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 701906
     url: /works/701906/
@@ -4721,6 +4752,13 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
+    author: tes-mel
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702677
+    url: /works/702677/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

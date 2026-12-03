@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "leg lock"
-work_count: 150
+work_count: 153
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -31,6 +31,13 @@ works:
     date: '2026-11-30'
     code: 219225
     url: /works/219225/
+  - title: Ereshkigal to Luluhawa Date | Luluhawa Date with Ereshkigal
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/289689.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 289689
+    url: /works/289689/
   - title: Gakkou to Bed ja Seihantai no, Okkina Kanojo. | My Big Girlfriend Acts the
       Polar Opposite in Bed and at School.
     author: mikemono-yuu
@@ -1081,7 +1088,7 @@ works:
       Onee-san? ~The Ecchi Card: Do What You Want!~'
     author: minato-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698473.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 698473
     url: /works/698473/
@@ -1118,12 +1125,28 @@ works:
     date: '2026-11-30'
     code: 701590
     url: /works/701590/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (6) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701884.jpg
+    rating: 5.0
+    date: '2026-12-03'
+    code: 701884
+    url: /works/701884/
+  - title: Tomodachi no Okaa-san to SeFri ni Narimashita. 2 | I Became Fuck Buddies
+      with My Friend's Mom 2
+    author: karaage-chan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702029
+    url: /works/702029/
   - title: Zutto Suki datta Onee-san ga Zenshin Jiko Kaihatsu-zumi no Shojo Miboujin
       ni natteta Hanashi 2 | The Onee-san I’ve Always Loved Became a Virgin Widow Who
       Had Fully Cultivated Her Own Body 2
     author: luku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702139.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-02'
     code: 702139
     url: /works/702139/

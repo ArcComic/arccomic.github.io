@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "uncensored"
-work_count: 187
+work_count: 188
 works:
   - title: I'll be your cat
     author: napata
@@ -217,6 +217,13 @@ works:
     date: '2026-07-11'
     code: 501709
     url: /works/501709/
+  - title: Monster Mother Exorcists 1
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504150.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 504150
+    url: /works/504150/
   - title: Moto Mahou Shoujo no Hikikomori Seikatsu | The NEET Life of a Former Magical
       Girl
     author: zhen-lu

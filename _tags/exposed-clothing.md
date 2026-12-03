@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "exposed clothing"
-work_count: 43
+work_count: 46
 works:
+  - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
+    author: tomohiro-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387790.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 387790
+    url: /works/387790/
   - title: Kazoku De Musuko O Fudeoroshi Suru Narawashi Ga Sonzai Suru Kakei | A family
       with a tradition of taking their son's virginity
     author: spices
@@ -40,6 +47,13 @@ works:
     date: '2026-07-17'
     code: 477784
     url: /works/477784/
+  - title: LesFes Co -Candid Reporting- Vol. 003
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487632.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 487632
+    url: /works/487632/
   - title: Ritouseikatsu no Osewa Gakari ~Downer JK Nanami-chan Hen~ | Remote Island
       Sex Life Caretaker ~Downer High School Girl Nanami-chan~
     author: mitsuki
@@ -315,12 +329,20 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Tomodachi no Okaa-san to SeFri ni Narimashita. 2 | I Became Fuck Buddies
+      with My Friend's Mom 2
+    author: karaage-chan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702029
+    url: /works/702029/
   - title: Zutto Suki datta Onee-san ga Zenshin Jiko Kaihatsu-zumi no Shojo Miboujin
       ni natteta Hanashi 2 | The Onee-san I’ve Always Loved Became a Virgin Widow Who
       Had Fully Cultivated Her Own Body 2
     author: luku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702139.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-02'
     code: 702139
     url: /works/702139/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "deepthroat"
-work_count: 171
+work_count: 172
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1296,4 +1296,12 @@ works:
     date: '2026-12-01'
     code: 701910
     url: /works/701910/
+  - title: Tomodachi no Okaa-san to SeFri ni Narimashita. 2 | I Became Fuck Buddies
+      with My Friend's Mom 2
+    author: karaage-chan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702029
+    url: /works/702029/
 ---

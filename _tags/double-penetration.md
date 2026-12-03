@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "double penetration"
-work_count: 77
+work_count: 78
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -310,7 +310,7 @@ works:
       Shussan Onanie suru made Dohamari Shichatta Ken
     author: ruri-rarako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661079.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 661079
     url: /works/661079/
@@ -550,6 +550,13 @@ works:
     date: '2026-11-21'
     code: 698985
     url: /works/698985/
+  - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
+    author: tes-mel
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702677
+    url: /works/702677/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

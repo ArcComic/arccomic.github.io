@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 375
+work_count: 379
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -421,6 +421,13 @@ works:
     date: '2026-11-20'
     code: 446943
     url: /works/446943/
+  - title: Goblin's Slaves
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458652.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 458652
+    url: /works/458652/
   - title: Okaa-san ni Butsukenasai | Pounding Mom
     author: kumo-no-ito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/459857.jpg
@@ -559,6 +566,13 @@ works:
     date: '2026-10-17'
     code: 502563
     url: /works/502563/
+  - title: Monster Mother Exorcists 1
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504150.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 504150
+    url: /works/504150/
   - title: Mama Moe ~Haha o Bikou shite mita Ken~ | Mama Moe ~That Time When I Followed
       My Mom~
     author: hara-shigeyuki
@@ -1531,7 +1545,7 @@ works:
       A Mom in Her 40s Tries to Conceive! Weekends with Dad...
     author: fuwatoro-opanchu-cake
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646586.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 646586
     url: /works/646586/
@@ -1577,6 +1591,14 @@ works:
     date: '2026-05-07'
     code: 648551
     url: /works/648551/
+  - title: Tsuma no Tame ni Tameta Kozukuri Seishi o Gimai no JK Manko ni Nagashikondeshimatta
+      Boku.
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649879.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 649879
+    url: /works/649879/
   - title: Smoking Hypnosis Season 01
     author: dr-stein
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650361.jpg
@@ -2615,6 +2637,14 @@ works:
     date: '2026-11-11'
     code: 695946
     url: /works/695946/
+  - title: 'Kyuukyoku no Dinner Shokusareru Hitozuma | The Ultimate Dinner: Devoured
+      Housewife'
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696240.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 696240
+    url: /works/696240/
   - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(2) "Daini Wa Natsuko (Ane)" | Domestic
       NTR ~Everyone but me was Fucking (2)~ Ep2 Natsuko
     author: sharin-ya

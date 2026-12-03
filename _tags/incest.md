@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incest"
-work_count: 444
+work_count: 445
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -407,7 +407,7 @@ works:
       Has No Resistance -
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447564.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 447564
     url: /works/447564/
@@ -1648,7 +1648,7 @@ works:
       A Mom in Her 40s Tries to Conceive! Weekends with Dad...
     author: fuwatoro-opanchu-cake
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646586.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 646586
     url: /works/646586/
@@ -2358,7 +2358,7 @@ works:
   - title: Kaa-san no Otoko Asobi | My Mother's love affair
     author: maccha-neji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-02'
     code: 672989
     url: /works/672989/
@@ -3245,10 +3245,17 @@ works:
   - title: Shasei Shite mo Ii Hi Ch. 2 | A Day When It's Okay To Cum Inside 2
     author: nishikawa-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701906.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 701906
     url: /works/701906/
+  - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
+    author: tes-mel
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702677
+    url: /works/702677/
   - title: Onee-chan no SM Kouza | Onee-chan's S&M Lecture
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/88750.jpg

@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "first person perspective"
-work_count: 12
+work_count: 13
 works:
+  - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
+    author: tomohiro-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387790.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 387790
+    url: /works/387790/
   - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko | A Girl Who Is Very
       Sexy But Will Ruin Me If I Ask Her Out
     author: 7zu7
@@ -88,7 +95,7 @@ works:
       — Cumming Raw and Squirting Inside'
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702100.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-02'
     code: 702100
     url: /works/702100/

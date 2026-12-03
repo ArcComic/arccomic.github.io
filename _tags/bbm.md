@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbm"
-work_count: 180
+work_count: 181
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -1328,8 +1328,15 @@ works:
   - title: Onii to Kuro Alice MTL
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 702085
     url: /works/702085/
+  - title: Human Toilet Idol So Ye-jin
+    author: luxsumildo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702674.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702674
+    url: /works/702674/
 ---

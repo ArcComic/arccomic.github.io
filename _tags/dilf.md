@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dilf"
-work_count: 279
+work_count: 283
 works:
   - title: Adoration
     author: kishizuka-kenji
@@ -207,7 +207,7 @@ works:
   - title: Eraser
     author: kokonoki-nao
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342825.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 342825
     url: /works/342825/
@@ -347,6 +347,13 @@ works:
     date: '2026-11-25'
     code: 414075
     url: /works/414075/
+  - title: Hana Yori Tsubomi
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/41962.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 41962
+    url: /works/41962/
   - title: GalCli! GALS Clinic Ch. 3 -Super Doctor Kei-
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429236.jpg
@@ -394,7 +401,7 @@ works:
       Has No Resistance -
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447564.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 447564
     url: /works/447564/
@@ -450,7 +457,7 @@ works:
   - title: Ayamachi Soshite Mata Ayamachi...
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464770.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 464770
     url: /works/464770/
@@ -665,7 +672,7 @@ works:
       Teacher N's Case.
     author: raidon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-02'
     code: 535202
     url: /works/535202/
@@ -1887,6 +1894,13 @@ works:
     date: '2026-10-18'
     code: 688600
     url: /works/688600/
+  - title: Anshin shite Nani mo Sarenakatta kara
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/688635.jpg
+    rating: 4.8
+    date: '2026-12-03'
+    code: 688635
+    url: /works/688635/
   - title: Seidaku Awasenomu Innocent Prey Ch.6-8
     author: carn
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690825.jpg
@@ -1973,6 +1987,14 @@ works:
     date: '2026-11-13'
     code: 696116
     url: /works/696116/
+  - title: 'Kyuukyoku no Dinner Shokusareru Hitozuma | The Ultimate Dinner: Devoured
+      Housewife'
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696240.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 696240
+    url: /works/696240/
   - title: Kairaku Market e Youkoso | Welcome to the Pleasure Sokubaikai
     author: kichirock
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696730.jpg
@@ -2042,4 +2064,11 @@ works:
     date: '2026-11-30'
     code: 701409
     url: /works/701409/
+  - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
+    author: tes-mel
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702677
+    url: /works/702677/
 ---

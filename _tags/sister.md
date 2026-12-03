@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sister"
-work_count: 151
+work_count: 153
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -531,6 +531,14 @@ works:
     date: '2026-11-29'
     code: 649721
     url: /works/649721/
+  - title: Tsuma no Tame ni Tameta Kozukuri Seishi o Gimai no JK Manko ni Nagashikondeshimatta
+      Boku.
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649879.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 649879
+    url: /works/649879/
   - title: Sister Contrast 1.5
     author: 92m
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652555.jpg
@@ -1102,6 +1110,13 @@ works:
     date: '2026-11-30'
     code: 701239
     url: /works/701239/
+  - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
+    author: tes-mel
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702677
+    url: /works/702677/
   - title: Onee-chan no SM Kouza | Onee-chan's S&M Lecture
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/88750.jpg

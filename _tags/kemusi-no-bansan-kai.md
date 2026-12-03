@@ -1,13 +1,13 @@
 ---
 layout: tag
 tag_name: "kemusi no bansan kai"
-work_count: 7
+work_count: 9
 works:
   - title: Kokuhaku -Muteikou na Osananajimi- | Confession - A Childhood Friend Who
       Has No Resistance -
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447564.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 447564
     url: /works/447564/
@@ -47,6 +47,13 @@ works:
     date: '2026-09-24'
     code: 683694
     url: /works/683694/
+  - title: Anshin shite Nani mo Sarenakatta kara
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/688635.jpg
+    rating: 4.8
+    date: '2026-12-03'
+    code: 688635
+    url: /works/688635/
   - title: Shanai Renai Shiteru Kanojo ga Sekuhara Jii ni Otosareru | My Office Romance
       Girlfriend Gets Corrupted by a Sexual-harassment Geezer
     author: kemusi-no-bansan-kai
@@ -55,4 +62,12 @@ works:
     date: '2026-10-26'
     code: 690875
     url: /works/690875/
+  - title: 'Kyuukyoku no Dinner Shokusareru Hitozuma | The Ultimate Dinner: Devoured
+      Housewife'
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696240.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 696240
+    url: /works/696240/
 ---

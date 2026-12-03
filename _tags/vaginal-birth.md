@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "vaginal birth"
-work_count: 9
+work_count: 10
 works:
+  - title: Monster Mother Exorcists 1
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504150.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 504150
+    url: /works/504150/
   - title: Jinsei Hametsu JC ~Watashi no Jinsei, Doushite Kounacchattan daro?~ | Middle
       Schooler's Life Ruined - How Did My Life Turn Out Like This [English] =TB=
     author: circle-hitori
@@ -23,7 +30,7 @@ works:
       Shussan Onanie suru made Dohamari Shichatta Ken
     author: ruri-rarako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661079.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 661079
     url: /works/661079/

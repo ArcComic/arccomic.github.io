@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 452
+work_count: 457
 works:
   - title: Tsuma no Imouto no Danna ga Ie ni Kiteiruyoudesu | My Sister-In-Law's Husband
       is Over
@@ -440,7 +440,7 @@ works:
       Teacher N's Case.
     author: raidon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-02'
     code: 535202
     url: /works/535202/
@@ -3071,7 +3071,7 @@ works:
       Onee-san? ~The Ecchi Card: Do What You Want!~'
     author: minato-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698473.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 698473
     url: /works/698473/
@@ -3206,7 +3206,7 @@ works:
   - title: Oppai Delivery Himari After | Crack Titty Delivery ~ Himari AFTER ~
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699957.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-02'
     code: 699957
     url: /works/699957/
@@ -3325,6 +3325,14 @@ works:
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (6) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701884.jpg
+    rating: 5.0
+    date: '2026-12-03'
+    code: 701884
+    url: /works/701884/
   - title: 'Crack Titty Delivery: Himari After ~Swimsuit Chapter~ | Oppai Delivery Himari
       After Mizugi Hen'
     author: sasakuma-kyouta
@@ -3355,10 +3363,18 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Tomodachi no Okaa-san to SeFri ni Narimashita. 2 | I Became Fuck Buddies
+      with My Friend's Mom 2
+    author: karaage-chan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702029
+    url: /works/702029/
   - title: Onii to Kuro Alice MTL
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 702085
     url: /works/702085/
@@ -3367,7 +3383,7 @@ works:
       — Cumming Raw and Squirting Inside'
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702100.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-02'
     code: 702100
     url: /works/702100/
@@ -3376,8 +3392,29 @@ works:
       Had Fully Cultivated Her Own Body 2
     author: luku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702139.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-02'
     code: 702139
     url: /works/702139/
+  - title: Watashi wa Kore Shika Shiranakute |  I Only Know This.....
+    author: henkuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702670.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702670
+    url: /works/702670/
+  - title: Human Toilet Idol So Ye-jin
+    author: luxsumildo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702674.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702674
+    url: /works/702674/
+  - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
+    author: tes-mel
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702677
+    url: /works/702677/
 ---

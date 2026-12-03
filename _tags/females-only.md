@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "females only"
-work_count: 49
+work_count: 51
 works:
   - title: Himitsu no Kamiura san | The Mysterious Kamiura-san
     author: takeshisu
@@ -31,6 +31,13 @@ works:
     date: '2026-09-13'
     code: 404458
     url: /works/404458/
+  - title: LesFes Co -Candid Reporting- Vol. 003
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487632.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 487632
+    url: /works/487632/
   - title: Tanin ni Naru Kusuri 6 | Medicine to Become Another Person 6
     author: date
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502197.jpg
@@ -308,7 +315,7 @@ works:
       | Reborn as the Villainess, but the Heroine Fell in Love with Me
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686279.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-02'
     code: 686279
     url: /works/686279/
@@ -337,7 +344,7 @@ works:
   - title: Yuurei-san ni Semerareru | Touched By A Female Ghost
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690778.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-02'
     code: 690778
     url: /works/690778/
@@ -355,4 +362,11 @@ works:
     date: '2026-12-01'
     code: 697252
     url: /works/697252/
+  - title: Shiokaze no Melt Summer | Sea Breeze, Melt Summer
+    author: momi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702650.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702650
+    url: /works/702650/
 ---

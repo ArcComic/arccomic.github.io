@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fingering"
-work_count: 325
+work_count: 327
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -214,6 +214,13 @@ works:
     date: '2026-09-13'
     code: 480065
     url: /works/480065/
+  - title: LesFes Co -Candid Reporting- Vol. 003
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487632.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 487632
+    url: /works/487632/
   - title: Houyuu
     author: tsukumo-nikyu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491042.jpg
@@ -1770,7 +1777,7 @@ works:
       | Reborn as the Villainess, but the Heroine Fell in Love with Me
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686279.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-02'
     code: 686279
     url: /works/686279/
@@ -1901,6 +1908,13 @@ works:
     date: '2026-10-18'
     code: 688607
     url: /works/688607/
+  - title: Anshin shite Nani mo Sarenakatta kara
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/688635.jpg
+    rating: 4.8
+    date: '2026-12-03'
+    code: 688635
+    url: /works/688635/
   - title: Common Sense Overturned!? The Girl Who Gets Fucked
     author: honshiro-nikori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689137.jpg
@@ -1926,7 +1940,7 @@ works:
   - title: Yuurei-san ni Semerareru | Touched By A Female Ghost
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690778.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-02'
     code: 690778
     url: /works/690778/
@@ -2425,7 +2439,7 @@ works:
       Had Fully Cultivated Her Own Body 2
     author: luku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702139.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-02'
     code: 702139
     url: /works/702139/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 266
+work_count: 268
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1217,6 +1217,14 @@ works:
     date: '2026-07-07'
     code: 661909
     url: /works/661909/
+  - title: Boku no Daisuki na Jimi Kaa-chan ga Seiyoku ni Makete Yarichin Doukyuusei
+      no Gokuaku Chinpo ni Oboreru made 1-3
+    author: mei-no-haha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662083.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 662083
+    url: /works/662083/
   - title: Kasshoku Oneesan no Fudeoroshi Ver. 6 | Brown Lady Takes His First Time Ver.
       6
     author: ahugan-sugita
@@ -1675,6 +1683,13 @@ works:
     date: '2026-10-18'
     code: 688600
     url: /works/688600/
+  - title: Anshin shite Nani mo Sarenakatta kara
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/688635.jpg
+    rating: 4.8
+    date: '2026-12-03'
+    code: 688635
+    url: /works/688635/
   - title: A story about how I ended up being in charge of satisfying the sexual desires
       of the female students at my new school.
     author: sakurayu-hal
@@ -1963,7 +1978,7 @@ works:
   - title: Onii to Kuro Alice MTL
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 702085
     url: /works/702085/

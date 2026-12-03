@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "clothed paizuri"
-work_count: 13
+work_count: 14
 works:
   - title: Gakkou to Bed ja Seihantai no, Okkina Kanojo. | My Big Girlfriend Acts the
       Polar Opposite in Bed and at School.
@@ -39,6 +39,13 @@ works:
     date: '2026-11-28'
     code: 375412
     url: /works/375412/
+  - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
+    author: tomohiro-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387790.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 387790
+    url: /works/387790/
   - title: NIKKE Icha Love Ero Goudou "NIKKE☆Lover" | NIKKE Lovey-Dovey Ero Compendium
       "NIKKE☆Lover"
     author: kumakiti

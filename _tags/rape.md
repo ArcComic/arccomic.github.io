@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 331
+work_count: 335
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -315,6 +315,13 @@ works:
     date: '2026-04-27'
     code: 416883
     url: /works/416883/
+  - title: Hana Yori Tsubomi
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/41962.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 41962
+    url: /works/41962/
   - title: You Said Just the Tip… I Asked My Brother's Girlfriend to Have Sex With Me
       Without a Condom!!
     author: kotobuki-maimu
@@ -363,7 +370,7 @@ works:
       Has No Resistance -
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447564.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 447564
     url: /works/447564/
@@ -404,6 +411,13 @@ works:
     date: '2026-09-09'
     code: 457733
     url: /works/457733/
+  - title: Goblin's Slaves
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458652.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 458652
+    url: /works/458652/
   - title: Provoking Men 1-8
     author: pororivista
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458903.jpg
@@ -551,6 +565,13 @@ works:
     date: '2026-04-27'
     code: 503556
     url: /works/503556/
+  - title: Monster Mother Exorcists 1
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504150.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 504150
+    url: /works/504150/
   - title: Mama Moe ~Haha o Bikou shite mita Ken~ | Mama Moe ~That Time When I Followed
       My Mom~
     author: hara-shigeyuki
@@ -2283,6 +2304,13 @@ works:
     date: '2026-10-21'
     code: 688473
     url: /works/688473/
+  - title: Anshin shite Nani mo Sarenakatta kara
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/688635.jpg
+    rating: 4.8
+    date: '2026-12-03'
+    code: 688635
+    url: /works/688635/
   - title: 'Nerawareta Yoga Koushi Tsuma ~Miki~ | TARGETED YOGA INSTRUCTOR WIFE: MIKI'
     author: pairesshu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691445.jpg

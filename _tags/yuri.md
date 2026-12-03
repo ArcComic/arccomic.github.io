@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "yuri"
-work_count: 81
+work_count: 83
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -74,6 +74,13 @@ works:
     date: '2026-10-02'
     code: 472157
     url: /works/472157/
+  - title: LesFes Co -Candid Reporting- Vol. 003
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487632.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 487632
+    url: /works/487632/
   - title: NTRrare Onsen Ryokou ~Tsukari Tsukareru Shinkon Tsuma~
     author: yuuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491822.jpg
@@ -502,7 +509,7 @@ works:
       | Reborn as the Villainess, but the Heroine Fell in Love with Me
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686279.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-02'
     code: 686279
     url: /works/686279/
@@ -531,7 +538,7 @@ works:
   - title: Yuurei-san ni Semerareru | Touched By A Female Ghost
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690778.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-02'
     code: 690778
     url: /works/690778/
@@ -585,4 +592,11 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Shiokaze no Melt Summer | Sea Breeze, Melt Summer
+    author: momi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702650.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702650
+    url: /works/702650/
 ---

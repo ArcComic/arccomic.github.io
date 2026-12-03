@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "drugs"
-work_count: 64
+work_count: 66
 works:
   - title: A-part | Apartment
     author: zero-no-mono
@@ -135,6 +135,13 @@ works:
     date: '2026-10-15'
     code: 474458
     url: /works/474458/
+  - title: Monster Mother Exorcists 1
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504150.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 504150
+    url: /works/504150/
   - title: Netorareru.~ Tsuma ga Ochi Yuku Hen'ai Kairaku no Hate ni...1-5 | NETORARERU,
       A Wife's Descent Into Sinful Pleasures 1-5
     author: yuuki-ryo
@@ -470,6 +477,13 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Human Toilet Idol So Ye-jin
+    author: luxsumildo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702674.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702674
+    url: /works/702674/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gudao"
-work_count: 15
+work_count: 16
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -17,6 +17,13 @@ works:
     date: '2026-11-21'
     code: 263825
     url: /works/263825/
+  - title: Ereshkigal to Luluhawa Date | Luluhawa Date with Ereshkigal
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/289689.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 289689
+    url: /works/289689/
   - title: Novum Chaldea no Kyuuketsushu-san
     author: umihotaru-harumare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292294.jpg

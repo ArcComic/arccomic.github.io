@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cumflation"
-work_count: 9
+work_count: 10
 works:
   - title: Musuko no Musei ga Egetsunai | His Wet Dream's Are Outrageous
     author: resoman-manga-koubou
@@ -69,4 +69,12 @@ works:
     date: '2026-10-10'
     code: 686471
     url: /works/686471/
+  - title: Tomodachi no Okaa-san to SeFri ni Narimashita. 2 | I Became Fuck Buddies
+      with My Friend's Mom 2
+    author: karaage-chan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702029
+    url: /works/702029/
 ---
