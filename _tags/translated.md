@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2475
+work_count: 2478
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -647,6 +647,13 @@ works:
     date: '2026-07-17'
     code: 289523
     url: /works/289523/
+  - title: Ereshkigal to Luluhawa Date | Luluhawa Date with Ereshkigal
+    author: sasakuma-kyouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/289689.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 289689
+    url: /works/289689/
   - title: Itadakimasu Anata-sama | I Crave You
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/289785.jpg
@@ -11096,6 +11103,14 @@ works:
     date: '2026-07-07'
     code: 662057
     url: /works/662057/
+  - title: Boku no Daisuki na Jimi Kaa-chan ga Seiyoku ni Makete Yarichin Doukyuusei
+      no Gokuaku Chinpo ni Oboreru made 1-3
+    author: mei-no-haha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662083.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 662083
+    url: /works/662083/
   - title: Even though I was supposed to sing that love first!
     author: densuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662094.jpg
@@ -18205,6 +18220,13 @@ works:
     date: '2026-12-03'
     code: 702650
     url: /works/702650/
+  - title: Watashi wa Kore Shika Shiranakute |  I Only Know This.....
+    author: henkuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702670.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702670
+    url: /works/702670/
   - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
     author: tes-mel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
