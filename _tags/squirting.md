@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 257
+work_count: 258
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -119,6 +119,13 @@ works:
     date: '2026-10-09'
     code: 474885
     url: /works/474885/
+  - title: LesFes Co -Candid Reporting- Vol. 003
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487632.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 487632
+    url: /works/487632/
   - title: Karada no Kioku + Karada no Kioku After | Body Memory + Body Memory After
     author: sugi-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496774.jpg
