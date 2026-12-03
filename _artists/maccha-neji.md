@@ -23,7 +23,7 @@ works:
     url: /works/632534/
   - title: Kaa-san no Otoko Asobi | My Mother's love affair
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-02'
     code: 672989
     url: /works/672989/

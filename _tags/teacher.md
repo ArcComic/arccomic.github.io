@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "teacher"
-work_count: 144
+work_count: 146
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -70,7 +70,7 @@ works:
   - title: Eraser
     author: kokonoki-nao
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342825.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 342825
     url: /works/342825/
@@ -146,6 +146,13 @@ works:
     date: '2026-12-01'
     code: 417573
     url: /works/417573/
+  - title: Hana Yori Tsubomi
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/41962.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 41962
+    url: /works/41962/
   - title: Sono Onna Kyoushi Shumi Nozoki
     author: zenmai-kourogi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/426060.jpg
@@ -171,7 +178,7 @@ works:
       Has No Resistance -
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447564.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 447564
     url: /works/447564/
@@ -300,7 +307,7 @@ works:
       Teacher N's Case.
     author: raidon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-02'
     code: 535202
     url: /works/535202/
@@ -914,6 +921,13 @@ works:
     date: '2026-10-21'
     code: 688611
     url: /works/688611/
+  - title: Anshin shite Nani mo Sarenakatta kara
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/688635.jpg
+    rating: 4.8
+    date: '2026-12-03'
+    code: 688635
+    url: /works/688635/
   - title: Abunai SEITO
     author: thomson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691558.jpg

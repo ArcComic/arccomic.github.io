@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 515
+work_count: 518
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -303,7 +303,7 @@ works:
   - title: Eraser
     author: kokonoki-nao
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342825.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 342825
     url: /works/342825/
@@ -712,7 +712,7 @@ works:
   - title: Ayamachi Soshite Mata Ayamachi...
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464770.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 464770
     url: /works/464770/
@@ -1086,7 +1086,7 @@ works:
       Teacher N's Case.
     author: raidon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-02'
     code: 535202
     url: /works/535202/
@@ -1999,7 +1999,7 @@ works:
       A Mom in Her 40s Tries to Conceive! Weekends with Dad...
     author: fuwatoro-opanchu-cake
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646586.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 646586
     url: /works/646586/
@@ -2587,7 +2587,7 @@ works:
   - title: Kaa-san no Otoko Asobi | My Mother's love affair
     author: maccha-neji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-02'
     code: 672989
     url: /works/672989/
@@ -3566,6 +3566,14 @@ works:
     date: '2026-11-13'
     code: 696115
     url: /works/696115/
+  - title: 'Kyuukyoku no Dinner Shokusareru Hitozuma | The Ultimate Dinner: Devoured
+      Housewife'
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696240.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 696240
+    url: /works/696240/
   - title: Aishita Haha o, Boku wa Dakenai - I can't have sex with my mother I love.
     author: toono-suika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696581.jpg
@@ -3623,7 +3631,7 @@ works:
       Onee-san? ~The Ecchi Card: Do What You Want!~'
     author: minato-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698473.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 698473
     url: /works/698473/
@@ -3794,13 +3802,28 @@ works:
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (6) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701884.jpg
+    rating: 5.0
+    date: '2026-12-03'
+    code: 701884
+    url: /works/701884/
   - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
       2 Cosplay Hen | Creampie Affair Life 2: Cosplay H Arc With My Adored Busty Wife
       — Cumming Raw and Squirting Inside'
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702100.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-02'
     code: 702100
     url: /works/702100/
+  - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
+    author: tes-mel
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702677
+    url: /works/702677/
 ---

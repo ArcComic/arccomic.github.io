@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1768
+work_count: 1771
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -655,7 +655,7 @@ works:
   - title: Eraser
     author: kokonoki-nao
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342825.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 342825
     url: /works/342825/
@@ -1775,14 +1775,14 @@ works:
   - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-02'
     code: 464696
     url: /works/464696/
   - title: Ayamachi Soshite Mata Ayamachi...
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464770.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 464770
     url: /works/464770/
@@ -2110,7 +2110,7 @@ works:
   - title: M-o Muke Zasshifuu Doujinshi Dokutoku no Magazine Vol. 7
     author: kazakami-sudare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496314.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-02'
     code: 496314
     url: /works/496314/
@@ -2928,7 +2928,7 @@ works:
       Teacher N's Case.
     author: raidon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-02'
     code: 535202
     url: /works/535202/
@@ -4820,7 +4820,7 @@ works:
   - title: Hatsujou Amatoro SEX
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614941.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 614941
     url: /works/614941/
@@ -7657,7 +7657,7 @@ works:
       Shussan Onanie suru made Dohamari Shichatta Ken
     author: ruri-rarako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661079.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 661079
     url: /works/661079/
@@ -8711,7 +8711,7 @@ works:
   - title: Kaa-san no Otoko Asobi | My Mother's love affair
     author: maccha-neji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-02'
     code: 672989
     url: /works/672989/
@@ -12653,7 +12653,7 @@ works:
       Onee-san? ~The Ecchi Card: Do What You Want!~'
     author: minato-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698473.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 698473
     url: /works/698473/
@@ -12832,7 +12832,7 @@ works:
   - title: Oppai Delivery Himari After | Crack Titty Delivery ~ Himari AFTER ~
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699957.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-02'
     code: 699957
     url: /works/699957/
@@ -13007,10 +13007,18 @@ works:
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (6) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701884.jpg
+    rating: 5.0
+    date: '2026-12-03'
+    code: 701884
+    url: /works/701884/
   - title: Shasei Shite mo Ii Hi Ch. 2 | A Day When It's Okay To Cum Inside 2
     author: nishikawa-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701906.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 701906
     url: /works/701906/
@@ -13061,7 +13069,7 @@ works:
   - title: Onii to Kuro Alice MTL
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 702085
     url: /works/702085/
@@ -13070,7 +13078,7 @@ works:
       — Cumming Raw and Squirting Inside'
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702100.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-02'
     code: 702100
     url: /works/702100/
@@ -13079,10 +13087,24 @@ works:
       Had Fully Cultivated Her Own Body 2
     author: luku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702139.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-02'
     code: 702139
     url: /works/702139/
+  - title: Chaldea Sakusei Souryokusen!! | Chaldea All Out Milking Battle!!
+    author: son-yohsyu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702194.jpg
+    rating: 4.7
+    date: '2026-12-03'
+    code: 702194
+    url: /works/702194/
+  - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
+    author: tes-mel
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702677
+    url: /works/702677/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

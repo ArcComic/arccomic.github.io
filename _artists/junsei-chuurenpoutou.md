@@ -14,7 +14,7 @@ works:
       2 Cosplay Hen | Creampie Affair Life 2: Cosplay H Arc With My Adored Busty Wife
       — Cumming Raw and Squirting Inside'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702100.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-02'
     code: 702100
     url: /works/702100/

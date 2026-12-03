@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1065
+work_count: 1066
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1122,7 +1122,7 @@ works:
   - title: Ayamachi Soshite Mata Ayamachi...
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464770.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 464770
     url: /works/464770/
@@ -1880,7 +1880,7 @@ works:
       Teacher N's Case.
     author: raidon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-02'
     code: 535202
     url: /works/535202/
@@ -4112,7 +4112,7 @@ works:
       A Mom in Her 40s Tries to Conceive! Weekends with Dad...
     author: fuwatoro-opanchu-cake
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646586.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 646586
     url: /works/646586/
@@ -4817,7 +4817,7 @@ works:
       Shussan Onanie suru made Dohamari Shichatta Ken
     author: ruri-rarako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661079.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 661079
     url: /works/661079/
@@ -5384,7 +5384,7 @@ works:
   - title: Kaa-san no Otoko Asobi | My Mother's love affair
     author: maccha-neji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-02'
     code: 672989
     url: /works/672989/
@@ -7711,7 +7711,7 @@ works:
   - title: Oppai Delivery Himari After | Crack Titty Delivery ~ Himari AFTER ~
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699957.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-02'
     code: 699957
     url: /works/699957/
@@ -7848,7 +7848,7 @@ works:
   - title: Shasei Shite mo Ii Hi Ch. 2 | A Day When It's Okay To Cum Inside 2
     author: nishikawa-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701906.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 701906
     url: /works/701906/
@@ -7885,7 +7885,7 @@ works:
   - title: Onii to Kuro Alice MTL
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 702085
     url: /works/702085/
@@ -7894,7 +7894,7 @@ works:
       — Cumming Raw and Squirting Inside'
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702100.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-02'
     code: 702100
     url: /works/702100/
@@ -7903,10 +7903,17 @@ works:
       Had Fully Cultivated Her Own Body 2
     author: luku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702139.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-02'
     code: 702139
     url: /works/702139/
+  - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
+    author: tes-mel
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702677
+    url: /works/702677/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

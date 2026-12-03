@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 409
+work_count: 412
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -452,6 +452,13 @@ works:
     date: '2026-12-01'
     code: 417573
     url: /works/417573/
+  - title: Hana Yori Tsubomi
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/41962.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 41962
+    url: /works/41962/
   - title: GalCli! -GALS Clinic-
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/423908.jpg
@@ -720,7 +727,7 @@ works:
   - title: M-o Muke Zasshifuu Doujinshi Dokutoku no Magazine Vol. 7
     author: kazakami-sudare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496314.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-02'
     code: 496314
     url: /works/496314/
@@ -2902,7 +2909,7 @@ works:
       Onee-san? ~The Ecchi Card: Do What You Want!~'
     author: minato-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698473.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 698473
     url: /works/698473/
@@ -2987,13 +2994,28 @@ works:
     date: '2026-11-30'
     code: 701409
     url: /works/701409/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (6) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701884.jpg
+    rating: 5.0
+    date: '2026-12-03'
+    code: 701884
+    url: /works/701884/
   - title: Onii to Kuro Alice MTL
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 702085
     url: /works/702085/
+  - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
+    author: tes-mel
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 702677
+    url: /works/702677/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2086
+work_count: 2091
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1478,6 +1478,13 @@ works:
     date: '2026-04-19'
     code: 419235
     url: /works/419235/
+  - title: Hana Yori Tsubomi
+    author: redlight
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/41962.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 41962
+    url: /works/41962/
   - title: Shizukasu Utopia
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/420026.jpg
@@ -1822,7 +1829,7 @@ works:
       Has No Resistance -
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/447564.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 447564
     url: /works/447564/
@@ -2049,14 +2056,14 @@ works:
   - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-02'
     code: 464696
     url: /works/464696/
   - title: Ayamachi Soshite Mata Ayamachi...
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464770.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 464770
     url: /works/464770/
@@ -2560,7 +2567,7 @@ works:
   - title: M-o Muke Zasshifuu Doujinshi Dokutoku no Magazine Vol. 7
     author: kazakami-sudare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/496314.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-02'
     code: 496314
     url: /works/496314/
@@ -3478,7 +3485,7 @@ works:
       Teacher N's Case.
     author: raidon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535202.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-02'
     code: 535202
     url: /works/535202/
@@ -7616,7 +7623,7 @@ works:
       A Mom in Her 40s Tries to Conceive! Weekends with Dad...
     author: fuwatoro-opanchu-cake
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/646586.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 646586
     url: /works/646586/
@@ -9090,7 +9097,7 @@ works:
       Shussan Onanie suru made Dohamari Shichatta Ken
     author: ruri-rarako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661079.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 661079
     url: /works/661079/
@@ -10252,7 +10259,7 @@ works:
   - title: Kaa-san no Otoko Asobi | My Mother's love affair
     author: maccha-neji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672989.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-02'
     code: 672989
     url: /works/672989/
@@ -13314,7 +13321,7 @@ works:
       | Reborn as the Villainess, but the Heroine Fell in Love with Me
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686279.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-02'
     code: 686279
     url: /works/686279/
@@ -13933,6 +13940,13 @@ works:
     date: '2026-10-20'
     code: 688613
     url: /works/688613/
+  - title: Anshin shite Nani mo Sarenakatta kara
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/688635.jpg
+    rating: 4.8
+    date: '2026-12-03'
+    code: 688635
+    url: /works/688635/
   - title: Erokawa YouCha no Amase-san wa InCha Otaku no Boku ni Shika Kyoumi ga Nai
       | The Sexy-Cute Popular Girl Amase-san Is Only Interested in Me, the Introverted
       Otaku
@@ -14027,7 +14041,7 @@ works:
   - title: Yuurei-san ni Semerareru | Touched By A Female Ghost
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690778.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-02'
     code: 690778
     url: /works/690778/
@@ -14803,6 +14817,14 @@ works:
     date: '2026-11-13'
     code: 696116
     url: /works/696116/
+  - title: 'Kyuukyoku no Dinner Shokusareru Hitozuma | The Ultimate Dinner: Devoured
+      Housewife'
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696240.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 696240
+    url: /works/696240/
   - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(2) "Daini Wa Natsuko (Ane)" | Domestic
       NTR ~Everyone but me was Fucking (2)~ Ep2 Natsuko
     author: sharin-ya
@@ -15007,7 +15029,7 @@ works:
       Onee-san? ~The Ecchi Card: Do What You Want!~'
     author: minato-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698473.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-02'
     code: 698473
     url: /works/698473/
@@ -15192,7 +15214,7 @@ works:
   - title: Oppai Delivery Himari After | Crack Titty Delivery ~ Himari AFTER ~
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699957.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-02'
     code: 699957
     url: /works/699957/
@@ -15363,6 +15385,14 @@ works:
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
+  - title: 'Onee-san to Shiyo? ~Echinpo Card de Yaritai Houdai~ (6) | Wanna Do It With
+      Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701884.jpg
+    rating: 5.0
+    date: '2026-12-03'
+    code: 701884
+    url: /works/701884/
   - title: Kusuriya Minarai Fino wa Shokushu Neneki o Saishu Shitai | Apprentice Apothecary
       Fino Wants to Collect Tentacle Mucus
     author: unknown
@@ -15374,7 +15404,7 @@ works:
   - title: Shasei Shite mo Ii Hi Ch. 2 | A Day When It's Okay To Cum Inside 2
     author: nishikawa-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701906.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-02'
     code: 701906
     url: /works/701906/
@@ -15420,7 +15450,7 @@ works:
       — Cumming Raw and Squirting Inside'
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702100.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-02'
     code: 702100
     url: /works/702100/
@@ -15429,10 +15459,17 @@ works:
       Had Fully Cultivated Her Own Body 2
     author: luku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702139.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-02'
     code: 702139
     url: /works/702139/
+  - title: Chaldea Sakusei Souryokusen!! | Chaldea All Out Milking Battle!!
+    author: son-yohsyu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702194.jpg
+    rating: 4.7
+    date: '2026-12-03'
+    code: 702194
+    url: /works/702194/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg
