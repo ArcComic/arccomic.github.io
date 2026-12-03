@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 579
+work_count: 580
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2509,6 +2509,14 @@ works:
     date: '2026-11-29'
     code: 649872
     url: /works/649872/
+  - title: Tsuma no Tame ni Tameta Kozukuri Seishi o Gimai no JK Manko ni Nagashikondeshimatta
+      Boku.
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649879.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 649879
+    url: /works/649879/
   - title: Sukebe Gal no Cosplayer to Offpako Shiteru Hanashi
     author: inu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650302.jpg

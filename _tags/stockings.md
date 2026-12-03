@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 356
+work_count: 357
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -314,6 +314,13 @@ works:
     date: '2026-11-04'
     code: 376561
     url: /works/376561/
+  - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
+    author: tomohiro-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387790.jpg
+    rating: 0.0
+    date: '2026-12-03'
+    code: 387790
+    url: /works/387790/
   - title: Itabasami na Wakachi Ai 3 | Love Divided Between a Rock and a Hard Place
       3
     author: cabin
