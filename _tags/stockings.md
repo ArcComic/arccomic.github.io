@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 360
+work_count: 362
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -576,6 +576,14 @@ works:
     date: '2026-04-18'
     code: 515857
     url: /works/515857/
+  - title: Corrupted Innocence - A story about a long-distance, pure and innocent girlfriend
+      being defiled by a playboy.
+    author: sora-paprika
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516792.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 516792
+    url: /works/516792/
   - title: ねぇ、して 後編
     author: chiba-toshirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/518953.jpg
@@ -1371,6 +1379,15 @@ works:
     date: '2026-09-30'
     code: 655660
     url: /works/655660/
+  - title: Donkan Shujinkou no Yoko de Soku Hame. Shinyuu no Harem o Joushiki Kaihen
+      de Seishori | Insta Sex Next To The Oblivious Protagonist ~Using perception inhibition
+      them into fuckdolls~
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655800.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 655800
+    url: /works/655800/
   - title: Te o Dashitara Tsumu Bitch Onna to Suru Sex ga Ichiban Kimochi Ii!! | Sex
       with a Toxic Bitch who will Ruin Your Life is the Absolute Best!!
     author: alpha-beta

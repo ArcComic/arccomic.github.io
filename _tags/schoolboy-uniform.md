@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 177
+work_count: 178
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -758,6 +758,15 @@ works:
     date: '2026-07-16'
     code: 655498
     url: /works/655498/
+  - title: Donkan Shujinkou no Yoko de Soku Hame. Shinyuu no Harem o Joushiki Kaihen
+      de Seishori | Insta Sex Next To The Oblivious Protagonist ~Using perception inhibition
+      them into fuckdolls~
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655800.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 655800
+    url: /works/655800/
   - title: Mukashi Kara Otokoppoi Osananajimi mo Chanto Mesu ni Sodachimashita | Even
       My Tomboy Childhood Friend Matured Into a Proper Woman
     author: natsuzo

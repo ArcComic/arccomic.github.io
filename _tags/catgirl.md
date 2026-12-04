@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "catgirl"
-work_count: 22
+work_count: 23
 works:
   - title: I'll be your cat
     author: napata
@@ -17,6 +17,14 @@ works:
     date: '2026-11-10'
     code: 275471
     url: /works/275471/
+  - title: Corrupted Innocence - A story about a long-distance, pure and innocent girlfriend
+      being defiled by a playboy.
+    author: sora-paprika
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516792.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 516792
+    url: /works/516792/
   - title: Hitoban Tomete yo, Otaku-kun | Let Me Stay For the Night, Otaku-kun
     author: danimaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606166.jpg

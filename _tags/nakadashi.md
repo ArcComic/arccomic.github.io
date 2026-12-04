@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1359
+work_count: 1361
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2054,6 +2054,13 @@ works:
     date: '2026-08-18'
     code: 508818
     url: /works/508818/
+  - title: Betrayal And Frenzy In A Club
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508894.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 508894
+    url: /works/508894/
   - title: Itte mo Owaranai Shain Ryokou "Watashi / Osananajimi ni Sounyuu re Rare Chatteru...!"
       1-3 | Company Outing That Never Ends Even if I Cum - “I’m Fucked by My Childhood
       Friend…!” 1-3
@@ -6077,6 +6084,15 @@ works:
     date: '2026-11-10'
     code: 655792
     url: /works/655792/
+  - title: Donkan Shujinkou no Yoko de Soku Hame. Shinyuu no Harem o Joushiki Kaihen
+      de Seishori | Insta Sex Next To The Oblivious Protagonist ~Using perception inhibition
+      them into fuckdolls~
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655800.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 655800
+    url: /works/655800/
   - title: 'Tall, Tanned, Tomboyish! Nagisa-chan 3 — Since Pregnant Nagisa-chan Can''t
       Do It, Nagisa''s Hairy Mama Takes Care of the Sexual Relief: Sex Edition'
     author: ishikarian

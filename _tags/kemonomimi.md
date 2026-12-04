@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kemonomimi"
-work_count: 63
+work_count: 64
 works:
   - title: Datenshi Corruption II
     author: napo
@@ -57,6 +57,14 @@ works:
     date: '2026-11-10'
     code: 492689
     url: /works/492689/
+  - title: Corrupted Innocence - A story about a long-distance, pure and innocent girlfriend
+      being defiled by a playboy.
+    author: sora-paprika
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516792.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 516792
+    url: /works/516792/
   - title: Cosplay Shiteiru Toki wa Hitozuma de wa Arimasen | Setting Aside Our Married
       Lives When We Cosplay
     author: group

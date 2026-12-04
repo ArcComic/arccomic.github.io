@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1541
+work_count: 1543
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2674,6 +2674,13 @@ works:
     date: '2026-08-24'
     code: 508845
     url: /works/508845/
+  - title: Betrayal And Frenzy In A Club
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508894.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 508894
+    url: /works/508894/
   - title: Sukinashi Onna Joshi, Irerarechuu. ~ Iji demo Zecchou o Mitomenai Taikyuu
       SEX 1 | Fucking My Boss Who Is Never Off Her Guard - Even When She Cums, She Will
       Never Admit It 1
@@ -2818,6 +2825,14 @@ works:
     date: '2026-11-10'
     code: 516219
     url: /works/516219/
+  - title: Corrupted Innocence - A story about a long-distance, pure and innocent girlfriend
+      being defiled by a playboy.
+    author: sora-paprika
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516792.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 516792
+    url: /works/516792/
   - title: Katei Kyoushi no Yuuwaku Sex "Gomu... Nakunaru made Tsukaou ne" 1 | My Private
       Tutor's Tempting Sex - "Let's Do It To Our Hearts' Content Until We Run Out Of
       Condoms" 1

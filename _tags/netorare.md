@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 651
+work_count: 653
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1047,6 +1047,14 @@ works:
     date: '2026-11-13'
     code: 515185
     url: /works/515185/
+  - title: Corrupted Innocence - A story about a long-distance, pure and innocent girlfriend
+      being defiled by a playboy.
+    author: sora-paprika
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516792.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 516792
+    url: /works/516792/
   - title: Mukashi no Uwaki Aite no Ko ga Jitsu wa Watashi no Musuko no Doukyuusei de
     author: shomu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/518121.jpg
@@ -2813,6 +2821,15 @@ works:
     date: '2026-09-26'
     code: 655528
     url: /works/655528/
+  - title: Donkan Shujinkou no Yoko de Soku Hame. Shinyuu no Harem o Joushiki Kaihen
+      de Seishori | Insta Sex Next To The Oblivious Protagonist ~Using perception inhibition
+      them into fuckdolls~
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655800.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 655800
+    url: /works/655800/
   - title: Zessan Haishinchuu Gibo Nikubenki Keikaku! Ch.1-5
     author: maki-daikichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656140.jpg

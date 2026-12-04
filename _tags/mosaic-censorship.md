@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 497
+work_count: 499
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -952,6 +952,14 @@ works:
     date: '2026-04-17'
     code: 516164
     url: /works/516164/
+  - title: Corrupted Innocence - A story about a long-distance, pure and innocent girlfriend
+      being defiled by a playboy.
+    author: sora-paprika
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516792.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 516792
+    url: /works/516792/
   - title: Uchi no Musuko ga Uma sugite | My Son Is Too Clever
     author: yuriko-club
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/519274.jpg
@@ -2333,6 +2341,15 @@ works:
     date: '2026-08-21'
     code: 655421
     url: /works/655421/
+  - title: Donkan Shujinkou no Yoko de Soku Hame. Shinyuu no Harem o Joushiki Kaihen
+      de Seishori | Insta Sex Next To The Oblivious Protagonist ~Using perception inhibition
+      them into fuckdolls~
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655800.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 655800
+    url: /works/655800/
   - title: Gomen, Kaa-san Otonashiiku Shite
     author: daidai-shikibu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656143.jpg

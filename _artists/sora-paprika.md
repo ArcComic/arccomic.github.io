@@ -1,8 +1,15 @@
 ---
 layout: artist
 artist_name: "sora-paprika"
-work_count: 2
+work_count: 3
 works:
+  - title: Corrupted Innocence - A story about a long-distance, pure and innocent girlfriend
+      being defiled by a playboy.
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516792.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 516792
+    url: /works/516792/
   - title: Zecchou Kenchi Appli ~Nariyamanai Netorare Tsuuchi~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662766.jpg
     rating: 4.7

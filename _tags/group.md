@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 400
+work_count: 401
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -537,6 +537,13 @@ works:
     date: '2026-05-01'
     code: 508534
     url: /works/508534/
+  - title: Betrayal And Frenzy In A Club
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508894.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 508894
+    url: /works/508894/
   - title: Watashi, Gitei no Are de… Kanji teru!~ Aniki yori Dekakute Iidaro 1-3 | I'm
       Feeling... My Brother-in-Law's Cock! 〜I'm Bigger Than My Brother's, Aren't I?
       ch.1-3

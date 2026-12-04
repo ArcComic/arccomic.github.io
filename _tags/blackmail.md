@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blackmail"
-work_count: 221
+work_count: 222
 works:
   - title: Birthday
     author: hashiba-yachi
@@ -417,6 +417,14 @@ works:
     date: '2026-08-18'
     code: 511662
     url: /works/511662/
+  - title: Corrupted Innocence - A story about a long-distance, pure and innocent girlfriend
+      being defiled by a playboy.
+    author: sora-paprika
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516792.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 516792
+    url: /works/516792/
   - title: 'Buka ni #UraAcc o Shiraretara | What If Your Subordinate Knows Your Secret?'
     author: gar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517781.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pixie cut"
-work_count: 141
+work_count: 142
 works:
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
@@ -146,6 +146,13 @@ works:
     date: '2026-09-09'
     code: 507591
     url: /works/507591/
+  - title: Betrayal And Frenzy In A Club
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508894.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 508894
+    url: /works/508894/
   - title: Gibo-san wa Boku no Mono 7
     author: c-kyuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/511503.jpg

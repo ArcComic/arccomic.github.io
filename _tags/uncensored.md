@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "uncensored"
-work_count: 189
+work_count: 190
 works:
   - title: I'll be your cat
     author: napata
@@ -239,6 +239,13 @@ works:
     date: '2026-03-04'
     code: 508649
     url: /works/508649/
+  - title: Betrayal And Frenzy In A Club
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508894.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 508894
+    url: /works/508894/
   - title: Skirt no Naka, Netorare-chuu. ~ Fuuki Iin wa Furyou ni Zettai Fukujuu desu
       1 | NTR Underneath Her Skirt 1
     author: izumi-uni
