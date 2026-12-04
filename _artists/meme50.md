@@ -5,13 +5,13 @@ work_count: 3
 works:
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-04'
     code: 567076
     url: /works/567076/
   - title: Giant Boobs Widow and Her Son's Very. Very Bad Friend
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585679.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-04'
     code: 585679
     url: /works/585679/

@@ -20,7 +20,7 @@ works:
   - title: Ereshkigal to Luluhawa Date | Luluhawa Date with Ereshkigal
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/289689.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-03'
     code: 289689
     url: /works/289689/
@@ -1304,7 +1304,7 @@ works:
   - title: Hitozuma Najimi -Dakareru Tsuma o Mite-
     author: kemusi-no-bansan-kai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692927.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 692927
     url: /works/692927/

@@ -90,7 +90,7 @@ works:
   - title: Everyone's Ms.Takizawa
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458624.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-04'
     code: 458624
     url: /works/458624/
@@ -231,7 +231,7 @@ works:
   - title: hakudaku ni torokeru mesuana [Digital] MTL
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613337.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-04'
     code: 613337
     url: /works/613337/
@@ -1546,7 +1546,7 @@ works:
       with My Friend's Mom 2
     author: karaage-chan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-03'
     code: 702029
     url: /works/702029/

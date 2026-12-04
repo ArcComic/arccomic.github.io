@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wrestling"
-work_count: 5
+work_count: 6
 works:
   - title: Ningen Sandbag | Human Punching Bag
     author: yamahata-rian
@@ -10,6 +10,13 @@ works:
     date: '2026-11-22'
     code: 296585
     url: /works/296585/
+  - title: FUTACOLO CO -MAMASAN-
+    author: shakuhachi-nameko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/321405.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 321405
+    url: /works/321405/
   - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
       Ch.1-2
     author: ikumo-taisuke
@@ -36,7 +43,7 @@ works:
   - title: LesFes Co Candid Reporting Vol. 005
     author: meriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649900.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 649900
     url: /works/649900/

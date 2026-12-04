@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cbt"
-work_count: 13
+work_count: 14
 works:
   - title: Yuri no o saifu ni shite agemasu ne, Senpai | I'll turn you into Yuri's wallet,
       Senpai
@@ -18,6 +18,13 @@ works:
     date: '2026-11-22'
     code: 296585
     url: /works/296585/
+  - title: FUTACOLO CO -MAMASAN-
+    author: shakuhachi-nameko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/321405.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 321405
+    url: /works/321405/
   - title: Ashizeme Kanojo _0 | girlfriend who likes to torture with her feet _0
     author: kaoinshou-zero
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/430672.jpg

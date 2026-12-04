@@ -43,7 +43,7 @@ works:
   - title: Everyone's Ms.Takizawa
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458624.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-04'
     code: 458624
     url: /works/458624/
@@ -96,7 +96,7 @@ works:
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-04'
     code: 567076
     url: /works/567076/
@@ -225,7 +225,7 @@ works:
   - title: Zecchou Kenchi Appli 2 ~Kagekika suru Netorare Report~
     author: sora-paprika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662767.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 662767
     url: /works/662767/

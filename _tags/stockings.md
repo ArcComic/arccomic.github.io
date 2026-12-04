@@ -317,7 +317,7 @@ works:
   - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
     author: tomohiro-kai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387790.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-03'
     code: 387790
     url: /works/387790/
@@ -383,7 +383,7 @@ works:
   - title: Hana Yori Tsubomi
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/41962.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-03'
     code: 41962
     url: /works/41962/
@@ -764,7 +764,7 @@ works:
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-04'
     code: 567076
     url: /works/567076/
@@ -972,7 +972,7 @@ works:
   - title: ENEN SAISAI
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614766.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 614766
     url: /works/614766/
@@ -2626,14 +2626,14 @@ works:
   - title: Watashi wa Kore Shika Shiranakute |  I Only Know This.....
     author: henkuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702670.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-03'
     code: 702670
     url: /works/702670/
   - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
     author: tes-mel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-03'
     code: 702677
     url: /works/702677/

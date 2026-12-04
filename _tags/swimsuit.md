@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 142
+work_count: 143
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -81,6 +81,13 @@ works:
     date: '2026-07-09'
     code: 317673
     url: /works/317673/
+  - title: FUTACOLO CO -MAMASAN-
+    author: shakuhachi-nameko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/321405.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 321405
+    url: /works/321405/
   - title: Yayoi to Issho 4
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/323523.jpg
@@ -255,7 +262,7 @@ works:
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-04'
     code: 567076
     url: /works/567076/
@@ -1068,14 +1075,14 @@ works:
   - title: Watashi wa Kore Shika Shiranakute |  I Only Know This.....
     author: henkuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702670.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-03'
     code: 702670
     url: /works/702670/
   - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
     author: tes-mel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-03'
     code: 702677
     url: /works/702677/

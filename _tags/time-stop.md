@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "time stop"
-work_count: 3
+work_count: 4
 works:
   - title: Kono Smapho Appli de Sex wa Risouka Sareru! ~Kozakura Kumaneko Full Color
       Sakuhinshuu~
@@ -11,6 +11,13 @@ works:
     date: '2026-11-11'
     code: 399771
     url: /works/399771/
+  - title: Ingyaku Appli - In-gyaku Application
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613911.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 613911
+    url: /works/613911/
   - title: Eroi Koto Igai de Toki o Tomete wa Dame desu yo 2
     author: ohkura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615835.jpg

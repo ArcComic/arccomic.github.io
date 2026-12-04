@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 544
+work_count: 545
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -539,7 +539,7 @@ works:
   - title: Hana Yori Tsubomi
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/41962.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-03'
     code: 41962
     url: /works/41962/
@@ -777,7 +777,7 @@ works:
   - title: Monster Mother Exorcists 1
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504150.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-03'
     code: 504150
     url: /works/504150/
@@ -1472,10 +1472,17 @@ works:
   - title: hakudaku ni torokeru mesuana [Digital] MTL
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613337.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-04'
     code: 613337
     url: /works/613337/
+  - title: Ingyaku Appli - In-gyaku Application
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613911.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 613911
+    url: /works/613911/
   - title: Namaiki Papa Katsu Shoujo ni Seisai SEX
     author: ichinomiya-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614675.jpg
@@ -2121,7 +2128,7 @@ works:
       Boku.
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649879.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-03'
     code: 649879
     url: /works/649879/
@@ -2525,7 +2532,7 @@ works:
   - title: Zecchou Kenchi Appli 2 ~Kagekika suru Netorare Report~
     author: sora-paprika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662767.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 662767
     url: /works/662767/
@@ -4045,7 +4052,7 @@ works:
   - title: Watashi wa Kore Shika Shiranakute |  I Only Know This.....
     author: henkuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702670.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-03'
     code: 702670
     url: /works/702670/

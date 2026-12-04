@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru"
-work_count: 224
+work_count: 225
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -314,7 +314,7 @@ works:
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-04'
     code: 567076
     url: /works/567076/
@@ -447,6 +447,13 @@ works:
     date: '2026-08-25'
     code: 613739
     url: /works/613739/
+  - title: Ingyaku Appli - In-gyaku Application
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613911.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 613911
+    url: /works/613911/
   - title: Ota Gal Kanojo ga Dekita Riyuu -You no Shou- | The Reason Why I Was Able
       to Get an Otaku Gyaru Girlfriend ~Cheerful~
     author: mgmee
@@ -866,7 +873,7 @@ works:
   - title: Zecchou Kenchi Appli 2 ~Kagekika suru Netorare Report~
     author: sora-paprika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662767.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 662767
     url: /works/662767/
@@ -1672,7 +1679,7 @@ works:
   - title: Human Toilet Idol So Ye-jin
     author: luxsumildo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702674.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-03'
     code: 702674
     url: /works/702674/

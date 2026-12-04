@@ -106,7 +106,7 @@ works:
   - title: Hana Yori Tsubomi
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/41962.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-03'
     code: 41962
     url: /works/41962/
@@ -826,7 +826,7 @@ works:
   - title: Putting My Nephew's Girlfriend In Her Place Final MTL
     author: nanao-yukiji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702088.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 702088
     url: /works/702088/

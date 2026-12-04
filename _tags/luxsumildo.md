@@ -13,7 +13,7 @@ works:
   - title: Human Toilet Idol So Ye-jin
     author: luxsumildo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702674.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-03'
     code: 702674
     url: /works/702674/

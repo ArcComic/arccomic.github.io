@@ -6,21 +6,21 @@ works:
   - title: Everyone's Ms.Takizawa
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458624.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-04'
     code: 458624
     url: /works/458624/
   - title: Goblin's Slaves
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458652.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-03'
     code: 458652
     url: /works/458652/
   - title: Monster Mother Exorcists 1
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504150.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-03'
     code: 504150
     url: /works/504150/

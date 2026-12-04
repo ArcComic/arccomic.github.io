@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1700
+work_count: 1701
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -249,6 +249,13 @@ works:
     date: '2026-07-07'
     code: 321298
     url: /works/321298/
+  - title: FUTACOLO CO -MAMASAN-
+    author: shakuhachi-nameko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/321405.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 321405
+    url: /works/321405/
   - title: Bijin Joshi Ana no Irojikake ~Aru Oomono Rookie no Hametsu~
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/323398.jpg
@@ -620,7 +627,7 @@ works:
   - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
     author: tomohiro-kai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387790.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-03'
     code: 387790
     url: /works/387790/
@@ -1623,7 +1630,7 @@ works:
   - title: LesFes Co -Candid Reporting- Vol. 003
     author: meriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487632.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-03'
     code: 487632
     url: /works/487632/
@@ -3139,7 +3146,7 @@ works:
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-04'
     code: 567076
     url: /works/567076/
@@ -3557,7 +3564,7 @@ works:
   - title: Giant Boobs Widow and Her Son's Very. Very Bad Friend
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585679.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-04'
     code: 585679
     url: /works/585679/
@@ -4273,7 +4280,7 @@ works:
   - title: hakudaku ni torokeru mesuana [Digital] MTL
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613337.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-04'
     code: 613337
     url: /works/613337/
@@ -6481,14 +6488,14 @@ works:
       Boku.
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649879.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-03'
     code: 649879
     url: /works/649879/
   - title: LesFes Co Candid Reporting Vol. 005
     author: meriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649900.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 649900
     url: /works/649900/
@@ -7475,7 +7482,7 @@ works:
       no Gokuaku Chinpo ni Oboreru made 1-3
     author: mei-no-haha
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662083.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-03'
     code: 662083
     url: /works/662083/
@@ -7620,7 +7627,7 @@ works:
   - title: Zecchou Kenchi Appli 2 ~Kagekika suru Netorare Report~
     author: sora-paprika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662767.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 662767
     url: /works/662767/
@@ -11679,7 +11686,7 @@ works:
   - title: Hitozuma Najimi -Dakareru Tsuma o Mite-
     author: kemusi-no-bansan-kai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692927.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 692927
     url: /works/692927/
@@ -12198,7 +12205,7 @@ works:
       Onee-san? ~The Ecchi Card: Do What You Want!~'
     author: minato-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696121.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-03'
     code: 696121
     url: /works/696121/
@@ -12206,7 +12213,7 @@ works:
       Housewife'
     author: kemusi-no-bansan-kai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696240.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-03'
     code: 696240
     url: /works/696240/
@@ -12641,14 +12648,14 @@ works:
       with My Friend's Mom 2
     author: karaage-chan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-03'
     code: 702029
     url: /works/702029/
   - title: Putting My Nephew's Girlfriend In Her Place Final MTL
     author: nanao-yukiji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702088.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 702088
     url: /works/702088/
@@ -12673,14 +12680,14 @@ works:
   - title: Watashi wa Kore Shika Shiranakute |  I Only Know This.....
     author: henkuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702670.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-03'
     code: 702670
     url: /works/702670/
   - title: Human Toilet Idol So Ye-jin
     author: luxsumildo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702674.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-03'
     code: 702674
     url: /works/702674/

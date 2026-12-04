@@ -48,7 +48,7 @@ works:
   - title: Ereshkigal to Luluhawa Date | Luluhawa Date with Ereshkigal
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/289689.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-03'
     code: 289689
     url: /works/289689/
@@ -225,7 +225,7 @@ works:
   - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
     author: tomohiro-kai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387790.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-03'
     code: 387790
     url: /works/387790/
@@ -777,7 +777,7 @@ works:
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-04'
     code: 567076
     url: /works/567076/
@@ -2808,7 +2808,7 @@ works:
       Onee-san? ~The Ecchi Card: Do What You Want!~'
     author: minato-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696121.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-03'
     code: 696121
     url: /works/696121/
@@ -3025,7 +3025,7 @@ works:
       with My Friend's Mom 2
     author: karaage-chan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-03'
     code: 702029
     url: /works/702029/
@@ -3041,7 +3041,7 @@ works:
   - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
     author: tes-mel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-03'
     code: 702677
     url: /works/702677/

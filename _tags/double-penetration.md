@@ -215,7 +215,7 @@ works:
   - title: ENEN SAISAI
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614766.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 614766
     url: /works/614766/
@@ -560,7 +560,7 @@ works:
   - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
     author: tes-mel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-03'
     code: 702677
     url: /works/702677/

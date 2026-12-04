@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 295
+work_count: 296
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -74,6 +74,13 @@ works:
     date: '2026-07-09'
     code: 317673
     url: /works/317673/
+  - title: FUTACOLO CO -MAMASAN-
+    author: shakuhachi-nameko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/321405.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 321405
+    url: /works/321405/
   - title: Kono Furin wa Otto no Tame "Anata, Yurushite…." To, Netorareru Tsuma | 這場外遇是為了老公「親愛的，原諒我…」這樣說著，為老公戴綠帽的妻子
     author: korosuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/328805.jpg
@@ -265,7 +272,7 @@ works:
   - title: Goblin's Slaves
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458652.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-03'
     code: 458652
     url: /works/458652/
@@ -354,7 +361,7 @@ works:
   - title: Monster Mother Exorcists 1
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504150.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-03'
     code: 504150
     url: /works/504150/
@@ -581,7 +588,7 @@ works:
   - title: Giant Boobs Widow and Her Son's Very. Very Bad Friend
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585679.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-04'
     code: 585679
     url: /works/585679/
@@ -2161,7 +2168,7 @@ works:
       with My Friend's Mom 2
     author: karaage-chan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702029.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-03'
     code: 702029
     url: /works/702029/
@@ -2175,14 +2182,14 @@ works:
   - title: Putting My Nephew's Girlfriend In Her Place Final MTL
     author: nanao-yukiji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702088.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 702088
     url: /works/702088/
   - title: Human Toilet Idol So Ye-jin
     author: luxsumildo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702674.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-03'
     code: 702674
     url: /works/702674/

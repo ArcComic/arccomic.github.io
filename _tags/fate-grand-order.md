@@ -20,7 +20,7 @@ works:
   - title: Ereshkigal to Luluhawa Date | Luluhawa Date with Ereshkigal
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/289689.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-03'
     code: 289689
     url: /works/289689/
@@ -91,7 +91,7 @@ works:
   - title: Feb 14th
     author: ohkohaku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638623.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-04'
     code: 638623
     url: /works/638623/

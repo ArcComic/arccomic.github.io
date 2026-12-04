@@ -48,7 +48,7 @@ works:
   - title: Mitsuji | Secrets
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/182671.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-04'
     code: 182671
     url: /works/182671/
@@ -416,7 +416,7 @@ works:
   - title: Hana Yori Tsubomi
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/41962.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-03'
     code: 41962
     url: /works/41962/
@@ -1072,7 +1072,7 @@ works:
   - title: hakudaku ni torokeru mesuana [Digital] MTL
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613337.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-04'
     code: 613337
     url: /works/613337/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 399
+work_count: 400
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -27,7 +27,7 @@ works:
   - title: Mitsuji | Secrets
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/182671.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-04'
     code: 182671
     url: /works/182671/
@@ -386,7 +386,7 @@ works:
   - title: Goblin's Slaves
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458652.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-03'
     code: 458652
     url: /works/458652/
@@ -519,7 +519,7 @@ works:
   - title: Monster Mother Exorcists 1
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504150.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-03'
     code: 504150
     url: /works/504150/
@@ -771,7 +771,7 @@ works:
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-04'
     code: 567076
     url: /works/567076/
@@ -943,6 +943,13 @@ works:
     date: '2026-04-17'
     code: 612957
     url: /works/612957/
+  - title: Ingyaku Appli - In-gyaku Application
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613911.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 613911
+    url: /works/613911/
   - title: Onna Tomodachi Futari to Perochuu suru Hanashi | A Story About Kissing 2
       Female Friends
     author: mmchair
@@ -961,7 +968,7 @@ works:
   - title: ENEN SAISAI
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614766.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 614766
     url: /works/614766/
@@ -2740,7 +2747,7 @@ works:
       Onee-san? ~The Ecchi Card: Do What You Want!~'
     author: minato-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696121.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-03'
     code: 696121
     url: /works/696121/
@@ -2923,14 +2930,14 @@ works:
   - title: Putting My Nephew's Girlfriend In Her Place Final MTL
     author: nanao-yukiji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702088.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 702088
     url: /works/702088/
   - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
     author: tes-mel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-03'
     code: 702677
     url: /works/702677/
