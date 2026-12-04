@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 408
+work_count: 410
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1895,6 +1895,13 @@ works:
     date: '2026-07-17'
     code: 664937
     url: /works/664937/
+  - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 665919
+    url: /works/665919/
   - title: Gohoubi wa Karada de. ~Ero-sugi Fukuri Kousei wa Seishori-ka no Oshigoto~
       (2) | The Reward is the Body ~The Overly Lewd Employee Benefits of the Service
       Department~
@@ -3059,4 +3066,11 @@ works:
     date: '2026-12-03'
     code: 702677
     url: /works/702677/
+  - title: Saimin Gakuen Fuuzoku HypLab 5 Oyakodon Hen
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702753.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702753
+    url: /works/702753/
 ---

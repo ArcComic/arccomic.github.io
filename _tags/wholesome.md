@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 273
+work_count: 274
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -1612,6 +1612,13 @@ works:
     date: '2026-09-19'
     code: 665207
     url: /works/665207/
+  - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 665919
+    url: /works/665919/
   - title: Kashiteyaru dake | I'll Just Let You Borrow It
     author: pontaro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/667065.jpg

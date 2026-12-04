@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fingering"
-work_count: 331
+work_count: 332
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1456,6 +1456,13 @@ works:
     date: '2026-07-17'
     code: 664937
     url: /works/664937/
+  - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 665919
+    url: /works/665919/
   - title: Anal Sex ga Unda Aru Fuufu no Saikouchiku Monogatari | The Story Of A Marriage
       Rebuilt By Anal Sex
     author: technician

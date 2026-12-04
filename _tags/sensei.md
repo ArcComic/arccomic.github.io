@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sensei"
-work_count: 33
+work_count: 34
 works:
   - title: Mutsugaki Icha Love Book ~Sensei to Kakurenbo~ | MUTSUGAKI Lovey-Dovey Book
       ~Hide-and-seek with Sensei~
@@ -84,6 +84,13 @@ works:
     date: '2026-04-16'
     code: 644300
     url: /works/644300/
+  - title: Kanoe Making
+    author: liya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650137.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 650137
+    url: /works/650137/
   - title: Warui Sensei ni wa, Sex ga Hitsuyou desu ne
     author: kinokomushi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652690.jpg

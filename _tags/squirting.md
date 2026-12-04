@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 262
+work_count: 263
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -980,6 +980,13 @@ works:
     date: '2026-07-15'
     code: 664191
     url: /works/664191/
+  - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 665919
+    url: /works/665919/
   - title: Rental Kanojo Osawari Shimasu 12
     author: yahiro-pochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/666941.jpg

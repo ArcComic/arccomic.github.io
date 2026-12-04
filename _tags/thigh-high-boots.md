@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "thigh high boots"
-work_count: 10
+work_count: 11
 works:
   - title: Shika wa Tottemo Sekkyokuteki desu!
     author: tsurui
@@ -76,4 +76,11 @@ works:
     date: '2026-11-20'
     code: 696513
     url: /works/696513/
+  - title: Saimin Gakuen Fuuzoku HypLab 5 Oyakodon Hen
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702753.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702753
+    url: /works/702753/
 ---

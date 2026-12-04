@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 252
+work_count: 253
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -1121,6 +1121,13 @@ works:
     date: '2026-07-16'
     code: 664845
     url: /works/664845/
+  - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 665919
+    url: /works/665919/
   - title: Erosugiru Jiraikei Kateikyoushi ni Kimochi Ii Koto mo Zenbu Oshiete Morau
       Hanashi
     author: menbou

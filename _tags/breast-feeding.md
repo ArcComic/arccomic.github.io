@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 153
+work_count: 154
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -1158,4 +1158,11 @@ works:
     date: '2026-12-03'
     code: 702029
     url: /works/702029/
+  - title: Saimin Gakuen Fuuzoku HypLab 5 Oyakodon Hen
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702753.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702753
+    url: /works/702753/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 209
+work_count: 211
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -638,6 +638,13 @@ works:
     date: '2026-09-19'
     code: 665207
     url: /works/665207/
+  - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 665919
+    url: /works/665919/
   - title: Okoranaide Hoshikawa-san 3 | Hey, Hold your Horses, Hoshikawa-san! 3
     author: raidon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/667857.jpg
@@ -1575,4 +1582,11 @@ works:
     date: '2026-12-02'
     code: 702139
     url: /works/702139/
+  - title: Saimin Gakuen Fuuzoku HypLab 5 Oyakodon Hen
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702753.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702753
+    url: /works/702753/
 ---

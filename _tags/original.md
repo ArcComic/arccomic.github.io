@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1708
+work_count: 1710
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -8024,6 +8024,13 @@ works:
     date: '2026-12-01'
     code: 665481
     url: /works/665481/
+  - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 665919
+    url: /works/665919/
   - title: Erosugiru Jiraikei Kateikyoushi ni Kimochi Ii Koto mo Zenbu Oshiete Morau
       Hanashi
     author: menbou
@@ -12745,4 +12752,11 @@ works:
     date: '2026-12-03'
     code: 702674
     url: /works/702674/
+  - title: Saimin Gakuen Fuuzoku HypLab 5 Oyakodon Hen
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702753.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702753
+    url: /works/702753/
 ---

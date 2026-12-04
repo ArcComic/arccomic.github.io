@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blue archive"
-work_count: 38
+work_count: 39
 works:
   - title: Roshutsu Shoujo to Zange Ana | The Exhibitionist and the Confessional
     author: gomu
@@ -107,6 +107,13 @@ works:
     date: '2026-05-03'
     code: 647645
     url: /works/647645/
+  - title: Kanoe Making
+    author: liya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650137.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 650137
+    url: /works/650137/
   - title: Warui Sensei ni wa, Sex ga Hitsuyou desu ne
     author: kinokomushi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652690.jpg
