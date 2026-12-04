@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "eye-covering bang"
-work_count: 126
+work_count: 127
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -955,4 +955,11 @@ works:
     date: '2026-12-03'
     code: 701884
     url: /works/701884/
+  - title: Putting My Nephew's Girlfriend In Her Place Final MTL
+    author: nanao-yukiji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702088.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702088
+    url: /works/702088/
 ---

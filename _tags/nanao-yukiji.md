@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nanao yukiji"
-work_count: 4
+work_count: 5
 works:
   - title: Soubo Soukan | Twin Mother Incest Ch. 1
     author: nanao-yukiji
@@ -31,4 +31,11 @@ works:
     date: '2026-07-11'
     code: 651309
     url: /works/651309/
+  - title: Putting My Nephew's Girlfriend In Her Place Final MTL
+    author: nanao-yukiji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702088.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702088
+    url: /works/702088/
 ---

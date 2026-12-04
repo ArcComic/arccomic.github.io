@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 646
+work_count: 647
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -4759,6 +4759,13 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Putting My Nephew's Girlfriend In Her Place Final MTL
+    author: nanao-yukiji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702088.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702088
+    url: /works/702088/
   - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
     author: tes-mel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg

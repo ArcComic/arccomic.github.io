@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sister"
-work_count: 153
+work_count: 154
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -17,6 +17,13 @@ works:
     date: '2026-09-20'
     code: 145635
     url: /works/145635/
+  - title: Mitsuji | Secrets
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/182671.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 182671
+    url: /works/182671/
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/219225.jpg

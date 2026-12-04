@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 545
+work_count: 546
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -171,6 +171,13 @@ works:
     date: '2026-12-01'
     code: 181949
     url: /works/181949/
+  - title: Mitsuji | Secrets
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/182671.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 182671
+    url: /works/182671/
   - title: Hitozuma Hyakka
     author: hase-tsubura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/190410.jpg

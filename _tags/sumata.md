@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sumata"
-work_count: 50
+work_count: 51
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -367,6 +367,13 @@ works:
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
+  - title: Putting My Nephew's Girlfriend In Her Place Final MTL
+    author: nanao-yukiji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702088.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702088
+    url: /works/702088/
   - title: Zutto Suki datta Onee-san ga Zenshin Jiko Kaihatsu-zumi no Shojo Miboujin
       ni natteta Hanashi 2 | The Onee-san I’ve Always Loved Became a Virgin Widow Who
       Had Fully Cultivated Her Own Body 2

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mind control"
-work_count: 99
+work_count: 100
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -730,6 +730,13 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Putting My Nephew's Girlfriend In Her Place Final MTL
+    author: nanao-yukiji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702088.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702088
+    url: /works/702088/
   - title: Watashi wa Kore Shika Shiranakute |  I Only Know This.....
     author: henkuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702670.jpg

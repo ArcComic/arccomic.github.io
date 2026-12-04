@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 221
+work_count: 223
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -10,6 +10,13 @@ works:
     date: '2026-04-17'
     code: 161690
     url: /works/161690/
+  - title: Mitsuji | Secrets
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/182671.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 182671
+    url: /works/182671/
   - title: Hitozuma Hyakka
     author: hase-tsubura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/190410.jpg
@@ -1638,4 +1645,11 @@ works:
     date: '2026-12-03'
     code: 701884
     url: /works/701884/
+  - title: Putting My Nephew's Girlfriend In Her Place Final MTL
+    author: nanao-yukiji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702088.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702088
+    url: /works/702088/
 ---

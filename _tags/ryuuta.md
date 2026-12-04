@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ryuuta"
-work_count: 14
+work_count: 15
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -10,6 +10,13 @@ works:
     date: '2026-04-19'
     code: 163039
     url: /works/163039/
+  - title: Mitsuji | Secrets
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/182671.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 182671
+    url: /works/182671/
   - title: Amayadori | Taking Shelter from the Rain
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/227666.jpg

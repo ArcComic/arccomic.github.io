@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defloration"
-work_count: 349
+work_count: 350
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -45,6 +45,13 @@ works:
     date: '2026-10-09'
     code: 179622
     url: /works/179622/
+  - title: Mitsuji | Secrets
+    author: ryuuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/182671.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 182671
+    url: /works/182671/
   - title: GalPa!
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/208522.jpg
