@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1538
+work_count: 1539
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4081,6 +4081,13 @@ works:
     date: '2026-08-24'
     code: 584934
     url: /works/584934/
+  - title: Giant Boobs Widow and Her Son's Very. Very Bad Friend
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585679.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 585679
+    url: /works/585679/
   - title: Kaa-san ga Shikoi nante - My Mom is So Hot
     author: oroboy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585709.jpg

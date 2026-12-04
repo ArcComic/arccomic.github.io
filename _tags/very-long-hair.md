@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "very long hair"
-work_count: 100
+work_count: 101
 works:
   - title: Otakuhime to Ichaicha Furo | Otakuhime and the Lovey-Dovey Bath
     author: hijiri-tsukasa
@@ -112,6 +112,13 @@ works:
     date: '2026-11-22'
     code: 547229
     url: /works/547229/
+  - title: Giant Boobs Widow and Her Son's Very. Very Bad Friend
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585679.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 585679
+    url: /works/585679/
   - title: Miwaku-teki na Omae ga Warui
     author: yonayona
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/587417.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1076
+work_count: 1077
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2488,6 +2488,13 @@ works:
     date: '2026-08-24'
     code: 584934
     url: /works/584934/
+  - title: Giant Boobs Widow and Her Son's Very. Very Bad Friend
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585679.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 585679
+    url: /works/585679/
   - title: Her Predicaments
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/586417.jpg

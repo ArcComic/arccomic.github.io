@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 380
+work_count: 381
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -1093,6 +1093,13 @@ works:
     date: '2026-11-04'
     code: 584745
     url: /works/584745/
+  - title: Giant Boobs Widow and Her Son's Very. Very Bad Friend
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585679.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 585679
+    url: /works/585679/
   - title: Kaa-san ga Shikoi nante - My Mom is So Hot
     author: oroboy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585709.jpg

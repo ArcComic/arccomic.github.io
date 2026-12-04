@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hotpants"
-work_count: 24
+work_count: 25
 works:
   - title: Kyonyuu Mama no Onayami Kaiketsu Saku!?
     author: kh
@@ -54,6 +54,13 @@ works:
     date: '2026-07-09'
     code: 555216
     url: /works/555216/
+  - title: Giant Boobs Widow and Her Son's Very. Very Bad Friend
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585679.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 585679
+    url: /works/585679/
   - title: My AR glasses can see various stats about my foster sister?!
     author: pz-x
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/589010.jpg
