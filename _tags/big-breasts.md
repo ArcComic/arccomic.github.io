@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1787
+work_count: 1789
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1733,6 +1733,13 @@ works:
     date: '2026-11-17'
     code: 458234
     url: /works/458234/
+  - title: Everyone's Ms.Takizawa
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458624.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 458624
+    url: /works/458624/
   - title: Goblin's Slaves
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458652.jpg
@@ -5811,6 +5818,13 @@ works:
     date: '2026-11-12'
     code: 638600
     url: /works/638600/
+  - title: Feb 14th
+    author: ohkohaku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638623.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 638623
+    url: /works/638623/
   - title: Please Take It Out! After
     author: ramanda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638685.jpg

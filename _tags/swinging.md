@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swinging"
-work_count: 53
+work_count: 54
 works:
   - title: Uragiri no Ai wa Mitsu no Aji | Treacherous Love Tastes Like Honey
     author: cuzukago
@@ -342,6 +342,13 @@ works:
     date: '2026-10-26'
     code: 690849
     url: /works/690849/
+  - title: Hitozuma Najimi -Dakareru Tsuma o Mite-
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692927.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 692927
+    url: /works/692927/
   - title: Ano Toki Yatte Okeba, Ore no Datta no ni | If I'd Had My Way Back Then, She
       Would Have Been Mine
     author: tokumei-kitsutsuki

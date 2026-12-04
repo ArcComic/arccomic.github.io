@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru-oh"
-work_count: 77
+work_count: 78
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -513,6 +513,13 @@ works:
     date: '2026-10-26'
     code: 690849
     url: /works/690849/
+  - title: Hitozuma Najimi -Dakareru Tsuma o Mite-
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692927.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 692927
+    url: /works/692927/
   - title: Yarisa no Onna ga Zenin Ore no Sei de Nuketa node Batsu toshite Ore ga Onna
       ni Naru Hanashi | A story about how all the girls in the "Hookup Circle" quit
       because of me, so as punishment, I got turned into a Girl.

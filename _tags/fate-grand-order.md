@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fate grand order"
-work_count: 21
+work_count: 22
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -88,6 +88,13 @@ works:
     date: '2026-11-28'
     code: 499937
     url: /works/499937/
+  - title: Feb 14th
+    author: ohkohaku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638623.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 638623
+    url: /works/638623/
   - title: Uchi no Kiyohime wa Mama 2 | My Kiyohime is a Mommy 2
     author: mameko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/664666.jpg

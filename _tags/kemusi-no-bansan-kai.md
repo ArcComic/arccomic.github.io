@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kemusi no bansan kai"
-work_count: 9
+work_count: 10
 works:
   - title: Kokuhaku -Muteikou na Osananajimi- | Confession - A Childhood Friend Who
       Has No Resistance -
@@ -62,6 +62,13 @@ works:
     date: '2026-10-26'
     code: 690875
     url: /works/690875/
+  - title: Hitozuma Najimi -Dakareru Tsuma o Mite-
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692927.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 692927
+    url: /works/692927/
   - title: 'Kyuukyoku no Dinner Shokusareru Hitozuma | The Ultimate Dinner: Devoured
       Housewife'
     author: kemusi-no-bansan-kai

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2110
+work_count: 2113
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1986,6 +1986,13 @@ works:
     date: '2026-11-17'
     code: 458234
     url: /works/458234/
+  - title: Everyone's Ms.Takizawa
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458624.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 458624
+    url: /works/458624/
   - title: Goblin's Slaves
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458652.jpg
@@ -6851,6 +6858,13 @@ works:
     date: '2026-11-12'
     code: 638600
     url: /works/638600/
+  - title: Feb 14th
+    author: ohkohaku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638623.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 638623
+    url: /works/638623/
   - title: Please Take It Out! After
     author: ramanda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638685.jpg
@@ -14349,6 +14363,13 @@ works:
     date: '2026-11-25'
     code: 692844
     url: /works/692844/
+  - title: Hitozuma Najimi -Dakareru Tsuma o Mite-
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692927.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 692927
+    url: /works/692927/
   - title: Oshiego no Downer Gal ni Shitsudo Takame ni Semeotosarechau Hanashi
     author: ayujiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/693054.jpg

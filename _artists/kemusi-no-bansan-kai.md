@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "kemusi-no-bansan-kai"
-work_count: 7
+work_count: 8
 works:
   - title: Omae no Kaa-chan Kirei da na - Dakasero yo | Let Me Have Sex with Your Beautiful
       Mom
@@ -41,6 +41,12 @@ works:
     date: '2026-10-26'
     code: 690875
     url: /works/690875/
+  - title: Hitozuma Najimi -Dakareru Tsuma o Mite-
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692927.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 692927
+    url: /works/692927/
   - title: 'Kyuukyoku no Dinner Shokusareru Hitozuma | The Ultimate Dinner: Devoured
       Housewife'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696240.jpg

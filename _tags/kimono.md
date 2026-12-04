@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kimono"
-work_count: 80
+work_count: 81
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -561,6 +561,13 @@ works:
     date: '2026-10-28'
     code: 691374
     url: /works/691374/
+  - title: Hitozuma Najimi -Dakareru Tsuma o Mite-
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692927.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 692927
+    url: /works/692927/
   - title: Moto SeFri no Ichihara ga Nigashite Kurenai | My Ex-Sex Friend Won't Let
       Me Go
     author: kyapefuro

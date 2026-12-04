@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 560
+work_count: 561
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -3345,6 +3345,13 @@ works:
     date: '2026-10-28'
     code: 691662
     url: /works/691662/
+  - title: Hitozuma Najimi -Dakareru Tsuma o Mite-
+    author: kemusi-no-bansan-kai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692927.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 692927
+    url: /works/692927/
   - title: Zutto Suki datta Onee-san ga Zenshin Jiko Kaihatsu-zumi no Shojo Miboujin
       ni natteta Hanashi | The Onee-san I’ve Always Loved Became a Virgin Widow Who
       Had Fully Cultivated Her Own Body

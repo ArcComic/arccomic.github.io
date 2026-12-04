@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "very long hair"
-work_count: 101
+work_count: 102
 works:
   - title: Otakuhime to Ichaicha Furo | Otakuhime and the Lovey-Dovey Bath
     author: hijiri-tsukasa
@@ -237,6 +237,13 @@ works:
     date: '2026-09-12'
     code: 637252
     url: /works/637252/
+  - title: Feb 14th
+    author: ohkohaku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638623.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 638623
+    url: /works/638623/
   - title: Idol no Kimi no Tonari no Boku 2
     author: negoya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640988.jpg

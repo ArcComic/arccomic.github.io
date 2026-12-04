@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "business suit"
-work_count: 131
+work_count: 132
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -249,6 +249,13 @@ works:
     date: '2026-04-27'
     code: 452482
     url: /works/452482/
+  - title: Everyone's Ms.Takizawa
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458624.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 458624
+    url: /works/458624/
   - title: Ayamachi Soshite Mata Ayamachi...
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464770.jpg

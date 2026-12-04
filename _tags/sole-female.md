@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1539
+work_count: 1541
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1960,6 +1960,13 @@ works:
     date: '2026-10-08'
     code: 457980
     url: /works/457980/
+  - title: Everyone's Ms.Takizawa
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458624.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 458624
+    url: /works/458624/
   - title: Nearest To Real LOVE “The Great Escape” Al~The Secret second season~
     author: ozaki-miray
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458866.jpg
@@ -5565,6 +5572,13 @@ works:
     date: '2026-10-08'
     code: 638323
     url: /works/638323/
+  - title: Feb 14th
+    author: ohkohaku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638623.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 638623
+    url: /works/638623/
   - title: Rental Kanojo Osawari Shimasu 9 ー Grope-a-Girlfriend 9
     author: yahiro-pochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638696.jpg
