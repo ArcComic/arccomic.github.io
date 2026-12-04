@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1712
+work_count: 1715
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -465,6 +465,13 @@ works:
     date: '2026-04-27'
     code: 357965
     url: /works/357965/
+  - title: Iinchou wa Supponpon
+    author: nanashi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359378.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 359378
+    url: /works/359378/
   - title: Kagesawa Mura no Akai Kagi tada <hottan>
     author: chiba-shuusaku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359864.jpg
@@ -12465,6 +12472,13 @@ works:
     date: '2026-12-02'
     code: 698473
     url: /works/698473/
+  - title: Koukan 2
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698781.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698781
+    url: /works/698781/
   - title: Your sex is due!
     author: st-mya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699062.jpg
@@ -12774,4 +12788,14 @@ works:
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
+  - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
+      Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
+      ~The story of how I got caught using the tall, gal-type girl in my class as my
+      fap material~
+    author: benten-korehito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703030.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 703030
+    url: /works/703030/
 ---

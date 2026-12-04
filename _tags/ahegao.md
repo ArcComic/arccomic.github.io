@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 568
+work_count: 570
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -3901,6 +3901,13 @@ works:
     date: '2026-12-04'
     code: 698780
     url: /works/698780/
+  - title: Koukan 2
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698781.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698781
+    url: /works/698781/
   - title: Souken Shimai ~Anetorare~
     author: neko-samurai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698880.jpg
@@ -4256,6 +4263,16 @@ works:
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
+  - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
+      Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
+      ~The story of how I got caught using the tall, gal-type girl in my class as my
+      fap material~
+    author: benten-korehito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703030.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 703030
+    url: /works/703030/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

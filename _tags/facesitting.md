@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "facesitting"
-work_count: 52
+work_count: 53
 works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
@@ -392,4 +392,14 @@ works:
     date: '2026-11-29'
     code: 701336
     url: /works/701336/
+  - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
+      Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
+      ~The story of how I got caught using the tall, gal-type girl in my class as my
+      fap material~
+    author: benten-korehito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703030.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 703030
+    url: /works/703030/
 ---

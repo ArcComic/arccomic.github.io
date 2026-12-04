@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tomgirl"
-work_count: 33
+work_count: 34
 works:
   - title: Nettori Netorare Ch. 1, 4-9
     author: sena-youtarou
@@ -244,4 +244,14 @@ works:
     date: '2026-11-14'
     code: 696693
     url: /works/696693/
+  - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
+      Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
+      ~The story of how I got caught using the tall, gal-type girl in my class as my
+      fap material~
+    author: benten-korehito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703030.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 703030
+    url: /works/703030/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 585
+work_count: 586
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4170,6 +4170,13 @@ works:
     date: '2026-12-04'
     code: 698780
     url: /works/698780/
+  - title: Koukan 2
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698781.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698781
+    url: /works/698781/
   - title: Souken Shimai ~Anetorare~
     author: neko-samurai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698880.jpg

@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "yukime-daifuku"
-work_count: 2
+work_count: 3
 works:
   - title: Koukan 3
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698236.jpg
@@ -15,4 +15,10 @@ works:
     date: '2026-12-04'
     code: 698780
     url: /works/698780/
+  - title: Koukan 2
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698781.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698781
+    url: /works/698781/
 ---

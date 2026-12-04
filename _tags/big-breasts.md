@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1806
+work_count: 1809
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -809,6 +809,13 @@ works:
     date: '2026-04-27'
     code: 357965
     url: /works/357965/
+  - title: Iinchou wa Supponpon
+    author: nanashi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359378.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 359378
+    url: /works/359378/
   - title: Haruranman - Spring Bloom
     author: arima-kouichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/360465.jpg
@@ -12890,6 +12897,13 @@ works:
     date: '2026-12-04'
     code: 698780
     url: /works/698780/
+  - title: Koukan 2
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698781.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698781
+    url: /works/698781/
   - title: Souken Shimai ~Anetorare~
     author: neko-samurai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698880.jpg
@@ -13361,6 +13375,16 @@ works:
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
+  - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
+      Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
+      ~The story of how I got caught using the tall, gal-type girl in my class as my
+      fap material~
+    author: benten-korehito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703030.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 703030
+    url: /works/703030/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg
