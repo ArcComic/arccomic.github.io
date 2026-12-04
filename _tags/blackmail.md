@@ -421,7 +421,7 @@ works:
       being defiled by a playboy.
     author: sora-paprika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516792.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-04'
     code: 516792
     url: /works/516792/

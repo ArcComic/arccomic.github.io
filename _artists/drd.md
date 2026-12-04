@@ -23,7 +23,7 @@ works:
     url: /works/504150/
   - title: Betrayal And Frenzy In A Club
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508894.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-04'
     code: 508894
     url: /works/508894/

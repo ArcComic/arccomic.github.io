@@ -984,7 +984,7 @@ works:
   - title: FUTACOLO CO -MAMASAN-
     author: shakuhachi-nameko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/321405.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-04'
     code: 321405
     url: /works/321405/
@@ -4083,7 +4083,7 @@ works:
       being defiled by a playboy.
     author: sora-paprika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516792.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-04'
     code: 516792
     url: /works/516792/
@@ -7088,7 +7088,7 @@ works:
   - title: Ingyaku Appli - In-gyaku Application
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613911.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 613911
     url: /works/613911/
@@ -7133,7 +7133,7 @@ works:
   - title: Akuratsu Reijou Gyakuten Choukyou
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614475.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-04'
     code: 614475
     url: /works/614475/
@@ -10473,7 +10473,7 @@ works:
       them into fuckdolls~
     author: kemusi-no-bansan-kai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655800.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 655800
     url: /works/655800/
@@ -17801,7 +17801,7 @@ works:
   - title: Koukan 3
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698236.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 698236
     url: /works/698236/

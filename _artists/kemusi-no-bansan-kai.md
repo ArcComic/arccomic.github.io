@@ -14,7 +14,7 @@ works:
       de Seishori | Insta Sex Next To The Oblivious Protagonist ~Using perception inhibition
       them into fuckdolls~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655800.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 655800
     url: /works/655800/
