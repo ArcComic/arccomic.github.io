@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kemonomimi"
-work_count: 65
+work_count: 66
 works:
   - title: Datenshi Corruption II
     author: napo
@@ -87,6 +87,13 @@ works:
     date: '2026-12-04'
     code: 567076
     url: /works/567076/
+  - title: Honne o Kikasete | Show your true self
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597729.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 597729
+    url: /works/597729/
   - title: Zako Manko SeFri no Kurosaki-san
     author: uni-toshiki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606170.jpg

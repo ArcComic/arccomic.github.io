@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 596
+work_count: 597
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -1548,6 +1548,13 @@ works:
     date: '2026-09-30'
     code: 596687
     url: /works/596687/
+  - title: Honne o Kikasete | Show your true self
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597729.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 597729
+    url: /works/597729/
   - title: Shinchou 211 cm no Jirai-kei Joshi ni Nerawarete mou Nigerarenai 2
     author: kinntarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597906.jpg

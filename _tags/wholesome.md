@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 274
+work_count: 275
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -763,6 +763,13 @@ works:
     date: '2026-10-11'
     code: 595981
     url: /works/595981/
+  - title: Honne o Kikasete | Show your true self
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597729.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 597729
+    url: /works/597729/
   - title: Makezu Girai na Osananajimi to H Shoubu suru Hanashi | A story where a Childhood
       Friend that hates Losing has a Sex Battle!
     author: molta

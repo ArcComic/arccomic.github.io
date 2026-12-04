@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "first person perspective"
-work_count: 13
+work_count: 14
 works:
   - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
     author: tomohiro-kai
@@ -46,6 +46,14 @@ works:
     date: '2026-07-16'
     code: 555816
     url: /works/555816/
+  - title: ZenZero Icha Love Ero Goudou "ZenEro" Vol.2 | Zenless Zone Zero Lovey-Dovey
+      Erotic Anthology "ZenEro" Vol.2
+    author: marugoshi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596358.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 596358
+    url: /works/596358/
   - title: 'Bijutsubu Harem Katsudou Nisshi ~Senpai no Slump Kaishou ni Kyouryoku shitara,
       Ikioi de 3P suru Koto ni Natta Hanashi~ | Art Club Harem Activity Log: How Helping
       My Senior Get Over Her Slump Led to a Threesome in the Heat of the Moment'

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "muscle"
-work_count: 206
+work_count: 207
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -454,6 +454,13 @@ works:
     date: '2026-04-25'
     code: 593112
     url: /works/593112/
+  - title: Honne o Kikasete | Show your true self
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597729.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 597729
+    url: /works/597729/
   - title: Cool na Niizuma to no Shinkon Seikatsu wa Amari ni mo... Yarashikatta  |
       Our Kinky Newlywed Life Vol. 1-3
     author: nanakusa-amane

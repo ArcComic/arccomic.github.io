@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tail"
-work_count: 34
+work_count: 35
 works:
   - title: CHOCO x LOVE
     author: highlow
@@ -10,6 +10,13 @@ works:
     date: '2026-07-09'
     code: 317673
     url: /works/317673/
+  - title: Honne o Kikasete | Show your true self
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597729.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 597729
+    url: /works/597729/
   - title: Shadow Misunderstanding Yuko
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/637478.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1549
+work_count: 1551
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4456,6 +4456,13 @@ works:
     date: '2026-11-21'
     code: 597610
     url: /works/597610/
+  - title: Honne o Kikasete | Show your true self
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597729.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 597729
+    url: /works/597729/
   - title: Hajimete no DomiSub ~Match App de Mitsuketa Goshujin-sama ni Jinsei Bukkowashite
       Moraimasu~
     author: nemui-neru
@@ -11475,6 +11482,14 @@ works:
     date: '2026-12-03'
     code: 702670
     url: /works/702670/
+  - title: Ore no Itoshi no Otonashii Yome-chan o An An Iwaseteenda! | Make My Beloved
+      Gentle Wife-chan Moan "An An"!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702756.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702756
+    url: /works/702756/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

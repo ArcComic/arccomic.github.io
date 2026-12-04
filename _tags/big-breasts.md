@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1804
+work_count: 1806
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4377,6 +4377,14 @@ works:
     date: '2026-10-12'
     code: 596275
     url: /works/596275/
+  - title: ZenZero Icha Love Ero Goudou "ZenEro" Vol.2 | Zenless Zone Zero Lovey-Dovey
+      Erotic Anthology "ZenEro" Vol.2
+    author: marugoshi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596358.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 596358
+    url: /works/596358/
   - title: Ai no Omoi Kanojo wa Boku no Tame ni Hamedori o Tottekitekureru | My obsessively
       devoted girlfriend records a sex video for me
     author: gamogamo
@@ -13345,6 +13353,14 @@ works:
     date: '2026-12-04'
     code: 702753
     url: /works/702753/
+  - title: Ore no Itoshi no Otonashii Yome-chan o An An Iwaseteenda! | Make My Beloved
+      Gentle Wife-chan Moan "An An"!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702756.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 702756
+    url: /works/702756/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

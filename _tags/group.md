@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 406
+work_count: 407
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -870,6 +870,14 @@ works:
     date: '2026-03-05'
     code: 593456
     url: /works/593456/
+  - title: ZenZero Icha Love Ero Goudou "ZenEro" Vol.2 | Zenless Zone Zero Lovey-Dovey
+      Erotic Anthology "ZenEro" Vol.2
+    author: marugoshi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596358.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 596358
+    url: /works/596358/
   - title: Geriatric Dragons dogma
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596562.jpg

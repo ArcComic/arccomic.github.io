@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pantyhose"
-work_count: 124
+work_count: 125
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -452,6 +452,14 @@ works:
     date: '2026-03-08'
     code: 593017
     url: /works/593017/
+  - title: ZenZero Icha Love Ero Goudou "ZenEro" Vol.2 | Zenless Zone Zero Lovey-Dovey
+      Erotic Anthology "ZenEro" Vol.2
+    author: marugoshi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596358.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 596358
+    url: /works/596358/
   - title: Seishun to Backyard | The Youth and The Backyard
     author: mokuyama-hito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598084.jpg

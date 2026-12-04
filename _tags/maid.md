@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "maid"
-work_count: 75
+work_count: 76
 works:
   - title: Maid no Oshigoto. II | Maid's Work II
     author: alexi-laiho
@@ -147,6 +147,14 @@ works:
     date: '2026-10-17'
     code: 593158
     url: /works/593158/
+  - title: ZenZero Icha Love Ero Goudou "ZenEro" Vol.2 | Zenless Zone Zero Lovey-Dovey
+      Erotic Anthology "ZenEro" Vol.2
+    author: marugoshi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596358.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 596358
+    url: /works/596358/
   - title: Side Sex
     author: nekoi-mie
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598715.jpg

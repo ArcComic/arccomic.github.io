@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "goudoushi"
-work_count: 6
+work_count: 7
 works:
   - title: Itsutsugo-chan wa Ecchi ga Shitai | The Quintuplets Wanna Have Sex
     author: alp
@@ -25,6 +25,14 @@ works:
     date: '2026-09-23'
     code: 568114
     url: /works/568114/
+  - title: ZenZero Icha Love Ero Goudou "ZenEro" Vol.2 | Zenless Zone Zero Lovey-Dovey
+      Erotic Anthology "ZenEro" Vol.2
+    author: marugoshi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596358.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 596358
+    url: /works/596358/
   - title: Coral no Megumi de Nyotaika Shita Senyuu to xxx Suru Hon | Blessings of the
       Coral
     author: ringo-club
