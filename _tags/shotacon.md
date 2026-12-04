@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shotacon"
-work_count: 212
+work_count: 213
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -1015,6 +1015,13 @@ works:
     date: '2026-10-21'
     code: 655991
     url: /works/655991/
+  - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
+    author: kemuri-haku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 656324
+    url: /works/656324/
   - title: Akogare no Oppai wa Ane no Aji
     author: emine-kendama
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/657256.jpg

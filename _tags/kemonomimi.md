@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kemonomimi"
-work_count: 64
+work_count: 65
 works:
   - title: Datenshi Corruption II
     author: napo
@@ -168,6 +168,13 @@ works:
     date: '2026-05-10'
     code: 649111
     url: /works/649111/
+  - title: Okane Daisuki 2 | I Love Money 2
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649999.jpg
+    rating: 4.4
+    date: '2026-12-04'
+    code: 649999
+    url: /works/649999/
   - title: Boku ga TS Saserarete, Shiawasena Mesu Neko Toshite Kawareru Hanashi | The
       Story of How I Was Turned into a TS Woman and Kept as a Happy Female Cat
     author: hoshino-iro

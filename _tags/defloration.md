@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defloration"
-work_count: 351
+work_count: 352
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -1727,6 +1727,13 @@ works:
     date: '2026-09-30'
     code: 655660
     url: /works/655660/
+  - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
+    author: kemuri-haku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 656324
+    url: /works/656324/
   - title: How the Gloomy Me Took Charge of my Own Life by Becoming a Hostess
     author: shikabanekamo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656419.jpg

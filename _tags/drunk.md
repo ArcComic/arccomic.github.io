@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "drunk"
-work_count: 74
+work_count: 75
 works:
   - title: Birthday
     author: hashiba-yachi
@@ -410,6 +410,13 @@ works:
     date: '2026-10-20'
     code: 667150
     url: /works/667150/
+  - title: Hitozuma ni Natta Osananajimi wo 「Nandemo Ken」de Daita Natsu
+    author: special-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672171.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 672171
+    url: /works/672171/
   - title: Yopparai Nee-chan no Jinsei ga Kouten suru Koudou Henyou | Behavioral Transformation
       That Turns the Life of a Drunk Lady Around
     author: toshiue-onee-san-tengoku

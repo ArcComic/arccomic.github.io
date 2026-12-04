@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pixie cut"
-work_count: 142
+work_count: 143
 works:
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
@@ -476,6 +476,13 @@ works:
     date: '2026-05-07'
     code: 648310
     url: /works/648310/
+  - title: Okane Daisuki 2 | I Love Money 2
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649999.jpg
+    rating: 4.4
+    date: '2026-12-04'
+    code: 649999
+    url: /works/649999/
   - title: Cool-kei Dansou Onna ni Kanojo Netorareta kara, Wakarasete Yatta 2
     author: kurukuru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651338.jpg

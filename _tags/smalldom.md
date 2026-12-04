@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "smalldom"
-work_count: 46
+work_count: 47
 works:
   - title: Isekai no Onnatachi 2.0 [English] =LWB=
     author: butachang
@@ -148,6 +148,13 @@ works:
     date: '2026-08-21'
     code: 655421
     url: /works/655421/
+  - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
+    author: kemuri-haku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 656324
+    url: /works/656324/
   - title: Ippai Waketene | Share a Whole Lot With Me.
     author: kuroshiro-neko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660522.jpg

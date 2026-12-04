@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "public use"
-work_count: 22
+work_count: 24
 works:
   - title: Watashi no Haizoku Saki wa Seishori-ka ~Kenshuu Hen~ | My Assignment is in
       the Sexual Relief Department ~Training Chapter~
@@ -19,6 +19,13 @@ works:
     date: '2026-11-10'
     code: 469644
     url: /works/469644/
+  - title: Bunny Girl 1-2
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/511252.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 511252
+    url: /works/511252/
   - title: About the New President of the Disciplinary Committee's Huge Tits 2
     author: try
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516219.jpg
@@ -117,6 +124,13 @@ works:
     date: '2026-07-16'
     code: 655498
     url: /works/655498/
+  - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
+    author: kemuri-haku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 656324
+    url: /works/656324/
   - title: Tonikaku Sex ga Shitai Oba-san, Ryouko | Auntie Ryouko Wants to Have Sex
       Everyday
     author: mokuzou

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 654
+work_count: 655
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -3278,6 +3278,13 @@ works:
     date: '2026-11-12'
     code: 672151
     url: /works/672151/
+  - title: Hitozuma ni Natta Osananajimi wo 「Nandemo Ken」de Daita Natsu
+    author: special-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672171.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 672171
+    url: /works/672171/
   - title: Akogare Senpai ga NTR sareru Hon
     author: seinen-hormone
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672241.jpg

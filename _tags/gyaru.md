@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru"
-work_count: 225
+work_count: 226
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -731,6 +731,13 @@ works:
     date: '2026-11-29'
     code: 649721
     url: /works/649721/
+  - title: Okane Daisuki 2 | I Love Money 2
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649999.jpg
+    rating: 4.4
+    date: '2026-12-04'
+    code: 649999
+    url: /works/649999/
   - title: Sukebe Gal no Cosplayer to Offpako Shiteru Hanashi
     author: inu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650302.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "yuri"
-work_count: 84
+work_count: 85
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -228,6 +228,13 @@ works:
     date: '2026-04-30'
     code: 646967
     url: /works/646967/
+  - title: PRIDE OF MAIDS
+    author: momokumo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647749.jpg
+    rating: 4.6
+    date: '2026-12-04'
+    code: 647749
+    url: /works/647749/
   - title: VR nara Nandemo Ari Jan!
     author: odoru-london
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648334.jpg

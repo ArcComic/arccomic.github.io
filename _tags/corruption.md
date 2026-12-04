@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "corruption"
-work_count: 30
+work_count: 31
 works:
   - title: 'Jujutsu Kaisen: Mahito Mayhem'
     author: mayitgu
@@ -69,6 +69,13 @@ works:
     date: '2026-05-07'
     code: 648384
     url: /works/648384/
+  - title: Okane Daisuki 2 | I Love Money 2
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649999.jpg
+    rating: 4.4
+    date: '2026-12-04'
+    code: 649999
+    url: /works/649999/
   - title: Smoking Hypnosis Season 01
     author: dr-stein
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650361.jpg

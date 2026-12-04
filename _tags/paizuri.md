@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 407
+work_count: 408
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1528,6 +1528,13 @@ works:
     date: '2026-11-29'
     code: 649872
     url: /works/649872/
+  - title: Okane Daisuki 2 | I Love Money 2
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649999.jpg
+    rating: 4.4
+    date: '2026-12-04'
+    code: 649999
+    url: /works/649999/
   - title: Tomodachi no Mama ga Boku no Dekachin de Ikimakutta Omoide
     author: rk-2
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650138.jpg

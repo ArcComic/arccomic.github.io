@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal intercourse"
-work_count: 140
+work_count: 141
 works:
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
@@ -356,6 +356,13 @@ works:
     date: '2026-05-01'
     code: 647315
     url: /works/647315/
+  - title: PRIDE OF MAIDS
+    author: momokumo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647749.jpg
+    rating: 4.6
+    date: '2026-12-04'
+    code: 647749
+    url: /works/647749/
   - title: Otaku ni Yasashii Gal wa Aitsu no Kanojo | A Gal Who's Kind to Otaku Is That
       Guy's Girlfriend
     author: yamamoto

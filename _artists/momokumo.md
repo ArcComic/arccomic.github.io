@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "momokumo"
-work_count: 2
+work_count: 3
 works:
   - title: Zoku Kunikida Senpai no Kakushigoto | Kunikida Senpai's Secret ・Continued
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/533325.jpg
@@ -17,4 +17,10 @@ works:
     date: '2026-02-26'
     code: 632523
     url: /works/632523/
+  - title: PRIDE OF MAIDS
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647749.jpg
+    rating: 4.6
+    date: '2026-12-04'
+    code: 647749
+    url: /works/647749/
 ---

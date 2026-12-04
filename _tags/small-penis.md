@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "small penis"
-work_count: 45
+work_count: 46
 works:
   - title: Toshoshitsu no Kanojo 3~Seiso na Kimi ga Ochiru made~
     author: ame-arare
@@ -198,6 +198,13 @@ works:
     date: '2026-10-21'
     code: 655991
     url: /works/655991/
+  - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
+    author: kemuri-haku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 656324
+    url: /works/656324/
   - title: Boku to Onee-san no Natsu wa Mada Hajimatta Bakari | My Summer Story Has
       Just Begun
     author: gustav

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "muscle"
-work_count: 205
+work_count: 206
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -197,6 +197,13 @@ works:
     date: '2026-10-03'
     code: 509578
     url: /works/509578/
+  - title: Bunny Girl 1-2
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/511252.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 511252
+    url: /works/511252/
   - title: Watashi, Gitei no Are de… Kanji teru!~ Aniki yori Dekakute Iidaro 1-3 | I'm
       Feeling... My Brother-in-Law's Cock! 〜I'm Bigger Than My Brother's, Aren't I?
       ch.1-3

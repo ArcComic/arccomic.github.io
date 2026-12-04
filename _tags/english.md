@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2581
+work_count: 2586
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4033,6 +4033,13 @@ works:
     date: '2026-11-25'
     code: 510790
     url: /works/510790/
+  - title: Bunny Girl 1-2
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/511252.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 511252
+    url: /works/511252/
   - title: Hitozuma Volley-bu no Asedaku SEX ~Shower Abinagara Micchaku Shichau? 1-2
       | Married Women's Volleyball Club Sweaty Sex - We're Being Glued Together While
       Taking A Shower? 1-2
@@ -9640,6 +9647,13 @@ works:
     date: '2026-05-04'
     code: 647740
     url: /works/647740/
+  - title: PRIDE OF MAIDS
+    author: momokumo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647749.jpg
+    rating: 4.6
+    date: '2026-12-04'
+    code: 647749
+    url: /works/647749/
   - title: Ueno-kun wa Kaihatsu-zumi Dai 77 wa | Ueno-kun Has Been Developed Chapter
       77
     author: nakaura
@@ -9967,6 +9981,13 @@ works:
     date: '2026-12-04'
     code: 649900
     url: /works/649900/
+  - title: Okane Daisuki 2 | I Love Money 2
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649999.jpg
+    rating: 4.4
+    date: '2026-12-04'
+    code: 649999
+    url: /works/649999/
   - title: Tomodachi no Mama ga Boku no Dekachin de Ikimakutta Omoide
     author: rk-2
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650138.jpg
@@ -10771,6 +10792,13 @@ works:
     date: '2026-08-18'
     code: 656319
     url: /works/656319/
+  - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
+    author: kemuri-haku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 656324
+    url: /works/656324/
   - title: How the Gloomy Me Took Charge of my Own Life by Becoming a Hostess
     author: shikabanekamo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656419.jpg
@@ -12604,6 +12632,13 @@ works:
     date: '2026-09-18'
     code: 672154
     url: /works/672154/
+  - title: Hitozuma ni Natta Osananajimi wo 「Nandemo Ken」de Daita Natsu
+    author: special-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672171.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 672171
+    url: /works/672171/
   - title: Akogare Senpai ga NTR sareru Hon
     author: seinen-hormone
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672241.jpg

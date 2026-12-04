@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mmf threesome"
-work_count: 112
+work_count: 114
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -184,6 +184,13 @@ works:
     date: '2026-12-04'
     code: 508894
     url: /works/508894/
+  - title: Bunny Girl 1-2
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/511252.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 511252
+    url: /works/511252/
   - title: Bitch Mama no Kekkon Riyuu
     author: aoyama-akira
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/512473.jpg
@@ -423,6 +430,13 @@ works:
     date: '2026-07-16'
     code: 655498
     url: /works/655498/
+  - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
+    author: kemuri-haku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 656324
+    url: /works/656324/
   - title: 'Chinmake Kouman Okugata-sama | Haughty Housewives: Defeated by Dick'
     author: minamida-usuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/657459.jpg

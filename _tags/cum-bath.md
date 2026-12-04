@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cum bath"
-work_count: 5
+work_count: 6
 works:
   - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | The Story About
       Masturbating Together With the Friend Who Sits Next to Me
@@ -19,6 +19,13 @@ works:
     date: '2026-05-07'
     code: 648414
     url: /works/648414/
+  - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
+    author: kemuri-haku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 656324
+    url: /works/656324/
   - title: Kakutouka na Otokonoko!
     author: yuruyakatou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686448.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "father"
-work_count: 3
+work_count: 4
 works:
   - title: Uchi de wa Kazoku Sex wa Joushiki Rashii | In My House, Family Sex Is the
       Norm
@@ -11,6 +11,13 @@ works:
     date: '2026-11-10'
     code: 469644
     url: /works/469644/
+  - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
+    author: kemuri-haku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 656324
+    url: /works/656324/
   - title: Metamorphosis Chapter 3
     author: shindol
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/664216.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "remora works"
-work_count: 5
+work_count: 6
 works:
   - title: FUTACOLO CO -MAMASAN-
     author: shakuhachi-nameko
@@ -24,6 +24,13 @@ works:
     date: '2026-09-22'
     code: 569267
     url: /works/569267/
+  - title: PRIDE OF MAIDS
+    author: momokumo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647749.jpg
+    rating: 4.6
+    date: '2026-12-04'
+    code: 647749
+    url: /works/647749/
   - title: LESFES CO SIDE STORIES Remote Days
     author: shakuhachi-nameko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649307.jpg

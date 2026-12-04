@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "spitroast"
-work_count: 5
+work_count: 6
 works:
   - title: Natsu Asobi | Summer Play
     author: ame-arare
@@ -31,6 +31,13 @@ works:
     date: '2026-04-27'
     code: 646146
     url: /works/646146/
+  - title: Okane Daisuki 2 | I Love Money 2
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649999.jpg
+    rating: 4.4
+    date: '2026-12-04'
+    code: 649999
+    url: /works/649999/
   - title: A story about a shy childhood friend who can’t say no and ends up being put
       in charge of handling sexual needs.
     author: sakurayu-hal

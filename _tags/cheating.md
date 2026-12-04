@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 583
+work_count: 584
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3074,6 +3074,13 @@ works:
     date: '2026-11-12'
     code: 672151
     url: /works/672151/
+  - title: Hitozuma ni Natta Osananajimi wo 「Nandemo Ken」de Daita Natsu
+    author: special-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672171.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 672171
+    url: /works/672171/
   - title: Boku-tachi Mama to Yattemasu
     author: ameto-yuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672450.jpg

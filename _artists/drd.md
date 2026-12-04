@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "drd"
-work_count: 4
+work_count: 5
 works:
   - title: Everyone's Ms.Takizawa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/458624.jpg
@@ -27,4 +27,10 @@ works:
     date: '2026-12-04'
     code: 508894
     url: /works/508894/
+  - title: Bunny Girl 1-2
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/511252.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 511252
+    url: /works/511252/
 ---

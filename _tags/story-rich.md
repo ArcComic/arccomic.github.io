@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story rich"
-work_count: 8
+work_count: 9
 works:
   - title: Konki Girigiri Sister, Semete Shojo wo Sutetai | If I Can't Be Married At
       Least Let Me Quit Being a Virgin
@@ -54,6 +54,13 @@ works:
     date: '2026-05-01'
     code: 646757
     url: /works/646757/
+  - title: Hitozuma ni Natta Osananajimi wo 「Nandemo Ken」de Daita Natsu
+    author: special-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672171.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 672171
+    url: /works/672171/
   - title: '"Sekai no Owarix" o Shiyou | Let''s have "end-of-the-world sex."'
     author: yonayona
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696362.jpg

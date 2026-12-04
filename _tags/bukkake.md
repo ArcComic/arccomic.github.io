@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bukkake"
-work_count: 63
+work_count: 64
 works:
   - title: Chibo Soukan Ch.1-3
     author: natsu-no-oyatsu
@@ -172,6 +172,13 @@ works:
     date: '2026-05-10'
     code: 649068
     url: /works/649068/
+  - title: Okane Daisuki 2 | I Love Money 2
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649999.jpg
+    rating: 4.4
+    date: '2026-12-04'
+    code: 649999
+    url: /works/649999/
   - title: Onee-san to Ecchi na Koto o Ippai suru Hanashi | The Story of How I End up
       Having Lots of Sex with an Older Girl
     author: sanshoku-nerune

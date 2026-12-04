@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gang rape"
-work_count: 12
+work_count: 14
 works:
   - title: Shitsurakuen | Paradise Lost
     author: group
@@ -10,6 +10,13 @@ works:
     date: '2026-09-15'
     code: 463749
     url: /works/463749/
+  - title: Bunny Girl 1-2
+    author: drd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/511252.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 511252
+    url: /works/511252/
   - title: Daisuki Datta Onii-chan | My Once Beloved Older Cousin
     author: minakami-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/644495.jpg
@@ -31,6 +38,13 @@ works:
     date: '2026-05-10'
     code: 649068
     url: /works/649068/
+  - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
+    author: kemuri-haku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 656324
+    url: /works/656324/
   - title: Shoujo Baishun Shima | Girl Prostitution Island
     author: nada-shio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662647.jpg
