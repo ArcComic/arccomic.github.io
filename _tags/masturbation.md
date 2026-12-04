@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 251
+work_count: 252
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -1783,6 +1783,13 @@ works:
     date: '2026-11-21'
     code: 698640
     url: /works/698640/
+  - title: Koukan
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698780.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698780
+    url: /works/698780/
   - title: 1Shuukan Gyaku Netorare -Kanojo no Haha ni Seiheki o Kuruwasareta Boku-
     author: shrimp-cake
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698893.jpg

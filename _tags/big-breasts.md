@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1800
+work_count: 1802
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -7385,6 +7385,15 @@ works:
     date: '2026-08-25'
     code: 655205
     url: /works/655205/
+  - title: Otatomo ga Razoku Datte Kedo Osouwanai Yakusoku de Tomatta Kekka | My Otaku
+      Friend is a Nudist But She'll Let Me Stay Over At Her House If I Promise Not to
+      Fuck Her
+    author: hikarino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655284.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 655284
+    url: /works/655284/
   - title: Haha to Osake Nondara erai Kotoninarimashita
     author: matsumoto-jikyuuryoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655291.jpg
@@ -12859,6 +12868,13 @@ works:
     date: '2026-11-21'
     code: 698681
     url: /works/698681/
+  - title: Koukan
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698780.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698780
+    url: /works/698780/
   - title: Souken Shimai ~Anetorare~
     author: neko-samurai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698880.jpg

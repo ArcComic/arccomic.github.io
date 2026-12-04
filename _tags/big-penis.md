@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 460
+work_count: 462
 works:
   - title: Tsuma no Imouto no Danna ga Ie ni Kiteiruyoudesu | My Sister-In-Law's Husband
       is Over
@@ -1487,6 +1487,15 @@ works:
     date: '2026-09-25'
     code: 654681
     url: /works/654681/
+  - title: Otatomo ga Razoku Datte Kedo Osouwanai Yakusoku de Tomatta Kekka | My Otaku
+      Friend is a Nudist But She'll Let Me Stay Over At Her House If I Promise Not to
+      Fuck Her
+    author: hikarino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655284.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 655284
+    url: /works/655284/
   - title: I cannot believe a Longtime Fan such as myself is getting my Clit Teased
       by my Fave...
     author: toyama-tonari
@@ -3103,6 +3112,13 @@ works:
     date: '2026-11-21'
     code: 698681
     url: /works/698681/
+  - title: Koukan
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698780.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698780
+    url: /works/698780/
   - title: Souken Shimai ~Anetorare~
     author: neko-samurai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698880.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pubic stubble"
-work_count: 13
+work_count: 14
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -93,6 +93,15 @@ works:
     date: '2026-11-17'
     code: 650647
     url: /works/650647/
+  - title: Otatomo ga Razoku Datte Kedo Osouwanai Yakusoku de Tomatta Kekka | My Otaku
+      Friend is a Nudist But She'll Let Me Stay Over At Her House If I Promise Not to
+      Fuck Her
+    author: hikarino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655284.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 655284
+    url: /works/655284/
   - title: Natsu Pi!
     author: iku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/695467.jpg

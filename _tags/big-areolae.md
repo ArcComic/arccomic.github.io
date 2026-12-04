@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big areolae"
-work_count: 189
+work_count: 190
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1282,6 +1282,13 @@ works:
     date: '2026-12-02'
     code: 698473
     url: /works/698473/
+  - title: Koukan
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698780.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698780
+    url: /works/698780/
   - title: Koi 4 | Pre-Six Eyes & Limitless Satoru Gojo 5P with Yuki, Riko, Tsumiki,
       and Maki
     author: azukiko

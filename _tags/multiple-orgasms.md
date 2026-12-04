@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multiple orgasms"
-work_count: 180
+work_count: 181
 works:
   - title: Rako Slip!
     author: bujidearu
@@ -715,6 +715,15 @@ works:
     date: '2026-09-07'
     code: 654638
     url: /works/654638/
+  - title: Otatomo ga Razoku Datte Kedo Osouwanai Yakusoku de Tomatta Kekka | My Otaku
+      Friend is a Nudist But She'll Let Me Stay Over At Her House If I Promise Not to
+      Fuck Her
+    author: hikarino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655284.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 655284
+    url: /works/655284/
   - title: I cannot believe a Longtime Fan such as myself is getting my Clit Teased
       by my Fave...
     author: toyama-tonari

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 564
+work_count: 565
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -3887,6 +3887,13 @@ works:
     date: '2026-11-21'
     code: 698681
     url: /works/698681/
+  - title: Koukan
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698780.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698780
+    url: /works/698780/
   - title: Souken Shimai ~Anetorare~
     author: neko-samurai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698880.jpg

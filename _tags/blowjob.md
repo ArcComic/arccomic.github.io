@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1085
+work_count: 1087
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -4741,6 +4741,15 @@ works:
     date: '2026-07-07'
     code: 655202
     url: /works/655202/
+  - title: Otatomo ga Razoku Datte Kedo Osouwanai Yakusoku de Tomatta Kekka | My Otaku
+      Friend is a Nudist But She'll Let Me Stay Over At Her House If I Promise Not to
+      Fuck Her
+    author: hikarino
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655284.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 655284
+    url: /works/655284/
   - title: Okini Mesu Mama! - Dress them as you wish.
     author: otsumoon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655339.jpg
@@ -7707,6 +7716,13 @@ works:
     date: '2026-11-21'
     code: 698640
     url: /works/698640/
+  - title: Koukan
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698780.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698780
+    url: /works/698780/
   - title: Souken Shimai ~Anetorare~
     author: neko-samurai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698880.jpg
