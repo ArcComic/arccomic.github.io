@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lingerie"
-work_count: 162
+work_count: 164
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -540,6 +540,13 @@ works:
     date: '2026-04-17'
     code: 612957
     url: /works/612957/
+  - title: ENEN SAISAI
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614766.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 614766
+    url: /works/614766/
   - title: Mousukoshi dake, Konomama de - Stay together for a little longer. + Seishun
       no Tsunagarikata
     author: syoukaki
@@ -666,6 +673,13 @@ works:
     date: '2026-11-29'
     code: 649721
     url: /works/649721/
+  - title: LesFes Co Candid Reporting Vol. 005
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649900.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 649900
+    url: /works/649900/
   - title: REMIND ME & Beautiful Days Without You
     author: 3e
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652639.jpg

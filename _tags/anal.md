@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal"
-work_count: 246
+work_count: 247
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -604,6 +604,13 @@ works:
     date: '2026-09-29'
     code: 614205
     url: /works/614205/
+  - title: ENEN SAISAI
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614766.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 614766
+    url: /works/614766/
   - title: Eroi Koto Igai de Toki o Tomete wa Dame desu yo 2
     author: ohkura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615835.jpg

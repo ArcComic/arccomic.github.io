@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 645
+work_count: 646
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -2959,6 +2959,13 @@ works:
     date: '2026-09-07'
     code: 662766
     url: /works/662766/
+  - title: Zecchou Kenchi Appli 2 ~Kagekika suru Netorare Report~
+    author: sora-paprika
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662767.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 662767
+    url: /works/662767/
   - title: n baito
     author: aka-no-hana
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662797.jpg

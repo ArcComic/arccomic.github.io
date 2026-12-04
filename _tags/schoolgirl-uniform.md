@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 542
+work_count: 544
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1469,6 +1469,13 @@ works:
     date: '2026-09-30'
     code: 612425
     url: /works/612425/
+  - title: hakudaku ni torokeru mesuana [Digital] MTL
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613337.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 613337
+    url: /works/613337/
   - title: Namaiki Papa Katsu Shoujo ni Seisai SEX
     author: ichinomiya-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614675.jpg
@@ -2515,6 +2522,13 @@ works:
     date: '2026-09-19'
     code: 662751
     url: /works/662751/
+  - title: Zecchou Kenchi Appli 2 ~Kagekika suru Netorare Report~
+    author: sora-paprika
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662767.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 662767
+    url: /works/662767/
   - title: Boku to Onee-san no Natsu wa Mada Hajimatta Bakari | My Summer Story Has
       Just Begun
     author: gustav

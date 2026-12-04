@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 220
+work_count: 221
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -449,6 +449,13 @@ works:
     date: '2026-09-29'
     code: 614205
     url: /works/614205/
+  - title: ENEN SAISAI
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614766.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 614766
+    url: /works/614766/
   - title: Hitozuma Max! Oku-sama wa Game & Sex Friend
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614968.jpg

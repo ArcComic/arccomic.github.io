@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 395
+work_count: 397
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -761,6 +761,13 @@ works:
     date: '2026-09-25'
     code: 564863
     url: /works/564863/
+  - title: Okane Daisuki 1.5 | I Love Money 1.5
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 567076
+    url: /works/567076/
   - title: Boku Swap Ane ~Akogare no Onee-chan to Karada o Irekaerareteshimatta Boku~
       | How I Switched Bodies With My Dear Onee-chan
     author: siina-yuuki
@@ -944,6 +951,13 @@ works:
     date: '2026-09-29'
     code: 614205
     url: /works/614205/
+  - title: ENEN SAISAI
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614766.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 614766
+    url: /works/614766/
   - title: Hitozuma Max! Oku-sama wa Game & Sex Friend
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614968.jpg

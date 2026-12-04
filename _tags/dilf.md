@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dilf"
-work_count: 283
+work_count: 285
 works:
   - title: Adoration
     author: kishizuka-kenji
@@ -801,6 +801,13 @@ works:
     date: '2026-04-30'
     code: 566052
     url: /works/566052/
+  - title: Okane Daisuki 1.5 | I Love Money 1.5
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 567076
+    url: /works/567076/
   - title: Hitozuma Netorare Sugano Hinako Hen
     author: nerumesian
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/570215.jpg
@@ -1441,6 +1448,13 @@ works:
     date: '2026-09-19'
     code: 662751
     url: /works/662751/
+  - title: Zecchou Kenchi Appli 2 ~Kagekika suru Netorare Report~
+    author: sora-paprika
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662767.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 662767
+    url: /works/662767/
   - title: Natsu Loli Ism Ch. 1-4
     author: molokonomi-hiraya-nobori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/663056.jpg

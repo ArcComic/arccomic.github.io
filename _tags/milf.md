@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 718
+work_count: 720
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -2409,6 +2409,13 @@ works:
     date: '2026-10-08'
     code: 613292
     url: /works/613292/
+  - title: hakudaku ni torokeru mesuana [Digital] MTL
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613337.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 613337
+    url: /works/613337/
   - title: Fuufu Koukan Matching Appli ~DQN na Hitozuma ni Nakadashi Houshi~
     author: hachi-mega
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613739.jpg
@@ -2431,6 +2438,13 @@ works:
     date: '2026-09-29'
     code: 614205
     url: /works/614205/
+  - title: ENEN SAISAI
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614766.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 614766
+    url: /works/614766/
   - title: Hatsujou Amatoro SEX
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614941.jpg

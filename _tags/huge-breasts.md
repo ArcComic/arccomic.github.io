@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 206
+work_count: 207
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -221,6 +221,13 @@ works:
     date: '2026-11-20'
     code: 613265
     url: /works/613265/
+  - title: hakudaku ni torokeru mesuana [Digital] MTL
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613337.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 613337
+    url: /works/613337/
   - title: Hatsujou Amatoro SEX
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614941.jpg

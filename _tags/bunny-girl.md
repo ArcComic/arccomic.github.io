@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bunny girl"
-work_count: 55
+work_count: 57
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -86,6 +86,13 @@ works:
     date: '2026-09-18'
     code: 539663
     url: /works/539663/
+  - title: Okane Daisuki 1.5 | I Love Money 1.5
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 567076
+    url: /works/567076/
   - title: NIKKE Icha Love Ero Goudou "NIKKE☆Lover" | NIKKE Lovey-Dovey Ero Compendium
       "NIKKE☆Lover"
     author: kumakiti
@@ -208,6 +215,13 @@ works:
     date: '2026-09-19'
     code: 662751
     url: /works/662751/
+  - title: Zecchou Kenchi Appli 2 ~Kagekika suru Netorare Report~
+    author: sora-paprika
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662767.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 662767
+    url: /works/662767/
   - title: 'Katabutsu Hitozuma no Karada o Mesu ni Kaeta Shitsudo Takame no Ikkagetsu-kan
       Asedaku Netori Sex | Sweat-Drenched NTR: A Sultry Month Transforming a Prim and
       Proper Wife into a Lustful Woman'

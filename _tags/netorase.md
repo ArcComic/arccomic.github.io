@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorase"
-work_count: 68
+work_count: 69
 works:
   - title: Boku no Netorase Seiheki ni Tsukiatte kureru Kanojo | A Girlfriend Who Plays
       Along with My Cuckold Fetish
@@ -313,6 +313,13 @@ works:
     date: '2026-09-19'
     code: 662751
     url: /works/662751/
+  - title: Zecchou Kenchi Appli 2 ~Kagekika suru Netorare Report~
+    author: sora-paprika
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662767.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 662767
+    url: /works/662767/
   - title: Till Dick Do Us Part
     author: ratatatat74-mr-skull
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/664249.jpg

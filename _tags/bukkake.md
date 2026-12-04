@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bukkake"
-work_count: 62
+work_count: 63
 works:
   - title: Chibo Soukan Ch.1-3
     author: natsu-no-oyatsu
@@ -54,6 +54,13 @@ works:
     date: '2026-04-25'
     code: 562615
     url: /works/562615/
+  - title: Okane Daisuki 1.5 | I Love Money 1.5
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 567076
+    url: /works/567076/
   - title: Zamen Oogui Taikai | The Cum-Binge-Eating Championship
     author: yufuck
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/583437.jpg

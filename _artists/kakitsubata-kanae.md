@@ -1,8 +1,20 @@
 ---
 layout: artist
 artist_name: "kakitsubata-kanae"
-work_count: 1
+work_count: 3
 works:
+  - title: hakudaku ni torokeru mesuana [Digital] MTL
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613337.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 613337
+    url: /works/613337/
+  - title: ENEN SAISAI
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614766.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 614766
+    url: /works/614766/
   - title: Hatsujou Amatoro SEX
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614941.jpg
     rating: 4.7
