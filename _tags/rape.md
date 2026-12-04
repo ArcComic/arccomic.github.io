@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 343
+work_count: 344
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -527,6 +527,14 @@ works:
     date: '2026-11-21'
     code: 485136
     url: /works/485136/
+  - title: Daisuki na Kaa-san to Nakadashi Boshi Soukan | Mother and Son Creampie Incest
+      with his Beloved Mom
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/485525.jpg
+    rating: 4.7
+    date: '2026-12-04'
+    code: 485525
+    url: /works/485525/
   - title: Akogare datta, Sagara-san.
     author: tokyo-gunjo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487275.jpg

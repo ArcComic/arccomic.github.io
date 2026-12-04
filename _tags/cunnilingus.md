@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 302
+work_count: 303
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -349,6 +349,14 @@ works:
     date: '2026-11-29'
     code: 479555
     url: /works/479555/
+  - title: Daisuki na Kaa-san to Nakadashi Boshi Soukan | Mother and Son Creampie Incest
+      with his Beloved Mom
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/485525.jpg
+    rating: 4.7
+    date: '2026-12-04'
+    code: 485525
+    url: /works/485525/
   - title: Meguri Ai | Fateful Encounter  (COMIC Anthurium 2023-12) [English] =NSS=
     author: nagareboshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/485905.jpg

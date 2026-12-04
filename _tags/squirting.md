@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 265
+work_count: 266
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -119,6 +119,14 @@ works:
     date: '2026-10-09'
     code: 474885
     url: /works/474885/
+  - title: Daisuki na Kaa-san to Nakadashi Boshi Soukan | Mother and Son Creampie Incest
+      with his Beloved Mom
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/485525.jpg
+    rating: 4.7
+    date: '2026-12-04'
+    code: 485525
+    url: /works/485525/
   - title: LesFes Co -Candid Reporting- Vol. 003
     author: meriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487632.jpg

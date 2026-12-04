@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pixie cut"
-work_count: 144
+work_count: 145
 works:
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
@@ -96,6 +96,14 @@ works:
     date: '2026-09-13'
     code: 432255
     url: /works/432255/
+  - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko -after- | An Extremely
+      Sexy Girl Who Seems Like She Will Ruin Me If I Go Out With Her -after-
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/439879.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 439879
+    url: /works/439879/
   - title: 'Portio Switch CASE: Varicata Portio | Cervix Switch CASE - Extra-hard Cervix'
     author: bang-you-didori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/452141.jpg

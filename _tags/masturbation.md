@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 255
+work_count: 256
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -291,6 +291,14 @@ works:
     date: '2026-11-20'
     code: 481827
     url: /works/481827/
+  - title: Daisuki na Kaa-san to Nakadashi Boshi Soukan | Mother and Son Creampie Incest
+      with his Beloved Mom
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/485525.jpg
+    rating: 4.7
+    date: '2026-12-04'
+    code: 485525
+    url: /works/485525/
   - title: Boku no Chuugoku Bijin Slender Kyonyuu Tsuma ga Camera Model de Nugasarete
       Yarichin Tomo ni Netorareta Ken
     author: mitoreiyu

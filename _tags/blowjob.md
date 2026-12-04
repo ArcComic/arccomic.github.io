@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1091
+work_count: 1092
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1337,6 +1337,14 @@ works:
     date: '2026-11-08'
     code: 485499
     url: /works/485499/
+  - title: Daisuki na Kaa-san to Nakadashi Boshi Soukan | Mother and Son Creampie Incest
+      with his Beloved Mom
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/485525.jpg
+    rating: 4.7
+    date: '2026-12-04'
+    code: 485525
+    url: /works/485525/
   - title: Yasashii Kimi ni Ijiwaru Saretai | Gentle You, Bully Me
     author: kanashiro-no-hako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/485876.jpg

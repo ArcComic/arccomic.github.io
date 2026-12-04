@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "scar"
-work_count: 10
+work_count: 11
 works:
   - title: Kimi to Itami wo Wakachi "AI" tai | I Want to Share Your Pain
     author: betty
@@ -10,6 +10,14 @@ works:
     date: '2026-09-04'
     code: 294902
     url: /works/294902/
+  - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko -after- | An Extremely
+      Sexy Girl Who Seems Like She Will Ruin Me If I Go Out With Her -after-
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/439879.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 439879
+    url: /works/439879/
   - title: Genkai Drake-san | Drake-san's Limit
     author: orita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/451938.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tomboy"
-work_count: 105
+work_count: 106
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -168,6 +168,14 @@ works:
     date: '2026-09-13'
     code: 432255
     url: /works/432255/
+  - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko -after- | An Extremely
+      Sexy Girl Who Seems Like She Will Ruin Me If I Go Out With Her -after-
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/439879.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 439879
+    url: /works/439879/
   - title: Mujikaku Shoujo wa Tashikametai | The Oblivious Girl Wants to Make Sure
     author: ouji-hiyoko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/450112.jpg

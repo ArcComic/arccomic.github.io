@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "first person perspective"
-work_count: 14
+work_count: 15
 works:
   - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
     author: tomohiro-kai
@@ -18,6 +18,14 @@ works:
     date: '2026-09-09'
     code: 391732
     url: /works/391732/
+  - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko -after- | An Extremely
+      Sexy Girl Who Seems Like She Will Ruin Me If I Go Out With Her -after-
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/439879.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 439879
+    url: /works/439879/
   - title: Kanojo Netorase Isshuukan | One Week of Letting My Girlfriend Be Taken
     author: muripoyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541673.jpg
