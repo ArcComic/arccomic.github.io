@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 362
+work_count: 364
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -977,6 +977,13 @@ works:
     date: '2026-04-17'
     code: 612957
     url: /works/612957/
+  - title: Akuratsu Reijou Gyakuten Choukyou
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614475.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 614475
+    url: /works/614475/
   - title: ENEN SAISAI
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614766.jpg
@@ -2530,6 +2537,13 @@ works:
     date: '2026-11-17'
     code: 697834
     url: /works/697834/
+  - title: Koukan 3
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698236.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698236
+    url: /works/698236/
   - title: The Neighbor's Ex-Gyaru Mom Gets Ecchi in Her Thin Clothes
     author: takezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698460.jpg

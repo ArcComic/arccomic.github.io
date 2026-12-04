@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 406
+work_count: 407
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1068,6 +1068,13 @@ works:
     date: '2026-04-17'
     code: 612957
     url: /works/612957/
+  - title: Akuratsu Reijou Gyakuten Choukyou
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614475.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 614475
+    url: /works/614475/
   - title: Hitozuma Max! Oku-sama wa Game & Sex Friend
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614968.jpg

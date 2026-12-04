@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "prostate massage"
-work_count: 28
+work_count: 29
 works:
   - title: Yuri no o saifu ni shite agemasu ne, Senpai | I'll turn you into Yuri's wallet,
       Senpai
@@ -79,6 +79,13 @@ works:
     date: '2026-09-12'
     code: 597573
     url: /works/597573/
+  - title: Akuratsu Reijou Gyakuten Choukyou
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614475.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 614475
+    url: /works/614475/
   - title: Netorareta Kanojo ga Joou-sama ni natte Kaettekita ~Ruined de Kintama o Kara
       ni sarete Zenritsusen o Ijirarete Nandomo Nandomo Mesuikishite Choukyou sareru
       Ohanashi~

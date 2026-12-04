@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "garter belt"
-work_count: 51
+work_count: 52
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -340,6 +340,13 @@ works:
     date: '2026-11-14'
     code: 696732
     url: /works/696732/
+  - title: Koukan 3
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698236.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698236
+    url: /works/698236/
   - title: Useless maid ↔ Future wife doujin
     author: doji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/699605.jpg

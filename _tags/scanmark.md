@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "scanmark"
-work_count: 312
+work_count: 313
 works:
   - title: NTR Anniversary + ) [Syukurin] Mitsuha ~Netorare~ (Kimi no Na wa.) [English]
       [Colorized] by Mikaku
@@ -85,6 +85,13 @@ works:
     date: '2026-12-04'
     code: 613911
     url: /works/613911/
+  - title: Akuratsu Reijou Gyakuten Choukyou
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614475.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 614475
+    url: /works/614475/
   - title: ENEN SAISAI
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614766.jpg

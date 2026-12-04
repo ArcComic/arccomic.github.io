@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1794
+work_count: 1796
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4902,6 +4902,13 @@ works:
     date: '2026-09-29'
     code: 614205
     url: /works/614205/
+  - title: Akuratsu Reijou Gyakuten Choukyou
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614475.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 614475
+    url: /works/614475/
   - title: Namaiki Papa Katsu Shoujo ni Seisai SEX
     author: ichinomiya-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614675.jpg
@@ -12780,6 +12787,13 @@ works:
     date: '2026-11-17'
     code: 697894
     url: /works/697894/
+  - title: Koukan 3
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698236.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698236
+    url: /works/698236/
   - title: Jinkouchinou wa Namida o Nagasu. ~Shinderu Aida ni Tsuma o Netorareta Otto
       no Monogatari~｜Artificial Tears -While I Was Dead, Someone Else Claimed My Wife-
     author: technician

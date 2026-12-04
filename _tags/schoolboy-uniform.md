@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 178
+work_count: 179
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -519,6 +519,13 @@ works:
     date: '2026-12-04'
     code: 613337
     url: /works/613337/
+  - title: Akuratsu Reijou Gyakuten Choukyou
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614475.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 614475
+    url: /works/614475/
   - title: Osananajimi o Wasureteru Boku, Netorareteru Gal.
     author: darunekohanten
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/618033.jpg

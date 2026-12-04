@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big nipples"
-work_count: 23
+work_count: 24
 works:
   - title: Anmoku no Ryoukai de Oba-san to H Shita Hanashi | The Story of an Unspoken
       Sex Agreement With Oba-San
@@ -164,6 +164,13 @@ works:
     date: '2026-11-17'
     code: 697834
     url: /works/697834/
+  - title: Koukan 3
+    author: yukime-daifuku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698236.jpg
+    rating: 0.0
+    date: '2026-12-04'
+    code: 698236
+    url: /works/698236/
   - title: I Tried to Stop the Cuckolding - To Protect My Wife, Who Has an Arousal-Inducing
       Constitution, Tonight I Will Do Public SEX
     author: inumori-shirou
