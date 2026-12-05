@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 659
+work_count: 660
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1272,6 +1272,15 @@ works:
     date: '2026-11-14'
     code: 541553
     url: /works/541553/
+  - title: Sexless no Hitozuma ga YariCir Danshi-tachi ni Damasarete... Taninbou de
+      Gachi Iki Satsueikai 1-3 | My Sexless Wife Gets Tricked by College Boys… Cum Filming
+      Session Featuring Stranger's Dick Ensues! 1-3
+    author: ika-hotaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541658.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 541658
+    url: /works/541658/
   - title: Kanojo Netorase Isshuukan | One Week of Letting My Girlfriend Be Taken
     author: muripoyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541673.jpg

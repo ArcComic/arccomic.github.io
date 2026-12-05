@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2146
+work_count: 2148
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4007,6 +4007,13 @@ works:
     date: '2026-09-12'
     code: 552541
     url: /works/552541/
+  - title: Sono Karada de Sister wa Muri desho | No Way She's A Nun With THAT Bod
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552548.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 552548
+    url: /works/552548/
   - title: Watashi sae Gaman Sureba...
     author: hatakeyama-tohya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/553061.jpg
@@ -5336,6 +5343,13 @@ works:
     date: '2026-03-02'
     code: 603756
     url: /works/603756/
+  - title: Retsujou Reversible | Lustful Reversible
+    author: bon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603851.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 603851
+    url: /works/603851/
   - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko | Serious Land Mine Vibes
       but Deep Down She Seems Sweet
     author: 7zu7

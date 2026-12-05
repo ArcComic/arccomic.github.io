@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 663
+work_count: 665
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1002,6 +1002,15 @@ works:
     date: '2026-07-11'
     code: 538553
     url: /works/538553/
+  - title: Sexless no Hitozuma ga YariCir Danshi-tachi ni Damasarete... Taninbou de
+      Gachi Iki Satsueikai 1-3 | My Sexless Wife Gets Tricked by College Boys… Cum Filming
+      Session Featuring Stranger's Dick Ensues! 1-3
+    author: ika-hotaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541658.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 541658
+    url: /works/541658/
   - title: Pakokatsu Oji-san to Kaede-chan (1+2+3) | Kaede and The Sugar Daddy
     author: nizigensan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/543086.jpg
@@ -1460,6 +1469,13 @@ works:
     date: '2026-11-29'
     code: 603592
     url: /works/603592/
+  - title: Retsujou Reversible | Lustful Reversible
+    author: bon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603851.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 603851
+    url: /works/603851/
   - title: Otoko no Ko otodokeshimasu! ~Itsumo kuru Haitatsuin-san ga masaka no Otoko
       no Ko dattakedo mayowazu hameta~
     author: mitsujirou

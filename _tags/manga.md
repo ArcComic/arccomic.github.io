@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 550
+work_count: 551
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1568,6 +1568,15 @@ works:
     date: '2026-04-19'
     code: 541631
     url: /works/541631/
+  - title: Sexless no Hitozuma ga YariCir Danshi-tachi ni Damasarete... Taninbou de
+      Gachi Iki Satsueikai 1-3 | My Sexless Wife Gets Tricked by College Boys… Cum Filming
+      Session Featuring Stranger's Dick Ensues! 1-3
+    author: ika-hotaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541658.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 541658
+    url: /works/541658/
   - title: Tooriame | Passing Rain
     author: osaki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544274.jpg

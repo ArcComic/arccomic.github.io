@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 257
+work_count: 258
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -445,6 +445,13 @@ works:
     date: '2026-09-25'
     code: 552335
     url: /works/552335/
+  - title: Sono Karada de Sister wa Muri desho | No Way She's A Nun With THAT Bod
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552548.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 552548
+    url: /works/552548/
   - title: Nakayoku no Yu e Youkoso Ch. 2 & 3
     author: enomoto-heights
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/555849.jpg

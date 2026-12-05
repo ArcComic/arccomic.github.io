@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "oil"
-work_count: 11
+work_count: 12
 works:
   - title: Joshi Kōsei Rich Thots
     author: sky
@@ -35,6 +35,15 @@ works:
     date: '2026-05-04'
     code: 510012
     url: /works/510012/
+  - title: Sexless no Hitozuma ga YariCir Danshi-tachi ni Damasarete... Taninbou de
+      Gachi Iki Satsueikai 1-3 | My Sexless Wife Gets Tricked by College Boys… Cum Filming
+      Session Featuring Stranger's Dick Ensues! 1-3
+    author: ika-hotaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541658.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 541658
+    url: /works/541658/
   - title: The NTR Massage Vol. 1-2
     author: kazutaro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/618088.jpg

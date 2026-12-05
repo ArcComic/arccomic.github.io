@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 603
+work_count: 605
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -1087,6 +1087,15 @@ works:
     date: '2026-10-20'
     code: 541582
     url: /works/541582/
+  - title: Sexless no Hitozuma ga YariCir Danshi-tachi ni Damasarete... Taninbou de
+      Gachi Iki Satsueikai 1-3 | My Sexless Wife Gets Tricked by College Boys… Cum Filming
+      Session Featuring Stranger's Dick Ensues! 1-3
+    author: ika-hotaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541658.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 541658
+    url: /works/541658/
   - title: Ally-san wa doko demo ikitai!! 2
     author: inukami-inoji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/542190.jpg
@@ -1167,6 +1176,13 @@ works:
     date: '2026-09-12'
     code: 552541
     url: /works/552541/
+  - title: Sono Karada de Sister wa Muri desho | No Way She's A Nun With THAT Bod
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552548.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 552548
+    url: /works/552548/
   - title: Boku no Kaa-chan | My Mom
     author: cammy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/555792.jpg

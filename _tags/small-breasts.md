@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "small breasts"
-work_count: 64
+work_count: 65
 works:
   - title: FLUFFY LAUGH GIRL
     author: shibasaki-syouzi
@@ -123,6 +123,13 @@ works:
     date: '2026-09-07'
     code: 597388
     url: /works/597388/
+  - title: Retsujou Reversible | Lustful Reversible
+    author: bon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603851.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 603851
+    url: /works/603851/
   - title: Hokenshitsu no Futon no Naka de Satori Sedai JK to Naisho H!
     author: niji-teru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606725.jpg

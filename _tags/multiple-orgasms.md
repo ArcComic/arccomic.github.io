@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multiple orgasms"
-work_count: 185
+work_count: 186
 works:
   - title: Rako Slip!
     author: bujidearu
@@ -350,6 +350,13 @@ works:
     date: '2026-10-09'
     code: 602651
     url: /works/602651/
+  - title: Retsujou Reversible | Lustful Reversible
+    author: bon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603851.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 603851
+    url: /works/603851/
   - title: 30cm Chou Tsuyotsuyo Futanari Chinpo o Semen ga Karerukurai Manzoku Saserareru
       kana?
     author: sabakan

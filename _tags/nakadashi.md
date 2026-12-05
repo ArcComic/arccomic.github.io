@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1380
+work_count: 1381
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2753,6 +2753,13 @@ works:
     date: '2026-08-22'
     code: 550948
     url: /works/550948/
+  - title: Sono Karada de Sister wa Muri desho | No Way She's A Nun With THAT Bod
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552548.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 552548
+    url: /works/552548/
   - title: Gokinjo Trouble ni wa Gochuui o | Watch Out For Trouble in Your Neighborhood
     author: hotate-chan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/553426.jpg

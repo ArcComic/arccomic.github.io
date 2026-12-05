@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lactation"
-work_count: 63
+work_count: 64
 works:
   - title: Torawareshi Hitomi | The captive eye
     author: kh
@@ -155,6 +155,13 @@ works:
     date: '2026-10-21'
     code: 545225
     url: /works/545225/
+  - title: Sono Karada de Sister wa Muri desho | No Way She's A Nun With THAT Bod
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552548.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 552548
+    url: /works/552548/
   - title: Kaa-san no Umoretai Karada
     author: muronaga-chaashuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/554739.jpg
