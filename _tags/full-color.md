@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 388
+work_count: 389
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -67,6 +67,14 @@ works:
     date: '2026-10-15'
     code: 310857
     url: /works/310857/
+  - title: Mahoutsukai Lyrica ~Genkai made Ikasare Tsuzukeru Karada~ | Sorceress Lyrica
+      ~Climaxing to the Limit~
+    author: sawacream
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/322624.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 322624
+    url: /works/322624/
   - title: A Wonderful New World Ch.35/?
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/325061.jpg
@@ -733,7 +741,7 @@ works:
       Her Bed
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517620.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-05'
     code: 517620
     url: /works/517620/
@@ -742,7 +750,7 @@ works:
       Body is Being Redeveloped 1
     author: ika-hotaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/518002.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 518002
     url: /works/518002/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 300
+work_count: 301
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -524,7 +524,7 @@ works:
       Her Bed
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517620.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-05'
     code: 517620
     url: /works/517620/
@@ -729,7 +729,7 @@ works:
       After Five Days of Being Tortured by a Fucking Brat Felt Like Pure Agony!
     author: benten-korehito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595060.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 595060
     url: /works/595060/
@@ -884,7 +884,7 @@ works:
       Wife~'
     author: noumiso-kaimentai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/632814.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 632814
     url: /works/632814/
@@ -2169,14 +2169,22 @@ works:
       | The Story of My Prostitute-chan Being Trained as a Masochistic Cockrider 3
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702757.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 702757
     url: /works/702757/
+  - title: Iitsuke o Yabutta Odeshi-chan ga Oshishou-sama ni Shiborareru Hanashi | The
+      Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702927
+    url: /works/702927/
   - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
     author: noumiso-kaimentai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 703020
     url: /works/703020/

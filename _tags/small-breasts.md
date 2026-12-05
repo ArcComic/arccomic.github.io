@@ -120,7 +120,7 @@ works:
       After Five Days of Being Tortured by a Fucking Brat Felt Like Pure Agony!
     author: benten-korehito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595060.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 595060
     url: /works/595060/
@@ -134,7 +134,7 @@ works:
   - title: Retsujou Reversible | Lustful Reversible
     author: bon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603851.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 603851
     url: /works/603851/

@@ -286,7 +286,7 @@ works:
   - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 268518
     url: /works/268518/
@@ -513,7 +513,7 @@ works:
       1
     author: hazuki-kaoru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/343673.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 343673
     url: /works/343673/
@@ -937,7 +937,7 @@ works:
       Vol.1
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 428027
     url: /works/428027/
@@ -1105,7 +1105,7 @@ works:
   - title: Onegai, Sukoshi Yasumasete... ~Karada Torokeru Sex no Ato ni~
     author: shunjou-shuusuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471301.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-05'
     code: 471301
     url: /works/471301/
@@ -1429,7 +1429,7 @@ works:
       Body is Being Redeveloped 1
     author: ika-hotaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/518002.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 518002
     url: /works/518002/
@@ -1597,7 +1597,7 @@ works:
       Session Featuring Stranger's Dick Ensues! 1-3
     author: ika-hotaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541658.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 541658
     url: /works/541658/
@@ -1689,7 +1689,7 @@ works:
   - title: Netorare Zakari Ch. 1
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/560381.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 560381
     url: /works/560381/
@@ -2866,7 +2866,7 @@ works:
       ~The Case of Ayako Nishi-sensei~'
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665637.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 665637
     url: /works/665637/

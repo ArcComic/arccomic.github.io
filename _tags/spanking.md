@@ -200,7 +200,7 @@ works:
   - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
     author: noumiso-kaimentai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 703020
     url: /works/703020/

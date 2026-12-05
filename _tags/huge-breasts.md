@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 222
+work_count: 223
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -112,7 +112,7 @@ works:
       Her Bed
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517620.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-05'
     code: 517620
     url: /works/517620/
@@ -340,7 +340,7 @@ works:
   - title: Hitozuma Haramu | Impregnating A Married Woman
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/641302.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 641302
     url: /works/641302/
@@ -431,7 +431,7 @@ works:
   - title: We'll Start Dating Someday Chapter 1
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649197.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 649197
     url: /works/649197/
@@ -594,7 +594,7 @@ works:
       going to ravage you now
     author: liya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659726.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 659726
     url: /works/659726/
@@ -1645,22 +1645,30 @@ works:
       | The Story of My Prostitute-chan Being Trained as a Masochistic Cockrider 3
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702757.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 702757
     url: /works/702757/
+  - title: Iitsuke o Yabutta Odeshi-chan ga Oshishou-sama ni Shiborareru Hanashi | The
+      Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702927
+    url: /works/702927/
   - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
       Secret Hot Spring Trip
     author: yue
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702989.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 702989
     url: /works/702989/
   - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
     author: noumiso-kaimentai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 703020
     url: /works/703020/

@@ -14,7 +14,7 @@ works:
   - title: Haha Swapping 2 | Mother Swapping 2
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607975.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-05'
     code: 607975
     url: /works/607975/
@@ -23,7 +23,7 @@ works:
       How We Did Whatever We Wanted ~
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620834.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 620834
     url: /works/620834/

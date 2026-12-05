@@ -1,8 +1,16 @@
 ---
 layout: tag
 tag_name: "tentacles"
-work_count: 22
+work_count: 23
 works:
+  - title: Mahoutsukai Lyrica ~Genkai made Ikasare Tsuzukeru Karada~ | Sorceress Lyrica
+      ~Climaxing to the Limit~
+    author: sawacream
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/322624.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 322624
+    url: /works/322624/
   - title: 'Haiboku no Daishou ~Okasare Ubaware Hametsu suru Shuudoujou~ | Price of
       Defeat: Downfall of the Violated and Plundered Sister'
     author: mochiji
@@ -161,7 +169,7 @@ works:
       About It Reproducing on Earth 2
     author: nanita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703033.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 703033
     url: /works/703033/

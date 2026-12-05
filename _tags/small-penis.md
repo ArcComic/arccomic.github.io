@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "small penis"
-work_count: 48
+work_count: 49
 works:
   - title: Toshoshitsu no Kanojo 3~Seiso na Kimi ga Ochiru made~
     author: ame-arare
@@ -339,10 +339,18 @@ works:
     date: '2026-11-11'
     code: 695703
     url: /works/695703/
+  - title: Iitsuke o Yabutta Odeshi-chan ga Oshishou-sama ni Shiborareru Hanashi | The
+      Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702927
+    url: /works/702927/
   - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
     author: noumiso-kaimentai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 703020
     url: /works/703020/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gokkun"
-work_count: 123
+work_count: 124
 works:
   - title: Virgin Chauwa! | I'm No Virgin!
     author: herio
@@ -128,7 +128,7 @@ works:
   - title: Okane Daisuki | I Love Money
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 626927
     url: /works/626927/
@@ -927,11 +927,19 @@ works:
     date: '2026-12-02'
     code: 702100
     url: /works/702100/
+  - title: Iitsuke o Yabutta Odeshi-chan ga Oshishou-sama ni Shiborareru Hanashi | The
+      Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702927
+    url: /works/702927/
   - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
       Secret Hot Spring Trip
     author: yue
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702989.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 702989
     url: /works/702989/

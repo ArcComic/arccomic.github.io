@@ -34,7 +34,7 @@ works:
   - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 268518
     url: /works/268518/
@@ -134,7 +134,7 @@ works:
       1
     author: hazuki-kaoru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/343673.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 343673
     url: /works/343673/
@@ -258,7 +258,7 @@ works:
       Vol.1
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 428027
     url: /works/428027/
@@ -383,7 +383,7 @@ works:
       Her Bed
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517620.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-05'
     code: 517620
     url: /works/517620/
@@ -399,7 +399,7 @@ works:
       Body is Being Redeveloped 1
     author: ika-hotaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/518002.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 518002
     url: /works/518002/
@@ -466,7 +466,7 @@ works:
   - title: Miharu no Hajimete | Miharu's First Time
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544486.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-05'
     code: 544486
     url: /works/544486/
@@ -487,7 +487,7 @@ works:
   - title: Sono Karada de Sister wa Muri desho | No Way She's A Nun With THAT Bod
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552548.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-05'
     code: 552548
     url: /works/552548/
@@ -509,7 +509,7 @@ works:
   - title: Netorare Zakari Ch. 1
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/560381.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 560381
     url: /works/560381/
@@ -1351,7 +1351,7 @@ works:
   - title: Ane NTR!! Futanari Barbara-chan | Futanari Barbara's Sister Stealer!
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678777.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 678777
     url: /works/678777/
@@ -1980,7 +1980,7 @@ works:
       Masturbating Together With the Friend Who Sits Next to Me
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703019.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 703019
     url: /works/703019/

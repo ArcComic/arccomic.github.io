@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "filming"
-work_count: 181
+work_count: 182
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -189,6 +189,13 @@ works:
     date: '2026-04-16'
     code: 482859
     url: /works/482859/
+  - title: LesFes Co -Candid Reporting- Vol. 004
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487633.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 487633
+    url: /works/487633/
   - title: Boku no Doutei wa Neteru Aida ni... Ubawaremashita
     author: kinntarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/490633.jpg
@@ -276,7 +283,7 @@ works:
       Session Featuring Stranger's Dick Ensues! 1-3
     author: ika-hotaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541658.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 541658
     url: /works/541658/
@@ -858,7 +865,7 @@ works:
       ~The Case of Ayako Nishi-sensei~'
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665637.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 665637
     url: /works/665637/
@@ -1334,7 +1341,7 @@ works:
   - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
     author: noumiso-kaimentai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 703020
     url: /works/703020/

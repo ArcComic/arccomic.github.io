@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 508
+work_count: 509
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -168,6 +168,14 @@ works:
     date: '2026-09-13'
     code: 316579
     url: /works/316579/
+  - title: Mahoutsukai Lyrica ~Genkai made Ikasare Tsuzukeru Karada~ | Sorceress Lyrica
+      ~Climaxing to the Limit~
+    author: sawacream
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/322624.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 322624
+    url: /works/322624/
   - title: Bijin Joshi Ana no Irojikake ~Aru Oomono Rookie no Hametsu~
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/323398.jpg
@@ -897,7 +905,7 @@ works:
       My Beloved Mom 2
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/507667.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 507667
     url: /works/507667/
@@ -988,7 +996,7 @@ works:
       Body is Being Redeveloped 1
     author: ika-hotaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/518002.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 518002
     url: /works/518002/
@@ -1061,7 +1069,7 @@ works:
   - title: Tsugunai Tsuma Bangaihen
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526032.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 526032
     url: /works/526032/
@@ -1817,7 +1825,7 @@ works:
   - title: SinMama Papakatsu ~Shokuba no Joshi to Appli de Deattara~
     author: special-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/624237.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 624237
     url: /works/624237/
@@ -2750,7 +2758,7 @@ works:
       Ch 3
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671211.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 671211
     url: /works/671211/

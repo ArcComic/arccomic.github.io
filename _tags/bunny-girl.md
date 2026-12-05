@@ -88,7 +88,7 @@ works:
   - title: Tsugunai Tsuma Bangaihen
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526032.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 526032
     url: /works/526032/
@@ -156,7 +156,7 @@ works:
   - title: Okane Daisuki | I Love Money
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 626927
     url: /works/626927/
@@ -300,7 +300,7 @@ works:
       Ch 3
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671211.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 671211
     url: /works/671211/

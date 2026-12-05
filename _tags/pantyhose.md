@@ -34,7 +34,7 @@ works:
   - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 268518
     url: /works/268518/
@@ -305,7 +305,7 @@ works:
       Her Bed
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517620.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-05'
     code: 517620
     url: /works/517620/

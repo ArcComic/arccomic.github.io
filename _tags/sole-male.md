@@ -254,7 +254,7 @@ works:
   - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 268518
     url: /works/268518/
@@ -2449,7 +2449,7 @@ works:
       My Beloved Mom 2
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/507667.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 507667
     url: /works/507667/
@@ -3137,7 +3137,7 @@ works:
   - title: Miharu no Hajimete | Miharu's First Time
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544486.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-05'
     code: 544486
     url: /works/544486/
@@ -3381,7 +3381,7 @@ works:
   - title: Netorare Zakari Ch. 1
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/560381.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 560381
     url: /works/560381/
@@ -4117,7 +4117,7 @@ works:
       After Five Days of Being Tortured by a Fucking Brat Felt Like Pure Agony!
     author: benten-korehito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595060.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 595060
     url: /works/595060/
@@ -4969,7 +4969,7 @@ works:
       Wife~'
     author: noumiso-kaimentai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/632814.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 632814
     url: /works/632814/
@@ -5485,7 +5485,7 @@ works:
   - title: Hitozuma Haramu | Impregnating A Married Woman
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/641302.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 641302
     url: /works/641302/
@@ -6274,7 +6274,7 @@ works:
   - title: We'll Start Dating Someday Chapter 1
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649197.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 649197
     url: /works/649197/
@@ -6958,7 +6958,7 @@ works:
       going to ravage you now
     author: liya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659726.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 659726
     url: /works/659726/
@@ -7647,7 +7647,7 @@ works:
       Ch 3
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671211.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 671211
     url: /works/671211/
@@ -11056,7 +11056,7 @@ works:
       Secret Hot Spring Trip
     author: yue
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702989.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 702989
     url: /works/702989/
@@ -11071,7 +11071,7 @@ works:
       Masturbating Together With the Friend Who Sits Next to Me
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703019.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 703019
     url: /works/703019/

@@ -1,13 +1,13 @@
 ---
 layout: tag
 tag_name: "crying"
-work_count: 45
+work_count: 46
 works:
   - title: Inbi na Doukutsu no Sono Oku de 1 | Inside the Cave of Obscenity 2022-06
       Vol.1
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 428027
     url: /works/428027/
@@ -29,7 +29,7 @@ works:
   - title: Anata to Watashi no Amai Hitotoki
     author: bon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/571384.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-05'
     code: 571384
     url: /works/571384/
@@ -335,4 +335,12 @@ works:
     date: '2026-11-28'
     code: 700589
     url: /works/700589/
+  - title: Iitsuke o Yabutta Odeshi-chan ga Oshishou-sama ni Shiborareru Hanashi | The
+      Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702927
+    url: /works/702927/
 ---

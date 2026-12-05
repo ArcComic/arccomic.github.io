@@ -663,7 +663,7 @@ works:
   - title: Onegai, Sukoshi Yasumasete... ~Karada Torokeru Sex no Ato ni~
     author: shunjou-shuusuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471301.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-05'
     code: 471301
     url: /works/471301/
@@ -813,7 +813,7 @@ works:
       My Beloved Mom 2
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/507667.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 507667
     url: /works/507667/
@@ -887,7 +887,7 @@ works:
       Her Bed
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517620.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-05'
     code: 517620
     url: /works/517620/
@@ -1050,7 +1050,7 @@ works:
   - title: Miharu no Hajimete | Miharu's First Time
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544486.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-05'
     code: 544486
     url: /works/544486/
@@ -1708,7 +1708,7 @@ works:
   - title: Okane Daisuki | I Love Money
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 626927
     url: /works/626927/
@@ -2179,7 +2179,7 @@ works:
   - title: We'll Start Dating Someday Chapter 1
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649197.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 649197
     url: /works/649197/
@@ -4156,7 +4156,7 @@ works:
       Masturbating Together With the Friend Who Sits Next to Me
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703019.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 703019
     url: /works/703019/
@@ -4175,7 +4175,7 @@ works:
       About It Reproducing on Earth 2
     author: nanita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703033.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 703033
     url: /works/703033/

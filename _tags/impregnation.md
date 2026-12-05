@@ -288,7 +288,7 @@ works:
       Vol.1
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 428027
     url: /works/428027/
@@ -1002,7 +1002,7 @@ works:
   - title: Hitozuma Haramu | Impregnating A Married Woman
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/641302.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 641302
     url: /works/641302/
@@ -1851,7 +1851,7 @@ works:
       About It Reproducing on Earth 2
     author: nanita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703033.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 703033
     url: /works/703033/

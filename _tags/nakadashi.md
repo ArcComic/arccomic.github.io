@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1393
+work_count: 1394
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -504,7 +504,7 @@ works:
       1
     author: hazuki-kaoru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/343673.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 343673
     url: /works/343673/
@@ -1127,7 +1127,7 @@ works:
       Vol.1
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 428027
     url: /works/428027/
@@ -1572,7 +1572,7 @@ works:
   - title: Onegai, Sukoshi Yasumasete... ~Karada Torokeru Sex no Ato ni~
     author: shunjou-shuusuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471301.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-05'
     code: 471301
     url: /works/471301/
@@ -2069,7 +2069,7 @@ works:
       My Beloved Mom 2
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/507667.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 507667
     url: /works/507667/
@@ -2653,7 +2653,7 @@ works:
   - title: Miharu no Hajimete | Miharu's First Time
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544486.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-05'
     code: 544486
     url: /works/544486/
@@ -2787,7 +2787,7 @@ works:
   - title: Sono Karada de Sister wa Muri desho | No Way She's A Nun With THAT Bod
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552548.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-05'
     code: 552548
     url: /works/552548/
@@ -2882,7 +2882,7 @@ works:
   - title: Netorare Zakari Ch. 1
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/560381.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 560381
     url: /works/560381/
@@ -3604,7 +3604,7 @@ works:
       After Five Days of Being Tortured by a Fucking Brat Felt Like Pure Agony!
     author: benten-korehito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595060.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 595060
     url: /works/595060/
@@ -4302,7 +4302,7 @@ works:
   - title: Okane Daisuki | I Love Money
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 626927
     url: /works/626927/
@@ -4961,7 +4961,7 @@ works:
   - title: Hitozuma Haramu | Impregnating A Married Woman
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/641302.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 641302
     url: /works/641302/
@@ -5715,7 +5715,7 @@ works:
   - title: We'll Start Dating Someday Chapter 1
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649197.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 649197
     url: /works/649197/
@@ -6873,7 +6873,7 @@ works:
       ~The Case of Ayako Nishi-sensei~'
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665637.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 665637
     url: /works/665637/
@@ -7054,7 +7054,7 @@ works:
       Ch 3
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671211.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 671211
     url: /works/671211/
@@ -7539,7 +7539,7 @@ works:
   - title: Ane NTR!! Futanari Barbara-chan | Futanari Barbara's Sister Stealer!
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678777.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 678777
     url: /works/678777/
@@ -10329,15 +10329,23 @@ works:
       | The Story of My Prostitute-chan Being Trained as a Masochistic Cockrider 3
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702757.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 702757
     url: /works/702757/
+  - title: Iitsuke o Yabutta Odeshi-chan ga Oshishou-sama ni Shiborareru Hanashi | The
+      Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702927
+    url: /works/702927/
   - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | A Story About
       Masturbating Together With the Friend Who Sits Next to Me
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703019.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 703019
     url: /works/703019/

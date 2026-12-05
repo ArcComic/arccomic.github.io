@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 617
+work_count: 619
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -365,7 +365,7 @@ works:
       Vol.1
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 428027
     url: /works/428027/
@@ -621,6 +621,13 @@ works:
     date: '2026-12-03'
     code: 487632
     url: /works/487632/
+  - title: LesFes Co -Candid Reporting- Vol. 004
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487633.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 487633
+    url: /works/487633/
   - title: Itabasami na Wakachi Ai 5 | Love Divided Between a Rock and a Hard Place
       5
     author: cabin
@@ -698,7 +705,7 @@ works:
       My Beloved Mom 2
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/507667.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 507667
     url: /works/507667/
@@ -842,7 +849,7 @@ works:
       Body is Being Redeveloped 1
     author: ika-hotaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/518002.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 518002
     url: /works/518002/
@@ -950,7 +957,7 @@ works:
   - title: Tsugunai Tsuma Bangaihen
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526032.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 526032
     url: /works/526032/
@@ -1129,7 +1136,7 @@ works:
       Session Featuring Stranger's Dick Ensues! 1-3
     author: ika-hotaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541658.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 541658
     url: /works/541658/
@@ -1216,7 +1223,7 @@ works:
   - title: Sono Karada de Sister wa Muri desho | No Way She's A Nun With THAT Bod
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552548.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-05'
     code: 552548
     url: /works/552548/
@@ -1346,7 +1353,7 @@ works:
   - title: Anata to Watashi no Amai Hitotoki
     author: bon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/571384.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-05'
     code: 571384
     url: /works/571384/
@@ -1703,7 +1710,7 @@ works:
   - title: Haha Swapping 2 | Mother Swapping 2
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607975.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-05'
     code: 607975
     url: /works/607975/
@@ -1961,7 +1968,7 @@ works:
       Wife~'
     author: noumiso-kaimentai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/632814.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 632814
     url: /works/632814/
@@ -2503,7 +2510,7 @@ works:
   - title: We'll Start Dating Someday Chapter 1
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649197.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 649197
     url: /works/649197/
@@ -3095,7 +3102,7 @@ works:
       Ch 3
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671211.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 671211
     url: /works/671211/
@@ -4593,15 +4600,23 @@ works:
       | The Story of My Prostitute-chan Being Trained as a Masochistic Cockrider 3
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702757.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 702757
     url: /works/702757/
+  - title: Iitsuke o Yabutta Odeshi-chan ga Oshishou-sama ni Shiborareru Hanashi | The
+      Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702927
+    url: /works/702927/
   - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
       Secret Hot Spring Trip
     author: yue
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702989.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 702989
     url: /works/702989/
@@ -4609,14 +4624,14 @@ works:
       Masturbating Together With the Friend Who Sits Next to Me
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703019.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 703019
     url: /works/703019/
   - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
     author: noumiso-kaimentai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 703020
     url: /works/703020/

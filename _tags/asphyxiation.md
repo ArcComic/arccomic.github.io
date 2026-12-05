@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "asphyxiation"
-work_count: 42
+work_count: 43
 works:
   - title: Ningen Sandbag | Human Punching Bag
     author: yamahata-rian
@@ -31,6 +31,13 @@ works:
     date: '2026-03-07'
     code: 446018
     url: /works/446018/
+  - title: LesFes Co -Candid Reporting- Vol. 004
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487633.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 487633
+    url: /works/487633/
   - title: Gyakuten Enkou ~Ore ga Kawareru Sekai~ | Reversed Compensated Dating ~A World
       Where I Get Bought~
     author: nectar
@@ -310,7 +317,7 @@ works:
   - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
     author: noumiso-kaimentai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 703020
     url: /works/703020/

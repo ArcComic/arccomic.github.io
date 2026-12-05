@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dickgirl on dickgirl"
-work_count: 4
+work_count: 5
 works:
   - title: FUTACOLO CO -MAMASAN-
     author: shakuhachi-nameko
@@ -31,4 +31,12 @@ works:
     date: '2026-08-20'
     code: 674328
     url: /works/674328/
+  - title: Iitsuke o Yabutta Odeshi-chan ga Oshishou-sama ni Shiborareru Hanashi | The
+      Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702927
+    url: /works/702927/
 ---

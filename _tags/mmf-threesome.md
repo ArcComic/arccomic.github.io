@@ -233,7 +233,7 @@ works:
       Session Featuring Stranger's Dick Ensues! 1-3
     author: ika-hotaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541658.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 541658
     url: /works/541658/
@@ -326,7 +326,7 @@ works:
   - title: Okane Daisuki | I Love Money
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 626927
     url: /works/626927/
@@ -529,7 +529,7 @@ works:
       ~The Case of Ayako Nishi-sensei~'
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665637.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 665637
     url: /works/665637/

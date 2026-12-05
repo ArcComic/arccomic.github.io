@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bondage"
-work_count: 148
+work_count: 149
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -60,6 +60,14 @@ works:
     date: '2026-07-09'
     code: 317673
     url: /works/317673/
+  - title: Mahoutsukai Lyrica ~Genkai made Ikasare Tsuzukeru Karada~ | Sorceress Lyrica
+      ~Climaxing to the Limit~
+    author: sawacream
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/322624.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 322624
+    url: /works/322624/
   - title: Adlescence 06 Nozomi [English] =NSS=
     author: aoten
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/349379.jpg
@@ -107,7 +115,7 @@ works:
       Vol.1
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 428027
     url: /works/428027/
@@ -211,7 +219,7 @@ works:
   - title: Sono Karada de Sister wa Muri desho | No Way She's A Nun With THAT Bod
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552548.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-05'
     code: 552548
     url: /works/552548/
@@ -309,7 +317,7 @@ works:
       After Five Days of Being Tortured by a Fucking Brat Felt Like Pure Agony!
     author: benten-korehito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595060.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 595060
     url: /works/595060/
@@ -346,7 +354,7 @@ works:
   - title: Bosai Gokan
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614481.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 614481
     url: /works/614481/
