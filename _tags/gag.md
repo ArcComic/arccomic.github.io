@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gag"
-work_count: 26
+work_count: 27
 works:
   - title: Sashida Sareta Hokenshitsu | How I Offered Her Up In The Nurse's Office
     author: kasumi-kaori
@@ -25,6 +25,13 @@ works:
     date: '2026-11-25'
     code: 582984
     url: /works/582984/
+  - title: Bosai Gokan
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614481.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 614481
+    url: /works/614481/
   - title: Hikikomori Kyousei Shisetsu Hakutou no Ie
     author: shine-nabyss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626220.jpg

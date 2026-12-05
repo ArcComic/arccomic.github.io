@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1096
+work_count: 1098
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -3082,6 +3082,13 @@ works:
     date: '2026-12-04'
     code: 614475
     url: /works/614475/
+  - title: Bosai Gokan
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614481.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 614481
+    url: /works/614481/
   - title: ENEN SAISAI
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614766.jpg
@@ -4905,6 +4912,14 @@ works:
     date: '2026-12-05'
     code: 659710
     url: /works/659710/
+  - title: Kakugoshite, Kore kara Anta o Okasu kara. | Prepare yourself, because I'm
+      going to ravage you now
+    author: liya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659726.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 659726
+    url: /works/659726/
   - title: Zuriniku paiholl
     author: '41'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660465.jpg

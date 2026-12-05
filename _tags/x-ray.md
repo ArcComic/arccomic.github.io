@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 594
+work_count: 595
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -1543,6 +1543,13 @@ works:
     date: '2026-12-04'
     code: 614475
     url: /works/614475/
+  - title: Bosai Gokan
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614481.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 614481
+    url: /works/614481/
   - title: Oku-sama Shachou wa Miraretai | Madam President Wants to Be Seen
     author: minamida-usuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615333.jpg

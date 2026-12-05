@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "inseki"
-work_count: 119
+work_count: 120
 works:
   - title: Imitation Family + Bigibo Hen
     author: tohzai
@@ -344,6 +344,13 @@ works:
     date: '2026-09-29'
     code: 614205
     url: /works/614205/
+  - title: Bosai Gokan
+    author: kakitsubata-kanae
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614481.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 614481
+    url: /works/614481/
   - title: Tsuma ni Ani to Kozukuri Shite Moraimashita
     author: furaimai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616367.jpg

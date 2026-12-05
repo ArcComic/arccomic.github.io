@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "crowclock"
-work_count: 2
+work_count: 3
 works:
   - title: Aru Toshokan Shisho no Kanri Kiroku
     author: liya
@@ -17,4 +17,12 @@ works:
     date: '2026-12-04'
     code: 650137
     url: /works/650137/
+  - title: Kakugoshite, Kore kara Anta o Okasu kara. | Prepare yourself, because I'm
+      going to ravage you now
+    author: liya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659726.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 659726
+    url: /works/659726/
 ---
