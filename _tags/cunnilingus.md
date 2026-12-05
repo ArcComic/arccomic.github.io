@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 313
+work_count: 314
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -2317,6 +2317,13 @@ works:
     date: '2026-12-02'
     code: 702139
     url: /works/702139/
+  - title: Netorare Zakari Ch. 2
+    author: moririn-monson
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702420
+    url: /works/702420/
   - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
     author: noumiso-kaimentai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg

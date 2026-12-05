@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2181
+work_count: 2183
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -5039,6 +5039,13 @@ works:
     date: '2026-10-12'
     code: 591165
     url: /works/591165/
+  - title: Yuuka-chan to Ichaicha Suru Hon | A book of getting lovey-dovey with Yuuka-Chan
+    author: remora
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591254.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 591254
+    url: /works/591254/
   - title: Kanojo wa Boku no Taieki de Ugoiteiru Final Phase - Her Body is Driven by
       My Love [English] =NSS=
     author: nagareboshi
@@ -5440,6 +5447,13 @@ works:
     date: '2026-09-18'
     code: 601357
     url: /works/601357/
+  - title: Senpai, Tabete mo Ii desu ka? | Senpai, is it okay for me to eat you up?
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602617.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 602617
+    url: /works/602617/
   - title: Gal Mama SeFri - GAL MOTHER SEX FRIEND
     author: nitake-yutamaro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603141.jpg

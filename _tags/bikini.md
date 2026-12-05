@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bikini"
-work_count: 141
+work_count: 142
 works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
@@ -340,6 +340,13 @@ works:
     date: '2026-08-29'
     code: 589969
     url: /works/589969/
+  - title: Yuuka-chan to Ichaicha Suru Hon | A book of getting lovey-dovey with Yuuka-Chan
+    author: remora
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591254.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 591254
+    url: /works/591254/
   - title: '"Yasashii Dake no Otoko" to Tsuma ni Sute Raretanode... | My Wife Left Me
       Because I was "Too Gentle"...'
     author: special-g

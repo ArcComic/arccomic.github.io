@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "yuuka hayase"
-work_count: 3
+work_count: 4
 works:
   - title: Bousou shita Sensei ni Oshitao Sarete SEX Suru Hon | Cooling Off Sensei's
       Unbridled Lust with Sex!
@@ -19,6 +19,13 @@ works:
     date: '2026-03-02'
     code: 583131
     url: /works/583131/
+  - title: Yuuka-chan to Ichaicha Suru Hon | A book of getting lovey-dovey with Yuuka-Chan
+    author: remora
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591254.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 591254
+    url: /works/591254/
   - title: Oshikake Jealousy | Uninvited Jealousy
     author: aiu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684209.jpg

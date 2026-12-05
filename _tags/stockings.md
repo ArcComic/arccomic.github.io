@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 377
+work_count: 379
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -889,6 +889,13 @@ works:
     date: '2026-09-08'
     code: 589229
     url: /works/589229/
+  - title: Yuuka-chan to Ichaicha Suru Hon | A book of getting lovey-dovey with Yuuka-Chan
+    author: remora
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591254.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 591254
+    url: /works/591254/
   - title: Kanojo wa Boku no Taieki de Ugoiteiru Final Phase - Her Body is Driven by
       My Love [English] =NSS=
     author: nagareboshi
@@ -933,6 +940,13 @@ works:
     date: '2026-11-10'
     code: 597906
     url: /works/597906/
+  - title: Senpai, Tabete mo Ii desu ka? | Senpai, is it okay for me to eat you up?
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602617.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 602617
+    url: /works/602617/
   - title: Otoko no Ko otodokeshimasu! ~Itsumo kuru Haitatsuin-san ga masaka no Otoko
       no Ko dattakedo mayowazu hameta~
     author: mitsujirou

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 420
+work_count: 421
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -3118,6 +3118,13 @@ works:
     date: '2026-12-02'
     code: 702139
     url: /works/702139/
+  - title: Netorare Zakari Ch. 2
+    author: moririn-monson
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702420
+    url: /works/702420/
   - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
     author: tes-mel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg

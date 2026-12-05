@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doushoku"
-work_count: 6
+work_count: 7
 works:
   - title: Netoriai -Watashi no Hou ga, Kimi ga Suki- | NTR Love -I'm The One Who Loves
       You-
@@ -18,6 +18,13 @@ works:
     date: '2026-10-07'
     code: 514517
     url: /works/514517/
+  - title: Senpai, Tabete mo Ii desu ka? | Senpai, is it okay for me to eat you up?
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602617.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 602617
+    url: /works/602617/
   - title: Namaiki Papa Katsu Shoujo ni Seisai SEX
     author: ichinomiya-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614675.jpg

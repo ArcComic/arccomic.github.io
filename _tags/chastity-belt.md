@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "chastity belt"
-work_count: 26
+work_count: 27
 works:
   - title: Ningen Sandbag | Human Punching Bag
     author: yamahata-rian
@@ -73,6 +73,13 @@ works:
     date: '2026-09-25'
     code: 580081
     url: /works/580081/
+  - title: Senpai, Tabete mo Ii desu ka? | Senpai, is it okay for me to eat you up?
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602617.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 602617
+    url: /works/602617/
   - title: Sono Bisque Doll wa H o Suru 2
     author: yahiro-pochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626430.jpg

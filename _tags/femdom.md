@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 302
+work_count: 303
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -756,6 +756,13 @@ works:
     date: '2026-11-10'
     code: 597906
     url: /works/597906/
+  - title: Senpai, Tabete mo Ii desu ka? | Senpai, is it okay for me to eat you up?
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602617.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 602617
+    url: /works/602617/
   - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg

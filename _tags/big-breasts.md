@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1849
+work_count: 1850
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -13605,6 +13605,13 @@ works:
     date: '2026-12-03'
     code: 702194
     url: /works/702194/
+  - title: Netorare Zakari Ch. 2
+    author: moririn-monson
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702420
+    url: /works/702420/
   - title: Watashi wa Kore Shika Shiranakute |  I Only Know This.....
     author: henkuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702670.jpg

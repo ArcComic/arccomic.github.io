@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "twintails"
-work_count: 208
+work_count: 209
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -416,6 +416,13 @@ works:
     date: '2026-05-01'
     code: 591112
     url: /works/591112/
+  - title: Yuuka-chan to Ichaicha Suru Hon | A book of getting lovey-dovey with Yuuka-Chan
+    author: remora
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591254.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 591254
+    url: /works/591254/
   - title: Mesu no Ie II ~Tsuma wa Midare Ubareru~ + C106 Limited Book
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/593158.jpg

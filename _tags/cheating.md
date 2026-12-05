@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 602
+work_count: 603
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4425,6 +4425,13 @@ works:
     date: '2026-12-02'
     code: 702100
     url: /works/702100/
+  - title: Netorare Zakari Ch. 2
+    author: moririn-monson
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702420
+    url: /works/702420/
   - title: Midarezuma wa Mitsu no Aji | The Taste of a Wanton Wife Is Sweet as Honey
     author: tes-mel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702677.jpg

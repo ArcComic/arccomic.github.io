@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 542
+work_count: 543
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -3961,6 +3961,13 @@ works:
     date: '2026-12-02'
     code: 702100
     url: /works/702100/
+  - title: Netorare Zakari Ch. 2
+    author: moririn-monson
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702420
+    url: /works/702420/
   - title: Human Toilet Idol So Ye-jin
     author: luxsumildo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702674.jpg
