@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "impregnation"
-work_count: 252
+work_count: 253
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1838,6 +1838,13 @@ works:
     date: '2026-11-28'
     code: 700897
     url: /works/700897/
+  - title: ○Shori Gakari-chan | Sexual Relief-chan
+    author: dobepopon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 701847
+    url: /works/701847/
   - title: Kusuriya Minarai Fino wa Shokushu Neneki o Saishu Shitai | Apprentice Apothecary
       Fino Wants to Collect Tentacle Mucus
     author: unknown

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 183
+work_count: 184
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -935,6 +935,13 @@ works:
     date: '2026-08-22'
     code: 674830
     url: /works/674830/
+  - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 675691
+    url: /works/675691/
   - title: Konyakusha no Imouto wa Kao SSR, Seikaku Saiaku Jigoku no Ero Dance Onna.
       2 | My Fiancée's Younger Sister is a SSR Influencer with a Terrible Personality
       and is a Hellish Erotic Dancer. 2

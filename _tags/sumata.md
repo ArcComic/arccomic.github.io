@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sumata"
-work_count: 52
+work_count: 53
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -368,6 +368,13 @@ works:
     date: '2026-11-27'
     code: 700021
     url: /works/700021/
+  - title: ○Shori Gakari-chan | Sexual Relief-chan
+    author: dobepopon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 701847
+    url: /works/701847/
   - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
     author: ya-ki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg

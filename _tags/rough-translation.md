@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 973
+work_count: 974
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -4171,6 +4171,13 @@ works:
     date: '2026-09-26'
     code: 675652
     url: /works/675652/
+  - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 675691
+    url: /works/675691/
   - title: Mesu no Ie III ~Oyako wa Midare Aisareru~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675981.jpg

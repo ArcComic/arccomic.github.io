@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exhibitionism"
-work_count: 147
+work_count: 148
 works:
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
@@ -666,6 +666,13 @@ works:
     date: '2026-10-11'
     code: 671945
     url: /works/671945/
+  - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 675691
+    url: /works/675691/
   - title: Junai Kanjou
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676189.jpg

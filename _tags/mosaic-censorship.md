@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 510
+work_count: 511
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -2906,6 +2906,13 @@ works:
     date: '2026-11-20'
     code: 675489
     url: /works/675489/
+  - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 675691
+    url: /works/675691/
   - title: Meikko na Syoujo no Ehon 5 -Kouhen-
     author: malcorond
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676182.jpg

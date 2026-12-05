@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cosplaying"
-work_count: 47
+work_count: 48
 works:
   - title: My Sugar Mama! 1-3
     author: azukiko
@@ -348,6 +348,13 @@ works:
     date: '2026-11-29'
     code: 701341
     url: /works/701341/
+  - title: ○Shori Gakari-chan | Sexual Relief-chan
+    author: dobepopon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 701847
+    url: /works/701847/
   - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
       2 Cosplay Hen | Creampie Affair Life 2: Cosplay H Arc With My Adored Busty Wife
       — Cumming Raw and Squirting Inside'

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tall girl"
-work_count: 83
+work_count: 84
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -134,6 +134,13 @@ works:
     date: '2026-11-10'
     code: 524896
     url: /works/524896/
+  - title: Seijo-sama no Jakuten | The Saintess' Weakness
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 569841
+    url: /works/569841/
   - title: Dekai Osananajimi-tachi ni Hasamarete Ase Daku Harem Ecchi | Harem Sex Sandwiched
       Between My Huge Childhood Friends
     author: group

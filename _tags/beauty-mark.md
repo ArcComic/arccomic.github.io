@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "beauty mark"
-work_count: 322
+work_count: 323
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1818,6 +1818,13 @@ works:
     date: '2026-08-22'
     code: 674830
     url: /works/674830/
+  - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 675691
+    url: /works/675691/
   - title: Mesu no Ie III ~Oyako wa Midare Aisareru~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675981.jpg

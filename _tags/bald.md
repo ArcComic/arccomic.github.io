@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bald"
-work_count: 118
+work_count: 119
 works:
   - title: Overwrite
     author: ojo
@@ -869,6 +869,13 @@ works:
     date: '2026-11-29'
     code: 701241
     url: /works/701241/
+  - title: ○Shori Gakari-chan | Sexual Relief-chan
+    author: dobepopon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 701847
+    url: /works/701847/
   - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
       Secret Hot Spring Trip
     author: yue

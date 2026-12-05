@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 623
+work_count: 624
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -1357,6 +1357,13 @@ works:
     date: '2026-04-23'
     code: 569731
     url: /works/569731/
+  - title: Seijo-sama no Jakuten | The Saintess' Weakness
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 569841
+    url: /works/569841/
   - title: Guard no Katai Ore no Kanojo ga Kyuu ni Shirigaru Onna ni Naru!? |  My Normally
       Uptight Girlfriend Suddenly Becomes a Slut!!
     author: gomu-gomu

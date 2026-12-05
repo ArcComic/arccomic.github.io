@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1749
+work_count: 1752
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -3351,6 +3351,13 @@ works:
     date: '2026-04-23'
     code: 569731
     url: /works/569731/
+  - title: Seijo-sama no Jakuten | The Saintess' Weakness
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 569841
+    url: /works/569841/
   - title: Hitozuma Netorare Sugano Hinako Hen
     author: nerumesian
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/570215.jpg
@@ -9047,6 +9054,13 @@ works:
     date: '2026-11-20'
     code: 675489
     url: /works/675489/
+  - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 675691
+    url: /works/675691/
   - title: Mesu no Ie III ~Oyako wa Midare Aisareru~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675981.jpg
@@ -12877,6 +12891,13 @@ works:
     date: '2026-11-30'
     code: 701699
     url: /works/701699/
+  - title: ○Shori Gakari-chan | Sexual Relief-chan
+    author: dobepopon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 701847
+    url: /works/701847/
   - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
     author: ya-ki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg

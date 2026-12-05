@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 672
+work_count: 673
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -4911,6 +4911,13 @@ works:
     date: '2026-11-30'
     code: 701640
     url: /works/701640/
+  - title: ○Shori Gakari-chan | Sexual Relief-chan
+    author: dobepopon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 701847
+    url: /works/701847/
   - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
     author: ya-ki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg

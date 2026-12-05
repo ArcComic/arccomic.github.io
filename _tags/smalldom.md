@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "smalldom"
-work_count: 48
+work_count: 49
 works:
   - title: Isekai no Onnatachi 2.0 [English] =LWB=
     author: butachang
@@ -32,6 +32,13 @@ works:
     date: '2026-09-29'
     code: 551076
     url: /works/551076/
+  - title: Seijo-sama no Jakuten | The Saintess' Weakness
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 569841
+    url: /works/569841/
   - title: Doukyuusei no Kyouiku Mama ni Hitomebore!
     author: chotto-b-sen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/581704.jpg

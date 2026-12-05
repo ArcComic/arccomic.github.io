@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "zenra"
-work_count: 8
+work_count: 9
 works:
   - title: Uchi de wa Kazoku Sex wa Joushiki Rashii | In My House, Family Sex Is the
       Norm
@@ -65,4 +65,11 @@ works:
     date: '2026-10-26'
     code: 690244
     url: /works/690244/
+  - title: ○Shori Gakari-chan | Sexual Relief-chan
+    author: dobepopon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 701847
+    url: /works/701847/
 ---

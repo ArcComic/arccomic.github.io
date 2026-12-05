@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lolicon"
-work_count: 115
+work_count: 116
 works:
   - title: Gakincho Tamashii | Preteen Spirit
     author: redlight
@@ -831,6 +831,13 @@ works:
     date: '2026-11-28'
     code: 700589
     url: /works/700589/
+  - title: ○Shori Gakari-chan | Sexual Relief-chan
+    author: dobepopon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 701847
+    url: /works/701847/
   - title: Putting My Nephew's Girlfriend In Her Place Final MTL
     author: nanao-yukiji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702088.jpg

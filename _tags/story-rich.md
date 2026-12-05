@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story rich"
-work_count: 11
+work_count: 12
 works:
   - title: Seiyoku Tsuyo Tsuyo Elf wa Muriyari Okashite Hoshii | Lustful Elf Wants To
       Be Violated Against Her Will
@@ -19,6 +19,13 @@ works:
     date: '2026-04-17'
     code: 566835
     url: /works/566835/
+  - title: Seijo-sama no Jakuten | The Saintess' Weakness
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 569841
+    url: /works/569841/
   - title: I will make a single mother my wife 2
     author: onizukachris
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595981.jpg

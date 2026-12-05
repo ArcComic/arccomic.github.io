@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "holding cum"
-work_count: 2
+work_count: 3
 works:
   - title: Sentou no Onee-san to Majiwaru, 4-kakan no Natsu | Four Days of Summer With
       The Bathhouse Lady
@@ -18,4 +18,11 @@ works:
     date: '2026-09-19'
     code: 682245
     url: /works/682245/
+  - title: ○Shori Gakari-chan | Sexual Relief-chan
+    author: dobepopon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 701847
+    url: /works/701847/
 ---

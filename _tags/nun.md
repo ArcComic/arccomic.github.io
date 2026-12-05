@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nun"
-work_count: 16
+work_count: 17
 works:
   - title: Mashou no Honnou | The Evil’s Instinct
     author: azukiko
@@ -54,6 +54,13 @@ works:
     date: '2026-04-17'
     code: 566835
     url: /works/566835/
+  - title: Seijo-sama no Jakuten | The Saintess' Weakness
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 569841
+    url: /works/569841/
   - title: Anal Toilet Training
     author: goma-gorilla
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647315.jpg

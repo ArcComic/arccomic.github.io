@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "otemoto"
-work_count: 5
+work_count: 6
 works:
   - title: Seiyoku Tsuyo Tsuyo Elf wa Muriyari Okashite Hoshii | Lustful Elf Wants To
       Be Violated Against Her Will
@@ -16,6 +16,12 @@ works:
     date: '2026-12-05'
     code: 552548
     url: /works/552548/
+  - title: Seijo-sama no Jakuten | The Saintess' Weakness
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 569841
+    url: /works/569841/
   - title: Honne o Kikasete | Show your true self
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597729.jpg
     rating: 4.6

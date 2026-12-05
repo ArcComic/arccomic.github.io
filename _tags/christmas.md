@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "christmas"
-work_count: 5
+work_count: 6
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -39,4 +39,11 @@ works:
     date: '2026-09-04'
     code: 677418
     url: /works/677418/
+  - title: ○Shori Gakari-chan | Sexual Relief-chan
+    author: dobepopon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 701847
+    url: /works/701847/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lactation"
-work_count: 64
+work_count: 65
 works:
   - title: Torawareshi Hitomi | The captive eye
     author: kh
@@ -169,6 +169,13 @@ works:
     date: '2026-11-09'
     code: 554739
     url: /works/554739/
+  - title: Seijo-sama no Jakuten | The Saintess' Weakness
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 569841
+    url: /works/569841/
   - title: Boku no Nurse Maid Isabella no Fudeoroshi ~Ochichi ga Goshomou nara Tanezuke
       kudasaimashi~ | My Nursemaid Isabella's First Time ~ If You Desire, Please Impregnate
       Me ~
