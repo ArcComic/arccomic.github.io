@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 577
+work_count: 585
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -39,6 +39,13 @@ works:
     date: '2026-02-28'
     code: 265933
     url: /works/265933/
+  - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 268518
+    url: /works/268518/
   - title: Okatai Onna to Iwanaide | Don't call me an Old Maid!
     author: herio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/276396.jpg
@@ -570,6 +577,14 @@ works:
     date: '2026-07-13'
     code: 514183
     url: /works/514183/
+  - title: Futanari Joshi wa Yuka Ona Yametai | Futa Girl Wants To Quit Dry Humping
+      Her Bed
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517620.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 517620
+    url: /works/517620/
   - title: '[Ebizoridan (Shien) Seigi Jitsugen Iinkai Seiteki Shidou | Justice Task
       Force''s Sexual Guidance (Blue Archive) [English] [Black Grimoires] [Digital]'
     author: shien
@@ -619,6 +634,14 @@ works:
     date: '2026-09-29'
     code: 528384
     url: /works/528384/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru 2 Jikan Teishi
+      Mono Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529421.jpg
+    rating: 4.0
+    date: '2026-12-05'
+    code: 529421
+    url: /works/529421/
   - title: Yamazaki Makie (3●-sai), Musume no Kareshi to SeFri ni Naru | Yamazaki Makie
       (3X Years Old), Becoming Fuck Buddies with her Daughter's Boyfriend
     author: ryuuta
@@ -721,6 +744,13 @@ works:
     date: '2026-04-12'
     code: 544368
     url: /works/544368/
+  - title: Miharu no Hajimete | Miharu's First Time
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544486.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 544486
+    url: /works/544486/
   - title: Seiyoku ni Maketa Natsu Futanari Shoujo to Noukou Nama Sex
     author: ginger-lily
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/545591.jpg
@@ -1172,6 +1202,13 @@ works:
     date: '2026-11-13'
     code: 626684
     url: /works/626684/
+  - title: Okane Daisuki | I Love Money
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 626927
+    url: /works/626927/
   - title: Succubus Seitokai Shiko Shiko Shikkoubu 3 | Succubus Student Council Milking
       Club 3
     author: michiking
@@ -2501,6 +2538,13 @@ works:
     date: '2026-10-15'
     code: 678001
     url: /works/678001/
+  - title: Ane NTR!! Futanari Barbara-chan | Futanari Barbara's Sister Stealer!
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678777.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 678777
+    url: /works/678777/
   - title: I'll turn a divorced woman and a nagging housewife into ripe, voluptuous
       sex toys with their complicated pasts
     author: gagarin-kichi
@@ -4309,6 +4353,14 @@ works:
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
+  - title: Gachi Koi Fuuzoku 3 -Shoufu-san ni Mazo-chinpo o Shitsukete Morau Hanashi-
+      | The Story of My Prostitute-chan Being Trained as a Masochistic Cockrider 3
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702757.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702757
+    url: /works/702757/
   - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
       Secret Hot Spring Trip
     author: yue
@@ -4317,6 +4369,13 @@ works:
     date: '2026-12-05'
     code: 702989
     url: /works/702989/
+  - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703020
+    url: /works/703020/
   - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
       Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
       ~The story of how I got caught using the tall, gal-type girl in my class as my

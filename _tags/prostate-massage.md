@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "prostate massage"
-work_count: 29
+work_count: 30
 works:
   - title: Yuri no o saifu ni shite agemasu ne, Senpai | I'll turn you into Yuri's wallet,
       Senpai
@@ -71,6 +71,14 @@ works:
     date: '2026-03-09'
     code: 569575
     url: /works/569575/
+  - title: Mesugaki ni 5-kakan Jirasareta Ato no Shasei, Souzou o Zessuru. | Busting
+      After Five Days of Being Tortured by a Fucking Brat Felt Like Pure Agony!
+    author: benten-korehito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595060.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 595060
+    url: /works/595060/
   - title: Minatoku Joshi Saionji Kyouka no Karei naru Nichijou (Kari) | The Lavish
       Daily Life of Saionji Kyouka The Minato-ku Girl
     author: takano-masayuki

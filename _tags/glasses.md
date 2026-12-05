@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 422
+work_count: 426
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -144,6 +144,13 @@ works:
     date: '2026-11-23'
     code: 246753
     url: /works/246753/
+  - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 268518
+    url: /works/268518/
   - title: Shizuku-san wa Ore no Omoibito | My Neighbor Shizuka-San, My Fondest Desire
     author: saemon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269224.jpg
@@ -1249,6 +1256,13 @@ works:
     date: '2026-07-13'
     code: 606725
     url: /works/606725/
+  - title: Haha Swapping 2 | Mother Swapping 2
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607975.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 607975
+    url: /works/607975/
   - title: My Wife, On the Other Side of The Peep Room…
     author: nekome-koi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/609714.jpg
@@ -1331,6 +1345,13 @@ works:
     date: '2026-09-11'
     code: 626220
     url: /works/626220/
+  - title: Okane Daisuki | I Love Money
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 626927
+    url: /works/626927/
   - title: Kajitsu 7
     author: ken-1
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/631665.jpg
@@ -2059,6 +2080,14 @@ works:
     date: '2026-09-10'
     code: 669748
     url: /works/669748/
+  - title: Jimi Kyonyuu no Stalker Onna ni Kokuhaku Sareta node Yarimakutte Mita Hanashi
+      Ch 3
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671211.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 671211
+    url: /works/671211/
   - title: My Secret With Kyouko Sensei 1 - Kyouko Sensei to Boku no Himitsu
     author: maimu-maimu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671460.jpg

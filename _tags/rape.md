@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 345
+work_count: 347
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -337,6 +337,14 @@ works:
     date: '2026-11-29'
     code: 422644
     url: /works/422644/
+  - title: Inbi na Doukutsu no Sono Oku de 1 | Inside the Cave of Obscenity 2022-06
+      Vol.1
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 428027
+    url: /works/428027/
   - title: Mesu Kagura -Fate Hen 1-
     author: ishigaki-takashi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/431558.jpg
@@ -851,6 +859,13 @@ works:
     date: '2026-11-14'
     code: 559194
     url: /works/559194/
+  - title: Netorare Zakari Ch. 1
+    author: moririn-monson
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/560381.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 560381
+    url: /works/560381/
   - title: Ikemen Douki ni Otosareru Hanashi~ Ikitakunaoni Kyousei Zecchou?!
     author: hoshina-mimiwo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/560643.jpg

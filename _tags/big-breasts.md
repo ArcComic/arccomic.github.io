@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1825
+work_count: 1840
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -277,6 +277,13 @@ works:
     date: '2026-11-27'
     code: 268319
     url: /works/268319/
+  - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 268518
+    url: /works/268518/
   - title: Shizuku-san wa Ore no Omoibito | My Neighbor Shizuka-San, My Fondest Desire
     author: saemon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269224.jpg
@@ -680,6 +687,15 @@ works:
     date: '2026-12-02'
     code: 342825
     url: /works/342825/
+  - title: Gikei ni Yobai o Sareta Watashi wa Ikudotonaku Zecchou o Kurikaeshita [When
+      my brother in law snuck into my bed for sex, I climaxed countless times]  Chapter
+      1
+    author: hazuki-kaoru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/343673.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 343673
+    url: /works/343673/
   - title: Homestay-chu no Doitsu Musume ga Issho ni Furo ni Haitte Kuru Wake | The
       Reason Why a German Girl Takes a Bath Together With Me on Her Homestay
     author: gentsuki
@@ -1425,6 +1441,14 @@ works:
     date: '2026-07-15'
     code: 427676
     url: /works/427676/
+  - title: Inbi na Doukutsu no Sono Oku de 1 | Inside the Cave of Obscenity 2022-06
+      Vol.1
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 428027
+    url: /works/428027/
   - title: Otonari-san no Muchimuchi Wakazuma to Matching Shichatta Hanashi | How I
       Matched With My Neighbor's Plump Wife
     author: yosyo
@@ -2619,6 +2643,14 @@ works:
     date: '2026-11-30'
     code: 517106
     url: /works/517106/
+  - title: Futanari Joshi wa Yuka Ona Yametai | Futa Girl Wants To Quit Dry Humping
+      Her Bed
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517620.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 517620
+    url: /works/517620/
   - title: Onanie Supporter Hanako |  Handjob Helper Hanako
     author: inu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517766.jpg
@@ -2806,6 +2838,13 @@ works:
     date: '2026-04-23'
     code: 526024
     url: /works/526024/
+  - title: Tsugunai Tsuma Bangaihen
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526032.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 526032
+    url: /works/526032/
   - title: JK Chuutai Tsuyogari Shachou ga Buka no Fusei ni Make Midara ni Koshi o Furi
       Netoru made
     author: sage-joh
@@ -2883,6 +2922,14 @@ works:
     date: '2026-05-01'
     code: 529365
     url: /works/529365/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru 2 Jikan Teishi
+      Mono Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529421.jpg
+    rating: 4.0
+    date: '2026-12-05'
+    code: 529421
+    url: /works/529421/
   - title: Rossia kei Hitozuma to Doutei kun no Himitsu no Kankei
     author: kibi-anmitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/530293.jpg
@@ -3511,6 +3558,13 @@ works:
     date: '2026-08-18'
     code: 560097
     url: /works/560097/
+  - title: Netorare Zakari Ch. 1
+    author: moririn-monson
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/560381.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 560381
+    url: /works/560381/
   - title: Kono Inakamachi ni wa Musuko no Seijinshiki ni Haha ga Doutei Sotsugyou Saseru
       Gyouji ga Aru | In This Rural Village, There's A Custom Of A Mother Taking Her
       Son's Virginity When They Become An Adult
@@ -4707,6 +4761,13 @@ works:
     date: '2026-11-08'
     code: 606648
     url: /works/606648/
+  - title: Haha Swapping 2 | Mother Swapping 2
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607975.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 607975
+    url: /works/607975/
   - title: Truck Girl to Iede Boy Otona e no Tabi - Trucker Gal & The Runaway
     author: alps1mando
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/608159.jpg
@@ -5234,6 +5295,13 @@ works:
     date: '2026-11-24'
     code: 623386
     url: /works/623386/
+  - title: SinMama Papakatsu ~Shokuba no Joshi to Appli de Deattara~
+    author: special-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/624237.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 624237
+    url: /works/624237/
   - title: Kareshi Mochi no Mei wa Shinjiteta Oji-san ni Okasareru | My Niece, Who had
       a Boyfriend, Was Raped by Her Uncle, Whom She Trusted
     author: ichinomiya-yuu
@@ -5279,6 +5347,13 @@ works:
     date: '2026-11-13'
     code: 626684
     url: /works/626684/
+  - title: Okane Daisuki | I Love Money
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 626927
+    url: /works/626927/
   - title: The Story of How My Brain Was Destroyed After Dating Someone Who Would Grant
       Any Request
     author: jakky
@@ -8927,6 +9002,14 @@ works:
     date: '2026-10-07'
     code: 671129
     url: /works/671129/
+  - title: Jimi Kyonyuu no Stalker Onna ni Kokuhaku Sareta node Yarimakutte Mita Hanashi
+      Ch 3
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671211.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 671211
+    url: /works/671211/
   - title: Ogibo-san ja Dame Kashira? 2 | Couldn't Mother in law be "USED" 2?
     author: cammy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671213.jpg
@@ -9625,6 +9708,13 @@ works:
     date: '2026-09-05'
     code: 678720
     url: /works/678720/
+  - title: Ane NTR!! Futanari Barbara-chan | Futanari Barbara's Sister Stealer!
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678777.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 678777
+    url: /works/678777/
   - title: Netorareta Hitozuma
     author: shomu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678797.jpg
@@ -13484,6 +13574,14 @@ works:
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
+  - title: Gachi Koi Fuuzoku 3 -Shoufu-san ni Mazo-chinpo o Shitsukete Morau Hanashi-
+      | The Story of My Prostitute-chan Being Trained as a Masochistic Cockrider 3
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702757.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702757
+    url: /works/702757/
   - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
       Secret Hot Spring Trip
     author: yue
@@ -13499,6 +13597,21 @@ works:
     date: '2026-12-05'
     code: 702992
     url: /works/702992/
+  - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | A Story About
+      Masturbating Together With the Friend Who Sits Next to Me
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703019.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703019
+    url: /works/703019/
+  - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703020
+    url: /works/703020/
   - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
       Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
       ~The story of how I got caught using the tall, gal-type girl in my class as my

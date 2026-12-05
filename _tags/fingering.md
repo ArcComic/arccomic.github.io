@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fingering"
-work_count: 340
+work_count: 345
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -17,6 +17,13 @@ works:
     date: '2026-11-30'
     code: 219225
     url: /works/219225/
+  - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 268518
+    url: /works/268518/
   - title: Watashi-tachi no Seikoui Tokubetsu Jisshuu -Zengi Hen-
     author: guglielmo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/278500.jpg
@@ -38,6 +45,15 @@ works:
     date: '2026-10-29'
     code: 341815
     url: /works/341815/
+  - title: Gikei ni Yobai o Sareta Watashi wa Ikudotonaku Zecchou o Kurikaeshita [When
+      my brother in law snuck into my bed for sex, I climaxed countless times]  Chapter
+      1
+    author: hazuki-kaoru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/343673.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 343673
+    url: /works/343673/
   - title: Egg or Chicken? Zenpen
     author: rocket-monkey
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/364371.jpg
@@ -509,6 +525,14 @@ works:
     date: '2026-09-29'
     code: 528384
     url: /works/528384/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru 2 Jikan Teishi
+      Mono Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529421.jpg
+    rating: 4.0
+    date: '2026-12-05'
+    code: 529421
+    url: /works/529421/
   - title: Atashi ga.... | I Will...
     author: orita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/533999.jpg
@@ -608,6 +632,13 @@ works:
     date: '2026-04-30'
     code: 555849
     url: /works/555849/
+  - title: Netorare Zakari Ch. 1
+    author: moririn-monson
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/560381.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 560381
+    url: /works/560381/
   - title: Ikemen Douki ni Otosareru Hanashi~ Ikitakunaoni Kyousei Zecchou?!
     author: hoshina-mimiwo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/560643.jpg
@@ -682,6 +713,13 @@ works:
     date: '2026-11-28'
     code: 570400
     url: /works/570400/
+  - title: Anata to Watashi no Amai Hitotoki
+    author: bon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/571384.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 571384
+    url: /works/571384/
   - title: Koi no Gunfight | Love's Gunfight Ch.1-3
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574633.jpg

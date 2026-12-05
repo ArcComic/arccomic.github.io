@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mouth mask"
-work_count: 32
+work_count: 33
 works:
   - title: Kanojo wa Boku no Taieki de Ugoiteiru Phase. 05 [English] =NSS=
     author: nagareboshi
@@ -39,6 +39,13 @@ works:
     date: '2026-09-09'
     code: 604569
     url: /works/604569/
+  - title: SinMama Papakatsu ~Shokuba no Joshi to Appli de Deattara~
+    author: special-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/624237.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 624237
+    url: /works/624237/
   - title: Chijo Monogatari Bakunyuu Chijukujo to Doutei-kun
     author: enma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/635174.jpg

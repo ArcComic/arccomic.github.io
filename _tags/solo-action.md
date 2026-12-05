@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "solo action"
-work_count: 11
+work_count: 12
 works:
   - title: Yasashii Bakunyuu Kaa-san to Irekawacchatta Hankouki na Ore no Hanashi ~Episode
       1~
@@ -19,6 +19,13 @@ works:
     date: '2026-11-17'
     code: 461751
     url: /works/461751/
+  - title: Miharu no Hajimete | Miharu's First Time
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544486.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 544486
+    url: /works/544486/
   - title: Kugisaki Anal Otoshi
     author: ishigaki-takashi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/579976.jpg

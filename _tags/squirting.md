@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 271
+work_count: 275
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -10,6 +10,13 @@ works:
     date: '2026-04-17'
     code: 103680
     url: /works/103680/
+  - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 268518
+    url: /works/268518/
   - title: Single Mother to Issho ni - Boku no Mamakatsu! 1 | Together with a single
       mother - My sugarmama! 1
     author: azukiko
@@ -252,6 +259,13 @@ works:
     date: '2026-09-04'
     code: 544274
     url: /works/544274/
+  - title: Miharu no Hajimete | Miharu's First Time
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544486.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 544486
+    url: /works/544486/
   - title: Ecchi no Toki Dake, Chotto S. ~Fudan wa Otonashii Kareshi ni Hitasura Yasashiku
       Semerareru~
     author: akane
@@ -2042,4 +2056,19 @@ works:
     date: '2026-12-05'
     code: 702989
     url: /works/702989/
+  - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | A Story About
+      Masturbating Together With the Friend Who Sits Next to Me
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703019.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703019
+    url: /works/703019/
+  - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703020
+    url: /works/703020/
 ---

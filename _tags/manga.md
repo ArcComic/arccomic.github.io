@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 551
+work_count: 555
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -283,6 +283,13 @@ works:
     date: '2026-11-20'
     code: 267270
     url: /works/267270/
+  - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 268518
+    url: /works/268518/
   - title: Netemo Sametemo | Be it Sleeping or Awake
     author: takasugi-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/272352.jpg
@@ -501,6 +508,15 @@ works:
     date: '2026-12-02'
     code: 342825
     url: /works/342825/
+  - title: Gikei ni Yobai o Sareta Watashi wa Ikudotonaku Zecchou o Kurikaeshita [When
+      my brother in law snuck into my bed for sex, I climaxed countless times]  Chapter
+      1
+    author: hazuki-kaoru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/343673.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 343673
+    url: /works/343673/
   - title: Kanojo Face | Girlfriend Face
     author: mashiro-shirako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346126.jpg
@@ -917,6 +933,14 @@ works:
     date: '2026-04-15'
     code: 426769
     url: /works/426769/
+  - title: Inbi na Doukutsu no Sono Oku de 1 | Inside the Cave of Obscenity 2022-06
+      Vol.1
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 428027
+    url: /works/428027/
   - title: GalCli! GALS Clinic Ch. 3 -Super Doctor Kei-
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429236.jpg
@@ -1662,6 +1686,13 @@ works:
     date: '2026-11-25'
     code: 558742
     url: /works/558742/
+  - title: Netorare Zakari Ch. 1
+    author: moririn-monson
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/560381.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 560381
+    url: /works/560381/
   - title: Iiwa Watashi no Karada Suki ni Shite Ch.1-2
     author: shunjou-shuusuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/561787.jpg

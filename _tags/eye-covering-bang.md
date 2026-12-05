@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "eye-covering bang"
-work_count: 134
+work_count: 136
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -582,6 +582,14 @@ works:
     date: '2026-09-19'
     code: 665207
     url: /works/665207/
+  - title: Jimi Kyonyuu no Stalker Onna ni Kokuhaku Sareta node Yarimakutte Mita Hanashi
+      Ch 3
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671211.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 671211
+    url: /works/671211/
   - title: Omi-san no Komoriuta | Omi-san's Lullaby
     author: nekomata-naomi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673920.jpg
@@ -1009,6 +1017,13 @@ works:
     date: '2026-12-04'
     code: 702753
     url: /works/702753/
+  - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703020
+    url: /works/703020/
   - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
       Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
       ~The story of how I got caught using the tall, gal-type girl in my class as my

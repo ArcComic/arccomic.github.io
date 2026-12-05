@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cowgirl"
-work_count: 31
+work_count: 32
 works:
   - title: Homestay-chu no Doitsu Musume ga Issho ni Furo ni Haitte Kuru Wake | The
       Reason Why a German Girl Takes a Bath Together With Me on Her Homestay
@@ -230,4 +230,11 @@ works:
     date: '2026-12-03'
     code: 702670
     url: /works/702670/
+  - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703020
+    url: /works/703020/
 ---

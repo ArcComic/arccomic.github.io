@@ -1,8 +1,15 @@
 ---
 layout: artist
 artist_name: "bloiler-yachou"
-work_count: 1
+work_count: 2
 works:
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru 2 Jikan Teishi
+      Mono Hen
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529421.jpg
+    rating: 4.0
+    date: '2026-12-05'
+    code: 529421
+    url: /works/529421/
   - title: Ichiryuu Sennyuu Sousakan Haiboku | Ryosen Infiltration Agent Defeated
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675048.jpg
     rating: 4.6

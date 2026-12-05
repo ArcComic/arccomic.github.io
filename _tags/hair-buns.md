@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hair buns"
-work_count: 73
+work_count: 75
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -158,6 +158,14 @@ works:
     date: '2026-09-11'
     code: 528308
     url: /works/528308/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru 2 Jikan Teishi
+      Mono Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529421.jpg
+    rating: 4.0
+    date: '2026-12-05'
+    code: 529421
+    url: /works/529421/
   - title: Neteiru Okaa-san o Yaritai Houdai!
     author: natsume-benkei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544993.jpg
@@ -541,6 +549,14 @@ works:
     date: '2026-12-04'
     code: 702753
     url: /works/702753/
+  - title: Gachi Koi Fuuzoku 3 -Shoufu-san ni Mazo-chinpo o Shitsukete Morau Hanashi-
+      | The Story of My Prostitute-chan Being Trained as a Masochistic Cockrider 3
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702757.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702757
+    url: /works/702757/
   - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
       Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
       ~The story of how I got caught using the tall, gal-type girl in my class as my

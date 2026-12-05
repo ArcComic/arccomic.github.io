@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1103
+work_count: 1111
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -130,6 +130,13 @@ works:
     date: '2026-11-20'
     code: 267270
     url: /works/267270/
+  - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 268518
+    url: /works/268518/
   - title: Datenshi Corruption II
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/275471.jpg
@@ -1713,6 +1720,14 @@ works:
     date: '2026-11-10'
     code: 516219
     url: /works/516219/
+  - title: Futanari Joshi wa Yuka Ona Yametai | Futa Girl Wants To Quit Dry Humping
+      Her Bed
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517620.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 517620
+    url: /works/517620/
   - title: Onanie Supporter Hanako |  Handjob Helper Hanako
     author: inu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517766.jpg
@@ -2019,6 +2034,13 @@ works:
     date: '2026-05-05'
     code: 543358
     url: /works/543358/
+  - title: Miharu no Hajimete | Miharu's First Time
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544486.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 544486
+    url: /works/544486/
   - title: Neteiru Okaa-san o Yaritai Houdai!
     author: natsume-benkei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544993.jpg
@@ -2210,6 +2232,13 @@ works:
     date: '2026-04-25'
     code: 559088
     url: /works/559088/
+  - title: Netorare Zakari Ch. 1
+    author: moririn-monson
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/560381.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 560381
+    url: /works/560381/
   - title: Iiwa Watashi no Karada Suki ni Shite Ch.1-2
     author: shunjou-shuusuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/561787.jpg
@@ -2735,6 +2764,14 @@ works:
     date: '2026-09-29'
     code: 594884
     url: /works/594884/
+  - title: Mesugaki ni 5-kakan Jirasareta Ato no Shasei, Souzou o Zessuru. | Busting
+      After Five Days of Being Tortured by a Fucking Brat Felt Like Pure Agony!
+    author: benten-korehito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595060.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 595060
+    url: /works/595060/
   - title: Nagachichi Haha no Naedoko
     author: ginen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595108.jpg
@@ -3315,6 +3352,13 @@ works:
     date: '2026-11-13'
     code: 626684
     url: /works/626684/
+  - title: Okane Daisuki | I Love Money
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 626927
+    url: /works/626927/
   - title: TS Onii-chan ga Futanari Imouto ni Mesuochi Saserareru Hanashi
     author: kuroshiba-suko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/627260.jpg
@@ -5535,6 +5579,14 @@ works:
     date: '2026-10-07'
     code: 671129
     url: /works/671129/
+  - title: Jimi Kyonyuu no Stalker Onna ni Kokuhaku Sareta node Yarimakutte Mita Hanashi
+      Ch 3
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671211.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 671211
+    url: /works/671211/
   - title: Couldn't Mother in law be "USED" 3? Ogibo-san Ja Dame Kashira 3?
     author: cammy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671609.jpg
@@ -8176,6 +8228,14 @@ works:
     date: '2026-12-04'
     code: 702753
     url: /works/702753/
+  - title: Gachi Koi Fuuzoku 3 -Shoufu-san ni Mazo-chinpo o Shitsukete Morau Hanashi-
+      | The Story of My Prostitute-chan Being Trained as a Masochistic Cockrider 3
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702757.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702757
+    url: /works/702757/
   - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
       Secret Hot Spring Trip
     author: yue

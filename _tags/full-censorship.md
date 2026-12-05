@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full censorship"
-work_count: 185
+work_count: 187
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -130,6 +130,15 @@ works:
     date: '2026-08-20'
     code: 332781
     url: /works/332781/
+  - title: Gikei ni Yobai o Sareta Watashi wa Ikudotonaku Zecchou o Kurikaeshita [When
+      my brother in law snuck into my bed for sex, I climaxed countless times]  Chapter
+      1
+    author: hazuki-kaoru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/343673.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 343673
+    url: /works/343673/
   - title: Egg or Chicken? Zenpen
     author: rocket-monkey
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/364371.jpg
@@ -225,6 +234,14 @@ works:
     date: '2026-04-27'
     code: 425528
     url: /works/425528/
+  - title: Inbi na Doukutsu no Sono Oku de 1 | Inside the Cave of Obscenity 2022-06
+      Vol.1
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 428027
+    url: /works/428027/
   - title: Joukou Philosophy | The Philosophy of Intimacy
     author: tamabi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429514.jpg

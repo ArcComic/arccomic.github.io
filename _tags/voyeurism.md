@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "voyeurism"
-work_count: 96
+work_count: 97
 works:
   - title: Tsutomesaki no Musume-san o Oishiku Itadaku Hon Minshuku Hen
     author: aya
@@ -541,6 +541,13 @@ works:
     date: '2026-08-17'
     code: 673485
     url: /works/673485/
+  - title: Ane NTR!! Futanari Barbara-chan | Futanari Barbara's Sister Stealer!
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678777.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 678777
+    url: /works/678777/
   - title: It's not Just Adultery - Chapter 1-16
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/680219.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 273
+work_count: 280
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -83,6 +83,13 @@ works:
     date: '2026-11-20'
     code: 267270
     url: /works/267270/
+  - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 268518
+    url: /works/268518/
   - title: Tsutomesaki no Musume-san o Oishiku Itadaku Hon Minshuku Hen
     author: aya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/284573.jpg
@@ -344,6 +351,14 @@ works:
     date: '2026-09-12'
     code: 424735
     url: /works/424735/
+  - title: Inbi na Doukutsu no Sono Oku de 1 | Inside the Cave of Obscenity 2022-06
+      Vol.1
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 428027
+    url: /works/428027/
   - title: Otonari-san no Muchimuchi Wakazuma to Matching Shichatta Hanashi | How I
       Matched With My Neighbor's Plump Wife
     author: yosyo
@@ -561,6 +576,14 @@ works:
     date: '2026-09-12'
     code: 527851
     url: /works/527851/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru 2 Jikan Teishi
+      Mono Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529421.jpg
+    rating: 4.0
+    date: '2026-12-05'
+    code: 529421
+    url: /works/529421/
   - title: Oshi ni Yowai Kanojo ni Netorase nante Tanomanakereba Yokatta... | I Wish
       I Had Never Begged My Pushover Girlfriend To Cuck Me...
     author: kasumi-kaori
@@ -569,6 +592,13 @@ works:
     date: '2026-09-29'
     code: 541130
     url: /works/541130/
+  - title: Miharu no Hajimete | Miharu's First Time
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544486.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 544486
+    url: /works/544486/
   - title: Konamirai
     author: zero-no-mono
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552335.jpg
@@ -614,6 +644,13 @@ works:
     date: '2026-11-28'
     code: 570400
     url: /works/570400/
+  - title: Anata to Watashi no Amai Hitotoki
+    author: bon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/571384.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 571384
+    url: /works/571384/
   - title: Adult Game mo Ganbaru zoi | I'll Do My Best, Even if I'm Working on an Adult
       Game
     author: ootsuka-kotora
@@ -1547,6 +1584,14 @@ works:
     date: '2026-09-29'
     code: 670438
     url: /works/670438/
+  - title: Jimi Kyonyuu no Stalker Onna ni Kokuhaku Sareta node Yarimakutte Mita Hanashi
+      Ch 3
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671211.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 671211
+    url: /works/671211/
   - title: Yojouhan no Yuragi - Fluctuations in a Four-and-a-Half Tatami Room.
     author: syoukaki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672154.jpg
@@ -2032,6 +2077,14 @@ works:
     date: '2026-12-03'
     code: 702029
     url: /works/702029/
+  - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | A Story About
+      Masturbating Together With the Friend Who Sits Next to Me
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703019.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703019
+    url: /works/703019/
   - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
       Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
       ~The story of how I got caught using the tall, gal-type girl in my class as my

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "old man"
-work_count: 64
+work_count: 66
 works:
   - title: Adoration
     author: kishizuka-kenji
@@ -95,6 +95,13 @@ works:
     date: '2026-04-14'
     code: 478446
     url: /works/478446/
+  - title: Tsugunai Tsuma Bangaihen
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526032.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 526032
+    url: /works/526032/
   - title: A tale of an Elf adventurer (♀) being visited at night and bred by an innkeeper
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526619.jpg
@@ -204,6 +211,13 @@ works:
     date: '2026-07-15'
     code: 616358
     url: /works/616358/
+  - title: Okane Daisuki | I Love Money
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 626927
+    url: /works/626927/
   - title: Hitozuma-tachi no Kiken na Jouji | The Housewife's Dangerous Situation
     author: homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/627722.jpg

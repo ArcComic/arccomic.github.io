@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 535
+work_count: 540
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -109,6 +109,13 @@ works:
     date: '2026-11-20'
     code: 267270
     url: /works/267270/
+  - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 268518
+    url: /works/268518/
   - title: Shizuku-san wa Ore no Omoibito | My Neighbor Shizuka-San, My Fondest Desire
     author: saemon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269224.jpg
@@ -307,6 +314,15 @@ works:
     date: '2026-12-02'
     code: 342825
     url: /works/342825/
+  - title: Gikei ni Yobai o Sareta Watashi wa Ikudotonaku Zecchou o Kurikaeshita [When
+      my brother in law snuck into my bed for sex, I climaxed countless times]  Chapter
+      1
+    author: hazuki-kaoru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/343673.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 343673
+    url: /works/343673/
   - title: Miboujin no Haha ・Sayoko ~Yojouhan ni Sumu Oyako no Koubi Kiroku~| Widowed
       Mother Sayoko ~Record of a Copulation of a Mother and Son Living in a Small Room~
     author: spices
@@ -1014,6 +1030,13 @@ works:
     date: '2026-04-23'
     code: 526024
     url: /works/526024/
+  - title: Tsugunai Tsuma 4
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526027.jpg
+    rating: 4.3
+    date: '2026-12-05'
+    code: 526027
+    url: /works/526027/
   - title: Mesu no Ie - Married Woman's House ~Tsuma wa Midare Ubawareru~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526431.jpg
@@ -3937,6 +3960,14 @@ works:
     date: '2026-12-03'
     code: 702677
     url: /works/702677/
+  - title: Gachi Koi Fuuzoku 3 -Shoufu-san ni Mazo-chinpo o Shitsukete Morau Hanashi-
+      | The Story of My Prostitute-chan Being Trained as a Masochistic Cockrider 3
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702757.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702757
+    url: /works/702757/
   - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
       Secret Hot Spring Trip
     author: yue
@@ -3945,6 +3976,13 @@ works:
     date: '2026-12-05'
     code: 702989
     url: /works/702989/
+  - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703020
+    url: /works/703020/
   - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
       Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
       ~The story of how I got caught using the tall, gal-type girl in my class as my

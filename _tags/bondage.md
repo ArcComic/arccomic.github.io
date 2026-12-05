@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bondage"
-work_count: 146
+work_count: 148
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -103,6 +103,14 @@ works:
     date: '2026-11-10'
     code: 420026
     url: /works/420026/
+  - title: Inbi na Doukutsu no Sono Oku de 1 | Inside the Cave of Obscenity 2022-06
+      Vol.1
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 428027
+    url: /works/428027/
   - title: Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii | Sex with Your Otaku Friend
       is Mindblowing
     author: alp
@@ -297,6 +305,14 @@ works:
     date: '2026-11-25'
     code: 582984
     url: /works/582984/
+  - title: Mesugaki ni 5-kakan Jirasareta Ato no Shasei, Souzou o Zessuru. | Busting
+      After Five Days of Being Tortured by a Fucking Brat Felt Like Pure Agony!
+    author: benten-korehito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595060.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 595060
+    url: /works/595060/
   - title: Cool na Niizuma to no Shinkon Seikatsu wa Amari ni mo... Yarashikatta  |
       Our Kinky Newlywed Life Vol. 1-3
     author: nanakusa-amane

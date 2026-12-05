@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 665
+work_count: 670
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1164,6 +1164,13 @@ works:
     date: '2026-11-28'
     code: 570400
     url: /works/570400/
+  - title: Anata to Watashi no Amai Hitotoki
+    author: bon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/571384.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 571384
+    url: /works/571384/
   - title: Michikake - Waxing and Waning
     author: momono-yuuca
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574060.jpg
@@ -1375,6 +1382,14 @@ works:
     date: '2026-09-06'
     code: 594382
     url: /works/594382/
+  - title: Mesugaki ni 5-kakan Jirasareta Ato no Shasei, Souzou o Zessuru. | Busting
+      After Five Days of Being Tortured by a Fucking Brat Felt Like Pure Agony!
+    author: benten-korehito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595060.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 595060
+    url: /works/595060/
   - title: Nagachichi Haha no Naedoko
     author: ginen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595108.jpg
@@ -3322,6 +3337,13 @@ works:
     date: '2026-09-05'
     code: 678720
     url: /works/678720/
+  - title: Ane NTR!! Futanari Barbara-chan | Futanari Barbara's Sister Stealer!
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678777.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 678777
+    url: /works/678777/
   - title: I'll turn a divorced woman and a nagging housewife into ripe, voluptuous
       sex toys with their complicated pasts
     author: gagarin-kichi
@@ -4973,6 +4995,14 @@ works:
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
+  - title: Gachi Koi Fuuzoku 3 -Shoufu-san ni Mazo-chinpo o Shitsukete Morau Hanashi-
+      | The Story of My Prostitute-chan Being Trained as a Masochistic Cockrider 3
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702757.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702757
+    url: /works/702757/
   - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
       Secret Hot Spring Trip
     author: yue
@@ -4988,6 +5018,13 @@ works:
     date: '2026-12-05'
     code: 702992
     url: /works/702992/
+  - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703020
+    url: /works/703020/
   - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
       Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
       ~The story of how I got caught using the tall, gal-type girl in my class as my

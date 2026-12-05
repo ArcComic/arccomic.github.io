@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "emotionless sex"
-work_count: 34
+work_count: 36
 works:
   - title: Maid no Oshigoto. II | Maid's Work II
     author: alexi-laiho
@@ -266,4 +266,20 @@ works:
     date: '2026-11-27'
     code: 700020
     url: /works/700020/
+  - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703020
+    url: /works/703020/
+  - title: Ninshiki Sogai de Ninshiki Sarenai Uchuujin ga Chikyuu de Hanshoku suru Hanashi
+      2 | An Alien Who Can't Be Perceived Due to a Perception-Blocking Ability A Story
+      About It Reproducing on Earth 2
+    author: nanita
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703033.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703033
+    url: /works/703033/
 ---

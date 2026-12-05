@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 387
+work_count: 388
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -729,6 +729,14 @@ works:
     date: '2026-11-30'
     code: 517106
     url: /works/517106/
+  - title: Futanari Joshi wa Yuka Ona Yametai | Futa Girl Wants To Quit Dry Humping
+      Her Bed
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517620.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 517620
+    url: /works/517620/
   - title: Rinshin wa Do S na Moto Kare Otto wo Aishiteru no ni, Uzuku Karada o Saikaihatsusarete
       1 | Her Neighbor is a Sadistic Ex-Boyfriend. She Loves her Husband, but her Aching
       Body is Being Redeveloped 1

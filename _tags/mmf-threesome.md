@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mmf threesome"
-work_count: 116
+work_count: 118
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -220,6 +220,14 @@ works:
     date: '2026-09-29'
     code: 527520
     url: /works/527520/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru 2 Jikan Teishi
+      Mono Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529421.jpg
+    rating: 4.0
+    date: '2026-12-05'
+    code: 529421
+    url: /works/529421/
   - title: Sexless no Hitozuma ga YariCir Danshi-tachi ni Damasarete... Taninbou de
       Gachi Iki Satsueikai 1-3 | My Sexless Wife Gets Tricked by College Boys… Cum Filming
       Session Featuring Stranger's Dick Ensues! 1-3
@@ -315,6 +323,13 @@ works:
     date: '2026-09-11'
     code: 626220
     url: /works/626220/
+  - title: Okane Daisuki | I Love Money
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 626927
+    url: /works/626927/
   - title: Condom Uri no Shoujo | The Condom Selling Girl
     author: bs3
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/631157.jpg

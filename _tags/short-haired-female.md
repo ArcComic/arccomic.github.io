@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "short-haired female"
-work_count: 83
+work_count: 85
 works:
   - title: Virgin Chauwa! | I'm No Virgin!
     author: herio
@@ -183,6 +183,13 @@ works:
     date: '2026-09-04'
     code: 544274
     url: /works/544274/
+  - title: Miharu no Hajimete | Miharu's First Time
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544486.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 544486
+    url: /works/544486/
   - title: Ore wa Yome ni Sakaraenai... Seiheki o Nigirareteiru | I Can't Say No To
       My Wife... She's Got Me By The Balls!
     author: inu
@@ -213,6 +220,14 @@ works:
     date: '2026-08-22'
     code: 586316
     url: /works/586316/
+  - title: Mesugaki ni 5-kakan Jirasareta Ato no Shasei, Souzou o Zessuru. | Busting
+      After Five Days of Being Tortured by a Fucking Brat Felt Like Pure Agony!
+    author: benten-korehito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595060.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 595060
+    url: /works/595060/
   - title: ZenZero Icha Love Ero Goudou "ZenEro" Vol.2 | Zenless Zone Zero Lovey-Dovey
       Erotic Anthology "ZenEro" Vol.2
     author: marugoshi

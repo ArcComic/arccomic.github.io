@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "smoking"
-work_count: 16
+work_count: 17
 works:
   - title: Taninbou ni Aegu Tsuma 1 | A Wife Moaning To Another Man's Cock 1
     author: gunsryu
@@ -118,4 +118,11 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703020
+    url: /works/703020/
 ---

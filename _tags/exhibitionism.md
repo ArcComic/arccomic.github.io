@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exhibitionism"
-work_count: 145
+work_count: 146
 works:
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
@@ -1070,4 +1070,12 @@ works:
     date: '2026-12-03'
     code: 701884
     url: /works/701884/
+  - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | A Story About
+      Masturbating Together With the Friend Who Sits Next to Me
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703019.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703019
+    url: /works/703019/
 ---

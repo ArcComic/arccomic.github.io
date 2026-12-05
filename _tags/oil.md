@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "oil"
-work_count: 12
+work_count: 14
 works:
   - title: Joshi Kōsei Rich Thots
     author: sky
@@ -35,6 +35,14 @@ works:
     date: '2026-05-04'
     code: 510012
     url: /works/510012/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru 2 Jikan Teishi
+      Mono Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529421.jpg
+    rating: 4.0
+    date: '2026-12-05'
+    code: 529421
+    url: /works/529421/
   - title: Sexless no Hitozuma ga YariCir Danshi-tachi ni Damasarete... Taninbou de
       Gachi Iki Satsueikai 1-3 | My Sexless Wife Gets Tricked by College Boys… Cum Filming
       Session Featuring Stranger's Dick Ensues! 1-3
@@ -98,4 +106,12 @@ works:
     date: '2026-11-17'
     code: 697894
     url: /works/697894/
+  - title: Gachi Koi Fuuzoku 3 -Shoufu-san ni Mazo-chinpo o Shitsukete Morau Hanashi-
+      | The Story of My Prostitute-chan Being Trained as a Masochistic Cockrider 3
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702757.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702757
+    url: /works/702757/
 ---

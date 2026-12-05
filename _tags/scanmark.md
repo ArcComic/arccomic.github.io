@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "scanmark"
-work_count: 316
+work_count: 318
 works:
   - title: NTR Anniversary + ) [Syukurin] Mitsuha ~Netorare~ (Kimi no Na wa.) [English]
       [Colorized] by Mikaku
@@ -1197,6 +1197,14 @@ works:
     date: '2026-09-17'
     code: 670708
     url: /works/670708/
+  - title: Jimi Kyonyuu no Stalker Onna ni Kokuhaku Sareta node Yarimakutte Mita Hanashi
+      Ch 3
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671211.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 671211
+    url: /works/671211/
   - title: Mama no, Sono Eroi Karada ga Ikenainda 1-2
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672310.jpg
@@ -2293,4 +2301,13 @@ works:
     date: '2026-12-03'
     code: 702677
     url: /works/702677/
+  - title: Ninshiki Sogai de Ninshiki Sarenai Uchuujin ga Chikyuu de Hanshoku suru Hanashi
+      2 | An Alien Who Can't Be Perceived Due to a Perception-Blocking Ability A Story
+      About It Reproducing on Earth 2
+    author: nanita
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703033.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703033
+    url: /works/703033/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "elf"
-work_count: 18
+work_count: 19
 works:
   - title: Ojou-sama Gakkou ni Kayou Binbou Shoujo wa Touzen no You ni Papakatsu ni
       Kiketsu Suru
@@ -18,6 +18,14 @@ works:
     date: '2026-11-21'
     code: 373617
     url: /works/373617/
+  - title: Inbi na Doukutsu no Sono Oku de 1 | Inside the Cave of Obscenity 2022-06
+      Vol.1
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428027.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 428027
+    url: /works/428027/
   - title: Dame na Otoko ni Yasashii Elf Manga | A Manga About a Hopeless Man Who Has
       Sex With a Kind Elf
     author: kekemotsu

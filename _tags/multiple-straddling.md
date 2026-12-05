@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multiple straddling"
-work_count: 2
+work_count: 3
 works:
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
@@ -20,4 +20,11 @@ works:
     date: '2026-09-25'
     code: 681276
     url: /works/681276/
+  - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703020
+    url: /works/703020/
 ---

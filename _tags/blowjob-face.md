@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob face"
-work_count: 126
+work_count: 128
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -195,6 +195,13 @@ works:
     date: '2026-10-20'
     code: 620544
     url: /works/620544/
+  - title: Okane Daisuki | I Love Money
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 626927
+    url: /works/626927/
   - title: Rabuho de Dēto Kabe-Goshi ni Oyako to Sorezore Rei Rei Suru Hon [zenpen]
       - A Book About Dating In a Love Hotel With Mother And Daughter Through The Wall
     author: matsuka
@@ -948,4 +955,11 @@ works:
     date: '2026-11-29'
     code: 701336
     url: /works/701336/
+  - title: Tsuma no Honshou no Ijimekata ~Sakusei Kanketsuhen~
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703020.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 703020
+    url: /works/703020/
 ---

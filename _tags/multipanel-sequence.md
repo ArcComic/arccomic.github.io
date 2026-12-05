@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multipanel sequence"
-work_count: 44
+work_count: 45
 works:
   - title: Nibun no Yuudou | Half Seduction
     author: chicke-iii
@@ -125,6 +125,13 @@ works:
     date: '2026-09-18'
     code: 608519
     url: /works/608519/
+  - title: Okane Daisuki | I Love Money
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 626927
+    url: /works/626927/
   - title: Sentou no Onee-san to Majiwaru, 4-kakan no Natsu | Four Days of Summer With
       The Bathhouse Lady
     author: yuzuha

@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "special-g"
-work_count: 6
+work_count: 7
 works:
   - title: Kaisha no Iki Okure BBA Haramaseta | [Tragic News] I Knocked Up The Old Maid
       From My Office
@@ -31,6 +31,12 @@ works:
     date: '2026-03-05'
     code: 593456
     url: /works/593456/
+  - title: SinMama Papakatsu ~Shokuba no Joshi to Appli de Deattara~
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/624237.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 624237
+    url: /works/624237/
   - title: Hitozuma ni Natta Osananajimi wo 「Nandemo Ken」de Daita Natsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672171.jpg
     rating: 4.6

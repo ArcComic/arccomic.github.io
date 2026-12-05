@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "defaced"
-work_count: 3
+work_count: 4
 works:
+  - title: '[odoru rondon]'
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/535146.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 535146
+    url: /works/535146/
   - title: KAWAKAMI FROM THE SEXUAL RELIEF DIVISION
     author: carpsukidayo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/664460.jpg
