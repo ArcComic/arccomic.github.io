@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multimouth blowjob"
-work_count: 52
+work_count: 53
 works:
   - title: Kanojo wa Boku no Taieki de Ugoiteiru Phase. 05 [English] =NSS=
     author: nagareboshi
@@ -46,6 +46,14 @@ works:
     date: '2026-04-17'
     code: 612957
     url: /works/612957/
+  - title: 'Saimin Gakuen Fuuzoku Hyupuraba ~Ojou-sama Shirase Touko Hen~ | Hypnosis
+      Academy: Hypnosis Play ~Shirahase Toko Edition~'
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621850.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 621850
+    url: /works/621850/
   - title: 'Bijutsubu Harem Katsudou Nisshi ~Senpai no Slump Kaishou ni Kyouryoku shitara,
       Ikioi de 3P suru Koto ni Natta Hanashi~ | Art Club Harem Activity Log: How Helping
       My Senior Get Over Her Slump Led to a Threesome in the Heat of the Moment'

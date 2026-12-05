@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 974
+work_count: 975
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -1165,6 +1165,14 @@ works:
     date: '2026-09-17'
     code: 621436
     url: /works/621436/
+  - title: 'Saimin Gakuen Fuuzoku Hyupuraba ~Ojou-sama Shirase Touko Hen~ | Hypnosis
+      Academy: Hypnosis Play ~Shirahase Toko Edition~'
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621850.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 621850
+    url: /works/621850/
   - title: Houkago Dairizuma 2 Boku no Kanojo wa Chichioya ni Tanetsuke Sarete Iru
     author: richard-bahman
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622021.jpg

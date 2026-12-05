@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "catfight"
-work_count: 7
+work_count: 8
 works:
+  - title: LesFes Co -Candid Reporting- Vol. 001
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/358696.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 358696
+    url: /works/358696/
   - title: LesFes Co -Candid Reporting- Vol. 003
     author: meriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487632.jpg

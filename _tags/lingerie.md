@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lingerie"
-work_count: 169
+work_count: 170
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -136,6 +136,13 @@ works:
     date: '2026-11-14'
     code: 353192
     url: /works/353192/
+  - title: LesFes Co -Candid Reporting- Vol. 001
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/358696.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 358696
+    url: /works/358696/
   - title: Iro no Ie -Hitozuma ga Sex Suru Hon II- | Erotic House - Married Women Sex
       Book 2
     author: miho-rei

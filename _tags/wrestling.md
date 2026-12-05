@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wrestling"
-work_count: 6
+work_count: 7
 works:
   - title: Ningen Sandbag | Human Punching Bag
     author: yamahata-rian
@@ -17,6 +17,13 @@ works:
     date: '2026-12-04'
     code: 321405
     url: /works/321405/
+  - title: LesFes Co -Candid Reporting- Vol. 001
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/358696.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 358696
+    url: /works/358696/
   - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
       Ch.1-2
     author: ikumo-taisuke

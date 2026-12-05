@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 376
+work_count: 377
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1035,6 +1035,14 @@ works:
     date: '2026-11-06'
     code: 618033
     url: /works/618033/
+  - title: 'Saimin Gakuen Fuuzoku Hyupuraba ~Ojou-sama Shirase Touko Hen~ | Hypnosis
+      Academy: Hypnosis Play ~Shirahase Toko Edition~'
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621850.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 621850
+    url: /works/621850/
   - title: 'My Neighbor Ayane: One of Those Rooms'
     author: herio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/623386.jpg

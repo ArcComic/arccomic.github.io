@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 348
+work_count: 349
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -184,6 +184,13 @@ works:
     date: '2026-07-13'
     code: 358168
     url: /works/358168/
+  - title: LesFes Co -Candid Reporting- Vol. 001
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/358696.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 358696
+    url: /works/358696/
   - title: Kagesawa Mura no Akai Kagi tada <hottan>
     author: chiba-shuusaku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359864.jpg

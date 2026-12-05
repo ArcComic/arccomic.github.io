@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bukkake"
-work_count: 66
+work_count: 67
 works:
   - title: Chibo Soukan Ch.1-3
     author: natsu-no-oyatsu
@@ -105,6 +105,14 @@ works:
     date: '2026-10-30'
     code: 617074
     url: /works/617074/
+  - title: 'Saimin Gakuen Fuuzoku Hyupuraba ~Ojou-sama Shirase Touko Hen~ | Hypnosis
+      Academy: Hypnosis Play ~Shirahase Toko Edition~'
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621850.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 621850
+    url: /works/621850/
   - title: A tsundere girl who loves dick cheese and speaks Kansai dialect
     author: yuuki-fuumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/630901.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "remora works"
-work_count: 7
+work_count: 8
 works:
   - title: FUTACOLO CO -MAMASAN-
     author: shakuhachi-nameko
@@ -10,6 +10,13 @@ works:
     date: '2026-12-04'
     code: 321405
     url: /works/321405/
+  - title: LesFes Co -Candid Reporting- Vol. 001
+    author: meriko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/358696.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 358696
+    url: /works/358696/
   - title: LesFes Co -Candid Reporting- Vol. 003
     author: meriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487632.jpg

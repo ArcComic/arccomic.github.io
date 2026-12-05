@@ -1,8 +1,14 @@
 ---
 layout: artist
 artist_name: "meriko"
-work_count: 3
+work_count: 4
 works:
+  - title: LesFes Co -Candid Reporting- Vol. 001
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/358696.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 358696
+    url: /works/358696/
   - title: LesFes Co -Candid Reporting- Vol. 003
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487632.jpg
     rating: 4.9
