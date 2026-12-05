@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 426
+work_count: 427
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1861,6 +1861,14 @@ works:
     date: '2026-09-09'
     code: 657459
     url: /works/657459/
+  - title: Haha Swapping 4 ~Saikon Suru Kaa-chan ni "2-kai dake" tte Onegai Shite Daita
+      Hanashi~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658789.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 658789
+    url: /works/658789/
   - title: Sumire wa High Calorie | Sumire is High in Calories
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659710.jpg

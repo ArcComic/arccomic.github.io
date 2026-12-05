@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big areolae"
-work_count: 201
+work_count: 202
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -611,6 +611,14 @@ works:
     date: '2026-09-11'
     code: 656626
     url: /works/656626/
+  - title: Haha Swapping 4 ~Saikon Suru Kaa-chan ni "2-kai dake" tte Onegai Shite Daita
+      Hanashi~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658789.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 658789
+    url: /works/658789/
   - title: Daasan no Tame ni Okita Kyouko 32sai B107 a.k.a Okusan wo Namadashi Nikuana
       Choukyou Shiteoite Ageyou
     author: shiwasu-no-okina

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 972
+work_count: 973
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -2848,6 +2848,14 @@ works:
     date: '2026-09-17'
     code: 658748
     url: /works/658748/
+  - title: Haha Swapping 4 ~Saikon Suru Kaa-chan ni "2-kai dake" tte Onegai Shite Daita
+      Hanashi~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658789.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 658789
+    url: /works/658789/
   - title: Okaasan nara Daijyoubu Da Kara
     author: daidai-shikibu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658826.jpg

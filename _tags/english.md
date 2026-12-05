@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2640
+work_count: 2642
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -7157,6 +7157,13 @@ works:
     date: '2026-09-18'
     code: 606170
     url: /works/606170/
+  - title: Oshishou-sama, Se~shi o Kudasai | Master, Please Bestow Me Your Mana!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606248.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 606248
+    url: /works/606248/
   - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | The Story About
       Masturbating Together With the Friend Who Sits Next to Me
     author: fuguta-ke
@@ -11267,6 +11274,14 @@ works:
     date: '2026-09-17'
     code: 658748
     url: /works/658748/
+  - title: Haha Swapping 4 ~Saikon Suru Kaa-chan ni "2-kai dake" tte Onegai Shite Daita
+      Hanashi~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658789.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 658789
+    url: /works/658789/
   - title: Mesunoyado ~Tsuma wa Midare Kegasareru~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658797.jpg

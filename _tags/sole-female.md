@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1575
+work_count: 1576
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4727,6 +4727,13 @@ works:
     date: '2026-09-18'
     code: 606170
     url: /works/606170/
+  - title: Oshishou-sama, Se~shi o Kudasai | Master, Please Bestow Me Your Mana!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606248.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 606248
+    url: /works/606248/
   - title: Ichigun Joshi no Akaten Kaihi ni Kyouryoku Shitara... 1
     author: kishiwada-base
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606276.jpg

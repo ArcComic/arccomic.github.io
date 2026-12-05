@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swinging"
-work_count: 56
+work_count: 57
 works:
   - title: Uragiri no Ai wa Mitsu no Aji | Treacherous Love Tastes Like Honey
     author: cuzukago
@@ -258,6 +258,14 @@ works:
     date: '2026-05-10'
     code: 649114
     url: /works/649114/
+  - title: Haha Swapping 4 ~Saikon Suru Kaa-chan ni "2-kai dake" tte Onegai Shite Daita
+      Hanashi~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658789.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 658789
+    url: /works/658789/
   - title: Natsu Loli Ism Ch. 1-4
     author: molokonomi-hiraya-nobori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/663056.jpg

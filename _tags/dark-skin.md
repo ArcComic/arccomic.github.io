@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 277
+work_count: 278
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1224,6 +1224,14 @@ works:
     date: '2026-09-11'
     code: 656626
     url: /works/656626/
+  - title: Haha Swapping 4 ~Saikon Suru Kaa-chan ni "2-kai dake" tte Onegai Shite Daita
+      Hanashi~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658789.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 658789
+    url: /works/658789/
   - title: Taido Warui Jou wa Otoshigai Arimasu | This Bratty Prostitute Was Easy To
       Break
     author: hikitogu

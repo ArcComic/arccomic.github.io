@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1112
+work_count: 1113
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2987,6 +2987,13 @@ works:
     date: '2026-04-27'
     code: 606166
     url: /works/606166/
+  - title: Oshishou-sama, Se~shi o Kudasai | Master, Please Bestow Me Your Mana!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606248.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 606248
+    url: /works/606248/
   - title: Ichigun Joshi no Akaten Kaihi ni Kyouryoku Shitara... 1
     author: kishiwada-base
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606276.jpg

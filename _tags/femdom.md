@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 301
+work_count: 302
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -763,6 +763,13 @@ works:
     date: '2026-11-29'
     code: 603592
     url: /works/603592/
+  - title: Oshishou-sama, Se~shi o Kudasai | Master, Please Bestow Me Your Mana!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606248.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 606248
+    url: /works/606248/
   - title: Okki na Kanojo ni Amaetai ~Kanojo nanoni Mama~ | I Want to be Pampered By
       a Girl of Generous Girth ~My Mommy-Like Girlfriend~
     author: higashino-mikan

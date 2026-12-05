@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "elf"
-work_count: 20
+work_count: 21
 works:
   - title: Ojou-sama Gakkou ni Kayou Binbou Shoujo wa Touzen no You ni Papakatsu ni
       Kiketsu Suru
@@ -57,6 +57,13 @@ works:
     date: '2026-10-11'
     code: 546049
     url: /works/546049/
+  - title: Oshishou-sama, Se~shi o Kudasai | Master, Please Bestow Me Your Mana!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606248.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 606248
+    url: /works/606248/
   - title: Mugon Muhyoujou no Kasshoku Elf, Rental Shitemasu + Gojitsudan | Rent-an-Elf
       + Afterstory
     author: takurowo

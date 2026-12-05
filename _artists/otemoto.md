@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "otemoto"
-work_count: 3
+work_count: 4
 works:
   - title: Sono Karada de Sister wa Muri desho | No Way She's A Nun With THAT Bod
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552548.jpg
@@ -15,6 +15,12 @@ works:
     date: '2026-12-04'
     code: 597729
     url: /works/597729/
+  - title: Oshishou-sama, Se~shi o Kudasai | Master, Please Bestow Me Your Mana!
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606248.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 606248
+    url: /works/606248/
   - title: Iitsuke o Yabutta Odeshi-chan ga Oshishou-sama ni Shiborareru Hanashi | The
       Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
