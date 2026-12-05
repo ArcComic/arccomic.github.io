@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1495
+work_count: 1496
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -497,6 +497,14 @@ works:
     date: '2026-04-16'
     code: 304548
     url: /works/304548/
+  - title: Kanojo no Gal na Onee-san ni Sasowareta node Shimashita. Ch. 4 | My Girlfriend's
+      Gal-like Onee-san Seduced Me and We had Sex Ch. 4
+    author: moririn-monson
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/305573.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 305573
+    url: /works/305573/
   - title: Ayami Hypno
     author: yasuhiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/306363.jpg

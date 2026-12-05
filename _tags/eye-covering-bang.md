@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "eye-covering bang"
-work_count: 139
+work_count: 140
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -169,6 +169,14 @@ works:
     date: '2026-09-04'
     code: 542190
     url: /works/542190/
+  - title: Seiyoku Tsuyo Tsuyo Elf wa Muriyari Okashite Hoshii | Lustful Elf Wants To
+      Be Violated Against Her Will
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/543083.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 543083
+    url: /works/543083/
   - title: Hatoba-san to Saruyama-kun | Hatoba and Saruyama
     author: gurida-soumu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/555984.jpg

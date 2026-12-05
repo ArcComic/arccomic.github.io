@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 669
+work_count: 670
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -619,6 +619,13 @@ works:
     date: '2026-04-23'
     code: 448503
     url: /works/448503/
+  - title: Taninbou ni Aegu Tsuma 4
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/448598.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 448598
+    url: /works/448598/
   - title: Ichizu na Onee-san to Saikaishitara Dosukebe Kyuukonsarete Sex Tsukeninaru
       Hanashi | After Reuniting with the Onee-san Who is Fixated on Me, I was Proposed
       to with Sex and Got Addicted

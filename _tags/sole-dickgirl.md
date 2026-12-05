@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole dickgirl"
-work_count: 28
+work_count: 29
 works:
   - title: Tempt & Throb
     author: mushihara
@@ -49,6 +49,14 @@ works:
     date: '2026-12-05'
     code: 523500
     url: /works/523500/
+  - title: Seiyoku Tsuyo Tsuyo Elf wa Muriyari Okashite Hoshii | Lustful Elf Wants To
+      Be Violated Against Her Will
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/543083.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 543083
+    url: /works/543083/
   - title: Seiyoku ni Maketa Natsu Futanari Shoujo to Noukou Nama Sex
     author: ginger-lily
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/545591.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2174
+work_count: 2176
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1899,6 +1899,13 @@ works:
     date: '2026-04-23'
     code: 448503
     url: /works/448503/
+  - title: Taninbou ni Aegu Tsuma 4
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/448598.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 448598
+    url: /works/448598/
   - title: Kuro Gal Kanojo ga Dekita Riyuu | The Reason Why I Was Able to Get a Black
       Gyaru Girlfriend
     author: mgmee
@@ -3839,6 +3846,14 @@ works:
     date: '2026-09-28'
     code: 542197
     url: /works/542197/
+  - title: Seiyoku Tsuyo Tsuyo Elf wa Muriyari Okashite Hoshii | Lustful Elf Wants To
+      Be Violated Against Her Will
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/543083.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 543083
+    url: /works/543083/
   - title: Pakokatsu Oji-san to Kaede-chan (1+2+3) | Kaede and The Sugar Daddy
     author: nizigensan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/543086.jpg

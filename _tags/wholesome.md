@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 284
+work_count: 285
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -544,6 +544,14 @@ works:
     date: '2026-09-04'
     code: 542190
     url: /works/542190/
+  - title: Seiyoku Tsuyo Tsuyo Elf wa Muriyari Okashite Hoshii | Lustful Elf Wants To
+      Be Violated Against Her Will
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/543083.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 543083
+    url: /works/543083/
   - title: Tooriame | Passing Rain
     author: osaki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544274.jpg

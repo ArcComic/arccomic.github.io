@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 600
+work_count: 602
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -208,6 +208,14 @@ works:
     date: '2026-09-29'
     code: 304307
     url: /works/304307/
+  - title: Kanojo no Gal na Onee-san ni Sasowareta node Shimashita. Ch. 4 | My Girlfriend's
+      Gal-like Onee-san Seduced Me and We had Sex Ch. 4
+    author: moririn-monson
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/305573.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 305573
+    url: /works/305573/
   - title: Tsuki ga Noboru | Moonrise
     author: rocket-monkey
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/307241.jpg
@@ -728,6 +736,13 @@ works:
     date: '2026-11-20'
     code: 446943
     url: /works/446943/
+  - title: Taninbou ni Aegu Tsuma 4
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/448598.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 448598
+    url: /works/448598/
   - title: Yofukashi no Tsuma ~Murakami Kozue~ | Late-Night Wife ~Murakami Kozue~
     author: oobayashi-mori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/453749.jpg

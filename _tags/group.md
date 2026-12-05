@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 416
+work_count: 417
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -384,6 +384,13 @@ works:
     date: '2026-04-23'
     code: 448503
     url: /works/448503/
+  - title: Taninbou ni Aegu Tsuma 4
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/448598.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 448598
+    url: /works/448598/
   - title: Kougyaku SyurabaXX
     author: indo-curry-in-ka-of-the-dead
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/450085.jpg
