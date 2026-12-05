@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal intercourse"
-work_count: 141
+work_count: 142
 works:
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
@@ -459,6 +459,13 @@ works:
     date: '2026-09-09'
     code: 657459
     url: /works/657459/
+  - title: Sumire wa High Calorie | Sumire is High in Calories
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659710.jpg
+    rating: 4.1
+    date: '2026-12-05'
+    code: 659710
+    url: /works/659710/
   - title: Zuriniku paiholl
     author: '41'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660465.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 501
+work_count: 502
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -886,6 +886,14 @@ works:
     date: '2026-09-26'
     code: 506789
     url: /works/506789/
+  - title: Daisuki na Kaa-san to Nakadashi Boshi Soukan 2 | Creampie Incest Sex With
+      My Beloved Mom 2
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/507667.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 507667
+    url: /works/507667/
   - title: Little Blue Bird
     author: kidouchi-kon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508534.jpg

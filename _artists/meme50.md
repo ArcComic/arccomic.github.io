@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "meme50"
-work_count: 4
+work_count: 5
 works:
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
@@ -21,6 +21,12 @@ works:
     date: '2026-12-04'
     code: 649999
     url: /works/649999/
+  - title: Sumire wa High Calorie | Sumire is High in Calories
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659710.jpg
+    rating: 4.1
+    date: '2026-12-05'
+    code: 659710
+    url: /works/659710/
   - title: Onii to Kuro Alice MTL
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702085.jpg
     rating: 4.7

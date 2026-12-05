@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femsub"
-work_count: 39
+work_count: 40
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -128,6 +128,13 @@ works:
     date: '2026-10-29'
     code: 654506
     url: /works/654506/
+  - title: Sumire wa High Calorie | Sumire is High in Calories
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659710.jpg
+    rating: 4.1
+    date: '2026-12-05'
+    code: 659710
+    url: /works/659710/
   - title: Boku no Koto ga Suki Sugiru InCha Stalker Joshi ni Nara Nani wo Yatte mo
       Ii yo ne? | If I Had A Gloomy Stalker That Loved Me Way, Way Too Much, I Could
       Do Whatever I Wanted To Her, Right?

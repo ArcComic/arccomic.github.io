@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "facefuck"
-work_count: 10
+work_count: 11
 works:
   - title: Uchi de wa Kazoku Sex wa Joushiki Rashii | In My House, Family Sex Is the
       Norm
@@ -34,6 +34,13 @@ works:
     date: '2026-05-26'
     code: 652244
     url: /works/652244/
+  - title: Sumire wa High Calorie | Sumire is High in Calories
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659710.jpg
+    rating: 4.1
+    date: '2026-12-05'
+    code: 659710
+    url: /works/659710/
   - title: Soen ni Natteta Osananajimi ga Okuchi Onaho Gayoi Shite Kuru Mikkakan | Three
       Days Treating My Estranged Friend As An Oral Fuckhole
     author: poncocchan

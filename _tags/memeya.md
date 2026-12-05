@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "memeya"
-work_count: 2
+work_count: 3
 works:
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     author: meme50
@@ -17,4 +17,11 @@ works:
     date: '2026-12-04'
     code: 649999
     url: /works/649999/
+  - title: Sumire wa High Calorie | Sumire is High in Calories
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659710.jpg
+    rating: 4.1
+    date: '2026-12-05'
+    code: 659710
+    url: /works/659710/
 ---

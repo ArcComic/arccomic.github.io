@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1717
+work_count: 1719
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -1953,6 +1953,14 @@ works:
     date: '2026-09-09'
     code: 507591
     url: /works/507591/
+  - title: Daisuki na Kaa-san to Nakadashi Boshi Soukan 2 | Creampie Incest Sex With
+      My Beloved Mom 2
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/507667.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 507667
+    url: /works/507667/
   - title: Little Blue Bird
     author: kidouchi-kon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508534.jpg
@@ -7371,6 +7379,13 @@ works:
     date: '2026-09-08'
     code: 659643
     url: /works/659643/
+  - title: Sumire wa High Calorie | Sumire is High in Calories
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659710.jpg
+    rating: 4.1
+    date: '2026-12-05'
+    code: 659710
+    url: /works/659710/
   - title: Turns out my match on the dating app was my own mom.
     author: circle-spice
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660008.jpg

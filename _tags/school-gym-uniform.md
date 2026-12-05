@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "school gym uniform"
-work_count: 19
+work_count: 20
 works:
   - title: Namaiki TS Yankee ga Zetsurin Taiiku Kyoushi no Onaho ni natte Akume Shiofuki
       Mesu Ochi Ninshin! [TS Delinquent becomes a gym teacher's onahole and Cums ❤ Squirts
@@ -12,6 +12,14 @@ works:
     date: '2026-10-11'
     code: 492104
     url: /works/492104/
+  - title: Daisuki na Kaa-san to Nakadashi Boshi Soukan 2 | Creampie Incest Sex With
+      My Beloved Mom 2
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/507667.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 507667
+    url: /works/507667/
   - title: Na, shounen? | Hey, boy?
     author: orita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/534101.jpg

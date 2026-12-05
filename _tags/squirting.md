@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 267
+work_count: 269
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -158,6 +158,14 @@ works:
     date: '2026-10-20'
     code: 500511
     url: /works/500511/
+  - title: Daisuki na Kaa-san to Nakadashi Boshi Soukan 2 | Creampie Incest Sex With
+      My Beloved Mom 2
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/507667.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 507667
+    url: /works/507667/
   - title: Denwa chū , Ushiro kara XL no Furin Pisuton 〜 Majimena Hitozuma no Inran
       SEX 1-3 | Fucked with a Giant Dick from Behind while on the Phone - A Serious
       Wife’s Filthy SEX 1-3
@@ -930,6 +938,13 @@ works:
     date: '2026-08-22'
     code: 659484
     url: /works/659484/
+  - title: Sumire wa High Calorie | Sumire is High in Calories
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659710.jpg
+    rating: 4.1
+    date: '2026-12-05'
+    code: 659710
+    url: /works/659710/
   - title: Zuriniku paiholl
     author: '41'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660465.jpg

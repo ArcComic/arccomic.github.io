@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bald"
-work_count: 115
+work_count: 116
 works:
   - title: Overwrite
     author: ojo
@@ -148,6 +148,14 @@ works:
     date: '2026-09-09'
     code: 507591
     url: /works/507591/
+  - title: Daisuki na Kaa-san to Nakadashi Boshi Soukan 2 | Creampie Incest Sex With
+      My Beloved Mom 2
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/507667.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 507667
+    url: /works/507667/
   - title: A tale of an Elf adventurer (♀) being visited at night and bred by an innkeeper
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526619.jpg

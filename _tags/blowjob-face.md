@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob face"
-work_count: 125
+work_count: 126
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -78,6 +78,14 @@ works:
     date: '2026-09-17'
     code: 504913
     url: /works/504913/
+  - title: Daisuki na Kaa-san to Nakadashi Boshi Soukan 2 | Creampie Incest Sex With
+      My Beloved Mom 2
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/507667.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 507667
+    url: /works/507667/
   - title: Eight Days With My Wife's Mother | Youka-go Tsuma no Haha o Daku
     author: jagaimo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/534537.jpg
