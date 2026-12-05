@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 739
+work_count: 740
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -3888,6 +3888,13 @@ works:
     date: '2026-10-11'
     code: 669744
     url: /works/669744/
+  - title: Netorare Pandemic Part 1
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669846.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 669846
+    url: /works/669846/
   - title: Couldn't Mother in law be "USED"? Oba-san ja Dame Kashira?
     author: cammy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/670567.jpg

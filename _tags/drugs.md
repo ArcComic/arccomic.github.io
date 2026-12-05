@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "drugs"
-work_count: 67
+work_count: 68
 works:
   - title: A-part | Apartment
     author: zero-no-mono
@@ -149,6 +149,14 @@ works:
     date: '2026-12-03'
     code: 504150
     url: /works/504150/
+  - title: Bousou shita Sensei ni Oshitao Sarete SEX Suru Hon | Cooling Off Sensei's
+      Unbridled Lust with Sex!
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513831.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 513831
+    url: /works/513831/
   - title: Netorareru.~ Tsuma ga Ochi Yuku Hen'ai Kairaku no Hate ni...1-5 | NETORARERU,
       A Wife's Descent Into Sinful Pleasures 1-5
     author: yuuki-ryo

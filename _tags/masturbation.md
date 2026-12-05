@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 266
+work_count: 267
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -1251,6 +1251,13 @@ works:
     date: '2026-09-04'
     code: 669459
     url: /works/669459/
+  - title: Netorare Pandemic Part 1
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669846.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 669846
+    url: /works/669846/
   - title: Kyuuyuu to furin shitemita - Chapter 1-9
     author: kishi-torajirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671549.jpg

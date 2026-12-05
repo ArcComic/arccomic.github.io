@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1576
+work_count: 1579
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2836,6 +2836,14 @@ works:
     date: '2026-09-27'
     code: 513136
     url: /works/513136/
+  - title: Bousou shita Sensei ni Oshitao Sarete SEX Suru Hon | Cooling Off Sensei's
+      Unbridled Lust with Sex!
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513831.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 513831
+    url: /works/513831/
   - title: Tomodachi no Mama ga Boku no Dekachin de Ikimakutta Sotsugyoushiki
     author: rk-2
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513981.jpg
@@ -3033,6 +3041,14 @@ works:
     date: '2026-10-18'
     code: 521894
     url: /works/521894/
+  - title: Totsuzen Chinpo ga Haete Shimatta Majime Joshi, Tomodachi to Koubi Suru |
+      The Serious girl Suddenly Grows a Dick and Fucks Her Friend
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523500.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 523500
+    url: /works/523500/
   - title: Funinki Seishori Touban Kuroi-chan Tsukatte Iru no wa Kurasu de Ore Dake
       | I'm The Only One in The Class Who's Using The Unpopular Sexual Relief Staff,
       Kuroi-chan
@@ -7999,6 +8015,13 @@ works:
     date: '2026-10-11'
     code: 669744
     url: /works/669744/
+  - title: Netorare Pandemic Part 1
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669846.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 669846
+    url: /works/669846/
   - title: Zenin Mukuwarenai Harem | A Harem Where No One Is Reciprocated 2
     author: cabin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669856.jpg

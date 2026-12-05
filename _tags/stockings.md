@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 374
+work_count: 375
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -606,6 +606,14 @@ works:
     date: '2026-04-17'
     code: 518953
     url: /works/518953/
+  - title: Totsuzen Chinpo ga Haete Shimatta Majime Joshi, Tomodachi to Koubi Suru |
+      The Serious girl Suddenly Grows a Dick and Fucks Her Friend
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523500.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 523500
+    url: /works/523500/
   - title: Shinchou 211cm no Jirai-kei Joshi ni Nerawarete Mou Nigerarenai | A 211cm
       Tall Jirai-kei Girl Has Her Eyes on Me, and I Can't Escape♡
     author: kinntarou

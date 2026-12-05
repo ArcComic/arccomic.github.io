@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1494
+work_count: 1495
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2563,6 +2563,14 @@ works:
     date: '2026-09-27'
     code: 513136
     url: /works/513136/
+  - title: Bousou shita Sensei ni Oshitao Sarete SEX Suru Hon | Cooling Off Sensei's
+      Unbridled Lust with Sex!
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513831.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 513831
+    url: /works/513831/
   - title: Tomodachi no Mama ga Boku no Dekachin de Ikimakutta Sotsugyoushiki
     author: rk-2
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513981.jpg

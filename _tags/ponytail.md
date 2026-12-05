@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 302
+work_count: 303
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -408,6 +408,14 @@ works:
     date: '2026-09-27'
     code: 513136
     url: /works/513136/
+  - title: Bousou shita Sensei ni Oshitao Sarete SEX Suru Hon | Cooling Off Sensei's
+      Unbridled Lust with Sex!
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513831.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 513831
+    url: /works/513831/
   - title: About the New President of the Disciplinary Committee's Huge Tits 2
     author: try
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516219.jpg

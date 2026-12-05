@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 555
+work_count: 556
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2893,6 +2893,13 @@ works:
     date: '2026-08-19'
     code: 668867
     url: /works/668867/
+  - title: Netorare Pandemic Part 1
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669846.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 669846
+    url: /works/669846/
   - title: Drip Coffee→From♡You |
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/670438.jpg

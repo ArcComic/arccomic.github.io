@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1746
+work_count: 1747
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -2230,6 +2230,14 @@ works:
     date: '2026-10-18'
     code: 521894
     url: /works/521894/
+  - title: Totsuzen Chinpo ga Haete Shimatta Majime Joshi, Tomodachi to Koubi Suru |
+      The Serious girl Suddenly Grows a Dick and Fucks Her Friend
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523500.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 523500
+    url: /works/523500/
   - title: Funinki Seishori Touban Kuroi-chan Tsukatte Iru no wa Kurasu de Ore Dake
       | I'm The Only One in The Class Who's Using The Unpopular Sexual Relief Staff,
       Kuroi-chan

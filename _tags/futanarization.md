@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "futanarization"
-work_count: 9
+work_count: 10
 works:
   - title: Nonke datta Kanojo ga Futanari Shinyuu ni NTR made | My Girlfriend and Her
       Best Friend Who NTR'd Me
@@ -11,6 +11,14 @@ works:
     date: '2026-11-10'
     code: 511388
     url: /works/511388/
+  - title: Totsuzen Chinpo ga Haete Shimatta Majime Joshi, Tomodachi to Koubi Suru |
+      The Serious girl Suddenly Grows a Dick and Fucks Her Friend
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523500.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 523500
+    url: /works/523500/
   - title: Seiki Gyakuten Kanojo ni Dakareru Nanokakan | Genital Swap ~Being Fucked
       By My Girlfriend For A Week~
     author: onaka-emi

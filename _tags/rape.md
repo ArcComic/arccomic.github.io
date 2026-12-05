@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 347
+work_count: 348
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -700,6 +700,14 @@ works:
     date: '2026-08-18'
     code: 521812
     url: /works/521812/
+  - title: Totsuzen Chinpo ga Haete Shimatta Majime Joshi, Tomodachi to Koubi Suru |
+      The Serious girl Suddenly Grows a Dick and Fucks Her Friend
+    author: fence-14
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523500.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 523500
+    url: /works/523500/
   - title: Enkkou-chan no Papakatsu Nikki 2 ~Araki Nonoka no Baai~
     author: takano-tomohiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524736.jpg

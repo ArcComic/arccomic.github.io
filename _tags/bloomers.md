@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bloomers"
-work_count: 17
+work_count: 18
 works:
   - title: Tsuki ga Noboru | Moonrise
     author: rocket-monkey
@@ -31,6 +31,14 @@ works:
     date: '2026-12-01'
     code: 341360
     url: /works/341360/
+  - title: Bousou shita Sensei ni Oshitao Sarete SEX Suru Hon | Cooling Off Sensei's
+      Unbridled Lust with Sex!
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513831.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 513831
+    url: /works/513831/
   - title: Kannou no Triangle | Sensual Love Triangle
     author: sena-youtarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/538176.jpg

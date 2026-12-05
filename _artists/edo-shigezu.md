@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "edo-shigezu"
-work_count: 2
+work_count: 3
 works:
   - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
@@ -16,4 +16,10 @@ works:
     date: '2026-12-05'
     code: 665637
     url: /works/665637/
+  - title: Netorare Pandemic Part 1
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669846.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 669846
+    url: /works/669846/
 ---

@@ -1,8 +1,16 @@
 ---
 layout: tag
 tag_name: "yuuka hayase"
-work_count: 2
+work_count: 3
 works:
+  - title: Bousou shita Sensei ni Oshitao Sarete SEX Suru Hon | Cooling Off Sensei's
+      Unbridled Lust with Sex!
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513831.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 513831
+    url: /works/513831/
   - title: ENG-Chiune_Kimodebu Sugite Kivotos o Horoboshita Sensei ga Bessekaisen no
       Yuuka o NTR Ryoujoku suru Hon
     author: chiune
