@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "makeup"
-work_count: 21
+work_count: 22
 works:
   - title: My Sugar Mama! 1-3
     author: azukiko
@@ -97,6 +97,14 @@ works:
     date: '2026-07-08'
     code: 656419
     url: /works/656419/
+  - title: 'Hoshuu Senryaku ~Nishi Ayako-sensei no Baai~ | Operation: Remedial Classes
+      ~The Case of Ayako Nishi-sensei~'
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665637.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 665637
+    url: /works/665637/
   - title: Couldn't Mother in law be "USED" 3? Ogibo-san Ja Dame Kashira 3?
     author: cammy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671609.jpg

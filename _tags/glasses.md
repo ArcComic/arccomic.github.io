@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 419
+work_count: 421
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -634,6 +634,13 @@ works:
     date: '2026-04-15'
     code: 470025
     url: /works/470025/
+  - title: Onegai, Sukoshi Yasumasete... ~Karada Torokeru Sex no Ato ni~
+    author: shunjou-shuusuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471301.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 471301
+    url: /works/471301/
   - title: Toshoshitsu no Kanojo 6 ~Onna Kyoushi ga Ochiru made (Kouhen)~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/474458.jpg
@@ -2016,6 +2023,14 @@ works:
     date: '2026-07-17'
     code: 664937
     url: /works/664937/
+  - title: 'Hoshuu Senryaku ~Nishi Ayako-sensei no Baai~ | Operation: Remedial Classes
+      ~The Case of Ayako Nishi-sensei~'
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665637.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 665637
+    url: /works/665637/
   - title: Tainou Bicchi Hensai Keikaku | The Delinquent Bitch's Repayment Plan
     author: onkyu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/667990.jpg

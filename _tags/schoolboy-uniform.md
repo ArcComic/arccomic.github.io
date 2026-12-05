@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 180
+work_count: 181
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -849,6 +849,14 @@ works:
     date: '2026-09-30'
     code: 66420
     url: /works/66420/
+  - title: 'Hoshuu Senryaku ~Nishi Ayako-sensei no Baai~ | Operation: Remedial Classes
+      ~The Case of Ayako Nishi-sensei~'
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665637.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 665637
+    url: /works/665637/
   - title: Jimoto no Dekai Gal | The Big Gyaru From My Hometown
     author: ueno-meguru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668636.jpg

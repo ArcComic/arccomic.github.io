@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 659
+work_count: 660
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -511,6 +511,13 @@ works:
     date: '2026-11-24'
     code: 465424
     url: /works/465424/
+  - title: Onegai, Sukoshi Yasumasete... ~Karada Torokeru Sex no Ato ni~
+    author: shunjou-shuusuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471301.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 471301
+    url: /works/471301/
   - title: Kakkou no Yakusoku Motokare to Himitsu no Kojin Lesson | Cuckoo's Promise
       Secret Tutoring Session With Ex-boyfriend
     author: nanashi-novel

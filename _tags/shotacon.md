@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shotacon"
-work_count: 214
+work_count: 215
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -341,6 +341,13 @@ works:
     date: '2026-11-10'
     code: 469644
     url: /works/469644/
+  - title: Onegai, Sukoshi Yasumasete... ~Karada Torokeru Sex no Ato ni~
+    author: shunjou-shuusuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471301.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 471301
+    url: /works/471301/
   - title: Paitore!~ Paizuri-shiki Sourou Kaizen-hou ~ | PaiTra Paizuri-style Premature
       Ejaculation Treatment
     author: yosyo

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "inseki"
-work_count: 118
+work_count: 119
 works:
   - title: Imitation Family + Bigibo Hen
     author: tohzai
@@ -120,6 +120,13 @@ works:
     date: '2026-09-29'
     code: 453286
     url: /works/453286/
+  - title: Onegai, Sukoshi Yasumasete... ~Karada Torokeru Sex no Ato ni~
+    author: shunjou-shuusuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471301.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 471301
+    url: /works/471301/
   - title: A ripe wife awakened by her nephew at a house with a family every day
     author: edogawa-koubou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/489231.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "facesitting"
-work_count: 54
+work_count: 55
 works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
@@ -97,6 +97,13 @@ works:
     date: '2026-11-20'
     code: 450085
     url: /works/450085/
+  - title: Onegai, Sukoshi Yasumasete... ~Karada Torokeru Sex no Ato ni~
+    author: shunjou-shuusuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471301.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 471301
+    url: /works/471301/
   - title: Funinki Seishori Touban Kuroi-chan Tsukatte Iru no wa Kurasu de Ore Dake
       | I'm The Only One in The Class Who's Using The Unpopular Sexual Relief Staff,
       Kuroi-chan

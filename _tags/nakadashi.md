@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1377
+work_count: 1379
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1545,6 +1545,13 @@ works:
     date: '2026-09-12'
     code: 471198
     url: /works/471198/
+  - title: Onegai, Sukoshi Yasumasete... ~Karada Torokeru Sex no Ato ni~
+    author: shunjou-shuusuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471301.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 471301
+    url: /works/471301/
   - title: Kakine Tsuma II Daiichiwa | Wife on the Fence II - Chapter 1
     author: ntr-system
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471387.jpg
@@ -6788,6 +6795,14 @@ works:
     date: '2026-07-17'
     code: 664943
     url: /works/664943/
+  - title: 'Hoshuu Senryaku ~Nishi Ayako-sensei no Baai~ | Operation: Remedial Classes
+      ~The Case of Ayako Nishi-sensei~'
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665637.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 665637
+    url: /works/665637/
   - title: KORE HA ZENBU SENSEI NO SEIDESUKARA. + "Gouhou" deshitara... Daijoubu desu
     author: tomo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665716.jpg

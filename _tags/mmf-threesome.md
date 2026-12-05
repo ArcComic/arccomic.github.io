@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mmf threesome"
-work_count: 114
+work_count: 115
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -501,6 +501,14 @@ works:
     date: '2026-07-16'
     code: 664460
     url: /works/664460/
+  - title: 'Hoshuu Senryaku ~Nishi Ayako-sensei no Baai~ | Operation: Remedial Classes
+      ~The Case of Ayako Nishi-sensei~'
+    author: edo-shigezu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665637.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 665637
+    url: /works/665637/
   - title: Wari no Ii Beit Nante Sonzai Shinai | This job was too good to be true
     author: hikitogu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/670195.jpg
