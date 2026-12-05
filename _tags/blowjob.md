@@ -4451,7 +4451,7 @@ works:
   - title: Kanoe Making
     author: liya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650137.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-04'
     code: 650137
     url: /works/650137/
@@ -4761,7 +4761,7 @@ works:
       Fuck Her
     author: hikarino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655284.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-04'
     code: 655284
     url: /works/655284/
@@ -4813,7 +4813,7 @@ works:
   - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
     author: kemuri-haku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 656324
     url: /works/656324/
@@ -5296,7 +5296,7 @@ works:
   - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 665919
     url: /works/665919/
@@ -5484,7 +5484,7 @@ works:
   - title: Hitozuma ni Natta Osananajimi wo 「Nandemo Ken」de Daita Natsu
     author: special-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672171.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 672171
     url: /works/672171/
@@ -7741,14 +7741,14 @@ works:
   - title: Koukan
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698780.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-04'
     code: 698780
     url: /works/698780/
   - title: Koukan 2
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698781.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-04'
     code: 698781
     url: /works/698781/
@@ -8097,7 +8097,7 @@ works:
   - title: Saimin Gakuen Fuuzoku HypLab 5 Oyakodon Hen
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702753.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 702753
     url: /works/702753/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 295
+work_count: 296
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -863,6 +863,15 @@ works:
     date: '2026-08-20'
     code: 632132
     url: /works/632132/
+  - title: 'Tsuma no Shoutai ni Itaru Made -Kako Kaisou Tsuma to no Icha Maso H Hen-
+      | Until I Discovered My Wife''s True Self ~Flashback: Naughty Moments with My
+      Wife~'
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/632814.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 632814
+    url: /works/632814/
   - title: Amoral Island
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/633453.jpg
@@ -1381,7 +1390,7 @@ works:
   - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 665919
     url: /works/665919/
@@ -2146,7 +2155,7 @@ works:
       fap material~
     author: benten-korehito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703030.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-04'
     code: 703030
     url: /works/703030/

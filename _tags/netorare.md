@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 657
+work_count: 658
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -2061,6 +2061,15 @@ works:
     date: '2026-02-26'
     code: 632761
     url: /works/632761/
+  - title: 'Tsuma no Shoutai ni Itaru Made -Kako Kaisou Tsuma to no Icha Maso H Hen-
+      | Until I Discovered My Wife''s True Self ~Flashback: Naughty Moments with My
+      Wife~'
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/632814.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 632814
+    url: /works/632814/
   - title: Kareshi ni Betabore Chuu no Gal Senpai ga, Ore to Tsukiau made - Be my girlfriend!
       Rio-senpai! | Being Clingy with Your Boyfriend... Kyaru, Senpai Why Not Date Me
       Next?
@@ -3281,7 +3290,7 @@ works:
   - title: Hitozuma ni Natta Osananajimi wo 「Nandemo Ken」de Daita Natsu
     author: special-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672171.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 672171
     url: /works/672171/
@@ -4682,14 +4691,14 @@ works:
   - title: Koukan
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698780.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-04'
     code: 698780
     url: /works/698780/
   - title: Koukan 2
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698781.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-04'
     code: 698781
     url: /works/698781/

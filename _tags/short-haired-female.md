@@ -83,7 +83,7 @@ works:
       Sexy Girl Who Seems Like She Will Ruin Me If I Go Out With Her -after-
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/439879.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-04'
     code: 439879
     url: /works/439879/
@@ -217,7 +217,7 @@ works:
       Erotic Anthology "ZenEro" Vol.2
     author: marugoshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596358.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 596358
     url: /works/596358/
@@ -426,7 +426,7 @@ works:
       Fuck Her
     author: hikarino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655284.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-04'
     code: 655284
     url: /works/655284/
@@ -513,7 +513,7 @@ works:
   - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 665919
     url: /works/665919/
@@ -535,7 +535,7 @@ works:
   - title: Hitozuma ni Natta Osananajimi wo 「Nandemo Ken」de Daita Natsu
     author: special-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672171.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 672171
     url: /works/672171/

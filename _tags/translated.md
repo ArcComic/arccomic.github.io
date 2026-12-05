@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2512
+work_count: 2515
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1447,7 +1447,7 @@ works:
   - title: Iinchou wa Supponpon
     author: nanashi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359378.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-04'
     code: 359378
     url: /works/359378/
@@ -2615,7 +2615,7 @@ works:
       Sexy Girl Who Seems Like She Will Ruin Me If I Go Out With Her -after-
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/439879.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-04'
     code: 439879
     url: /works/439879/
@@ -6492,7 +6492,7 @@ works:
       Erotic Anthology "ZenEro" Vol.2
     author: marugoshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596358.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 596358
     url: /works/596358/
@@ -6562,7 +6562,7 @@ works:
   - title: Honne o Kikasete | Show your true self
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597729.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 597729
     url: /works/597729/
@@ -7438,6 +7438,15 @@ works:
     date: '2026-03-03'
     code: 620755
     url: /works/620755/
+  - title: Haha Swapping 3 ~Haha Koukan de Mise Ai 4P! Orera ga Yaritai Houdai shita
+      Hanashi~ | Mother Swapping 3 ~ Mother Swapping and Showing Off 4P! The Story of
+      How We Did Whatever We Wanted ~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620834.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 620834
+    url: /works/620834/
   - title: Oikko no Girlfriend o Wakaraseta Ken_关于外甥女朋友的教育方法_ 1-4
     author: nanao-yukiji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620889.jpg
@@ -7937,6 +7946,15 @@ works:
     date: '2026-03-03'
     code: 632800
     url: /works/632800/
+  - title: 'Tsuma no Shoutai ni Itaru Made -Kako Kaisou Tsuma to no Icha Maso H Hen-
+      | Until I Discovered My Wife''s True Self ~Flashback: Naughty Moments with My
+      Wife~'
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/632814.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 632814
+    url: /works/632814/
   - title: Douse Shinu kara, Suki ni Shite | Since i'm going to die anyway, do whatever
       you want with me
     author: yonayona
@@ -9814,7 +9832,7 @@ works:
   - title: Kanoe Making
     author: liya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650137.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-04'
     code: 650137
     url: /works/650137/
@@ -10438,7 +10456,7 @@ works:
       Fuck Her
     author: hikarino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655284.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-04'
     code: 655284
     url: /works/655284/
@@ -10613,7 +10631,7 @@ works:
   - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
     author: kemuri-haku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 656324
     url: /works/656324/
@@ -12049,7 +12067,7 @@ works:
   - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 665919
     url: /works/665919/
@@ -12395,7 +12413,7 @@ works:
   - title: Hitozuma ni Natta Osananajimi wo 「Nandemo Ken」de Daita Natsu
     author: special-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672171.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 672171
     url: /works/672171/
@@ -17934,14 +17952,14 @@ works:
   - title: Koukan
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698780.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-04'
     code: 698780
     url: /works/698780/
   - title: Koukan 2
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698781.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-04'
     code: 698781
     url: /works/698781/
@@ -18464,7 +18482,7 @@ works:
   - title: Saimin Gakuen Fuuzoku HypLab 5 Oyakodon Hen
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702753.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 702753
     url: /works/702753/
@@ -18472,17 +18490,24 @@ works:
       Gentle Wife-chan Moan "An An"!
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702756.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
+  - title: Second Date
+    author: balgitt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702992.jpg
+    rating: 5.0
+    date: '2026-12-05'
+    code: 702992
+    url: /works/702992/
   - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
       Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
       ~The story of how I got caught using the tall, gal-type girl in my class as my
       fap material~
     author: benten-korehito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703030.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-04'
     code: 703030
     url: /works/703030/

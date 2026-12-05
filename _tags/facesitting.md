@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "facesitting"
-work_count: 53
+work_count: 54
 works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
@@ -141,6 +141,15 @@ works:
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
+  - title: 'Tsuma no Shoutai ni Itaru Made -Kako Kaisou Tsuma to no Icha Maso H Hen-
+      | Until I Discovered My Wife''s True Self ~Flashback: Naughty Moments with My
+      Wife~'
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/632814.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 632814
+    url: /works/632814/
   - title: Honeori! Osewa Girl♡ | SK8er Girl Lends Me a Hand!
     author: kyaradain
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/634609.jpg
@@ -398,7 +407,7 @@ works:
       fap material~
     author: benten-korehito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703030.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-04'
     code: 703030
     url: /works/703030/

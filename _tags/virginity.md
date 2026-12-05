@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 233
+work_count: 234
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -978,6 +978,15 @@ works:
     date: '2026-05-26'
     code: 631036
     url: /works/631036/
+  - title: 'Tsuma no Shoutai ni Itaru Made -Kako Kaisou Tsuma to no Icha Maso H Hen-
+      | Until I Discovered My Wife''s True Self ~Flashback: Naughty Moments with My
+      Wife~'
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/632814.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 632814
+    url: /works/632814/
   - title: Douse Shinu kara, Suki ni Shite | Since i'm going to die anyway, do whatever
       you want with me
     author: yonayona
@@ -1268,7 +1277,7 @@ works:
       Fuck Her
     author: hikarino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655284.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-04'
     code: 655284
     url: /works/655284/
@@ -1385,7 +1394,7 @@ works:
   - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 665919
     url: /works/665919/

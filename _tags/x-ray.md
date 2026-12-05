@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 591
+work_count: 593
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -1338,7 +1338,7 @@ works:
   - title: Honne o Kikasete | Show your true self
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597729.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 597729
     url: /works/597729/
@@ -1686,6 +1686,15 @@ works:
     date: '2026-02-26'
     code: 632523
     url: /works/632523/
+  - title: 'Tsuma no Shoutai ni Itaru Made -Kako Kaisou Tsuma to no Icha Maso H Hen-
+      | Until I Discovered My Wife''s True Self ~Flashback: Naughty Moments with My
+      Wife~'
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/632814.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 632814
+    url: /works/632814/
   - title: Douse Shinu kara, Suki ni Shite | Since i'm going to die anyway, do whatever
       you want with me
     author: yonayona
@@ -2771,7 +2780,7 @@ works:
   - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 665919
     url: /works/665919/
@@ -4120,7 +4129,7 @@ works:
   - title: Koukan
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698780.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-04'
     code: 698780
     url: /works/698780/
@@ -4413,7 +4422,7 @@ works:
   - title: Saimin Gakuen Fuuzoku HypLab 5 Oyakodon Hen
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702753.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 702753
     url: /works/702753/
@@ -4421,17 +4430,24 @@ works:
       Gentle Wife-chan Moan "An An"!
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702756.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
+  - title: Second Date
+    author: balgitt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702992.jpg
+    rating: 5.0
+    date: '2026-12-05'
+    code: 702992
+    url: /works/702992/
   - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
       Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
       ~The story of how I got caught using the tall, gal-type girl in my class as my
       fap material~
     author: benten-korehito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703030.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-04'
     code: 703030
     url: /works/703030/

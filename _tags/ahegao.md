@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 571
+work_count: 572
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -1243,6 +1243,15 @@ works:
     date: '2026-02-26'
     code: 632761
     url: /works/632761/
+  - title: 'Tsuma no Shoutai ni Itaru Made -Kako Kaisou Tsuma to no Icha Maso H Hen-
+      | Until I Discovered My Wife''s True Self ~Flashback: Naughty Moments with My
+      Wife~'
+    author: noumiso-kaimentai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/632814.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 632814
+    url: /works/632814/
   - title: Kareshi ni Betabore Chuu no Gal Senpai ga, Ore to Tsukiau made - Be my girlfriend!
       Rio-senpai! | Being Clingy with Your Boyfriend... Kyaru, Senpai Why Not Date Me
       Next?
@@ -2215,7 +2224,7 @@ works:
   - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 665919
     url: /works/665919/
@@ -3905,14 +3914,14 @@ works:
   - title: Koukan
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698780.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-04'
     code: 698780
     url: /works/698780/
   - title: Koukan 2
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698781.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-04'
     code: 698781
     url: /works/698781/
@@ -4259,7 +4268,7 @@ works:
   - title: Saimin Gakuen Fuuzoku HypLab 5 Oyakodon Hen
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702753.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 702753
     url: /works/702753/
@@ -4267,7 +4276,7 @@ works:
       Gentle Wife-chan Moan "An An"!
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702756.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
@@ -4277,7 +4286,7 @@ works:
       fap material~
     author: benten-korehito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703030.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-04'
     code: 703030
     url: /works/703030/

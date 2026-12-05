@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "melon no hoshiboshi"
-work_count: 1
+work_count: 2
 works:
   - title: Kyonyuu Kaa-san ga Boku no Me mo Mae de Oji-san no Namachin de Ikimakutta
       Hanashi
@@ -11,4 +11,13 @@ works:
     date: '2026-04-23'
     code: 569731
     url: /works/569731/
+  - title: Haha Swapping 3 ~Haha Koukan de Mise Ai 4P! Orera ga Yaritai Houdai shita
+      Hanashi~ | Mother Swapping 3 ~ Mother Swapping and Showing Off 4P! The Story of
+      How We Did Whatever We Wanted ~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620834.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 620834
+    url: /works/620834/
 ---

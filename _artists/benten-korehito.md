@@ -8,7 +8,7 @@ works:
       ~The story of how I got caught using the tall, gal-type girl in my class as my
       fap material~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703030.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-04'
     code: 703030
     url: /works/703030/

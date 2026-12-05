@@ -547,7 +547,7 @@ works:
   - title: Bunny Girl 1-2
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/511252.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 511252
     url: /works/511252/
@@ -874,7 +874,7 @@ works:
       Erotic Anthology "ZenEro" Vol.2
     author: marugoshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596358.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-04'
     code: 596358
     url: /works/596358/
@@ -1555,7 +1555,7 @@ works:
   - title: Toaru Daikazoku no Okazu Jijou ~Mamagawari Onee-chan Funtouki~
     author: kemuri-haku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656324.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 656324
     url: /works/656324/
@@ -2987,7 +2987,7 @@ works:
   - title: Saimin Gakuen Fuuzoku HypLab 5 Oyakodon Hen
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702753.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 702753
     url: /works/702753/

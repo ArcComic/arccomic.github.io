@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "muscle"
-work_count: 208
+work_count: 209
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -200,7 +200,7 @@ works:
   - title: Bunny Girl 1-2
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/511252.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 511252
     url: /works/511252/
@@ -457,7 +457,7 @@ works:
   - title: Honne o Kikasete | Show your true self
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597729.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 597729
     url: /works/597729/
@@ -1461,7 +1461,7 @@ works:
   - title: Koukan 2
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698781.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-04'
     code: 698781
     url: /works/698781/
@@ -1567,4 +1567,11 @@ works:
     date: '2026-12-03'
     code: 702677
     url: /works/702677/
+  - title: Second Date
+    author: balgitt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702992.jpg
+    rating: 5.0
+    date: '2026-12-05'
+    code: 702992
+    url: /works/702992/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 964
+work_count: 965
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -1121,6 +1121,15 @@ works:
     date: '2026-09-25'
     code: 620246
     url: /works/620246/
+  - title: Haha Swapping 3 ~Haha Koukan de Mise Ai 4P! Orera ga Yaritai Houdai shita
+      Hanashi~ | Mother Swapping 3 ~ Mother Swapping and Showing Off 4P! The Story of
+      How We Did Whatever We Wanted ~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620834.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 620834
+    url: /works/620834/
   - title: Oikko no Girlfriend o Wakaraseta Ken_关于外甥女朋友的教育方法_ 1-4
     author: nanao-yukiji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/620889.jpg
@@ -2200,7 +2209,7 @@ works:
   - title: Kanoe Making
     author: liya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/650137.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-04'
     code: 650137
     url: /works/650137/
@@ -3650,7 +3659,7 @@ works:
   - title: Hitozuma ni Natta Osananajimi wo 「Nandemo Ken」de Daita Natsu
     author: special-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672171.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 672171
     url: /works/672171/
@@ -6737,14 +6746,14 @@ works:
   - title: Koukan
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698780.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-04'
     code: 698780
     url: /works/698780/
   - title: Koukan 2
     author: yukime-daifuku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698781.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-04'
     code: 698781
     url: /works/698781/
@@ -7061,7 +7070,7 @@ works:
   - title: Saimin Gakuen Fuuzoku HypLab 5 Oyakodon Hen
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702753.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 702753
     url: /works/702753/
@@ -7069,7 +7078,7 @@ works:
       Gentle Wife-chan Moan "An An"!
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702756.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 702756
     url: /works/702756/

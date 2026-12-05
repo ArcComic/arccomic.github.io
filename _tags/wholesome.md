@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 276
+work_count: 277
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -274,7 +274,7 @@ works:
       Sexy Girl Who Seems Like She Will Ruin Me If I Go Out With Her -after-
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/439879.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-04'
     code: 439879
     url: /works/439879/
@@ -774,7 +774,7 @@ works:
   - title: Honne o Kikasete | Show your true self
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597729.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-04'
     code: 597729
     url: /works/597729/
@@ -1438,7 +1438,7 @@ works:
       Fuck Her
     author: hikarino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655284.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-04'
     code: 655284
     url: /works/655284/
@@ -1630,7 +1630,7 @@ works:
   - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-04'
     code: 665919
     url: /works/665919/
@@ -2070,4 +2070,12 @@ works:
     date: '2026-11-27'
     code: 700020
     url: /works/700020/
+  - title: Ore no Itoshi no Otonashii Yome-chan o An An Iwaseteenda! | Make My Beloved
+      Gentle Wife-chan Moan "An An"!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702756.jpg
+    rating: 4.6
+    date: '2026-12-04'
+    code: 702756
+    url: /works/702756/
 ---
