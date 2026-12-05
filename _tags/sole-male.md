@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1484
+work_count: 1486
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -5446,6 +5446,13 @@ works:
     date: '2026-09-18'
     code: 641188
     url: /works/641188/
+  - title: Hitozuma Haramu | Impregnating A Married Woman
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/641302.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 641302
+    url: /works/641302/
   - title: Otokomasari na Kyonyuu Hitozuma Joushi to Amaama SeFri Kankei ni Natta Ken
     author: elica
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/641362.jpg
@@ -10994,6 +11001,14 @@ works:
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
+  - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
+      Secret Hot Spring Trip
+    author: yue
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702989.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702989
+    url: /works/702989/
   - title: Second Date
     author: balgitt
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702992.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big balls"
-work_count: 3
+work_count: 4
 works:
   - title: Musuko no Musei ga Egetsunai | His Wet Dream's Are Outrageous
     author: resoman-manga-koubou
@@ -18,6 +18,13 @@ works:
     date: '2026-09-30'
     code: 604775
     url: /works/604775/
+  - title: Hitozuma Haramu | Impregnating A Married Woman
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/641302.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 641302
+    url: /works/641302/
   - title: Sperm-Squeezing Clinic Staffed with Total Cumsluts!
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691661.jpg

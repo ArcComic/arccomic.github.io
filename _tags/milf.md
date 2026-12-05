@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 731
+work_count: 732
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -2870,6 +2870,13 @@ works:
     date: '2026-09-23'
     code: 641295
     url: /works/641295/
+  - title: Hitozuma Haramu | Impregnating A Married Woman
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/641302.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 641302
+    url: /works/641302/
   - title: Fallen Mother ~The Mother Who Gets Slept With by a Playboy Instead of Her
       Daughter ~
     author: kaniguruma

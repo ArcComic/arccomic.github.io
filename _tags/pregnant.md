@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pregnant"
-work_count: 100
+work_count: 101
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -379,6 +379,13 @@ works:
     date: '2026-11-21'
     code: 640602
     url: /works/640602/
+  - title: Hitozuma Haramu | Impregnating A Married Woman
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/641302.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 641302
+    url: /works/641302/
   - title: Mitsuha ~Netorare~ 10 (Your Name After Story) True Ending
     author: syukurin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/643592.jpg

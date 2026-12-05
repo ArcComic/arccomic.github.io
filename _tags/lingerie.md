@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lingerie"
-work_count: 166
+work_count: 167
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -626,6 +626,13 @@ works:
     date: '2026-08-19'
     code: 638178
     url: /works/638178/
+  - title: Hitozuma Haramu | Impregnating A Married Woman
+    author: meme50
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/641302.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 641302
+    url: /works/641302/
   - title: Ryousai-chan ~Yukemuri Hen~ Jou + Ryousai-chan ~Yukemuri Hen~ Ge
     author: mappa-ninatta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642602.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bald"
-work_count: 116
+work_count: 117
 works:
   - title: Overwrite
     author: ojo
@@ -862,4 +862,12 @@ works:
     date: '2026-11-29'
     code: 701241
     url: /works/701241/
+  - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
+      Secret Hot Spring Trip
+    author: yue
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702989.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702989
+    url: /works/702989/
 ---

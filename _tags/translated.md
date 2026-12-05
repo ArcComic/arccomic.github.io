@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2521
+work_count: 2523
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4148,6 +4148,15 @@ works:
     date: '2026-10-11'
     code: 517781
     url: /works/517781/
+  - title: Rinshin wa Do S na Moto Kare Otto wo Aishiteru no ni, Uzuku Karada o Saikaihatsusarete
+      1 | Her Neighbor is a Sadistic Ex-Boyfriend. She Loves her Husband, but her Aching
+      Body is Being Redeveloped 1
+    author: ika-hotaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/518002.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 518002
+    url: /works/518002/
   - title: Mama to Boku to Mujintou | Me and mom and a deserted island
     author: yokkora
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/518005.jpg
@@ -18539,6 +18548,14 @@ works:
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
+  - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
+      Secret Hot Spring Trip
+    author: yue
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702989.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702989
+    url: /works/702989/
   - title: Second Date
     author: balgitt
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702992.jpg

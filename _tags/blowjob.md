@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1098
+work_count: 1099
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -8146,6 +8146,14 @@ works:
     date: '2026-12-04'
     code: 702753
     url: /works/702753/
+  - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
+      Secret Hot Spring Trip
+    author: yue
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702989.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 702989
+    url: /works/702989/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 256
+work_count: 257
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -362,6 +362,15 @@ works:
     date: '2026-10-05'
     code: 517766
     url: /works/517766/
+  - title: Rinshin wa Do S na Moto Kare Otto wo Aishiteru no ni, Uzuku Karada o Saikaihatsusarete
+      1 | Her Neighbor is a Sadistic Ex-Boyfriend. She Loves her Husband, but her Aching
+      Body is Being Redeveloped 1
+    author: ika-hotaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/518002.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 518002
+    url: /works/518002/
   - title: My Friends Mom Is My Toy
     author: exit-up
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/521812.jpg
