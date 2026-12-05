@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru-oh"
-work_count: 80
+work_count: 81
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -60,6 +60,13 @@ works:
     date: '2026-11-20'
     code: 353720
     url: /works/353720/
+  - title: Taninbou ni Aegu Tsuma 1 | A Wife Moaning To Another Man's Cock 1
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365239.jpg
+    rating: 4.6
+    date: '2026-12-05'
+    code: 365239
+    url: /works/365239/
   - title: Kanojo no SmaPho o Nozoita dake nano ni | I Just Snooped through Her Smartphone
     author: chocoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/367709.jpg

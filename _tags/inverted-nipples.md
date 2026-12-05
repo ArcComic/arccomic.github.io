@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "inverted nipples"
-work_count: 66
+work_count: 67
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -210,6 +210,13 @@ works:
     date: '2026-05-04'
     code: 647876
     url: /works/647876/
+  - title: We'll Start Dating Someday Chapter 1
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649197.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 649197
+    url: /works/649197/
   - title: Aru Toshokan Shisho no Kanri Kiroku
     author: liya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649357.jpg

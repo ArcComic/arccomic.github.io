@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "condom"
-work_count: 362
+work_count: 364
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -303,6 +303,13 @@ works:
     date: '2026-09-24'
     code: 364371
     url: /works/364371/
+  - title: Taninbou ni Aegu Tsuma 1 | A Wife Moaning To Another Man's Cock 1
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365239.jpg
+    rating: 4.6
+    date: '2026-12-05'
+    code: 365239
+    url: /works/365239/
   - title: Yuu x Rik True After
     author: ankoman
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365667.jpg
@@ -1688,6 +1695,13 @@ works:
     date: '2026-05-10'
     code: 649033
     url: /works/649033/
+  - title: We'll Start Dating Someday Chapter 1
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649197.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 649197
+    url: /works/649197/
   - title: Umi no Ie, Hitozuma Tenchou Makanai Koubiroku | A Record Of Having Sex With
       A Married Woman At A Beach House
     author: nezumi

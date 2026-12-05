@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1823
+work_count: 1825
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -866,6 +866,13 @@ works:
     date: '2026-09-13'
     code: 364828
     url: /works/364828/
+  - title: Taninbou ni Aegu Tsuma 1 | A Wife Moaning To Another Man's Cock 1
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365239.jpg
+    rating: 4.6
+    date: '2026-12-05'
+    code: 365239
+    url: /works/365239/
   - title: Kimi no Todokanai Prelude | You Can't Reach Prelude
     author: osterei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/366626.jpg
@@ -6943,6 +6950,13 @@ works:
     date: '2026-05-10'
     code: 649114
     url: /works/649114/
+  - title: We'll Start Dating Someday Chapter 1
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649197.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 649197
+    url: /works/649197/
   - title: LESFES CO SIDE STORIES Remote Days
     author: shakuhachi-nameko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649307.jpg

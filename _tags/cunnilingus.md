@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 307
+work_count: 308
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -166,6 +166,13 @@ works:
     date: '2026-11-12'
     code: 357477
     url: /works/357477/
+  - title: Taninbou ni Aegu Tsuma 1 | A Wife Moaning To Another Man's Cock 1
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365239.jpg
+    rating: 4.6
+    date: '2026-12-05'
+    code: 365239
+    url: /works/365239/
   - title: Tsuma no Fuyugomori  Kashidasareta Karada
     author: nanashi-novel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/376671.jpg

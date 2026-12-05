@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 234
+work_count: 235
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1175,6 +1175,13 @@ works:
     date: '2026-05-10'
     code: 649039
     url: /works/649039/
+  - title: We'll Start Dating Someday Chapter 1
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649197.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 649197
+    url: /works/649197/
   - title: Imouto no Shojo, Moratte Agete yo | Please, take my sister's virginity.
     author: nezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649721.jpg

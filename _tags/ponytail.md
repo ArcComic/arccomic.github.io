@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 298
+work_count: 299
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -137,6 +137,13 @@ works:
     date: '2026-10-11'
     code: 364923
     url: /works/364923/
+  - title: Taninbou ni Aegu Tsuma 1 | A Wife Moaning To Another Man's Cock 1
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365239.jpg
+    rating: 4.6
+    date: '2026-12-05'
+    code: 365239
+    url: /works/365239/
   - title: Ore no Osananajimi ga Uza Kawaii!! | My Childhood Friend Is Annoyingly Cute!!
     author: mataro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/369139.jpg

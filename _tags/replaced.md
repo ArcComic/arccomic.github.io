@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "replaced"
-work_count: 6
+work_count: 7
 works:
   - title: Netoriai -Watashi no Hou ga, Kimi ga Suki- | NTR Love -I'm The One Who Loves
       You-
@@ -32,6 +32,13 @@ works:
     date: '2026-03-09'
     code: 635795
     url: /works/635795/
+  - title: We'll Start Dating Someday Chapter 1
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649197.jpg
+    rating: 0.0
+    date: '2026-12-05'
+    code: 649197
+    url: /works/649197/
   - title: Kyonyiu kanojo ni hitasura shibori toraremakuru hanashi | Squeeze Until Empty
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651343.jpg
