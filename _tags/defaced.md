@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defaced"
-work_count: 4
+work_count: 5
 works:
   - title: '[odoru rondon]'
     author: unknown
@@ -10,6 +10,15 @@ works:
     date: '2026-12-05'
     code: 535146
     url: /works/535146/
+  - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
+      ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
+      Having Five Days of Intense Sex with My Classmate, Hasegawa
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652037.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652037
+    url: /works/652037/
   - title: KAWAKAMI FROM THE SEXUAL RELIEF DIVISION
     author: carpsukidayo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/664460.jpg

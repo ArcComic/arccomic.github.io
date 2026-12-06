@@ -414,7 +414,7 @@ works:
       Gal-like Onee-san Seduced Me and We had Sex Ch. 4
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/305573.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 305573
     url: /works/305573/
@@ -2904,7 +2904,7 @@ works:
   - title: Netorare Pandemic Part 1
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669846.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 669846
     url: /works/669846/
@@ -3984,7 +3984,7 @@ works:
   - title: Netorare Zakari Ch. 2
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 702420
     url: /works/702420/

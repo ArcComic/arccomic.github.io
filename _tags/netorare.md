@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 671
+work_count: 672
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -622,7 +622,7 @@ works:
   - title: Taninbou ni Aegu Tsuma 4
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/448598.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 448598
     url: /works/448598/
@@ -1830,6 +1830,13 @@ works:
     date: '2026-11-30'
     code: 605765
     url: /works/605765/
+  - title: 'Haha Swapping 1 Zenpen | Mother Swapping 1: Part 1'
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607973.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 607973
+    url: /works/607973/
   - title: Haha Swapping 2 | Mother Swapping 2
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607975.jpg
@@ -2929,7 +2936,7 @@ works:
       Hanashi~
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658789.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 658789
     url: /works/658789/
@@ -3292,7 +3299,7 @@ works:
   - title: Netorare Pandemic Part 1
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669846.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 669846
     url: /works/669846/
@@ -4931,7 +4938,7 @@ works:
   - title: Netorare Zakari Ch. 2
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 702420
     url: /works/702420/

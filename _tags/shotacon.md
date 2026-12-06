@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shotacon"
-work_count: 215
+work_count: 216
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -964,6 +964,15 @@ works:
     date: '2026-09-30'
     code: 651928
     url: /works/651928/
+  - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
+      ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
+      Having Five Days of Intense Sex with My Classmate, Hasegawa
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652037.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652037
+    url: /works/652037/
   - title: Sister Contrast 1.5
     author: 92m
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652555.jpg

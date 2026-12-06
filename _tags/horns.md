@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "horns"
-work_count: 34
+work_count: 35
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -17,6 +17,13 @@ works:
     date: '2026-10-15'
     code: 322268
     url: /works/322268/
+  - title: Ii kara Watashi o Dakinasai!! | Listen! Now You're Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492263.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 492263
+    url: /works/492263/
   - title: Cosplay Shiteiru Toki wa Hitozuma de wa Arimasen | Setting Aside Our Married
       Lives When We Cosplay
     author: group
@@ -29,7 +36,7 @@ works:
       Be Violated Against Her Will
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/543083.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-05'
     code: 543083
     url: /works/543083/
@@ -50,7 +57,7 @@ works:
   - title: Seijo-sama no Jakuten | The Saintess' Weakness
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 569841
     url: /works/569841/

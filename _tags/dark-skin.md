@@ -538,7 +538,7 @@ works:
       Be Violated Against Her Will
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/543083.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-05'
     code: 543083
     url: /works/543083/
@@ -867,7 +867,7 @@ works:
       Academy: Hypnosis Play ~Shirahase Toko Edition~'
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621850.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 621850
     url: /works/621850/
@@ -1244,7 +1244,7 @@ works:
       Hanashi~
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658789.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 658789
     url: /works/658789/

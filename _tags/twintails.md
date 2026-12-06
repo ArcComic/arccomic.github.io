@@ -64,7 +64,7 @@ works:
       ~Climaxing to the Limit~
     author: sawacream
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/322624.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-05'
     code: 322624
     url: /works/322624/
@@ -267,7 +267,7 @@ works:
       The Serious girl Suddenly Grows a Dick and Fucks Her Friend
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523500.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-05'
     code: 523500
     url: /works/523500/
@@ -419,7 +419,7 @@ works:
   - title: Yuuka-chan to Ichaicha Suru Hon | A book of getting lovey-dovey with Yuuka-Chan
     author: remora
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591254.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-05'
     code: 591254
     url: /works/591254/
@@ -1510,7 +1510,7 @@ works:
   - title: ○Shori Gakari-chan | Sexual Relief-chan
     author: dobepopon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 701847
     url: /works/701847/

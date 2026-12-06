@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "demon girl"
-work_count: 19
+work_count: 20
 works:
   - title: Kono Smapho Appli de Sex wa Risouka Sareru! ~Kozakura Kumaneko Full Color
       Sakuhinshuu~
@@ -11,10 +11,17 @@ works:
     date: '2026-11-11'
     code: 399771
     url: /works/399771/
+  - title: Ii kara Watashi o Dakinasai!! | Listen! Now You're Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492263.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 492263
+    url: /works/492263/
   - title: Seijo-sama no Jakuten | The Saintess' Weakness
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 569841
     url: /works/569841/

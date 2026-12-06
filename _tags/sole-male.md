@@ -501,7 +501,7 @@ works:
       Gal-like Onee-san Seduced Me and We had Sex Ch. 4
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/305573.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 305573
     url: /works/305573/
@@ -2575,7 +2575,7 @@ works:
       Unbridled Lust with Sex!
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513831.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-05'
     code: 513831
     url: /works/513831/
@@ -4019,7 +4019,7 @@ works:
   - title: Yuuka-chan to Ichaicha Suru Hon | A book of getting lovey-dovey with Yuuka-Chan
     author: remora
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591254.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-05'
     code: 591254
     url: /works/591254/
@@ -4302,7 +4302,7 @@ works:
   - title: Senpai, Tabete mo Ii desu ka? | Senpai, is it okay for me to eat you up?
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602617.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 602617
     url: /works/602617/
@@ -8018,7 +8018,7 @@ works:
   - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 675691
     url: /works/675691/
@@ -10978,7 +10978,7 @@ works:
   - title: ○Shori Gakari-chan | Sexual Relief-chan
     author: dobepopon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 701847
     url: /works/701847/
@@ -11077,7 +11077,7 @@ works:
   - title: Netorare Zakari Ch. 2
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 702420
     url: /works/702420/

@@ -597,7 +597,7 @@ works:
       The Serious girl Suddenly Grows a Dick and Fucks Her Friend
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523500.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-05'
     code: 523500
     url: /works/523500/
@@ -969,7 +969,7 @@ works:
   - title: Yuuka-chan to Ichaicha Suru Hon | A book of getting lovey-dovey with Yuuka-Chan
     author: remora
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591254.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-05'
     code: 591254
     url: /works/591254/
@@ -1058,7 +1058,7 @@ works:
   - title: Oshishou-sama, Se~shi o Kudasai | Master, Please Bestow Me Your Mana!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606248.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 606248
     url: /works/606248/
@@ -2380,7 +2380,7 @@ works:
   - title: Netorare Pandemic Part 1
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669846.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 669846
     url: /works/669846/
@@ -4257,7 +4257,7 @@ works:
   - title: ○Shori Gakari-chan | Sexual Relief-chan
     author: dobepopon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 701847
     url: /works/701847/
@@ -4356,7 +4356,7 @@ works:
   - title: Netorare Zakari Ch. 2
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 702420
     url: /works/702420/
@@ -4408,7 +4408,7 @@ works:
       Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-05'
     code: 702927
     url: /works/702927/

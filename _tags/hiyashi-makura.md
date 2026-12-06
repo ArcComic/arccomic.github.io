@@ -1,12 +1,21 @@
 ---
 layout: tag
 tag_name: "hiyashi makura"
-work_count: 1
+work_count: 2
 works:
+  - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
+      ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
+      Having Five Days of Intense Sex with My Classmate, Hasegawa
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652037.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652037
+    url: /works/652037/
   - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 675691
     url: /works/675691/

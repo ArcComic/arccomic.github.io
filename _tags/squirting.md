@@ -56,7 +56,7 @@ works:
   - title: LesFes Co -Candid Reporting- Vol. 001
     author: meriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/358696.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-05'
     code: 358696
     url: /works/358696/
@@ -373,7 +373,7 @@ works:
   - title: Seijo-sama no Jakuten | The Saintess' Weakness
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 569841
     url: /works/569841/
@@ -2043,7 +2043,7 @@ works:
   - title: Netorare Zakari Ch. 2
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 702420
     url: /works/702420/
@@ -2073,7 +2073,7 @@ works:
       Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-05'
     code: 702927
     url: /works/702927/

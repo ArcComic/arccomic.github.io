@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "very long hair"
-work_count: 107
+work_count: 108
 works:
   - title: Otakuhime to Ichaicha Furo | Otakuhime and the Lovey-Dovey Bath
     author: hijiri-tsukasa
@@ -65,10 +65,17 @@ works:
   - title: LesFes Co -Candid Reporting- Vol. 004
     author: meriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487633.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 487633
     url: /works/487633/
+  - title: Ii kara Watashi o Dakinasai!! | Listen! Now You're Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492263.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 492263
+    url: /works/492263/
   - title: Onanie Supporter Hanako |  Handjob Helper Hanako
     author: inu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/517766.jpg
@@ -122,7 +129,7 @@ works:
   - title: Seijo-sama no Jakuten | The Saintess' Weakness
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 569841
     url: /works/569841/
@@ -143,7 +150,7 @@ works:
   - title: Yuuka-chan to Ichaicha Suru Hon | A book of getting lovey-dovey with Yuuka-Chan
     author: remora
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591254.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-05'
     code: 591254
     url: /works/591254/
@@ -799,7 +806,7 @@ works:
       Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-05'
     code: 702927
     url: /works/702927/

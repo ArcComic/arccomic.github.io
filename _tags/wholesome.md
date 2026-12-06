@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 288
+work_count: 289
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -393,6 +393,13 @@ works:
     date: '2026-09-29'
     code: 491042
     url: /works/491042/
+  - title: Ii kara Watashi o Dakinasai!! | Listen! Now You're Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492263.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 492263
+    url: /works/492263/
   - title: Onozomi deshitara Saimin wo ~Maki-san Himitsu no Renai Therapy~ | If you
       wish, hypnosis ~Maki-san's secret love therapy~
     author: meeko
@@ -548,7 +555,7 @@ works:
       Be Violated Against Her Will
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/543083.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-05'
     code: 543083
     url: /works/543083/
@@ -667,7 +674,7 @@ works:
   - title: Seijo-sama no Jakuten | The Saintess' Weakness
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 569841
     url: /works/569841/
@@ -862,7 +869,7 @@ works:
   - title: Oshishou-sama, Se~shi o Kudasai | Master, Please Bestow Me Your Mana!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606248.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 606248
     url: /works/606248/
@@ -1815,7 +1822,7 @@ works:
   - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 675691
     url: /works/675691/
@@ -2138,7 +2145,7 @@ works:
   - title: ○Shori Gakari-chan | Sexual Relief-chan
     author: dobepopon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 701847
     url: /works/701847/

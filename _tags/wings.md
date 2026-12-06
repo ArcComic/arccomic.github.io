@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wings"
-work_count: 10
+work_count: 11
 works:
   - title: Kono Smapho Appli de Sex wa Risouka Sareru! ~Kozakura Kumaneko Full Color
       Sakuhinshuu~
@@ -11,6 +11,13 @@ works:
     date: '2026-11-11'
     code: 399771
     url: /works/399771/
+  - title: Ii kara Watashi o Dakinasai!! | Listen! Now You're Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492263.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 492263
+    url: /works/492263/
   - title: '[Ebizoridan (Shien) Seigi Jitsugen Iinkai Seiteki Shidou | Justice Task
       Force''s Sexual Guidance (Blue Archive) [English] [Black Grimoires] [Digital]'
     author: shien

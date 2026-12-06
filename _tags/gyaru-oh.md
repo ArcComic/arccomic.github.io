@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru-oh"
-work_count: 83
+work_count: 84
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -279,6 +279,13 @@ works:
     date: '2026-11-25'
     code: 596496
     url: /works/596496/
+  - title: 'Haha Swapping 1 Zenpen | Mother Swapping 1: Part 1'
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607973.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 607973
+    url: /works/607973/
   - title: Haha Swapping 2 | Mother Swapping 2
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607975.jpg
@@ -393,7 +400,7 @@ works:
       Hanashi~
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658789.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 658789
     url: /works/658789/

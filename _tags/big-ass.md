@@ -512,7 +512,7 @@ works:
       The Serious girl Suddenly Grows a Dick and Fucks Her Friend
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523500.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-05'
     code: 523500
     url: /works/523500/
@@ -898,7 +898,7 @@ works:
   - title: Oshishou-sama, Se~shi o Kudasai | Master, Please Bestow Me Your Mana!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606248.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 606248
     url: /works/606248/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 428
+work_count: 430
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -890,7 +890,7 @@ works:
       The Serious girl Suddenly Grows a Dick and Fucks Her Friend
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523500.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-05'
     code: 523500
     url: /works/523500/
@@ -1264,6 +1264,13 @@ works:
     date: '2026-07-13'
     code: 606725
     url: /works/606725/
+  - title: 'Haha Swapping 1 Zenpen | Mother Swapping 1: Part 1'
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607973.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 607973
+    url: /works/607973/
   - title: Haha Swapping 2 | Mother Swapping 2
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607975.jpg
@@ -1734,6 +1741,15 @@ works:
     date: '2026-09-09'
     code: 651967
     url: /works/651967/
+  - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
+      ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
+      Having Five Days of Intense Sex with My Classmate, Hasegawa
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652037.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652037
+    url: /works/652037/
   - title: Kyonyuu Kanojo ni Hitasura Shibori Toraremakuru Hanashi | Squeeze Until Empty
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652218.jpg
@@ -1873,7 +1889,7 @@ works:
       Hanashi~
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658789.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 658789
     url: /works/658789/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 741
+work_count: 742
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -909,7 +909,7 @@ works:
   - title: Taninbou ni Aegu Tsuma 4
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/448598.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 448598
     url: /works/448598/
@@ -2384,6 +2384,13 @@ works:
     date: '2026-11-08'
     code: 606648
     url: /works/606648/
+  - title: 'Haha Swapping 1 Zenpen | Mother Swapping 1: Part 1'
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607973.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 607973
+    url: /works/607973/
   - title: Haha Swapping 2 | Mother Swapping 2
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607975.jpg
@@ -3479,7 +3486,7 @@ works:
       Hanashi~
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658789.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 658789
     url: /works/658789/
@@ -3898,7 +3905,7 @@ works:
   - title: Netorare Pandemic Part 1
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669846.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 669846
     url: /works/669846/

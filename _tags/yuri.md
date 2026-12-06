@@ -34,7 +34,7 @@ works:
   - title: LesFes Co -Candid Reporting- Vol. 001
     author: meriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/358696.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-05'
     code: 358696
     url: /works/358696/
@@ -91,7 +91,7 @@ works:
   - title: LesFes Co -Candid Reporting- Vol. 004
     author: meriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487633.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 487633
     url: /works/487633/
@@ -157,7 +157,7 @@ works:
   - title: Seijo-sama no Jakuten | The Saintess' Weakness
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 569841
     url: /works/569841/
@@ -206,7 +206,7 @@ works:
   - title: Oshishou-sama, Se~shi o Kudasai | Master, Please Bestow Me Your Mana!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606248.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 606248
     url: /works/606248/

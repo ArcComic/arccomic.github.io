@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story arc"
-work_count: 309
+work_count: 310
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -752,6 +752,13 @@ works:
     date: '2026-10-29'
     code: 605269
     url: /works/605269/
+  - title: 'Haha Swapping 1 Zenpen | Mother Swapping 1: Part 1'
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607973.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 607973
+    url: /works/607973/
   - title: '"1 Funkan Dake Rete mo īyo … " Shea Hausu no Himitsu Rūru | The Share House''s
       Secret Rule Vol. 1-3'
     author: ouma

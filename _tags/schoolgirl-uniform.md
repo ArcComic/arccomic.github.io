@@ -919,7 +919,7 @@ works:
       The Serious girl Suddenly Grows a Dick and Fucks Her Friend
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523500.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-05'
     code: 523500
     url: /works/523500/
@@ -1419,7 +1419,7 @@ works:
   - title: Senpai, Tabete mo Ii desu ka? | Senpai, is it okay for me to eat you up?
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602617.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 602617
     url: /works/602617/
@@ -1655,7 +1655,7 @@ works:
       Academy: Hypnosis Play ~Shirahase Toko Edition~'
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621850.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 621850
     url: /works/621850/
@@ -2964,7 +2964,7 @@ works:
   - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 675691
     url: /works/675691/
@@ -4133,7 +4133,7 @@ works:
   - title: ○Shori Gakari-chan | Sexual Relief-chan
     author: dobepopon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 701847
     url: /works/701847/

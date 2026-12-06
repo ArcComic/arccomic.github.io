@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2567
+work_count: 2570
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -835,7 +835,7 @@ works:
       Gal-like Onee-san Seduced Me and We had Sex Ch. 4
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/305573.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 305573
     url: /works/305573/
@@ -1028,7 +1028,7 @@ works:
       ~Climaxing to the Limit~
     author: sawacream
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/322624.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-05'
     code: 322624
     url: /works/322624/
@@ -1479,7 +1479,7 @@ works:
   - title: LesFes Co -Candid Reporting- Vol. 001
     author: meriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/358696.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-05'
     code: 358696
     url: /works/358696/
@@ -2811,7 +2811,7 @@ works:
   - title: Taninbou ni Aegu Tsuma 4
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/448598.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 448598
     url: /works/448598/
@@ -3483,7 +3483,7 @@ works:
   - title: LesFes Co -Candid Reporting- Vol. 004
     author: meriko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/487633.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 487633
     url: /works/487633/
@@ -3553,6 +3553,13 @@ works:
     date: '2026-10-11'
     code: 492104
     url: /works/492104/
+  - title: Ii kara Watashi o Dakinasai!! | Listen! Now You're Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492263.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 492263
+    url: /works/492263/
   - title: Boku no Chuugoku Bijin Slender Kyonyuu Tsuma ga Camera Model de Nugasarete
       Yarichin Tomo ni Netorareta Ken
     author: mitoreiyu
@@ -4124,7 +4131,7 @@ works:
       Unbridled Lust with Sex!
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513831.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-05'
     code: 513831
     url: /works/513831/
@@ -4421,7 +4428,7 @@ works:
       The Serious girl Suddenly Grows a Dick and Fucks Her Friend
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523500.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-05'
     code: 523500
     url: /works/523500/
@@ -5083,7 +5090,7 @@ works:
       Be Violated Against Her Will
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/543083.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-05'
     code: 543083
     url: /works/543083/
@@ -5855,7 +5862,7 @@ works:
   - title: Seijo-sama no Jakuten | The Saintess' Weakness
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 569841
     url: /works/569841/
@@ -6503,7 +6510,7 @@ works:
   - title: Yuuka-chan to Ichaicha Suru Hon | A book of getting lovey-dovey with Yuuka-Chan
     author: remora
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591254.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-05'
     code: 591254
     url: /works/591254/
@@ -6911,7 +6918,7 @@ works:
   - title: Senpai, Tabete mo Ii desu ka? | Senpai, is it okay for me to eat you up?
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602617.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-05'
     code: 602617
     url: /works/602617/
@@ -7053,7 +7060,7 @@ works:
   - title: Oshishou-sama, Se~shi o Kudasai | Master, Please Bestow Me Your Mana!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606248.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 606248
     url: /works/606248/
@@ -7093,6 +7100,13 @@ works:
     date: '2026-07-13'
     code: 606725
     url: /works/606725/
+  - title: 'Haha Swapping 1 Zenpen | Mother Swapping 1: Part 1'
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607973.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 607973
+    url: /works/607973/
   - title: Haha Swapping 2 | Mother Swapping 2
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607975.jpg
@@ -7735,7 +7749,7 @@ works:
       Academy: Hypnosis Play ~Shirahase Toko Edition~'
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621850.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 621850
     url: /works/621850/
@@ -10295,6 +10309,15 @@ works:
     date: '2026-09-09'
     code: 651967
     url: /works/651967/
+  - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
+      ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
+      Having Five Days of Intense Sex with My Classmate, Hasegawa
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652037.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652037
+    url: /works/652037/
   - title: Kyonyuu Kanojo ni Hitasura Shibori Toraremakuru Hanashi | Squeeze Until Empty
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652218.jpg
@@ -11103,7 +11126,7 @@ works:
       Hanashi~
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/658789.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-05'
     code: 658789
     url: /works/658789/
@@ -12577,7 +12600,7 @@ works:
   - title: Netorare Pandemic Part 1
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669846.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 669846
     url: /works/669846/
@@ -13378,7 +13401,7 @@ works:
   - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 675691
     url: /works/675691/
@@ -18662,7 +18685,7 @@ works:
   - title: ○Shori Gakari-chan | Sexual Relief-chan
     author: dobepopon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701847.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-05'
     code: 701847
     url: /works/701847/
@@ -18790,7 +18813,7 @@ works:
   - title: Netorare Zakari Ch. 2
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 702420
     url: /works/702420/
@@ -18849,7 +18872,7 @@ works:
       Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702927.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-05'
     code: 702927
     url: /works/702927/

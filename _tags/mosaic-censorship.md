@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 511
+work_count: 512
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -172,7 +172,7 @@ works:
       ~Climaxing to the Limit~
     author: sawacream
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/322624.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-05'
     code: 322624
     url: /works/322624/
@@ -582,7 +582,7 @@ works:
   - title: Taninbou ni Aegu Tsuma 4
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/448598.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-05'
     code: 448598
     url: /works/448598/
@@ -2345,6 +2345,15 @@ works:
     date: '2026-11-21'
     code: 651861
     url: /works/651861/
+  - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
+      ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
+      Having Five Days of Intense Sex with My Classmate, Hasegawa
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652037.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652037
+    url: /works/652037/
   - title: Kaa-san no Nude Model o Shite Itara, Kaa-san no Panchira Mite Bokki Shite
       Shimai, Soshite...... | I was acting as a nude model for my mom, but then... I
       caught a glimpse of her panties, got a boner, and well...
@@ -2909,7 +2918,7 @@ works:
   - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-05'
     code: 675691
     url: /works/675691/
