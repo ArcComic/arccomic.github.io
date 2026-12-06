@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rimjob"
-work_count: 88
+work_count: 89
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -71,6 +71,13 @@ works:
     date: '2026-12-04'
     code: 485525
     url: /works/485525/
+  - title: Tsugunai Tsuma 8 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526031.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 526031
+    url: /works/526031/
   - title: Ritouseikatsu no Osewa Gakari ~Downer JK Nanami-chan Hen~ | Remote Island
       Sex Life Caretaker ~Downer High School Girl Nanami-chan~
     author: mitsuki

@@ -1,8 +1,15 @@
 ---
 layout: artist
 artist_name: "hiyashi-makura"
-work_count: 2
+work_count: 3
 works:
+  - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Hashimoto-hen
+      | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602335.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 602335
+    url: /works/602335/
   - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
       ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
       Having Five Days of Intense Sex with My Classmate, Hasegawa

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 545
+work_count: 546
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -1037,6 +1037,13 @@ works:
     date: '2026-12-05'
     code: 526027
     url: /works/526027/
+  - title: Tsugunai Tsuma 8 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526031.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 526031
+    url: /works/526031/
   - title: Mesu no Ie - Married Woman's House ~Tsuma wa Midare Ubawareru~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526431.jpg

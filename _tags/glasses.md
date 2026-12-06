@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 434
+work_count: 435
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1243,6 +1243,14 @@ works:
     date: '2026-09-29'
     code: 601711
     url: /works/601711/
+  - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Hashimoto-hen
+      | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602335.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 602335
+    url: /works/602335/
   - title: Gal Mama SeFri - GAL MOTHER SEX FRIEND
     author: nitake-yutamaro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603141.jpg

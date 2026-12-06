@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 515
+work_count: 516
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1638,6 +1638,14 @@ works:
     date: '2026-07-13'
     code: 598010
     url: /works/598010/
+  - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Hashimoto-hen
+      | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602335.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 602335
+    url: /works/602335/
   - title: Sono Onna, Shotacon ni Tsuki | That Woman, Regarding Her Proclivities
     author: himino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/603592.jpg

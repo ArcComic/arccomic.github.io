@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ren suru"
-work_count: 3
+work_count: 4
 works:
   - title: Tsugunai Tsuma 1
     author: ren-suru
@@ -17,6 +17,13 @@ works:
     date: '2026-12-05'
     code: 526027
     url: /works/526027/
+  - title: Tsugunai Tsuma 8 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526031.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 526031
+    url: /works/526031/
   - title: Tsugunai Tsuma Bangaihen
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526032.jpg

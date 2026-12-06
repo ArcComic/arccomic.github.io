@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 630
+work_count: 632
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -975,6 +975,13 @@ works:
     date: '2026-12-05'
     code: 526027
     url: /works/526027/
+  - title: Tsugunai Tsuma 8 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526031.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 526031
+    url: /works/526031/
   - title: Tsugunai Tsuma Bangaihen
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526032.jpg
@@ -1719,6 +1726,14 @@ works:
     date: '2026-10-11'
     code: 599165
     url: /works/599165/
+  - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Hashimoto-hen
+      | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602335.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 602335
+    url: /works/602335/
   - title: Cool na Niizuma to no Shinkon Seikatsu wa Amari ni mo... Yarashikatta  |
       Our Kinky Newlywed Life Vol. 1-3
     author: nanakusa-amane

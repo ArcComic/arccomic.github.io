@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2671
+work_count: 2673
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4654,6 +4654,13 @@ works:
     date: '2026-12-05'
     code: 526027
     url: /works/526027/
+  - title: Tsugunai Tsuma 8 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526031.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 526031
+    url: /works/526031/
   - title: Tsugunai Tsuma Bangaihen
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526032.jpg
@@ -7124,6 +7131,14 @@ works:
     date: '2026-09-29'
     code: 602074
     url: /works/602074/
+  - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Hashimoto-hen
+      | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602335.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 602335
+    url: /works/602335/
   - title: Senpai, Tabete mo Ii desu ka? | Senpai, is it okay for me to eat you up?
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602617.jpg
