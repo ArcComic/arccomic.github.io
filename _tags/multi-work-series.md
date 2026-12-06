@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 626
+work_count: 628
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -1364,6 +1364,13 @@ works:
     date: '2026-04-23'
     code: 569731
     url: /works/569731/
+  - title: Kyonyuu Kaa-san ga Boku no Me mo Mae de 2 ~Bonyuu Mamire de Ikimakutta Hanashi~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569732.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 569732
+    url: /works/569732/
   - title: Seijo-sama no Jakuten | The Saintess' Weakness
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg
@@ -3813,6 +3820,13 @@ works:
     date: '2026-09-25'
     code: 683725
     url: /works/683725/
+  - title: Ichiryuu Sennyuu Sousakan Haiboku | Top-Class Undercover Investigator's Defeat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684014.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 684014
+    url: /works/684014/
   - title: Namaiki Gal o Succubus ni Shite Oshioki Shitatta Ken Final
     author: takurowo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684215.jpg

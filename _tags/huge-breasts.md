@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 225
+work_count: 227
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -177,6 +177,13 @@ works:
     date: '2026-11-09'
     code: 554739
     url: /works/554739/
+  - title: Kyonyuu Kaa-san ga Boku no Me mo Mae de 2 ~Bonyuu Mamire de Ikimakutta Hanashi~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569732.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 569732
+    url: /works/569732/
   - title: Asuna family 1-42
     author: zhi-yitiaomiao
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588660.jpg
@@ -944,6 +951,13 @@ works:
     date: '2026-09-25'
     code: 683841
     url: /works/683841/
+  - title: Ichiryuu Sennyuu Sousakan Haiboku | Top-Class Undercover Investigator's Defeat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684014.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 684014
+    url: /works/684014/
   - title: Machi de Deatta Deka Chichi Shiro Gal-tachi ni wa Noumitsu Tanetsuke H Sareretai
       Himitsu no Riyuu ga Aru
     author: kumatora-amasora-taichi

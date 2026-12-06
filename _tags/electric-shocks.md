@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "electric shocks"
-work_count: 4
+work_count: 5
 works:
   - title: Ichiryuu Sennyuu Sousakan Haiboku | Ryosen Infiltration Agent Defeated
     author: bloiler-yachou
@@ -24,6 +24,13 @@ works:
     date: '2026-09-22'
     code: 682858
     url: /works/682858/
+  - title: Ichiryuu Sennyuu Sousakan Haiboku | Top-Class Undercover Investigator's Defeat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684014.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 684014
+    url: /works/684014/
   - title: Denryuu Massage nanka de Iku Wakenai janai desuka | I Don't Think an Electric
       Current Massage is Going to Make Me Cum
     author: hiragi-hanika

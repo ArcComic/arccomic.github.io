@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 513
+work_count: 514
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -3236,6 +3236,13 @@ works:
     date: '2026-09-25'
     code: 683984
     url: /works/683984/
+  - title: Ichiryuu Sennyuu Sousakan Haiboku | Top-Class Undercover Investigator's Defeat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684014.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 684014
+    url: /works/684014/
   - title: Shiyou-san Chi no Hakoiri Ojou-sama ni Seiyoku Shori Zangyou Saserareru Hanashi
       | The Story of How the Sheltered Young Lady from the Ajisai Family Is Made to
       Work Overtime to Satisfy Sexual Desires

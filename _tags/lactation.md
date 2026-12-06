@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lactation"
-work_count: 65
+work_count: 66
 works:
   - title: Torawareshi Hitomi | The captive eye
     author: kh
@@ -169,6 +169,13 @@ works:
     date: '2026-11-09'
     code: 554739
     url: /works/554739/
+  - title: Kyonyuu Kaa-san ga Boku no Me mo Mae de 2 ~Bonyuu Mamire de Ikimakutta Hanashi~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569732.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 569732
+    url: /works/569732/
   - title: Seijo-sama no Jakuten | The Saintess' Weakness
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "drugs"
-work_count: 69
+work_count: 70
 works:
   - title: A-part | Apartment
     author: zero-no-mono
@@ -388,6 +388,13 @@ works:
     date: '2026-09-23'
     code: 683319
     url: /works/683319/
+  - title: Ichiryuu Sennyuu Sousakan Haiboku | Top-Class Undercover Investigator's Defeat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684014.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 684014
+    url: /works/684014/
   - title: Oho-goe Koubi Do-hamari Onee-san ~Futanari Joshi Daisei Senyou Koki Ana~
       | An Onee-san Gets Totally Hooked on Sex That Makes Her Moan Like Crazy! ~And
       Becomes the Exclusive Fuck-Hole of a Futanari College Girl~

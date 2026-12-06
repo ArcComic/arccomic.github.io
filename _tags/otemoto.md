@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "otemoto"
-work_count: 8
+work_count: 9
 works:
   - title: Ii kara Watashi o Dakinasai!! | Listen! Now You're Going To Sleep With Me!
     author: otemoto
@@ -48,6 +48,16 @@ works:
     code: 606248
     url: /works/606248/
   - *id001
+  - title: Saikyou Shuzoku no Ryuu no Musume ga Shitsukoku Kozukuri o Nedatte Kuru node
+      Futanari Chinchin de Wakaraseru Hanashi | The Daughter of the Strongest Dragon
+      Race Won't Stop Begging for a Baby, So I'll Teach Her a Lesson with My Futanari
+      Cock
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647812.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 647812
+    url: /works/647812/
   - title: Iitsuke o Yabutta Odeshi-chan ga Oshishou-sama ni Shiborareru Hanashi | The
       Little Disciple That Broke Her Order, Gets Wrung Dry by Her Master
     author: otemoto

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bondage"
-work_count: 150
+work_count: 151
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -861,6 +861,13 @@ works:
     date: '2026-09-23'
     code: 683443
     url: /works/683443/
+  - title: Ichiryuu Sennyuu Sousakan Haiboku | Top-Class Undercover Investigator's Defeat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684014.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 684014
+    url: /works/684014/
   - title: Watashi no Anal wa Yowakunai!! ~Onna Kishi-sama ga Anal Jelly ni Kussuru
       made...~ | My anus isn't weak!!
     author: nadayui

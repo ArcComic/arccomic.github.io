@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 420
+work_count: 421
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2451,6 +2451,13 @@ works:
     date: '2026-09-25'
     code: 683992
     url: /works/683992/
+  - title: Ichiryuu Sennyuu Sousakan Haiboku | Top-Class Undercover Investigator's Defeat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684014.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 684014
+    url: /works/684014/
   - title: Machi de Deatta Deka Chichi Shiro Gal-tachi ni wa Noumitsu Tanetsuke H Sareretai
       Himitsu no Riyuu ga Aru
     author: kumatora-amasora-taichi

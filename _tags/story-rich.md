@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story rich"
-work_count: 12
+work_count: 13
 works:
   - title: Seiyoku Tsuyo Tsuyo Elf wa Muriyari Okashite Hoshii | Lustful Elf Wants To
       Be Violated Against Her Will
@@ -76,6 +76,16 @@ works:
     date: '2026-05-01'
     code: 646757
     url: /works/646757/
+  - title: Saikyou Shuzoku no Ryuu no Musume ga Shitsukoku Kozukuri o Nedatte Kuru node
+      Futanari Chinchin de Wakaraseru Hanashi | The Daughter of the Strongest Dragon
+      Race Won't Stop Begging for a Baby, So I'll Teach Her a Lesson with My Futanari
+      Cock
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647812.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 647812
+    url: /works/647812/
   - title: Hitozuma ni Natta Osananajimi wo 「Nandemo Ken」de Daita Natsu
     author: special-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672171.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pregnant"
-work_count: 102
+work_count: 103
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -226,6 +226,13 @@ works:
     date: '2026-04-30'
     code: 566052
     url: /works/566052/
+  - title: Kyonyuu Kaa-san ga Boku no Me mo Mae de 2 ~Bonyuu Mamire de Ikimakutta Hanashi~
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569732.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 569732
+    url: /works/569732/
   - title: My AR glasses can see various stats about my foster sister?!
     author: pz-x
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/589010.jpg

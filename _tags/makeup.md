@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "makeup"
-work_count: 24
+work_count: 25
 works:
   - title: My Sugar Mama! 1-3
     author: azukiko
@@ -147,6 +147,13 @@ works:
     date: '2026-09-20'
     code: 682577
     url: /works/682577/
+  - title: Ichiryuu Sennyuu Sousakan Haiboku | Top-Class Undercover Investigator's Defeat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684014.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 684014
+    url: /works/684014/
   - title: Matching Shita Toshiue Onee-san ni Oshioki Sareru Hanashi | How I Got Punished
       by the Older Woman I Matched With
     author: takoneru
