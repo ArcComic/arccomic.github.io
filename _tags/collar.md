@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "collar"
-work_count: 163
+work_count: 164
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -345,6 +345,13 @@ works:
     date: '2026-11-13'
     code: 598483
     url: /works/598483/
+  - title: Kimi wa Kore Kara Boku no Kachiku | From Now on, You Are My Livestock
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602262.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 602262
+    url: /works/602262/
   - title: Misshitsu-kyō ￮-Sei to Shidō 1 | Closed Room Sex Education 1
     author: tachibana-naoki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/604135.jpg

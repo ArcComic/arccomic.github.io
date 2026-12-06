@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "milking"
-work_count: 3
+work_count: 4
 works:
+  - title: Kimi wa Kore Kara Boku no Kachiku | From Now on, You Are My Livestock
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602262.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 602262
+    url: /works/602262/
   - title: Imouto Haramasenai to Derarenai Shima 2 | You Must Breed Your Sister to Leave
       This Island 2!
     author: airandou

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 516
+work_count: 517
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -2377,6 +2377,16 @@ works:
     date: '2026-12-06'
     code: 652038
     url: /works/652038/
+  - title: 'Toaru Natsuyasumi no Chitsunai Hounyou Renshuu Nisshi - Boku no Daisuki
+      na Seo-san o Shoubenki toshite Shiyou Shita 28-nichikan | A Certain Summer Vacation:
+      A Diary of Vaginal Urination Training—28 Days of Using My Beloved Seo-san as a
+      Urinal'
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652039.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652039
+    url: /works/652039/
   - title: Kaa-san no Nude Model o Shite Itara, Kaa-san no Panchira Mite Bokki Shite
       Shimai, Soshite...... | I was acting as a nude model for my mom, but then... I
       caught a glimpse of her panties, got a boner, and well...

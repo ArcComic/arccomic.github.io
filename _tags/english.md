@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2673
+work_count: 2676
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4647,6 +4647,13 @@ works:
     date: '2026-04-23'
     code: 526024
     url: /works/526024/
+  - title: Tsugunai Tsuma 3
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526026.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 526026
+    url: /works/526026/
   - title: Tsugunai Tsuma 4
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526027.jpg
@@ -7131,6 +7138,13 @@ works:
     date: '2026-09-29'
     code: 602074
     url: /works/602074/
+  - title: Kimi wa Kore Kara Boku no Kachiku | From Now on, You Are My Livestock
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602262.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 602262
+    url: /works/602262/
   - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Hashimoto-hen
       | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
     author: hiyashi-makura
@@ -10638,6 +10652,16 @@ works:
     date: '2026-12-06'
     code: 652038
     url: /works/652038/
+  - title: 'Toaru Natsuyasumi no Chitsunai Hounyou Renshuu Nisshi - Boku no Daisuki
+      na Seo-san o Shoubenki toshite Shiyou Shita 28-nichikan | A Certain Summer Vacation:
+      A Diary of Vaginal Urination Training—28 Days of Using My Beloved Seo-san as a
+      Urinal'
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652039.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652039
+    url: /works/652039/
   - title: Kyonyuu Kanojo ni Hitasura Shibori Toraremakuru Hanashi | Squeeze Until Empty
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652218.jpg

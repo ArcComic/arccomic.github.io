@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hiyashi makura"
-work_count: 4
+work_count: 5
 works:
   - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Hashimoto-hen
       | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
@@ -28,6 +28,16 @@ works:
     date: '2026-12-06'
     code: 652038
     url: /works/652038/
+  - title: 'Toaru Natsuyasumi no Chitsunai Hounyou Renshuu Nisshi - Boku no Daisuki
+      na Seo-san o Shoubenki toshite Shiyou Shita 28-nichikan | A Certain Summer Vacation:
+      A Diary of Vaginal Urination Training—28 Days of Using My Beloved Seo-san as a
+      Urinal'
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652039.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652039
+    url: /works/652039/
   - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg

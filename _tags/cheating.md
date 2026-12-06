@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 606
+work_count: 607
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1254,6 +1254,13 @@ works:
     date: '2026-04-23'
     code: 526024
     url: /works/526024/
+  - title: Tsugunai Tsuma 3
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526026.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 526026
+    url: /works/526026/
   - title: Tsugunai Tsuma Bangaihen
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526032.jpg

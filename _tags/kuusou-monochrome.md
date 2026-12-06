@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kuusou monochrome"
-work_count: 3
+work_count: 4
 works:
   - title: Migawari no Patchouli | Patchouli as a Substitute
     author: abi
@@ -25,4 +25,11 @@ works:
     date: '2026-12-05'
     code: 513831
     url: /works/513831/
+  - title: Kimi wa Kore Kara Boku no Kachiku | From Now on, You Are My Livestock
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602262.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 602262
+    url: /works/602262/
 ---

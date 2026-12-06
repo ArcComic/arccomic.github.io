@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1413
+work_count: 1414
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -3807,6 +3807,13 @@ works:
     date: '2026-09-29'
     code: 602074
     url: /works/602074/
+  - title: Kimi wa Kore Kara Boku no Kachiku | From Now on, You Are My Livestock
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602262.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 602262
+    url: /works/602262/
   - title: Senpai, Tabete mo Ii desu ka? | Senpai, is it okay for me to eat you up?
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602617.jpg

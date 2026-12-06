@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 380
+work_count: 381
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -947,6 +947,13 @@ works:
     date: '2026-11-10'
     code: 597906
     url: /works/597906/
+  - title: Kimi wa Kore Kara Boku no Kachiku | From Now on, You Are My Livestock
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602262.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 602262
+    url: /works/602262/
   - title: Senpai, Tabete mo Ii desu ka? | Senpai, is it okay for me to eat you up?
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602617.jpg

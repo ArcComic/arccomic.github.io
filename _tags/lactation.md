@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lactation"
-work_count: 66
+work_count: 67
 works:
   - title: Torawareshi Hitomi | The captive eye
     author: kh
@@ -192,6 +192,13 @@ works:
     date: '2026-09-08'
     code: 589229
     url: /works/589229/
+  - title: Kimi wa Kore Kara Boku no Kachiku | From Now on, You Are My Livestock
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602262.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 602262
+    url: /works/602262/
   - title: Okki na Kanojo ni Amaetai ~Kanojo nanoni Mama~ | I Want to be Pampered By
       a Girl of Generous Girth ~My Mommy-Like Girlfriend~
     author: higashino-mikan

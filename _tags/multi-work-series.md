@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 632
+work_count: 633
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -968,6 +968,13 @@ works:
     date: '2026-04-23'
     code: 526024
     url: /works/526024/
+  - title: Tsugunai Tsuma 3
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526026.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 526026
+    url: /works/526026/
   - title: Tsugunai Tsuma 4
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526027.jpg
