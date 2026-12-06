@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ugly bastard"
-work_count: 44
+work_count: 45
 works:
   - title: A-part | Apartment
     author: zero-no-mono
@@ -71,6 +71,14 @@ works:
     date: '2026-07-15'
     code: 616358
     url: /works/616358/
+  - title: 'Saimin Gakuen Fuuzoku Hyupuraba ~Basketball Club Shinomiya Anna Edition~
+      | Hypnosis Academy: Hypnosis Parlor ~Basketball Club: Anna Shinomiya Edition~'
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621846.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 621846
+    url: /works/621846/
   - title: Rikujoubu no Boyish na Osananajimi ga suru Dare ni mo Ienai Koto | The Secret
       Activity of My Boyish Childhood Friend from the Track Team
     author: harufumi

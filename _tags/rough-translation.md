@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 978
+work_count: 980
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -1165,6 +1165,14 @@ works:
     date: '2026-09-17'
     code: 621436
     url: /works/621436/
+  - title: 'Saimin Gakuen Fuuzoku Hyupuraba ~Basketball Club Shinomiya Anna Edition~
+      | Hypnosis Academy: Hypnosis Parlor ~Basketball Club: Anna Shinomiya Edition~'
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621846.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 621846
+    url: /works/621846/
   - title: 'Saimin Gakuen Fuuzoku Hyupuraba ~Ojou-sama Shirase Touko Hen~ | Hypnosis
       Academy: Hypnosis Play ~Shirahase Toko Edition~'
     author: himukai-kyousuke
@@ -6162,6 +6170,14 @@ works:
     date: '2026-11-08'
     code: 689137
     url: /works/689137/
+  - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
+      | Gushing Raw Inside My Big-Boobed Wife: My Affair Life'
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689370.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 689370
+    url: /works/689370/
   - title: Inuzuka-san, Who Has a Special Hobby
     author: carpsukidayo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689371.jpg

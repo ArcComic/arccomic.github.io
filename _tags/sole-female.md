@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1590
+work_count: 1592
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2713,6 +2713,13 @@ works:
     date: '2026-04-27'
     code: 507681
     url: /works/507681/
+  - title: Shousha na Juusha no Hatsujouki | The Midnight Servant is in Heat
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508390.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 508390
+    url: /works/508390/
   - title: Deisui Chijo Mama | My Mom Gets Drunk and Molests Me
     author: yuriko-club
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508549.jpg
@@ -10629,6 +10636,14 @@ works:
     date: '2026-11-17'
     code: 689306
     url: /works/689306/
+  - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
+      | Gushing Raw Inside My Big-Boobed Wife: My Affair Life'
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689370.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 689370
+    url: /works/689370/
   - title: Inuzuka-san, Who Has a Special Hobby
     author: carpsukidayo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689371.jpg

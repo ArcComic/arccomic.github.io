@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gymshorts"
-work_count: 21
+work_count: 22
 works:
   - title: Ritsuko to Stretch!
     author: tsurui
@@ -135,6 +135,14 @@ works:
     date: '2026-09-28'
     code: 684550
     url: /works/684550/
+  - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
+      | Gushing Raw Inside My Big-Boobed Wife: My Affair Life'
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689370.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 689370
+    url: /works/689370/
   - title: Gohoubi ni Nandemo Onegai o Kiitekureru Kuro Gal Seitokai Yakuin | The Dark-Skinned
       Gyaru Sexual Council Officer Who Will Grant Any Request As A Reward
     author: kanna-kisaragi-kanna

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "touhou project"
-work_count: 5
+work_count: 6
 works:
   - title: Migawari no Patchouli | Patchouli as a Substitute
     author: abi
@@ -17,6 +17,13 @@ works:
     date: '2026-11-13'
     code: 411584
     url: /works/411584/
+  - title: Shousha na Juusha no Hatsujouki | The Midnight Servant is in Heat
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508390.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 508390
+    url: /works/508390/
   - title: Shameimaru Aya no sennyuu! Shokushu esute
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661890.jpg

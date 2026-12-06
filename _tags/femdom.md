@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 303
+work_count: 304
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -483,6 +483,13 @@ works:
     date: '2026-04-27'
     code: 507681
     url: /works/507681/
+  - title: Shousha na Juusha no Hatsujouki | The Midnight Servant is in Heat
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508390.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 508390
+    url: /works/508390/
   - title: Deisui Chijo Mama | My Mom Gets Drunk and Molests Me
     author: yuriko-club
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508549.jpg

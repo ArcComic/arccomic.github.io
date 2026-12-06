@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbm"
-work_count: 191
+work_count: 192
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -640,6 +640,14 @@ works:
     date: '2026-03-03'
     code: 620755
     url: /works/620755/
+  - title: 'Saimin Gakuen Fuuzoku Hyupuraba ~Basketball Club Shinomiya Anna Edition~
+      | Hypnosis Academy: Hypnosis Parlor ~Basketball Club: Anna Shinomiya Edition~'
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621846.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 621846
+    url: /works/621846/
   - title: Ninkan Gakkou 1 + 2
     author: yasui-riosuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622161.jpg

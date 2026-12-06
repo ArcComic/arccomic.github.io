@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob face"
-work_count: 129
+work_count: 130
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -645,6 +645,14 @@ works:
     date: '2026-10-18'
     code: 688585
     url: /works/688585/
+  - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
+      | Gushing Raw Inside My Big-Boobed Wife: My Affair Life'
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689370.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 689370
+    url: /works/689370/
   - title: Otaku-kun ni mo Yarasete kureru Yowayowa Chikubi no Kyonyuu Gal Sudou-san
       | Sudou-san the Busty Gyaru with Weak Nipples Who Lets Even an Otaku Do It
     author: shishamon

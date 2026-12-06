@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 543
+work_count: 544
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -3372,6 +3372,14 @@ works:
     date: '2026-10-29'
     code: 689170
     url: /works/689170/
+  - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
+      | Gushing Raw Inside My Big-Boobed Wife: My Affair Life'
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689370.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 689370
+    url: /works/689370/
   - title: Kinjo Yuuwaku Shiro Soubi Oba-san no Himeta,,, 5 - Yokkyuu Fuman Hen | Neighborhood
       Seduction White Rose - The Aunt's Secret 5 - Frustration Arc
     author: hyji

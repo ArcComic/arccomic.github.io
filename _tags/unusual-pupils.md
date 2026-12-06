@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "unusual pupils"
-work_count: 142
+work_count: 143
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -252,6 +252,13 @@ works:
     date: '2026-04-23'
     code: 506303
     url: /works/506303/
+  - title: Shousha na Juusha no Hatsujouki | The Midnight Servant is in Heat
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508390.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 508390
+    url: /works/508390/
   - title: Kekkon Majika no Misoji OL , Deisui Shite Kitaku go Soku Sex Shita Aite wa
       Rinjin Deshita!? 1 | A 30 year old Office Lady on the verge of Marriage comes
       Home Intoxicated, and has Sex with her Neighbor! 1

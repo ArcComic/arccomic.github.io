@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 674
+work_count: 675
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1990,6 +1990,14 @@ works:
     date: '2026-10-07'
     code: 621733
     url: /works/621733/
+  - title: 'Saimin Gakuen Fuuzoku Hyupuraba ~Basketball Club Shinomiya Anna Edition~
+      | Hypnosis Academy: Hypnosis Parlor ~Basketball Club: Anna Shinomiya Edition~'
+    author: himukai-kyousuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621846.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 621846
+    url: /works/621846/
   - title: Houkago Dairizuma 2 Boku no Kanojo wa Chichioya ni Tanetsuke Sarete Iru
     author: richard-bahman
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/622021.jpg
