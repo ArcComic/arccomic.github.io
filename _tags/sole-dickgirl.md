@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole dickgirl"
-work_count: 31
+work_count: 32
 works:
   - title: Tempt & Throb
     author: mushihara
@@ -18,6 +18,13 @@ works:
     date: '2026-10-02'
     code: 472157
     url: /works/472157/
+  - title: Listen! You Are Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 483867
+    url: /works/483867/
   - title: Ii kara Watashi o Dakinasai!! | Listen! Now You're Going To Sleep With Me!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492263.jpg

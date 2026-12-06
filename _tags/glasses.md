@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 433
+work_count: 434
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1492,6 +1492,14 @@ works:
     date: '2026-11-11'
     code: 640053
     url: /works/640053/
+  - title: Boshi Koubi ~Kougakureki do Hentai Mama to Nama Nakadashi~ | Mother and Son
+      ~Highly Educated Mon and Raw Creampie~
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640585.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 640585
+    url: /works/640585/
   - title: Hitozuma Haramu | Impregnating A Married Woman
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/641302.jpg

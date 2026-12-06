@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "twintails"
-work_count: 209
+work_count: 210
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -200,6 +200,13 @@ works:
     date: '2026-07-10'
     code: 476399
     url: /works/476399/
+  - title: Listen! You Are Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 483867
+    url: /works/483867/
   - title: Onsen Yukata na Kashima-san to Hamakaze-san to. | Hamakaze and Kashima in
       Hot Springs and Yukata
     author: sarfata

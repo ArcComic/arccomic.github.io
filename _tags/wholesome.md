@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 290
+work_count: 291
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -372,6 +372,13 @@ works:
     date: '2026-08-18'
     code: 482454
     url: /works/482454/
+  - title: Listen! You Are Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 483867
+    url: /works/483867/
   - title: Yasashii Kimi ni Ijiwaru Saretai | Gentle You, Bully Me
     author: kanashiro-no-hako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/485876.jpg

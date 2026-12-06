@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1411
+work_count: 1413
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1775,6 +1775,13 @@ works:
     date: '2026-09-27'
     code: 483537
     url: /works/483537/
+  - title: Listen! You Are Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 483867
+    url: /works/483867/
   - title: Risato
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/484852.jpg
@@ -5015,6 +5022,14 @@ works:
     date: '2026-09-24'
     code: 640106
     url: /works/640106/
+  - title: Boshi Koubi ~Kougakureki do Hentai Mama to Nama Nakadashi~ | Mother and Son
+      ~Highly Educated Mon and Raw Creampie~
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640585.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 640585
+    url: /works/640585/
   - title: Haha ga Ecchi na Chouhatsu Shite Kita node Gaman Dekizu ni Hangeki Shimashita.
       | My mom started teasing me in a sexy way, so I couldn't help but fight back.
     author: spices

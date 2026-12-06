@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "junsei-chuurenpoutou"
-work_count: 6
+work_count: 7
 works:
   - title: Daisuki na Kaa-san to Nakadashi Boshi Soukan | Mother and Son Creampie Incest
       with his Beloved Mom
@@ -17,6 +17,13 @@ works:
     date: '2026-12-05'
     code: 507667
     url: /works/507667/
+  - title: Boshi Koubi ~Kougakureki do Hentai Mama to Nama Nakadashi~ | Mother and Son
+      ~Highly Educated Mon and Raw Creampie~
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640585.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 640585
+    url: /works/640585/
   - title: Tsuma no Tame ni Tameta Kozukuri Seishi o Gimai no JK Manko ni Nagashikondeshimatta
       Boku.
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645908.jpg

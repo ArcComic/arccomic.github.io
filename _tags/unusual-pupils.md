@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "unusual pupils"
-work_count: 143
+work_count: 144
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -214,6 +214,13 @@ works:
     date: '2026-09-27'
     code: 483537
     url: /works/483537/
+  - title: Listen! You Are Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 483867
+    url: /works/483867/
   - title: Syuju - Kankei
     author: 810eru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/489004.jpg

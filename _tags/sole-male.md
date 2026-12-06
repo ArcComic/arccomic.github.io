@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1504
+work_count: 1505
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -5509,6 +5509,14 @@ works:
     date: '2026-11-09'
     code: 640224
     url: /works/640224/
+  - title: Boshi Koubi ~Kougakureki do Hentai Mama to Nama Nakadashi~ | Mother and Son
+      ~Highly Educated Mon and Raw Creampie~
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640585.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 640585
+    url: /works/640585/
   - title: Haha ga Ecchi na Chouhatsu Shite Kita node Gaman Dekizu ni Hangeki Shimashita.
       | My mom started teasing me in a sexy way, so I couldn't help but fight back.
     author: spices

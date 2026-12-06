@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1860
+work_count: 1863
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2097,6 +2097,13 @@ works:
     date: '2026-09-27'
     code: 483537
     url: /works/483537/
+  - title: Listen! You Are Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 483867
+    url: /works/483867/
   - title: "Gyoushounin Dirk to Mahou no Kouro | \tPeddler Dirk and the Magic Incense\
       \ Burner"
     author: nanashi-novel
@@ -2966,6 +2973,13 @@ works:
     date: '2026-05-01'
     code: 529365
     url: /works/529365/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529420.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 529420
+    url: /works/529420/
   - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru 2 Jikan Teishi
       Mono Hen
     author: bloiler-yachou
@@ -6206,6 +6220,14 @@ works:
     date: '2026-04-23'
     code: 640543
     url: /works/640543/
+  - title: Boshi Koubi ~Kougakureki do Hentai Mama to Nama Nakadashi~ | Mother and Son
+      ~Highly Educated Mon and Raw Creampie~
+    author: junsei-chuurenpoutou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640585.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 640585
+    url: /works/640585/
   - title: Haha ga Ecchi na Chouhatsu Shite Kita node Gaman Dekizu ni Hangeki Shimashita.
       | My mom started teasing me in a sexy way, so I couldn't help but fight back.
     author: spices

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 514
+work_count: 515
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1104,6 +1104,13 @@ works:
     date: '2026-09-11'
     code: 528308
     url: /works/528308/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529420.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 529420
+    url: /works/529420/
   - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru 2 Jikan Teishi
       Mono Hen
     author: bloiler-yachou

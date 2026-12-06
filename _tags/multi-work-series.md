@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 628
+work_count: 630
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -614,6 +614,13 @@ works:
     date: '2026-09-27'
     code: 483537
     url: /works/483537/
+  - title: Listen! You Are Going To Sleep With Me!
+    author: otemoto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 483867
+    url: /works/483867/
   - title: Mou Ichido, Shitemitai. | I Want to Try It Again.
     author: danimaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/485930.jpg
@@ -1013,6 +1020,13 @@ works:
     date: '2026-05-01'
     code: 529365
     url: /works/529365/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529420.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 529420
+    url: /works/529420/
   - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru 2 Jikan Teishi
       Mono Hen
     author: bloiler-yachou
