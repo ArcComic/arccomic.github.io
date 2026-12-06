@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exhibitionism"
-work_count: 148
+work_count: 149
 works:
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
@@ -709,6 +709,13 @@ works:
     date: '2026-09-23'
     code: 683307
     url: /works/683307/
+  - title: Mesuzakari no Haha-tachi e
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/683313.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 683313
+    url: /works/683313/
   - title: SAIWAI ~Onna-tachi no Ura no Kao~
     author: taba
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/683314.jpg

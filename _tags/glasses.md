@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 430
+work_count: 432
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1750,6 +1750,14 @@ works:
     date: '2026-12-06'
     code: 652037
     url: /works/652037/
+  - title: Kuso InCha Dakedo Shinuhodo YouCha na Utage ga Shitai! | I'm a Total Gloomy
+      Introvert—But I Want to Throw a Party That's Insanely Extroverted!
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652038.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652038
+    url: /works/652038/
   - title: Kyonyuu Kanojo ni Hitasura Shibori Toraremakuru Hanashi | Squeeze Until Empty
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652218.jpg
@@ -2524,6 +2532,13 @@ works:
     date: '2026-09-23'
     code: 683228
     url: /works/683228/
+  - title: Mesuzakari no Haha-tachi e
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/683313.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 683313
+    url: /works/683313/
   - title: SAIWAI ~Onna-tachi no Ura no Kao~
     author: taba
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/683314.jpg

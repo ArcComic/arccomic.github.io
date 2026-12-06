@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "harem"
-work_count: 79
+work_count: 80
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -219,6 +219,14 @@ works:
     date: '2026-05-21'
     code: 651489
     url: /works/651489/
+  - title: Kuso InCha Dakedo Shinuhodo YouCha na Utage ga Shitai! | I'm a Total Gloomy
+      Introvert—But I Want to Throw a Party That's Insanely Extroverted!
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652038.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652038
+    url: /works/652038/
   - title: Atashi no Hou ga Tsuyoi Hazudattanoni!
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652605.jpg

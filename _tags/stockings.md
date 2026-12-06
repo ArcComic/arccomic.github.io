@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 379
+work_count: 380
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -158,6 +158,13 @@ works:
     date: '2026-11-21'
     code: 306256
     url: /works/306256/
+  - title: Migawari no Patchouli | Patchouli as a Substitute
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/309180.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 309180
+    url: /works/309180/
   - title: Itomusubi Vol. 2
     author: bekotarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/311755.jpg

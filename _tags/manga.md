@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 558
+work_count: 559
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3373,6 +3373,13 @@ works:
     date: '2026-09-23'
     code: 683312
     url: /works/683312/
+  - title: Mesuzakari no Haha-tachi e
+    author: hoshiduki-melon
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/683313.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 683313
+    url: /works/683313/
   - title: Netorase ~Oku-san Koukan Kaishimasen ka?~
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/683315.jpg

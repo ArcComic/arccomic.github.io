@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 512
+work_count: 513
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -2354,6 +2354,14 @@ works:
     date: '2026-12-06'
     code: 652037
     url: /works/652037/
+  - title: Kuso InCha Dakedo Shinuhodo YouCha na Utage ga Shitai! | I'm a Total Gloomy
+      Introvert—But I Want to Throw a Party That's Insanely Extroverted!
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652038.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652038
+    url: /works/652038/
   - title: Kaa-san no Nude Model o Shite Itara, Kaa-san no Panchira Mite Bokki Shite
       Shimai, Soshite...... | I was acting as a nude model for my mom, but then... I
       caught a glimpse of her panties, got a boner, and well...

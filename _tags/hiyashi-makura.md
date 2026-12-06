@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hiyashi makura"
-work_count: 2
+work_count: 3
 works:
   - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
       ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
@@ -12,6 +12,14 @@ works:
     date: '2026-12-06'
     code: 652037
     url: /works/652037/
+  - title: Kuso InCha Dakedo Shinuhodo YouCha na Utage ga Shitai! | I'm a Total Gloomy
+      Introvert—But I Want to Throw a Party That's Insanely Extroverted!
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652038.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652038
+    url: /works/652038/
   - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg

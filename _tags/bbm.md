@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbm"
-work_count: 189
+work_count: 190
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -56,6 +56,13 @@ works:
     date: '2026-09-24'
     code: 296131
     url: /works/296131/
+  - title: Migawari no Patchouli | Patchouli as a Substitute
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/309180.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 309180
+    url: /works/309180/
   - title: Komorebi no Ori
     author: hitoi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/309899.jpg

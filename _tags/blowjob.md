@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1117
+work_count: 1118
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -278,6 +278,13 @@ works:
     date: '2026-09-12'
     code: 306725
     url: /works/306725/
+  - title: Migawari no Patchouli | Patchouli as a Substitute
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/309180.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 309180
+    url: /works/309180/
   - title: Ore no Hajimete wa Senpai ni Ubawaretai!! | I Want Senpai to Take My First
       Time!!
     author: saemon

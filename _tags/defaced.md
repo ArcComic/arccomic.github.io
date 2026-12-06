@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defaced"
-work_count: 5
+work_count: 6
 works:
   - title: '[odoru rondon]'
     author: unknown
@@ -19,6 +19,14 @@ works:
     date: '2026-12-06'
     code: 652037
     url: /works/652037/
+  - title: Kuso InCha Dakedo Shinuhodo YouCha na Utage ga Shitai! | I'm a Total Gloomy
+      Introvert—But I Want to Throw a Party That's Insanely Extroverted!
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652038.jpg
+    rating: 0.0
+    date: '2026-12-06'
+    code: 652038
+    url: /works/652038/
   - title: KAWAKAMI FROM THE SEXUAL RELIEF DIVISION
     author: carpsukidayo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/664460.jpg
