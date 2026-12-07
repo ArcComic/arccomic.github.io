@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 750
+work_count: 751
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -3463,6 +3463,13 @@ works:
     date: '2026-08-25'
     code: 656143
     url: /works/656143/
+  - title: Genjitsu wa Uraaka yori Ecchi nari
+    author: kirekawa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656443.jpg
+    rating: 5.0
+    date: '2026-12-07'
+    code: 656443
+    url: /works/656443/
   - title: Hirusagari no Otetsudai
     author: mogiki-hayami
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656686.jpg

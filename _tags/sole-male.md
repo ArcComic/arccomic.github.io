@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1512
+work_count: 1513
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -6883,6 +6883,13 @@ works:
     date: '2026-07-08'
     code: 656419
     url: /works/656419/
+  - title: Genjitsu wa Uraaka yori Ecchi nari
+    author: kirekawa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656443.jpg
+    rating: 5.0
+    date: '2026-12-07'
+    code: 656443
+    url: /works/656443/
   - title: Rental Office no Yuzuka-san | In A Rented Office With Yuzuka
     author: kiri-kiri-mai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656459.jpg

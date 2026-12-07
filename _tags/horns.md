@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "horns"
-work_count: 38
+work_count: 39
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -282,4 +282,11 @@ works:
     date: '2026-12-03'
     code: 702670
     url: /works/702670/
+  - title: COMIC HOTMILK 2027-01
+    author: eb110ss
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703559
+    url: /works/703559/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2688
+work_count: 2690
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -11357,6 +11357,13 @@ works:
     date: '2026-07-08'
     code: 656419
     url: /works/656419/
+  - title: Genjitsu wa Uraaka yori Ecchi nari
+    author: kirekawa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656443.jpg
+    rating: 5.0
+    date: '2026-12-07'
+    code: 656443
+    url: /works/656443/
   - title: Rental Office no Yuzuka-san | In A Rented Office With Yuzuka
     author: kiri-kiri-mai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656459.jpg
@@ -19772,6 +19779,13 @@ works:
     date: '2026-12-07'
     code: 703527
     url: /works/703527/
+  - title: COMIC HOTMILK 2027-01
+    author: eb110ss
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703559
+    url: /works/703559/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg

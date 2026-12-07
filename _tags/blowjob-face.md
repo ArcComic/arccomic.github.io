@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob face"
-work_count: 130
+work_count: 131
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -977,4 +977,11 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: COMIC HOTMILK 2027-01
+    author: eb110ss
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703559
+    url: /works/703559/
 ---

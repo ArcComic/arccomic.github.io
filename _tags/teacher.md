@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "teacher"
-work_count: 151
+work_count: 152
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -609,6 +609,13 @@ works:
     date: '2026-09-30'
     code: 655660
     url: /works/655660/
+  - title: Genjitsu wa Uraaka yori Ecchi nari
+    author: kirekawa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656443.jpg
+    rating: 5.0
+    date: '2026-12-07'
+    code: 656443
+    url: /works/656443/
   - title: Shinyuu Tatakitsubushi Kyousou Shiiku Seikatsu | A Life in Captivity The
       Competition to Break My Best Friend
     author: group

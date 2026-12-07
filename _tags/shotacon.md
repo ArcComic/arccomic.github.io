@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shotacon"
-work_count: 216
+work_count: 217
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -1580,6 +1580,13 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
+  - title: COMIC HOTMILK 2027-01
+    author: eb110ss
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703559
+    url: /works/703559/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 230
+work_count: 231
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -1727,6 +1727,13 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
+  - title: COMIC HOTMILK 2027-01
+    author: eb110ss
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703559
+    url: /works/703559/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg

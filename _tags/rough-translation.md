@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 985
+work_count: 987
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -2792,6 +2792,13 @@ works:
     date: '2026-07-07'
     code: 656206
     url: /works/656206/
+  - title: Genjitsu wa Uraaka yori Ecchi nari
+    author: kirekawa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656443.jpg
+    rating: 5.0
+    date: '2026-12-07'
+    code: 656443
+    url: /works/656443/
   - title: Haruka After 3
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656583.jpg
@@ -7237,4 +7244,11 @@ works:
     date: '2026-12-07'
     code: 703527
     url: /works/703527/
+  - title: COMIC HOTMILK 2027-01
+    author: eb110ss
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703559
+    url: /works/703559/
 ---
