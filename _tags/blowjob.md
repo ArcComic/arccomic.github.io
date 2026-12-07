@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1124
+work_count: 1126
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -281,7 +281,7 @@ works:
   - title: Migawari no Patchouli | Patchouli as a Substitute
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/309180.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-06'
     code: 309180
     url: /works/309180/
@@ -580,6 +580,13 @@ works:
     date: '2026-09-06'
     code: 370164
     url: /works/370164/
+  - title: Kore wa Yoi Anego desu ka? | Is This Tough Chick Drunk?
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370390.jpg
+    rating: 4.8
+    date: '2026-12-07'
+    code: 370390
+    url: /works/370390/
   - title: Hypnotized Princess
     author: gomu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/373617.jpg
@@ -1354,7 +1361,7 @@ works:
   - title: Listen! You Are Going To Sleep With Me!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-06'
     code: 483867
     url: /works/483867/
@@ -2950,7 +2957,7 @@ works:
   - title: Kimi wa Kore Kara Boku no Kachiku | From Now on, You Are My Livestock
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602262.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-06'
     code: 602262
     url: /works/602262/
@@ -2958,7 +2965,7 @@ works:
       | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602335.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-06'
     code: 602335
     url: /works/602335/
@@ -3348,7 +3355,7 @@ works:
       | Hypnosis Academy: Hypnosis Parlor ~Basketball Club: Anna Shinomiya Edition~'
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621846.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-06'
     code: 621846
     url: /works/621846/
@@ -4459,7 +4466,7 @@ works:
       Cock
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647812.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-06'
     code: 647812
     url: /works/647812/
@@ -7265,7 +7272,7 @@ works:
       | Gushing Raw Inside My Big-Boobed Wife: My Affair Life'
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689370.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-06'
     code: 689370
     url: /works/689370/
@@ -7368,6 +7375,15 @@ works:
     date: '2026-10-28'
     code: 690945
     url: /works/690945/
+  - title: Goku Futsuu da to Omotteita Kaa-san ga Jitsuwa Erogisite Honenuki ni Sareta
+      Hanashi | The Story of How My Mom, Whom I Thought Was Totally Ordinary, Was Actually
+      So Erotic She Left Me Speechless.
+    author: daidai-shikibu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690979.jpg
+    rating: 5.0
+    date: '2026-12-07'
+    code: 690979
+    url: /works/690979/
   - title: Ero Situ Jidou Seisei Appli de Juujitsu no Ero SuppoLife | Enhance your erotic
       life with an app that auto-generates erotic scenarios.
     author: mangetsu-wasabi

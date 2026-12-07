@@ -617,7 +617,7 @@ works:
   - title: Listen! You Are Going To Sleep With Me!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-06'
     code: 483867
     url: /works/483867/
@@ -660,7 +660,7 @@ works:
   - title: Ii kara Watashi o Dakinasai!! | Listen! Now You're Going To Sleep With Me!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492263.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-06'
     code: 492263
     url: /works/492263/
@@ -971,7 +971,7 @@ works:
   - title: Tsugunai Tsuma 3
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526026.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-06'
     code: 526026
     url: /works/526026/
@@ -985,7 +985,7 @@ works:
   - title: Tsugunai Tsuma 8 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526031.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-06'
     code: 526031
     url: /works/526031/
@@ -1037,7 +1037,7 @@ works:
   - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529420.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-06'
     code: 529420
     url: /works/529420/
@@ -1395,7 +1395,7 @@ works:
   - title: Kyonyuu Kaa-san ga Boku no Me mo Mae de 2 ~Bonyuu Mamire de Ikimakutta Hanashi~
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569732.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-06'
     code: 569732
     url: /works/569732/
@@ -1737,7 +1737,7 @@ works:
       | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602335.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-06'
     code: 602335
     url: /works/602335/
@@ -1789,7 +1789,7 @@ works:
   - title: 'Haha Swapping 1 Zenpen | Mother Swapping 1: Part 1'
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607973.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-06'
     code: 607973
     url: /works/607973/
@@ -3859,7 +3859,7 @@ works:
   - title: Ichiryuu Sennyuu Sousakan Haiboku | Top-Class Undercover Investigator's Defeat
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684014.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-06'
     code: 684014
     url: /works/684014/

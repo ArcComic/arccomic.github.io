@@ -1489,7 +1489,7 @@ works:
       | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602335.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-06'
     code: 602335
     url: /works/602335/
@@ -1758,7 +1758,7 @@ works:
       | Hypnosis Academy: Hypnosis Parlor ~Basketball Club: Anna Shinomiya Edition~'
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621846.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-06'
     code: 621846
     url: /works/621846/
@@ -2150,7 +2150,7 @@ works:
       ~Highly Educated Mon and Raw Creampie~
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640585.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-06'
     code: 640585
     url: /works/640585/
@@ -2464,7 +2464,7 @@ works:
       Cock
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647812.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-06'
     code: 647812
     url: /works/647812/
@@ -4238,7 +4238,7 @@ works:
       | Gushing Raw Inside My Big-Boobed Wife: My Affair Life'
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689370.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-06'
     code: 689370
     url: /works/689370/

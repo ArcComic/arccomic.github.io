@@ -172,7 +172,7 @@ works:
   - title: Kyonyuu Kaa-san ga Boku no Me mo Mae de 2 ~Bonyuu Mamire de Ikimakutta Hanashi~
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569732.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-06'
     code: 569732
     url: /works/569732/
@@ -195,7 +195,7 @@ works:
   - title: Kimi wa Kore Kara Boku no Kachiku | From Now on, You Are My Livestock
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602262.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-06'
     code: 602262
     url: /works/602262/

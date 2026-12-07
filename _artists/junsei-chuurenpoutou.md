@@ -20,7 +20,7 @@ works:
   - title: Boshi Koubi ~Kougakureki do Hentai Mama to Nama Nakadashi~ | Mother and Son
       ~Highly Educated Mon and Raw Creampie~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640585.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-06'
     code: 640585
     url: /works/640585/
@@ -41,7 +41,7 @@ works:
   - title: 'Akogare no Bakunyuu Oku-san ni Nama de Byurubyuru Suru Nakadashi Furin Seikatsu
       | Gushing Raw Inside My Big-Boobed Wife: My Affair Life'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689370.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-06'
     code: 689370
     url: /works/689370/

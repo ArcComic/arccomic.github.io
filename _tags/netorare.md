@@ -1537,7 +1537,7 @@ works:
   - title: Kyonyuu Kaa-san ga Boku no Me mo Mae de 2 ~Bonyuu Mamire de Ikimakutta Hanashi~
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569732.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-06'
     code: 569732
     url: /works/569732/
@@ -1840,7 +1840,7 @@ works:
   - title: 'Haha Swapping 1 Zenpen | Mother Swapping 1: Part 1'
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607973.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-06'
     code: 607973
     url: /works/607973/
@@ -1994,7 +1994,7 @@ works:
       | Hypnosis Academy: Hypnosis Parlor ~Basketball Club: Anna Shinomiya Edition~'
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621846.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-06'
     code: 621846
     url: /works/621846/
@@ -3990,7 +3990,7 @@ works:
   - title: Mesuzakari no Haha-tachi e
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/683313.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-06'
     code: 683313
     url: /works/683313/

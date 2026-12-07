@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 517
+work_count: 520
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -313,6 +313,13 @@ works:
     date: '2026-10-15'
     code: 369712
     url: /works/369712/
+  - title: Kore wa Yoi Anego desu ka? | Is This Tough Chick Drunk?
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370390.jpg
+    rating: 4.8
+    date: '2026-12-07'
+    code: 370390
+    url: /works/370390/
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg
@@ -1107,7 +1114,7 @@ works:
   - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529420.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-06'
     code: 529420
     url: /works/529420/
@@ -1303,6 +1310,13 @@ works:
     date: '2026-03-09'
     code: 556895
     url: /works/556895/
+  - title: Yokkyuu Fuman Hitozuma Choukyou Seisai
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/558890.jpg
+    rating: 4.4
+    date: '2026-12-07'
+    code: 558890
+    url: /works/558890/
   - title: Kono Inakamachi ni wa Musuko no Seijinshiki ni Haha ga Doutei Sotsugyou Saseru
       Gyouji ga Aru | In This Rural Village, There's A Custom Of A Mother Taking Her
       Son's Virginity When They Become An Adult
@@ -1642,7 +1656,7 @@ works:
       | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602335.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-06'
     code: 602335
     url: /works/602335/
@@ -2365,7 +2379,7 @@ works:
       Having Five Days of Intense Sex with My Classmate, Hasegawa
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652037.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-06'
     code: 652037
     url: /works/652037/
@@ -2373,7 +2387,7 @@ works:
       Introvert—But I Want to Throw a Party That's Insanely Extroverted!
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652038.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-06'
     code: 652038
     url: /works/652038/
@@ -2383,7 +2397,7 @@ works:
       Urinal'
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652039.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-06'
     code: 652039
     url: /works/652039/
@@ -3264,7 +3278,7 @@ works:
   - title: Ichiryuu Sennyuu Sousakan Haiboku | Top-Class Undercover Investigator's Defeat
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684014.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-06'
     code: 684014
     url: /works/684014/
@@ -3552,6 +3566,15 @@ works:
     date: '2026-10-26'
     code: 690849
     url: /works/690849/
+  - title: Goku Futsuu da to Omotteita Kaa-san ga Jitsuwa Erogisite Honenuki ni Sareta
+      Hanashi | The Story of How My Mom, Whom I Thought Was Totally Ordinary, Was Actually
+      So Erotic She Left Me Speechless.
+    author: daidai-shikibu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690979.jpg
+    rating: 5.0
+    date: '2026-12-07'
+    code: 690979
+    url: /works/690979/
   - title: Majuu Fureai Taiken de Gachi Koubi Shichatta Bakunyuu Hitozuma no Hanashi
       | The Story of How the Big-Breasted Wife Had a Real Mating Session at a Monster
       Petting Experience

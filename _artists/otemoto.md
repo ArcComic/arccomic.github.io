@@ -5,13 +5,13 @@ work_count: 9
 works:
   - title: Listen! You Are Going To Sleep With Me!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-06'
     code: 483867
     url: /works/483867/
   - title: Ii kara Watashi o Dakinasai!! | Listen! Now You're Going To Sleep With Me!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492263.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-06'
     code: 492263
     url: /works/492263/
@@ -51,7 +51,7 @@ works:
       Race Won't Stop Begging for a Baby, So I'll Teach Her a Lesson with My Futanari
       Cock
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647812.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-06'
     code: 647812
     url: /works/647812/

@@ -2339,7 +2339,7 @@ works:
   - title: Mesuzakari no Haha-tachi e
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/683313.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-06'
     code: 683313
     url: /works/683313/
@@ -2797,7 +2797,7 @@ works:
       | Gushing Raw Inside My Big-Boobed Wife: My Affair Life'
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689370.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-06'
     code: 689370
     url: /works/689370/

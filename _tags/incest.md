@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incest"
-work_count: 458
+work_count: 459
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -982,7 +982,7 @@ works:
   - title: Kyonyuu Kaa-san ga Boku no Me mo Mae de 2 ~Bonyuu Mamire de Ikimakutta Hanashi~
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569732.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-06'
     code: 569732
     url: /works/569732/
@@ -1569,7 +1569,7 @@ works:
       ~Highly Educated Mon and Raw Creampie~
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640585.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-06'
     code: 640585
     url: /works/640585/
@@ -2863,7 +2863,7 @@ works:
   - title: Mesuzakari no Haha-tachi e
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/683313.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-06'
     code: 683313
     url: /works/683313/
@@ -3169,6 +3169,15 @@ works:
     date: '2026-12-01'
     code: 689668
     url: /works/689668/
+  - title: Goku Futsuu da to Omotteita Kaa-san ga Jitsuwa Erogisite Honenuki ni Sareta
+      Hanashi | The Story of How My Mom, Whom I Thought Was Totally Ordinary, Was Actually
+      So Erotic She Left Me Speechless.
+    author: daidai-shikibu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690979.jpg
+    rating: 5.0
+    date: '2026-12-07'
+    code: 690979
+    url: /works/690979/
   - title: Inaka de Oba-san to Mechamecha Sex Shita Hanashi | THE STORY OF HOW I HAD
     author: pairesshu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691443.jpg

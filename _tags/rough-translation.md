@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 981
+work_count: 982
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -514,6 +514,13 @@ works:
     date: '2026-05-05'
     code: 558039
     url: /works/558039/
+  - title: Yokkyuu Fuman Hitozuma Choukyou Seisai
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/558890.jpg
+    rating: 4.4
+    date: '2026-12-07'
+    code: 558890
+    url: /works/558890/
   - title: Suki datta Onnanoko ga Hentai Kusuguri Choukyou de Maso ni Sareteita Hanashi
       | The girl who was trying to get him to come to her house was a hentai heroine
     author: avis
@@ -1169,7 +1176,7 @@ works:
       | Hypnosis Academy: Hypnosis Parlor ~Basketball Club: Anna Shinomiya Edition~'
     author: himukai-kyousuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621846.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-06'
     code: 621846
     url: /works/621846/
@@ -2358,7 +2365,7 @@ works:
       Having Five Days of Intense Sex with My Classmate, Hasegawa
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652037.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-06'
     code: 652037
     url: /works/652037/
@@ -2366,7 +2373,7 @@ works:
       Introvert—But I Want to Throw a Party That's Insanely Extroverted!
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652038.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-06'
     code: 652038
     url: /works/652038/
@@ -2376,7 +2383,7 @@ works:
       Urinal'
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652039.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-06'
     code: 652039
     url: /works/652039/
@@ -5342,7 +5349,7 @@ works:
   - title: Mesuzakari no Haha-tachi e
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/683313.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-06'
     code: 683313
     url: /works/683313/
@@ -6184,7 +6191,7 @@ works:
       | Gushing Raw Inside My Big-Boobed Wife: My Affair Life'
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689370.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-06'
     code: 689370
     url: /works/689370/

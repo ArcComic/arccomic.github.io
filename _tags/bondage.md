@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bondage"
-work_count: 151
+work_count: 152
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -56,7 +56,7 @@ works:
   - title: Migawari no Patchouli | Patchouli as a Substitute
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/309180.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-06'
     code: 309180
     url: /works/309180/
@@ -238,6 +238,13 @@ works:
     date: '2026-10-03'
     code: 557444
     url: /works/557444/
+  - title: Yokkyuu Fuman Hitozuma Choukyou Seisai
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/558890.jpg
+    rating: 4.4
+    date: '2026-12-07'
+    code: 558890
+    url: /works/558890/
   - title: Suki datta Onnanoko ga Hentai Kusuguri Choukyou de Maso ni Sareteita Hanashi
       | The girl who was trying to get him to come to her house was a hentai heroine
     author: avis
@@ -864,7 +871,7 @@ works:
   - title: Ichiryuu Sennyuu Sousakan Haiboku | Top-Class Undercover Investigator's Defeat
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/684014.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-06'
     code: 684014
     url: /works/684014/

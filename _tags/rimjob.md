@@ -74,7 +74,7 @@ works:
   - title: Tsugunai Tsuma 8 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526031.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-06'
     code: 526031
     url: /works/526031/

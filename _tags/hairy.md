@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 547
+work_count: 549
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -408,6 +408,13 @@ works:
     date: '2026-09-06'
     code: 370164
     url: /works/370164/
+  - title: Kore wa Yoi Anego desu ka? | Is This Tough Chick Drunk?
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370390.jpg
+    rating: 4.8
+    date: '2026-12-07'
+    code: 370390
+    url: /works/370390/
   - title: Midara Midareru Hime Jijou | The Dirty And Confused Girl's Circumstances
     author: nekomata-naomi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/373952.jpg
@@ -1033,7 +1040,7 @@ works:
   - title: Tsugunai Tsuma 3
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526026.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-06'
     code: 526026
     url: /works/526026/
@@ -1047,7 +1054,7 @@ works:
   - title: Tsugunai Tsuma 8 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526031.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-06'
     code: 526031
     url: /works/526031/
@@ -1966,7 +1973,7 @@ works:
       ~Highly Educated Mon and Raw Creampie~
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640585.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-06'
     code: 640585
     url: /works/640585/
@@ -3398,7 +3405,7 @@ works:
       | Gushing Raw Inside My Big-Boobed Wife: My Affair Life'
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689370.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-06'
     code: 689370
     url: /works/689370/
@@ -3448,6 +3455,15 @@ works:
     date: '2026-10-26'
     code: 690851
     url: /works/690851/
+  - title: Goku Futsuu da to Omotteita Kaa-san ga Jitsuwa Erogisite Honenuki ni Sareta
+      Hanashi | The Story of How My Mom, Whom I Thought Was Totally Ordinary, Was Actually
+      So Erotic She Left Me Speechless.
+    author: daidai-shikibu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690979.jpg
+    rating: 5.0
+    date: '2026-12-07'
+    code: 690979
+    url: /works/690979/
   - title: Kyouiku-gakari no Saeki-san to Kinmu-chuu ni Sex Shita Hanashi | THE STORY
       OF HAVING SEX WITH MS. SAEKI, MY TRAINER, DURING WORK
     author: pairesshu

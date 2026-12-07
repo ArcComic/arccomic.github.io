@@ -6,7 +6,7 @@ works:
   - title: 'Saimin Gakuen Fuuzoku Hyupuraba ~Basketball Club Shinomiya Anna Edition~
       | Hypnosis Academy: Hypnosis Parlor ~Basketball Club: Anna Shinomiya Edition~'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/621846.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-06'
     code: 621846
     url: /works/621846/

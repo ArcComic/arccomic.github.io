@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defaced"
-work_count: 7
+work_count: 8
 works:
   - title: '[odoru rondon]'
     author: unknown
@@ -10,12 +10,19 @@ works:
     date: '2026-12-05'
     code: 535146
     url: /works/535146/
+  - title: Yokkyuu Fuman Hitozuma Choukyou Seisai
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/558890.jpg
+    rating: 4.4
+    date: '2026-12-07'
+    code: 558890
+    url: /works/558890/
   - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
       ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
       Having Five Days of Intense Sex with My Classmate, Hasegawa
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652037.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-06'
     code: 652037
     url: /works/652037/
@@ -23,7 +30,7 @@ works:
       Introvert—But I Want to Throw a Party That's Insanely Extroverted!
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652038.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-06'
     code: 652038
     url: /works/652038/
@@ -33,7 +40,7 @@ works:
       Urinal'
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652039.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-06'
     code: 652039
     url: /works/652039/

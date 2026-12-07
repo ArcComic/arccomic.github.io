@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1508
+work_count: 1510
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -543,7 +543,7 @@ works:
   - title: Migawari no Patchouli | Patchouli as a Substitute
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/309180.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-06'
     code: 309180
     url: /works/309180/
@@ -1046,6 +1046,13 @@ works:
     date: '2026-09-06'
     code: 370164
     url: /works/370164/
+  - title: Kore wa Yoi Anego desu ka? | Is This Tough Chick Drunk?
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370390.jpg
+    rating: 4.8
+    date: '2026-12-07'
+    code: 370390
+    url: /works/370390/
   - title: Hypnotized Princess
     author: gomu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/373617.jpg
@@ -2478,7 +2485,7 @@ works:
   - title: Shousha na Juusha no Hatsujouki | The Midnight Servant is in Heat
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/508390.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-06'
     code: 508390
     url: /works/508390/
@@ -4316,7 +4323,7 @@ works:
   - title: Kimi wa Kore Kara Boku no Kachiku | From Now on, You Are My Livestock
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602262.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-06'
     code: 602262
     url: /works/602262/
@@ -4324,7 +4331,7 @@ works:
       | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602335.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-06'
     code: 602335
     url: /works/602335/
@@ -5528,7 +5535,7 @@ works:
       ~Highly Educated Mon and Raw Creampie~
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640585.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-06'
     code: 640585
     url: /works/640585/
@@ -6526,7 +6533,7 @@ works:
       Urinal'
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652039.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-06'
     code: 652039
     url: /works/652039/
@@ -10020,7 +10027,7 @@ works:
       | Gushing Raw Inside My Big-Boobed Wife: My Affair Life'
     author: junsei-chuurenpoutou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689370.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-06'
     code: 689370
     url: /works/689370/
@@ -10127,6 +10134,15 @@ works:
     date: '2026-10-28'
     code: 690945
     url: /works/690945/
+  - title: Goku Futsuu da to Omotteita Kaa-san ga Jitsuwa Erogisite Honenuki ni Sareta
+      Hanashi | The Story of How My Mom, Whom I Thought Was Totally Ordinary, Was Actually
+      So Erotic She Left Me Speechless.
+    author: daidai-shikibu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690979.jpg
+    rating: 5.0
+    date: '2026-12-07'
+    code: 690979
+    url: /works/690979/
   - title: Souma Kurumi no Yuugi -Yukemuri Ryojou Hen (3)- | Kurumi Souma's Lewd Game
       ~Hot Spring Travel Stories (3)~
     author: mizuryu-kei

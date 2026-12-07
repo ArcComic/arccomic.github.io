@@ -969,7 +969,7 @@ works:
       Having Five Days of Intense Sex with My Classmate, Hasegawa
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652037.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-06'
     code: 652037
     url: /works/652037/

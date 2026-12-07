@@ -11,7 +11,7 @@ works:
     url: /works/526024/
   - title: Tsugunai Tsuma 3
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526026.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-06'
     code: 526026
     url: /works/526026/
@@ -23,7 +23,7 @@ works:
     url: /works/526027/
   - title: Tsugunai Tsuma 8 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526031.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-06'
     code: 526031
     url: /works/526031/
