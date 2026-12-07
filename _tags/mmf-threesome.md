@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mmf threesome"
-work_count: 121
+work_count: 122
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -243,6 +243,14 @@ works:
     date: '2026-12-05'
     code: 529421
     url: /works/529421/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikase Makuru 3  Fan Kanshasai
+      Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529422.jpg
+    rating: 4.3
+    date: '2026-12-07'
+    code: 529422
+    url: /works/529422/
   - title: Sexless no Hitozuma ga YariCir Danshi-tachi ni Damasarete... Taninbou de
       Gachi Iki Satsueikai 1-3 | My Sexless Wife Gets Tricked by College Boys… Cum Filming
       Session Featuring Stranger's Dick Ensues! 1-3

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2690
+work_count: 2694
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4861,6 +4861,14 @@ works:
     date: '2026-12-05'
     code: 529421
     url: /works/529421/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikase Makuru 3  Fan Kanshasai
+      Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529422.jpg
+    rating: 4.3
+    date: '2026-12-07'
+    code: 529422
+    url: /works/529422/
   - title: Netori Esthe de, Konya, Tsuma ga.... | I Can't Resist His Massage! Cheating
       in Front of My Husband's Eyes Vol. 1-4
     author: fight-fight-chiharu
@@ -5198,6 +5206,14 @@ works:
     date: '2026-12-07'
     code: 538590
     url: /works/538590/
+  - title: Densha Tsuugaku-chuu Kossori Nakadashi Sasetekureru Classmate no Kuroi-san
+      | Quietly Cumming in My Classmate on a Packed Train
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539246.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 539246
+    url: /works/539246/
   - title: Ai wa Oshiminaku | Love is given without reservation
     author: yoshika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539377.jpg
@@ -19772,6 +19788,21 @@ works:
     date: '2026-12-05'
     code: 703033
     url: /works/703033/
+  - title: The House’s Morals Are in Disarray! – Mother Edition
+    author: purintai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703485.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703485
+    url: /works/703485/
+  - title: Kyonyuu na Gibo, Nyuuyoku-chuu 3 | The Big-Chested Mother-in-Law, Caught
+      While Bathing 3
+    author: ma-kurou-madou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703508.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703508
+    url: /works/703508/
   - title: Mienai Anata
     author: kibi-anmitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg

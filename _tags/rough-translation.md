@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 987
+work_count: 989
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7237,6 +7237,21 @@ works:
     date: '2026-12-05'
     code: 703033
     url: /works/703033/
+  - title: The House’s Morals Are in Disarray! – Mother Edition
+    author: purintai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703485.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703485
+    url: /works/703485/
+  - title: Kyonyuu na Gibo, Nyuuyoku-chuu 3 | The Big-Chested Mother-in-Law, Caught
+      While Bathing 3
+    author: ma-kurou-madou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703508.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703508
+    url: /works/703508/
   - title: Mienai Anata
     author: kibi-anmitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg

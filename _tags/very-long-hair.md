@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "very long hair"
-work_count: 109
+work_count: 110
 works:
   - title: Otakuhime to Ichaicha Furo | Otakuhime and the Lovey-Dovey Bath
     author: hijiri-tsukasa
@@ -91,6 +91,14 @@ works:
     date: '2026-11-23'
     code: 521185
     url: /works/521185/
+  - title: Densha Tsuugaku-chuu Kossori Nakadashi Sasetekureru Classmate no Kuroi-san
+      | Quietly Cumming in My Classmate on a Packed Train
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539246.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 539246
+    url: /works/539246/
   - title: Ai wa Oshiminaku | Love is given without reservation
     author: yoshika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539377.jpg

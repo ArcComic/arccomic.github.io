@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hidden sex"
-work_count: 153
+work_count: 154
 works:
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi
@@ -311,6 +311,14 @@ works:
     date: '2026-07-11'
     code: 538553
     url: /works/538553/
+  - title: Densha Tsuugaku-chuu Kossori Nakadashi Sasetekureru Classmate no Kuroi-san
+      | Quietly Cumming in My Classmate on a Packed Train
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539246.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 539246
+    url: /works/539246/
   - title: Kanojo Netorase Isshuukan | One Week of Letting My Girlfriend Be Taken
     author: muripoyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541673.jpg

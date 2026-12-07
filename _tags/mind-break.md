@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mind break"
-work_count: 106
+work_count: 107
 works:
   - title: Birthday
     author: hashiba-yachi
@@ -237,6 +237,14 @@ works:
     date: '2026-12-05'
     code: 529421
     url: /works/529421/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikase Makuru 3  Fan Kanshasai
+      Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529422.jpg
+    rating: 4.3
+    date: '2026-12-07'
+    code: 529422
+    url: /works/529422/
   - title: Ai wa Oshiminaku | Love is given without reservation
     author: yoshika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539377.jpg

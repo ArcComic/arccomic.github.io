@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "double penetration"
-work_count: 83
+work_count: 84
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -140,6 +140,14 @@ works:
     date: '2026-08-25'
     code: 512473
     url: /works/512473/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikase Makuru 3  Fan Kanshasai
+      Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529422.jpg
+    rating: 4.3
+    date: '2026-12-07'
+    code: 529422
+    url: /works/529422/
   - title: Netorare x Off-Pako
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/534663.jpg

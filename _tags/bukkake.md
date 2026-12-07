@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bukkake"
-work_count: 67
+work_count: 68
 works:
   - title: Chibo Soukan Ch.1-3
     author: natsu-no-oyatsu
@@ -46,6 +46,14 @@ works:
     date: '2026-09-29'
     code: 527520
     url: /works/527520/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikase Makuru 3  Fan Kanshasai
+      Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529422.jpg
+    rating: 4.3
+    date: '2026-12-07'
+    code: 529422
+    url: /works/529422/
   - title: Ossan Kirai no Hitozuma Kyoushi ga Nikubenki ni Ochiru Hanashi | Story About
       an Old Man Hating Married Teacher Falling Into Being a Meat Toilet
     author: chinpan

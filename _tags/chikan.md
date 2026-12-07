@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "chikan"
-work_count: 36
+work_count: 37
 works:
   - title: Kyodou Fushin Joshi
     author: uds
@@ -67,6 +67,14 @@ works:
     date: '2026-08-29'
     code: 534388
     url: /works/534388/
+  - title: Densha Tsuugaku-chuu Kossori Nakadashi Sasetekureru Classmate no Kuroi-san
+      | Quietly Cumming in My Classmate on a Packed Train
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539246.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 539246
+    url: /works/539246/
   - title: Koi no Gunfight | Love's Gunfight Ch.1-3
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574633.jpg

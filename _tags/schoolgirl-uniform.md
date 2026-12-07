@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 572
+work_count: 573
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1026,6 +1026,14 @@ works:
     date: '2026-08-20'
     code: 537794
     url: /works/537794/
+  - title: Densha Tsuugaku-chuu Kossori Nakadashi Sasetekureru Classmate no Kuroi-san
+      | Quietly Cumming in My Classmate on a Packed Train
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539246.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 539246
+    url: /works/539246/
   - title: Cosplay Shiteiru Toki wa Hitozuma de wa Arimasen | Setting Aside Our Married
       Lives When We Cosplay
     author: group

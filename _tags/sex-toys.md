@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sex toys"
-work_count: 204
+work_count: 206
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -245,6 +245,14 @@ works:
     date: '2026-05-01'
     code: 529365
     url: /works/529365/
+  - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikase Makuru 3  Fan Kanshasai
+      Hen
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529422.jpg
+    rating: 4.3
+    date: '2026-12-07'
+    code: 529422
+    url: /works/529422/
   - title: Atashi ga.... | I Will...
     author: orita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/533999.jpg
@@ -1510,4 +1518,12 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Kyonyuu na Gibo, Nyuuyoku-chuu 3 | The Big-Chested Mother-in-Law, Caught
+      While Bathing 3
+    author: ma-kurou-madou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703508.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703508
+    url: /works/703508/
 ---
