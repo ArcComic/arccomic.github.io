@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 982
+work_count: 983
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -146,6 +146,13 @@ works:
     date: '2026-07-17'
     code: 512326
     url: /works/512326/
+  - title: Inbi na Doukutsu no Sono Oku de Ch. 17
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/512785.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 512785
+    url: /works/512785/
   - title: Auntie's Armpits, Sweat and Our Tomorrow
     author: emori-uki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513136.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 560
+work_count: 561
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1416,6 +1416,13 @@ works:
     date: '2026-04-19'
     code: 512715
     url: /works/512715/
+  - title: Inbi na Doukutsu no Sono Oku de Ch. 17
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/512785.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 512785
+    url: /works/512785/
   - title: Auntie's Armpits, Sweat and Our Tomorrow
     author: emori-uki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513136.jpg

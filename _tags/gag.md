@@ -1,8 +1,16 @@
 ---
 layout: tag
 tag_name: "gag"
-work_count: 28
+work_count: 29
 works:
+  - title: Sesshuken Ch.2 Kokkai Giin no Tsuma o "Wakuchin Sesshu" to Itsuwatte Biyakuzuke
+      ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529418.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 529418
+    url: /works/529418/
   - title: Sashida Sareta Hokenshitsu | How I Offered Her Up In The Nurse's Office
     author: kasumi-kaori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/551076.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 607
+work_count: 608
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1299,6 +1299,14 @@ works:
     date: '2026-09-09'
     code: 528470
     url: /works/528470/
+  - title: Sesshuken Ch.2 Kokkai Giin no Tsuma o "Wakuchin Sesshu" to Itsuwatte Biyakuzuke
+      ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529418.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 529418
+    url: /works/529418/
   - title: Netori Esthe de, Konya, Tsuma ga.... | I Can't Resist His Massage! Cheating
       in Front of My Husband's Eyes Vol. 1-4
     author: fight-fight-chiharu

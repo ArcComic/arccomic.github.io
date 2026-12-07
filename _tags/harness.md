@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "harness"
-work_count: 12
+work_count: 13
 works:
   - title: Toshoshitsu no Kanojo 2 ~Seiso na Kimi ga Ochiru made~
     author: ame-arare
@@ -17,6 +17,14 @@ works:
     date: '2026-09-24'
     code: 395483
     url: /works/395483/
+  - title: Sesshuken Ch.2 Kokkai Giin no Tsuma o "Wakuchin Sesshu" to Itsuwatte Biyakuzuke
+      ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529418.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 529418
+    url: /works/529418/
   - title: Stupid women are forced to become breeding slaves
     author: carpsukidayo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/641858.jpg

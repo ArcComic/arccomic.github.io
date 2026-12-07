@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2679
+work_count: 2682
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -3670,6 +3670,13 @@ works:
     date: '2026-09-25'
     code: 492981
     url: /works/492981/
+  - title: Inma Toubatsu Daisakusen Final I
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/493085.jpg
+    rating: 4.5
+    date: '2026-12-07'
+    code: 493085
+    url: /works/493085/
   - title: Odosare Haha | Blackmailed Mother
     author: muripoyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/493234.jpg
@@ -4258,6 +4265,13 @@ works:
     date: '2026-04-19'
     code: 512715
     url: /works/512715/
+  - title: Inbi na Doukutsu no Sono Oku de Ch. 17
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/512785.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 512785
+    url: /works/512785/
   - title: "\uFEFF[Kuruto] Okaa-san de Sumasushikanakute | There's No Choice But Make\
       \ Do With My Mom"
     author: kuruto
@@ -4810,6 +4824,14 @@ works:
     date: '2026-05-01'
     code: 529365
     url: /works/529365/
+  - title: Sesshuken Ch.2 Kokkai Giin no Tsuma o "Wakuchin Sesshu" to Itsuwatte Biyakuzuke
+      ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529418.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 529418
+    url: /works/529418/
   - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529420.jpg

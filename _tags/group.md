@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 421
+work_count: 422
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -641,6 +641,14 @@ works:
     date: '2026-09-30'
     code: 528161
     url: /works/528161/
+  - title: Sesshuken Ch.2 Kokkai Giin no Tsuma o "Wakuchin Sesshu" to Itsuwatte Biyakuzuke
+      ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529418.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 529418
+    url: /works/529418/
   - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru 2 Jikan Teishi
       Mono Hen
     author: bloiler-yachou

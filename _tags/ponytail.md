@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 303
+work_count: 304
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -365,6 +365,13 @@ works:
     date: '2026-11-14'
     code: 492830
     url: /works/492830/
+  - title: Inma Toubatsu Daisakusen Final I
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/493085.jpg
+    rating: 4.5
+    date: '2026-12-07'
+    code: 493085
+    url: /works/493085/
   - title: Irekawatte Dotabata Ecchi! ~Aya-nee no Binkan na Karada ni Ore wa Taerarenai
       | Switch bodies and have noisy sex! I can't stand Ayanee's sensitive body 1-6
     author: suishin-tenra

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 392
+work_count: 393
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -530,6 +530,13 @@ works:
     date: '2026-04-12'
     code: 492657
     url: /works/492657/
+  - title: Inma Toubatsu Daisakusen Final I
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/493085.jpg
+    rating: 4.5
+    date: '2026-12-07'
+    code: 493085
+    url: /works/493085/
   - title: Tsuma no Netorase | Wife’s Netorase
     author: muripoyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/494662.jpg
