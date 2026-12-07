@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sumata"
-work_count: 53
+work_count: 54
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -398,4 +398,11 @@ works:
     date: '2026-12-02'
     code: 702139
     url: /works/702139/
+  - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
+    author: hyocorou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703642
+    url: /works/703642/
 ---

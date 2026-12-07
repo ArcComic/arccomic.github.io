@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sister"
-work_count: 157
+work_count: 158
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -1147,6 +1147,13 @@ works:
     date: '2026-12-03'
     code: 702677
     url: /works/702677/
+  - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
+    author: hyocorou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703642
+    url: /works/703642/
   - title: Onee-chan no SM Kouza | Onee-chan's S&M Lecture
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/88750.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mmf threesome"
-work_count: 120
+work_count: 121
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -212,6 +212,13 @@ works:
     date: '2026-10-07'
     code: 524736
     url: /works/524736/
+  - title: Tsugunai Tsuma 5
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526028.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 526028
+    url: /works/526028/
   - title: A Married Woman Tricked Into Filming ~ Former Gravure Idol Wife Gets NTR'd
       By The President's Son For Her Husbands Sake ~
     author: izuminoaru

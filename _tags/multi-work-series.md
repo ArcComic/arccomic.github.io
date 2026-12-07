@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 634
+work_count: 636
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -982,6 +982,13 @@ works:
     date: '2026-12-05'
     code: 526027
     url: /works/526027/
+  - title: Tsugunai Tsuma 5
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526028.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 526028
+    url: /works/526028/
   - title: Tsugunai Tsuma 8 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526031.jpg
@@ -4744,4 +4751,11 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
+    author: hyocorou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703642
+    url: /works/703642/
 ---

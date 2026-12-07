@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 983
+work_count: 984
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -2360,6 +2360,14 @@ works:
     date: '2026-09-12'
     code: 651895
     url: /works/651895/
+  - title: The story of how my room became the masturbation room for the girls in my
+      class.
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651910.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 651910
+    url: /works/651910/
   - title: Tooi Kimi ni, Boku wa Todokanai | I can't reach you, far away.
     author: futamine-kobito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651967.jpg

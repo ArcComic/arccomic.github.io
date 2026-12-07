@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1870
+work_count: 1871
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -13847,6 +13847,13 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
+  - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
+    author: hyocorou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703642
+    url: /works/703642/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "machine translation"
-work_count: 52
+work_count: 53
 works:
   - title: My part-time coworker ran away from home and came to work here, but she was
       too sexy...
@@ -106,6 +106,14 @@ works:
     date: '2026-05-21'
     code: 651442
     url: /works/651442/
+  - title: The story of how my room became the masturbation room for the girls in my
+      class.
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651910.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 651910
+    url: /works/651910/
   - title: Tooi Kimi ni, Boku wa Todokanai | I can't reach you, far away.
     author: futamine-kobito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651967.jpg

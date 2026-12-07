@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "high heels"
-work_count: 38
+work_count: 39
 works:
   - title: Onna Keishi Iwagami Shima | Chief Inspector Shima Iwagami
     author: motchie
@@ -288,4 +288,11 @@ works:
     date: '2026-12-02'
     code: 702100
     url: /works/702100/
+  - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
+    author: hyocorou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703642
+    url: /works/703642/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 270
+work_count: 271
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -1036,6 +1036,14 @@ works:
     date: '2026-09-27'
     code: 650625
     url: /works/650625/
+  - title: The story of how my room became the masturbation room for the girls in my
+      class.
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651910.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 651910
+    url: /works/651910/
   - title: Itoko no Nee-chan no Oppai Mondara Ecchi Suru Koto ni Natta Hanashi. | The
       Story of How I Ended Up Having Sex After Groping My Cousin Sister's Boobs
     author: shouji-nigou

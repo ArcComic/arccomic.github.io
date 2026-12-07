@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defaced"
-work_count: 8
+work_count: 9
 works:
   - title: '[odoru rondon]'
     author: unknown
@@ -17,6 +17,14 @@ works:
     date: '2026-12-07'
     code: 558890
     url: /works/558890/
+  - title: The story of how my room became the masturbation room for the girls in my
+      class.
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651910.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 651910
+    url: /works/651910/
   - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
       ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
       Having Five Days of Intense Sex with My Classmate, Hasegawa

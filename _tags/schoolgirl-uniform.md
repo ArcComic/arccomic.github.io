@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 569
+work_count: 571
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2318,6 +2318,14 @@ works:
     date: '2026-11-21'
     code: 651861
     url: /works/651861/
+  - title: The story of how my room became the masturbation room for the girls in my
+      class.
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651910.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 651910
+    url: /works/651910/
   - title: Tooi Kimi ni, Boku wa Todokanai | I can't reach you, far away.
     author: futamine-kobito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651967.jpg
@@ -4239,4 +4247,11 @@ works:
     date: '2026-12-05'
     code: 703033
     url: /works/703033/
+  - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
+    author: hyocorou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703642
+    url: /works/703642/
 ---
