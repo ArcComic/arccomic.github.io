@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lactation"
-work_count: 67
+work_count: 68
 works:
   - title: Torawareshi Hitomi | The captive eye
     author: kh
@@ -133,6 +133,13 @@ works:
     date: '2026-09-29'
     code: 473892
     url: /works/473892/
+  - title: Wakazuma Kyousei Zecchou Jigoku | Young Wife’s Forced Orgasm Hell
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492812.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 492812
+    url: /works/492812/
   - title: I Turned Into a Sexual Relief Maid
     author: kanmuri
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/497994.jpg

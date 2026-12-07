@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bikini"
-work_count: 143
+work_count: 144
 works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
@@ -247,6 +247,13 @@ works:
     date: '2026-11-27'
     code: 530531
     url: /works/530531/
+  - title: Yuuka to Midsummer no Asedaku Office SEX | A Midsummer's Steamy Sex Session
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/538590.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 538590
+    url: /works/538590/
   - title: Sexless no Hitozuma ga YariCir Danshi-tachi ni Damasarete... Taninbou de
       Gachi Iki Satsueikai 1-3 | My Sexless Wife Gets Tricked by College Boys… Cum Filming
       Session Featuring Stranger's Dick Ensues! 1-3

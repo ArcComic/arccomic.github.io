@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2596
+work_count: 2599
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -3597,6 +3597,13 @@ works:
     date: '2026-11-10'
     code: 492689
     url: /works/492689/
+  - title: Wakazuma Kyousei Zecchou Jigoku | Young Wife’s Forced Orgasm Hell
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492812.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 492812
+    url: /works/492812/
   - title: Tanesaki Kaori (39), Musume no Kawari ni Doujin AV Debut  | Tanesaki Kaori
       (39) Makes Her Doujin AV Debut in Place of Her Daughter
     author: shinjiro
@@ -5052,6 +5059,13 @@ works:
     date: '2026-07-11'
     code: 538553
     url: /works/538553/
+  - title: Yuuka to Midsummer no Asedaku Office SEX | A Midsummer's Steamy Sex Session
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/538590.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 538590
+    url: /works/538590/
   - title: Ai wa Oshiminaku | Love is given without reservation
     author: yoshika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539377.jpg
@@ -19115,6 +19129,13 @@ works:
     date: '2026-12-05'
     code: 703033
     url: /works/703033/
+  - title: Mienai Anata
+    author: kibi-anmitsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703527
+    url: /works/703527/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg

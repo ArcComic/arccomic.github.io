@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 351
+work_count: 352
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -587,6 +587,13 @@ works:
     date: '2026-10-11'
     code: 492104
     url: /works/492104/
+  - title: Wakazuma Kyousei Zecchou Jigoku | Young Wife’s Forced Orgasm Hell
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492812.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 492812
+    url: /works/492812/
   - title: Tanesaki Kaori (39), Musume no Kawari ni Doujin AV Debut  | Tanesaki Kaori
       (39) Makes Her Doujin AV Debut in Place of Her Daughter
     author: shinjiro

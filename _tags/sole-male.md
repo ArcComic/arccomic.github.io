@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1511
+work_count: 1512
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -3066,6 +3066,13 @@ works:
     date: '2026-07-11'
     code: 538553
     url: /works/538553/
+  - title: Yuuka to Midsummer no Asedaku Office SEX | A Midsummer's Steamy Sex Session
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/538590.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 538590
+    url: /works/538590/
   - title: Ai wa Oshiminaku | Love is given without reservation
     author: yoshika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539377.jpg

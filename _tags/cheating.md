@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 610
+work_count: 612
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -972,6 +972,13 @@ works:
     date: '2026-04-12'
     code: 492657
     url: /works/492657/
+  - title: Wakazuma Kyousei Zecchou Jigoku | Young Wife’s Forced Orgasm Hell
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492812.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 492812
+    url: /works/492812/
   - title: Tanesaki Kaori (39), Musume no Kawari ni Doujin AV Debut  | Tanesaki Kaori
       (39) Makes Her Doujin AV Debut in Place of Her Daughter
     author: shinjiro
@@ -4490,6 +4497,13 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Mienai Anata
+    author: kibi-anmitsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703527
+    url: /works/703527/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg

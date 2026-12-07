@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 149
+work_count: 150
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -251,6 +251,13 @@ works:
     date: '2026-09-18'
     code: 535271
     url: /works/535271/
+  - title: Yuuka to Midsummer no Asedaku Office SEX | A Midsummer's Steamy Sex Session
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/538590.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 538590
+    url: /works/538590/
   - title: Miharu no Hajimete | Miharu's First Time
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/544486.jpg

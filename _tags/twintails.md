@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "twintails"
-work_count: 210
+work_count: 211
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -307,6 +307,13 @@ works:
     date: '2026-10-07'
     code: 537946
     url: /works/537946/
+  - title: Yuuka to Midsummer no Asedaku Office SEX | A Midsummer's Steamy Sex Session
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/538590.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 538590
+    url: /works/538590/
   - title: Kanojo Netorase Isshuukan | One Week of Letting My Girlfriend Be Taken
     author: muripoyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541673.jpg

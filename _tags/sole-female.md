@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1600
+work_count: 1603
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2461,6 +2461,13 @@ works:
     date: '2026-11-10'
     code: 492689
     url: /works/492689/
+  - title: Wakazuma Kyousei Zecchou Jigoku | Young Wife’s Forced Orgasm Hell
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492812.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 492812
+    url: /works/492812/
   - title: MOUSOU THEATER 67
     author: arino-hiroshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492981.jpg
@@ -3383,6 +3390,13 @@ works:
     date: '2026-07-11'
     code: 538553
     url: /works/538553/
+  - title: Yuuka to Midsummer no Asedaku Office SEX | A Midsummer's Steamy Sex Session
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/538590.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 538590
+    url: /works/538590/
   - title: Ai wa Oshiminaku | Love is given without reservation
     author: yoshika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539377.jpg
@@ -11861,6 +11875,13 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
+  - title: Mienai Anata
+    author: kibi-anmitsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703527
+    url: /works/703527/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

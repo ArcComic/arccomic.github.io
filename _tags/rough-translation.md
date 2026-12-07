@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 984
+work_count: 985
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7230,4 +7230,11 @@ works:
     date: '2026-12-05'
     code: 703033
     url: /works/703033/
+  - title: Mienai Anata
+    author: kibi-anmitsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg
+    rating: 0.0
+    date: '2026-12-07'
+    code: 703527
+    url: /works/703527/
 ---
