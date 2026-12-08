@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1421
+work_count: 1423
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2481,7 +2481,7 @@ works:
       ni suru Hanashi
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529418.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-07'
     code: 529418
     url: /works/529418/
@@ -2640,7 +2640,7 @@ works:
       | Quietly Cumming in My Classmate on a Packed Train
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539246.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-07'
     code: 539246
     url: /works/539246/
@@ -10541,25 +10541,39 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
+  - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
+    author: mashiro-shirako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703304
+    url: /works/703304/
+  - title: Machiawase wa Kyoushitsu ni | Let's Meet In The Classroom
+    author: maple
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703507.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703507
+    url: /works/703507/
   - title: Kyonyuu na Gibo, Nyuuyoku-chuu 3 | The Big-Chested Mother-in-Law, Caught
       While Bathing 3
     author: ma-kurou-madou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703508.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-07'
     code: 703508
     url: /works/703508/
   - title: Mienai Anata
     author: kibi-anmitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-07'
     code: 703527
     url: /works/703527/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-07'
     code: 703642
     url: /works/703642/

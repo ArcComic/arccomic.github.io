@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 292
+work_count: 293
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -555,7 +555,7 @@ works:
       | Quietly Cumming in My Classmate on a Packed Train
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539246.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-07'
     code: 539246
     url: /works/539246/
@@ -2190,4 +2190,11 @@ works:
     date: '2026-12-05'
     code: 703019
     url: /works/703019/
+  - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
+    author: mashiro-shirako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703304
+    url: /works/703304/
 ---

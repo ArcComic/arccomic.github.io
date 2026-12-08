@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 601
+work_count: 602
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -482,7 +482,7 @@ works:
   - title: Wakazuma Kyousei Zecchou Jigoku | Young Wife’s Forced Orgasm Hell
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492812.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-07'
     code: 492812
     url: /works/492812/
@@ -4477,6 +4477,13 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
+  - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
+    author: mashiro-shirako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703304
+    url: /works/703304/
   - title: The House’s Morals Are in Disarray! – Mother Edition
     author: purintai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703485.jpg
@@ -4488,21 +4495,21 @@ works:
       While Bathing 3
     author: ma-kurou-madou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703508.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-07'
     code: 703508
     url: /works/703508/
   - title: COMIC HOTMILK 2027-01
     author: eb110ss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-07'
     code: 703642
     url: /works/703642/

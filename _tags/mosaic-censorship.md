@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 526
+work_count: 527
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -800,7 +800,7 @@ works:
   - title: Wakazuma Kyousei Zecchou Jigoku | Young Wife’s Forced Orgasm Hell
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492812.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-07'
     code: 492812
     url: /works/492812/
@@ -1097,7 +1097,7 @@ works:
   - title: Tsugunai Tsuma 5
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526028.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-07'
     code: 526028
     url: /works/526028/
@@ -1136,7 +1136,7 @@ works:
       ni suru Hanashi
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529418.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-07'
     code: 529418
     url: /works/529418/
@@ -1213,7 +1213,7 @@ works:
       | Quietly Cumming in My Classmate on a Packed Train
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539246.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-07'
     code: 539246
     url: /works/539246/
@@ -3909,4 +3909,11 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Machiawase wa Kyoushitsu ni | Let's Meet In The Classroom
+    author: maple
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703507.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703507
+    url: /works/703507/
 ---

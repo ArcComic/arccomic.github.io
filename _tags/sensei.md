@@ -45,7 +45,7 @@ works:
   - title: Yuuka to Midsummer no Asedaku Office SEX | A Midsummer's Steamy Sex Session
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/538590.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-07'
     code: 538590
     url: /works/538590/

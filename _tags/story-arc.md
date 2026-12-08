@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story arc"
-work_count: 311
+work_count: 312
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2282,6 +2282,13 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
+    author: mashiro-shirako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703304
+    url: /works/703304/
   - title: The House’s Morals Are in Disarray! – Mother Edition
     author: purintai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703485.jpg

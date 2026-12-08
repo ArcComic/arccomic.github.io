@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 394
+work_count: 395
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -533,7 +533,7 @@ works:
   - title: Wakazuma Kyousei Zecchou Jigoku | Young Wife’s Forced Orgasm Hell
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492812.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-07'
     code: 492812
     url: /works/492812/
@@ -2895,4 +2895,11 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Machiawase wa Kyoushitsu ni | Let's Meet In The Classroom
+    author: maple
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703507.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703507
+    url: /works/703507/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 640
+work_count: 641
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -985,7 +985,7 @@ works:
   - title: Tsugunai Tsuma 5
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526028.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-07'
     code: 526028
     url: /works/526028/
@@ -1045,7 +1045,7 @@ works:
       ni suru Hanashi
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529418.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-07'
     code: 529418
     url: /works/529418/
@@ -1185,7 +1185,7 @@ works:
       | Quietly Cumming in My Classmate on a Packed Train
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539246.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-07'
     code: 539246
     url: /works/539246/
@@ -4767,6 +4767,13 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
+    author: mashiro-shirako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703304
+    url: /works/703304/
   - title: The House’s Morals Are in Disarray! – Mother Edition
     author: purintai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703485.jpg
@@ -4778,14 +4785,14 @@ works:
       While Bathing 3
     author: ma-kurou-madou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703508.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-07'
     code: 703508
     url: /works/703508/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-07'
     code: 703642
     url: /works/703642/

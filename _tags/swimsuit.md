@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 150
+work_count: 151
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -254,7 +254,7 @@ works:
   - title: Yuuka to Midsummer no Asedaku Office SEX | A Midsummer's Steamy Sex Session
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/538590.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-07'
     code: 538590
     url: /works/538590/
@@ -1139,4 +1139,11 @@ works:
     date: '2026-12-03'
     code: 702677
     url: /works/702677/
+  - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
+    author: mashiro-shirako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703304
+    url: /works/703304/
 ---

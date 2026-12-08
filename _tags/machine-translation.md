@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "machine translation"
-work_count: 53
+work_count: 54
 works:
   - title: My part-time coworker ran away from home and came to work here, but she was
       too sexy...
@@ -110,7 +110,7 @@ works:
       class.
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651910.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-07'
     code: 651910
     url: /works/651910/
@@ -121,6 +121,14 @@ works:
     date: '2026-09-09'
     code: 651967
     url: /works/651967/
+  - title: 'Onatomo: The Story of How My Room Became the Class Girls'' Masturbation
+      Room - Part 3'
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652036.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 652036
+    url: /works/652036/
   - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
       ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
       Having Five Days of Intense Sex with My Classmate, Hasegawa

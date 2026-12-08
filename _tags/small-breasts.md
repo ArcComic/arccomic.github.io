@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "small breasts"
-work_count: 66
+work_count: 67
 works:
   - title: FLUFFY LAUGH GIRL
     author: shibasaki-syouzi
@@ -486,4 +486,11 @@ works:
     date: '2026-11-28'
     code: 700589
     url: /works/700589/
+  - title: Machiawase wa Kyoushitsu ni | Let's Meet In The Classroom
+    author: maple
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703507.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703507
+    url: /works/703507/
 ---

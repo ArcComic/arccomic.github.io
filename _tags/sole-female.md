@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1607
+work_count: 1609
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2464,7 +2464,7 @@ works:
   - title: Wakazuma Kyousei Zecchou Jigoku | Young Wife’s Forced Orgasm Hell
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492812.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-07'
     code: 492812
     url: /works/492812/
@@ -3393,7 +3393,7 @@ works:
   - title: Yuuka to Midsummer no Asedaku Office SEX | A Midsummer's Steamy Sex Session
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/538590.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-07'
     code: 538590
     url: /works/538590/
@@ -3401,7 +3401,7 @@ works:
       | Quietly Cumming in My Classmate on a Packed Train
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539246.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-07'
     code: 539246
     url: /works/539246/
@@ -11890,6 +11890,13 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
+  - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
+    author: mashiro-shirako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703304
+    url: /works/703304/
   - title: The House’s Morals Are in Disarray! – Mother Edition
     author: purintai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703485.jpg
@@ -11897,18 +11904,25 @@ works:
     date: '2026-12-07'
     code: 703485
     url: /works/703485/
+  - title: Machiawase wa Kyoushitsu ni | Let's Meet In The Classroom
+    author: maple
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703507.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703507
+    url: /works/703507/
   - title: Kyonyuu na Gibo, Nyuuyoku-chuu 3 | The Big-Chested Mother-in-Law, Caught
       While Bathing 3
     author: ma-kurou-madou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703508.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-07'
     code: 703508
     url: /works/703508/
   - title: Mienai Anata
     author: kibi-anmitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-07'
     code: 703527
     url: /works/703527/

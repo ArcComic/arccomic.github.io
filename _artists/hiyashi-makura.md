@@ -1,12 +1,12 @@
 ---
 layout: artist
 artist_name: "hiyashi-makura"
-work_count: 6
+work_count: 7
 works:
   - title: Densha Tsuugaku-chuu Kossori Nakadashi Sasetekureru Classmate no Kuroi-san
       | Quietly Cumming in My Classmate on a Packed Train
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/539246.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-07'
     code: 539246
     url: /works/539246/
@@ -20,10 +20,17 @@ works:
   - title: The story of how my room became the masturbation room for the girls in my
       class.
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651910.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-07'
     code: 651910
     url: /works/651910/
+  - title: 'Onatomo: The Story of How My Room Became the Class Girls'' Masturbation
+      Room - Part 3'
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652036.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 652036
+    url: /works/652036/
   - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
       ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
       Having Five Days of Intense Sex with My Classmate, Hasegawa

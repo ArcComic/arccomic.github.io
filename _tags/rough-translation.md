@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 989
+work_count: 992
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -149,7 +149,7 @@ works:
   - title: Inbi na Doukutsu no Sono Oku de Ch. 17
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/512785.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-07'
     code: 512785
     url: /works/512785/
@@ -2364,7 +2364,7 @@ works:
       class.
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651910.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-07'
     code: 651910
     url: /works/651910/
@@ -2375,6 +2375,14 @@ works:
     date: '2026-09-09'
     code: 651967
     url: /works/651967/
+  - title: 'Onatomo: The Story of How My Room Became the Class Girls'' Masturbation
+      Room - Part 3'
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652036.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 652036
+    url: /works/652036/
   - title: Atarashii Seikyouiku ga Hajimatta no de Classmate no Hasegawa-san to 5-kakan
       ni Wataru Noukou Sex o Suru | Since a New Sex Education Course Has Begun, I'm
       Having Five Days of Intense Sex with My Classmate, Hasegawa
@@ -7237,6 +7245,13 @@ works:
     date: '2026-12-05'
     code: 703033
     url: /works/703033/
+  - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
+    author: mashiro-shirako
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703304
+    url: /works/703304/
   - title: The House’s Morals Are in Disarray! – Mother Edition
     author: purintai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703485.jpg
@@ -7244,25 +7259,32 @@ works:
     date: '2026-12-07'
     code: 703485
     url: /works/703485/
+  - title: Machiawase wa Kyoushitsu ni | Let's Meet In The Classroom
+    author: maple
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703507.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703507
+    url: /works/703507/
   - title: Kyonyuu na Gibo, Nyuuyoku-chuu 3 | The Big-Chested Mother-in-Law, Caught
       While Bathing 3
     author: ma-kurou-madou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703508.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-07'
     code: 703508
     url: /works/703508/
   - title: Mienai Anata
     author: kibi-anmitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-07'
     code: 703527
     url: /works/703527/
   - title: COMIC HOTMILK 2027-01
     author: eb110ss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-07'
     code: 703559
     url: /works/703559/

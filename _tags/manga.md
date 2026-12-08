@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 563
+work_count: 564
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1419,7 +1419,7 @@ works:
   - title: Inbi na Doukutsu no Sono Oku de Ch. 17
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/512785.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-07'
     code: 512785
     url: /works/512785/
@@ -4016,17 +4016,24 @@ works:
     date: '2026-12-03'
     code: 702677
     url: /works/702677/
+  - title: Machiawase wa Kyoushitsu ni | Let's Meet In The Classroom
+    author: maple
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703507.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703507
+    url: /works/703507/
   - title: Mienai Anata
     author: kibi-anmitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-07'
     code: 703527
     url: /works/703527/
   - title: COMIC HOTMILK 2027-01
     author: eb110ss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
