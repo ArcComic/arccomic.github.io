@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 294
+work_count: 295
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -2205,4 +2205,11 @@ works:
     date: '2026-12-08'
     code: 703304
     url: /works/703304/
+  - title: Obenkyou Shiyou | Let's Study
+    author: malcorond
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703501.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703501
+    url: /works/703501/
 ---

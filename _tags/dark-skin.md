@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 283
+work_count: 284
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -855,6 +855,13 @@ works:
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Enchousen
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616335.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 616335
+    url: /works/616335/
   - title: Manga Matome
     author: elel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616921.jpg

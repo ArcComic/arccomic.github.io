@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 649
+work_count: 650
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -1938,6 +1938,13 @@ works:
     date: '2026-04-14'
     code: 616170
     url: /works/616170/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Enchousen
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616335.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 616335
+    url: /works/616335/
   - title: Futari de Watashi o Ikasenaide...! ~Kurayami, Majiwaru Kyoudai Futon~  |
       My 2 Step-Brothers are Ganging Up on Me!  Vol.1
     author: ma-yu

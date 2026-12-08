@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 614
+work_count: 615
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -4598,6 +4598,14 @@ works:
     date: '2026-12-08'
     code: 703511
     url: /works/703511/
+  - title: Dame na Kouhai o SEX de Shigoki Ageru Senpai | Training My Hopeless Kouhai
+      Through Sex
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703524.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703524
+    url: /works/703524/
   - title: COMIC HOTMILK 2027-01
     author: eb110ss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg

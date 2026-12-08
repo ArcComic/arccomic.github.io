@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 439
+work_count: 440
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1030,6 +1030,14 @@ works:
     date: '2026-09-27'
     code: 549608
     url: /works/549608/
+  - title: Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu | My Naughty Lovey-Dovey
+      Day Off With My Female Friends
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552786.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 552786
+    url: /works/552786/
   - title: Watashi sae Gaman Sureba...
     author: hatakeyama-tohya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/553061.jpg

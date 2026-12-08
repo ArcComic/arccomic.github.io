@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1138
+work_count: 1140
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -3259,6 +3259,13 @@ works:
     date: '2026-04-14'
     code: 616170
     url: /works/616170/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Enchousen
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616335.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 616335
+    url: /works/616335/
   - title: Metamorphosis
     author: shindol
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616358.jpg
@@ -8436,6 +8443,14 @@ works:
     date: '2026-12-08'
     code: 703512
     url: /works/703512/
+  - title: Dame na Kouhai o SEX de Shigoki Ageru Senpai | Training My Hopeless Kouhai
+      Through Sex
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703524.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703524
+    url: /works/703524/
   - title: Ame ga Furu Yoru ni dake Gimai o Daku Hanashi | A STORY ABOUT EMBRACING MY
       STEPSISTER ONLY ON RAINY NIGHTS
     author: kotorakku

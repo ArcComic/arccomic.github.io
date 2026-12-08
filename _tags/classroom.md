@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "classroom"
-work_count: 20
+work_count: 21
 works:
   - title: About the New President of the Disciplinary Committee's Huge Tits 2
     author: try
@@ -10,6 +10,13 @@ works:
     date: '2026-11-10'
     code: 516219
     url: /works/516219/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Enchousen
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616335.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 616335
+    url: /works/616335/
   - title: Kimiha Bokuno Keikokuno Bijyo | You're the Woman of my Dreams
     author: yasson-yoshiyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/618098.jpg

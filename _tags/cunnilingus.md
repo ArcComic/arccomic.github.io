@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 322
+work_count: 323
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -891,6 +891,13 @@ works:
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Enchousen
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616335.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 616335
+    url: /works/616335/
   - title: Charai Daigakusei ni Netorareta Boku no Kanojo
     author: furaimai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/617074.jpg

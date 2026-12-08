@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "group"
-work_count: 59
+work_count: 60
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -95,6 +95,13 @@ works:
     date: '2026-11-12'
     code: 543091
     url: /works/543091/
+  - title: Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu | My Naughty Lovey-Dovey
+      Day Off With My Female Friends
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552786.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 552786
+    url: /works/552786/
   - title: My Study Method
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/562201.jpg
     rating: 4.3

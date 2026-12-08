@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 232
+work_count: 233
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -1727,6 +1727,14 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
+  - title: Do-M Nagachichi Gal ga Ippouteki ni Gohoushi Shite Kita Hanashi | The Big-Chested
+      Submissive Gyaru Who Came to Serve One-Sidedly
+    author: ichika-to-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703506.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703506
+    url: /works/703506/
   - title: Ie no Fuuki wa Midareteru! -Jitsumai Hen- | The House’s Morals Are in Disarray!
       – Sister Edition
     author: purintai

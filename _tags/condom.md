@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "condom"
-work_count: 370
+work_count: 371
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -927,6 +927,14 @@ works:
     date: '2026-09-12'
     code: 552541
     url: /works/552541/
+  - title: Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu | My Naughty Lovey-Dovey
+      Day Off With My Female Friends
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552786.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 552786
+    url: /works/552786/
   - title: Gokinjo Trouble ni wa Gochuui o | Watch Out For Trouble in Your Neighborhood
     author: hotate-chan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/553426.jpg

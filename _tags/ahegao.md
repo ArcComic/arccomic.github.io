@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 604
+work_count: 607
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -1164,6 +1164,13 @@ works:
     date: '2026-04-30'
     code: 615835
     url: /works/615835/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Enchousen
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616335.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 616335
+    url: /works/616335/
   - title: 'Gal to Meccha Namahame Nakadashi Ecchi Suru Hanashi #5'
     author: pistonring-nishizawa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/617805.jpg
@@ -4491,6 +4498,14 @@ works:
     date: '2026-12-07'
     code: 703485
     url: /works/703485/
+  - title: Do-M Nagachichi Gal ga Ippouteki ni Gohoushi Shite Kita Hanashi | The Big-Chested
+      Submissive Gyaru Who Came to Serve One-Sidedly
+    author: ichika-to-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703506.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703506
+    url: /works/703506/
   - title: Kyonyuu na Gibo, Nyuuyoku-chuu 3 | The Big-Chested Mother-in-Law, Caught
       While Bathing 3
     author: ma-kurou-madou
@@ -4506,6 +4521,14 @@ works:
     date: '2026-12-08'
     code: 703511
     url: /works/703511/
+  - title: Dame na Kouhai o SEX de Shigoki Ageru Senpai | Training My Hopeless Kouhai
+      Through Sex
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703524.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703524
+    url: /works/703524/
   - title: COMIC HOTMILK 2027-01
     author: eb110ss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg

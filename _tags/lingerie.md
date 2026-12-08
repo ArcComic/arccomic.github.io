@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lingerie"
-work_count: 173
+work_count: 174
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -1273,6 +1273,14 @@ works:
     date: '2026-12-08'
     code: 703511
     url: /works/703511/
+  - title: Dame na Kouhai o SEX de Shigoki Ageru Senpai | Training My Hopeless Kouhai
+      Through Sex
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703524.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703524
+    url: /works/703524/
   - title: Mienai Anata
     author: kibi-anmitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg

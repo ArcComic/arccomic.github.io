@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big areolae"
-work_count: 207
+work_count: 206
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1558,14 +1558,6 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
-  - title: Do-M Nagachichi Gal ga Ippouteki ni Gohoushi Shite Kita Hanashi | The Big-Chested
-      Submissive Gyaru Who Came to Serve One-Sidedly
-    author: ichika-to-umi
-    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703506.jpg
-    rating: 0.0
-    date: '2026-12-08'
-    code: 703506
-    url: /works/703506/
   - title: Kyonyuu na Gibo, Nyuuyoku-chuu 3 | The Big-Chested Mother-in-Law, Caught
       While Bathing 3
     author: ma-kurou-madou

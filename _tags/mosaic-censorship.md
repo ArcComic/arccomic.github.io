@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 533
+work_count: 535
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1355,6 +1355,14 @@ works:
     date: '2026-09-25'
     code: 552335
     url: /works/552335/
+  - title: Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu | My Naughty Lovey-Dovey
+      Day Off With My Female Friends
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552786.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 552786
+    url: /works/552786/
   - title: Aka-chan Tsukuri no Yoshuu | Preview Lesson About Babymaking
     author: highlow
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/555216.jpg
@@ -1861,6 +1869,13 @@ works:
     date: '2026-07-17'
     code: 615538
     url: /works/615538/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Enchousen
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616335.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 616335
+    url: /works/616335/
   - title: Nigate na Aitsu ni Benkyou o Oshieru Koto ni Natte... | I Ended Up Teaching
       That Guy I Hate...
     author: furaimai
