@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bloiler yachou"
-work_count: 9
+work_count: 10
 works:
   - title: Wakazuma Kyousei Zecchou Jigoku | Young Wife’s Forced Orgasm Hell
     author: bloiler-yachou
@@ -26,6 +26,14 @@ works:
     date: '2026-12-07'
     code: 529418
     url: /works/529418/
+  - title: Sesshuken Ch.3 (Final) Kokkai Giin no Tsuma o  Wakuchin Sesshu  to Itsuwatte
+      Biyakuzuke ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529419.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 529419
+    url: /works/529419/
   - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529420.jpg

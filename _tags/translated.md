@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2632
+work_count: 2635
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1208,6 +1208,13 @@ works:
     date: '2026-09-15'
     code: 339953
     url: /works/339953/
+  - title: Miboujin Naoko | Naoko the Widow
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/340433.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 340433
+    url: /works/340433/
   - title: Uyokyokusetsu Arimashita | We've Been Through a Lot
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/341360.jpg
@@ -4771,6 +4778,14 @@ works:
     date: '2026-12-07'
     code: 529418
     url: /works/529418/
+  - title: Sesshuken Ch.3 (Final) Kokkai Giin no Tsuma o  Wakuchin Sesshu  to Itsuwatte
+      Biyakuzuke ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529419.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 529419
+    url: /works/529419/
   - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529420.jpg
@@ -19279,6 +19294,14 @@ works:
     date: '2026-12-08'
     code: 703304
     url: /works/703304/
+  - title: Tsuma ga Ossan ni Netorareta Hanashi || The Story of How My Wife Was Stolen
+      by an old man
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703480.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703480
+    url: /works/703480/
   - title: The House’s Morals Are in Disarray! – Mother Edition
     author: purintai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703485.jpg

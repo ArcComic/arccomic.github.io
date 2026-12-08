@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bdsm"
-work_count: 27
+work_count: 28
 works:
   - title: Wakazuma Kyousei Zecchou Jigoku | Young Wife’s Forced Orgasm Hell
     author: bloiler-yachou
@@ -10,6 +10,14 @@ works:
     date: '2026-12-07'
     code: 492812
     url: /works/492812/
+  - title: Sesshuken Ch.3 (Final) Kokkai Giin no Tsuma o  Wakuchin Sesshu  to Itsuwatte
+      Biyakuzuke ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529419.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 529419
+    url: /works/529419/
   - title: Boku no Kaa-chan ga Hikikomori Neet Debu Aniki no Seishori Onaho ni Natteita
       Hanashi | My Mother is My Fat Shut-in Older NEET Brother's Sex Relief Onahole
     author: tarobaumu

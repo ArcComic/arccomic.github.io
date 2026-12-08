@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "collar"
-work_count: 167
+work_count: 168
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -1230,6 +1230,14 @@ works:
     date: '2026-12-08'
     code: 703029
     url: /works/703029/
+  - title: Tsuma ga Ossan ni Netorareta Hanashi || The Story of How My Wife Was Stolen
+      by an old man
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703480.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703480
+    url: /works/703480/
   - title: COMIC HOTMILK 2027-01
     author: eb110ss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 400
+work_count: 401
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -117,6 +117,13 @@ works:
     date: '2026-12-08'
     code: 337008
     url: /works/337008/
+  - title: Miboujin Naoko | Naoko the Widow
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/340433.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 340433
+    url: /works/340433/
   - title: Saikin, Musuko no Yousu ga Hen nan desu | Lately my son has been acting Strangly
     author: matsumoto-jikyuuryoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342639.jpg

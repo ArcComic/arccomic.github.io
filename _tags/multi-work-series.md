@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 652
+work_count: 654
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -166,6 +166,13 @@ works:
     date: '2026-10-18'
     code: 336370
     url: /works/336370/
+  - title: Miboujin Naoko | Naoko the Widow
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/340433.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 340433
+    url: /works/340433/
   - title: Love Divided Between a Rock and a Hard Place Ch.1
     author: cabin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342540.jpg
@@ -1071,6 +1078,14 @@ works:
     date: '2026-12-07'
     code: 529418
     url: /works/529418/
+  - title: Sesshuken Ch.3 (Final) Kokkai Giin no Tsuma o  Wakuchin Sesshu  to Itsuwatte
+      Biyakuzuke ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529419.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 529419
+    url: /works/529419/
   - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529420.jpg

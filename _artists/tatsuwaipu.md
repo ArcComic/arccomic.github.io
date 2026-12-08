@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "tatsuwaipu"
-work_count: 2
+work_count: 3
 works:
   - title: DeliHeal Yondara Moto Doukyuusei ga Kita ~Polynesian Sex  6-kame~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/643512.jpg
@@ -15,4 +15,11 @@ works:
     date: '2026-12-08'
     code: 703304
     url: /works/703304/
+  - title: Tsuma ga Ossan ni Netorareta Hanashi || The Story of How My Wife Was Stolen
+      by an old man
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703480.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703480
+    url: /works/703480/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 684
+work_count: 685
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -5021,6 +5021,14 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Tsuma ga Ossan ni Netorareta Hanashi || The Story of How My Wife Was Stolen
+      by an old man
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703480.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703480
+    url: /works/703480/
   - title: Celeb de Takabisha na Ijimekko no Mama o Netoru Hanashi 2 | A Story About
       Stealing the Mother of a Spoiled Celebrity Bully 2
     author: kiyama-haru

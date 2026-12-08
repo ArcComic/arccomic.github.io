@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1624
+work_count: 1626
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -3236,6 +3236,14 @@ works:
     date: '2026-12-08'
     code: 529417
     url: /works/529417/
+  - title: Sesshuken Ch.3 (Final) Kokkai Giin no Tsuma o  Wakuchin Sesshu  to Itsuwatte
+      Biyakuzuke ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529419.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 529419
+    url: /works/529419/
   - title: Charisma AV Joyuu (23-sai) o Intai Tekkai suru made Ikasemakuru
     author: bloiler-yachou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529420.jpg
@@ -11963,6 +11971,14 @@ works:
     date: '2026-12-08'
     code: 703304
     url: /works/703304/
+  - title: Tsuma ga Ossan ni Netorareta Hanashi || The Story of How My Wife Was Stolen
+      by an old man
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703480.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703480
+    url: /works/703480/
   - title: The House’s Morals Are in Disarray! – Mother Edition
     author: purintai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703485.jpg

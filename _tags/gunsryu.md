@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gunsryu"
-work_count: 7
+work_count: 8
 works:
   - title: Age Ane Nachurul!! [Zenpen] | Natural Woman 1
     author: gunsryu
@@ -17,6 +17,13 @@ works:
     date: '2026-12-08'
     code: 337008
     url: /works/337008/
+  - title: Miboujin Naoko | Naoko the Widow
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/340433.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 340433
+    url: /works/340433/
   - title: Taninbou ni Aegu Tsuma 1 | A Wife Moaning To Another Man's Cock 1
     author: gunsryu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365239.jpg

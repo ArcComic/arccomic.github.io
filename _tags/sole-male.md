@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1531
+work_count: 1532
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -726,6 +726,13 @@ works:
     date: '2026-09-15'
     code: 339953
     url: /works/339953/
+  - title: Miboujin Naoko | Naoko the Widow
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/340433.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 340433
+    url: /works/340433/
   - title: Uyokyokusetsu Arimashita | We've Been Through a Lot
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/341360.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "internal urination"
-work_count: 7
+work_count: 8
 works:
   - title: Rena
     author: shinjima-saki
@@ -56,4 +56,12 @@ works:
     date: '2026-11-21'
     code: 698937
     url: /works/698937/
+  - title: Tsuma ga Ossan ni Netorareta Hanashi || The Story of How My Wife Was Stolen
+      by an old man
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703480.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703480
+    url: /works/703480/
 ---
