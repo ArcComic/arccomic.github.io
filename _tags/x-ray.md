@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 618
+work_count: 619
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -2585,6 +2585,14 @@ works:
     date: '2026-08-22'
     code: 659484
     url: /works/659484/
+  - title: DeliHeal Yondara Moto Doukyuusei ga Kita | I Called For An Escort And An
+      Old Acquaintance Turned Up
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659716.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 659716
+    url: /works/659716/
   - title: Zuriniku paiholl
     author: '41'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660465.jpg

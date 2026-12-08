@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nipple stimulation"
-work_count: 290
+work_count: 291
 works:
   - title: bust top secret
     author: plum
@@ -256,6 +256,14 @@ works:
     date: '2026-10-21'
     code: 559479
     url: /works/559479/
+  - title: Himuro Keika wa DQN Kyoushi ni Wakaraserareru!? | Himuro Keika Is Taught
+      A Lesson By A Delinquent Teacher!?
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/563842.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 563842
+    url: /works/563842/
   - title: Himuro Keika wa DQN kyoushi ni wakaraserareru!? 2
     author: kiyama-haru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567318.jpg

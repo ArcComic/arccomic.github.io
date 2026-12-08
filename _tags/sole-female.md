@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1628
+work_count: 1630
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -3899,6 +3899,14 @@ works:
     date: '2026-11-12'
     code: 563149
     url: /works/563149/
+  - title: Himuro Keika wa DQN Kyoushi ni Wakaraserareru!? | Himuro Keika Is Taught
+      A Lesson By A Delinquent Teacher!?
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/563842.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 563842
+    url: /works/563842/
   - title: Tennen Kaa-san ga Ero Kawai Sugiru node, Saimin Onaho Sex Shitatta! | My
       Airheaded Mom Was Too Adorably Sexy, So I Had Hypnotized Onahole Sex with Her!
     author: ginen
@@ -7510,6 +7518,14 @@ works:
     date: '2026-12-05'
     code: 659710
     url: /works/659710/
+  - title: DeliHeal Yondara Moto Doukyuusei ga Kita | I Called For An Escort And An
+      Old Acquaintance Turned Up
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659716.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 659716
+    url: /works/659716/
   - title: Kakugoshite, Kore kara Anta o Okasu kara. | Prepare yourself, because I'm
       going to ravage you now
     author: liya

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru-oh"
-work_count: 86
+work_count: 87
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -247,6 +247,14 @@ works:
     date: '2026-09-28'
     code: 560392
     url: /works/560392/
+  - title: Himuro Keika wa DQN Kyoushi ni Wakaraserareru!? | Himuro Keika Is Taught
+      A Lesson By A Delinquent Teacher!?
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/563842.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 563842
+    url: /works/563842/
   - title: Tanesaki Kaori (39), Musume no Kawari ni Doujin AV Debut | Tanesaki Kaori
       (39) Makes Her Doujin AV Debut in Place of Her Daughter
     author: shinjiro

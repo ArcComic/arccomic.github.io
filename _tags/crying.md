@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "crying"
-work_count: 46
+work_count: 47
 works:
   - title: Inbi na Doukutsu no Sono Oku de 1 | Inside the Cave of Obscenity 2022-06
       Vol.1
@@ -26,6 +26,14 @@ works:
     date: '2026-09-27'
     code: 549608
     url: /works/549608/
+  - title: Himuro Keika wa DQN Kyoushi ni Wakaraserareru!? | Himuro Keika Is Taught
+      A Lesson By A Delinquent Teacher!?
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/563842.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 563842
+    url: /works/563842/
   - title: Anata to Watashi no Amai Hitotoki
     author: bon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/571384.jpg

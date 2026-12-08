@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ikigire shoukai"
-work_count: 7
+work_count: 8
 works:
   - title: Inma Toubatsu Daisakusen Final I
     author: ren-suru
@@ -38,6 +38,13 @@ works:
     date: '2026-12-07'
     code: 526028
     url: /works/526028/
+  - title: Tsugunai Tsuma 7
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526030.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 526030
+    url: /works/526030/
   - title: Tsugunai Tsuma 8 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526031.jpg

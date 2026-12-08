@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sleeping"
-work_count: 84
+work_count: 85
 works:
   - title: Kurashiki-sensei wa Hatsujouki (Fujiyama-san wa Shishunki) | Kurashiki-sensei
       is in heat
@@ -266,6 +266,14 @@ works:
     date: '2026-03-09'
     code: 556895
     url: /works/556895/
+  - title: Himuro Keika wa DQN Kyoushi ni Wakaraserareru!? | Himuro Keika Is Taught
+      A Lesson By A Delinquent Teacher!?
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/563842.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 563842
+    url: /works/563842/
   - title: Re. Bishoujo Seitokaichou o Seibyou Mochi no Owakon Onna ni Otosu Hanashi
     author: kyouan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/576288.jpg

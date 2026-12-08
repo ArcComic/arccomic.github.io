@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cosplaying"
-work_count: 48
+work_count: 49
 works:
   - title: My Sugar Mama! 1-3
     author: azukiko
@@ -188,6 +188,14 @@ works:
     date: '2026-09-20'
     code: 657952
     url: /works/657952/
+  - title: DeliHeal Yondara Moto Doukyuusei ga Kita | I Called For An Escort And An
+      Old Acquaintance Turned Up
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659716.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 659716
+    url: /works/659716/
   - title: Dandan Kuse ni Naru - I like molester? .........No
     author: panda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661142.jpg

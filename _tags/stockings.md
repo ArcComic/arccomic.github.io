@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 387
+work_count: 388
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1526,6 +1526,14 @@ works:
     date: '2026-08-24'
     code: 659164
     url: /works/659164/
+  - title: DeliHeal Yondara Moto Doukyuusei ga Kita | I Called For An Escort And An
+      Old Acquaintance Turned Up
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659716.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 659716
+    url: /works/659716/
   - title: Zuriniku paiholl
     author: '41'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660465.jpg
