@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hiyashi makura"
-work_count: 9
+work_count: 10
 works:
   - title: Densha Tsuugaku-chuu Kossori Nakadashi Sasetekureru Classmate no Kuroi-san
       | Quietly Cumming in My Classmate on a Packed Train
@@ -11,6 +11,15 @@ works:
     date: '2026-12-07'
     code: 539246
     url: /works/539246/
+  - title: Aru Ooyuki no Tsumetai Yoru Boku no Ie no Futon no Naka de Beit-saki no Onnanoko-tachi
+      ga Naisho de Micchaku Atatame Ecchi Shite Kureta. | One Cold Snowy Night, My Colleague
+      Secretly Had Intimate Warm-up Sex With Me Under The Bed Sheets.
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566999.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 566999
+    url: /works/566999/
   - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Machida-san-hen
       | My Naughty Lovey-Dovey Day Off With My Female Friends Continued ~Machida~
     author: hiyashi-makura

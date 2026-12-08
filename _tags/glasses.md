@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 438
+work_count: 439
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1113,6 +1113,15 @@ works:
     date: '2026-04-17'
     code: 566835
     url: /works/566835/
+  - title: Aru Ooyuki no Tsumetai Yoru Boku no Ie no Futon no Naka de Beit-saki no Onnanoko-tachi
+      ga Naisho de Micchaku Atatame Ecchi Shite Kureta. | One Cold Snowy Night, My Colleague
+      Secretly Had Intimate Warm-up Sex With Me Under The Bed Sheets.
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566999.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 566999
+    url: /works/566999/
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg

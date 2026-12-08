@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1524
+work_count: 1526
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -3535,6 +3535,15 @@ works:
     date: '2026-04-17'
     code: 566835
     url: /works/566835/
+  - title: Aru Ooyuki no Tsumetai Yoru Boku no Ie no Futon no Naka de Beit-saki no Onnanoko-tachi
+      ga Naisho de Micchaku Atatame Ecchi Shite Kureta. | One Cold Snowy Night, My Colleague
+      Secretly Had Intimate Warm-up Sex With Me Under The Bed Sheets.
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566999.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 566999
+    url: /works/566999/
   - title: Boku Swap Ane ~Akogare no Onee-chan to Karada o Irekaerareteshimatta Boku~
       | How I Switched Bodies With My Dear Onee-chan
     author: siina-yuuki
@@ -11281,6 +11290,14 @@ works:
     date: '2026-12-08'
     code: 703502
     url: /works/703502/
+  - title: Do-M Nagachichi Gal ga Ippouteki ni Gohoushi Shite Kita Hanashi | The Big-Chested
+      Submissive Gyaru Who Came to Serve One-Sidedly
+    author: ichika-to-umi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703506.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703506
+    url: /works/703506/
   - title: Machiawase wa Kyoushitsu ni | Let's Meet In The Classroom
     author: maple
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703507.jpg
