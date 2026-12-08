@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 679
+work_count: 680
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1187,6 +1187,14 @@ works:
     date: '2026-05-01'
     code: 529365
     url: /works/529365/
+  - title: Sesshuken Ch.1 Kokkai Giin no Tsuma o  Wakuchin Sesshu  to Itsuwatte Biyakuzuke
+      ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529417.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 529417
+    url: /works/529417/
   - title: Netori Esthe de, Konya, Tsuma ga.... | I Can't Resist His Massage! Cheating
       in Front of My Husband's Eyes Vol. 1-4
     author: fight-fight-chiharu

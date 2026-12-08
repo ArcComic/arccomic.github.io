@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2226
+work_count: 2227
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -3544,6 +3544,14 @@ works:
     date: '2026-05-01'
     code: 529335
     url: /works/529335/
+  - title: Sesshuken Ch.1 Kokkai Giin no Tsuma o  Wakuchin Sesshu  to Itsuwatte Biyakuzuke
+      ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529417.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 529417
+    url: /works/529417/
   - title: Sesshuken Ch.2 Kokkai Giin no Tsuma o "Wakuchin Sesshu" to Itsuwatte Biyakuzuke
       ni suru Hanashi
     author: bloiler-yachou

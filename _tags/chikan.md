@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "chikan"
-work_count: 37
+work_count: 38
 works:
   - title: Kyodou Fushin Joshi
     author: uds
@@ -281,4 +281,11 @@ works:
     date: '2026-11-23'
     code: 699123
     url: /works/699123/
+  - title: Joushiki Kaihen Katsudou Kiroku
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703498.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703498
+    url: /works/703498/
 ---

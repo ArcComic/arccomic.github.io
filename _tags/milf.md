@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 754
+work_count: 755
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -1568,6 +1568,14 @@ works:
     date: '2026-09-09'
     code: 528470
     url: /works/528470/
+  - title: Sesshuken Ch.1 Kokkai Giin no Tsuma o  Wakuchin Sesshu  to Itsuwatte Biyakuzuke
+      ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529417.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 529417
+    url: /works/529417/
   - title: Sesshuken Ch.2 Kokkai Giin no Tsuma o "Wakuchin Sesshu" to Itsuwatte Biyakuzuke
       ni suru Hanashi
     author: bloiler-yachou

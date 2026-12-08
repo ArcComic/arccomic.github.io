@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mind control"
-work_count: 107
+work_count: 108
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -799,4 +799,11 @@ works:
     date: '2026-12-05'
     code: 703033
     url: /works/703033/
+  - title: Joushiki Kaihen Katsudou Kiroku
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703498.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703498
+    url: /works/703498/
 ---

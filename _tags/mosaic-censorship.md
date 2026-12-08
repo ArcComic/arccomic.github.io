@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 530
+work_count: 531
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1146,6 +1146,14 @@ works:
     date: '2026-09-11'
     code: 528308
     url: /works/528308/
+  - title: Sesshuken Ch.1 Kokkai Giin no Tsuma o  Wakuchin Sesshu  to Itsuwatte Biyakuzuke
+      ni suru Hanashi
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529417.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 529417
+    url: /works/529417/
   - title: Sesshuken Ch.2 Kokkai Giin no Tsuma o "Wakuchin Sesshu" to Itsuwatte Biyakuzuke
       ni suru Hanashi
     author: bloiler-yachou

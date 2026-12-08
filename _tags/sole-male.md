@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1522
+work_count: 1523
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -11259,6 +11259,13 @@ works:
     date: '2026-12-07'
     code: 703485
     url: /works/703485/
+  - title: Joushiki Kaihen Katsudou Kiroku
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703498.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703498
+    url: /works/703498/
   - title: Obenkyou Shiyou | Let's Study
     author: malcorond
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703501.jpg

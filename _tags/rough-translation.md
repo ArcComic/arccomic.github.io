@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 994
+work_count: 996
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -2375,6 +2375,13 @@ works:
     date: '2026-09-09'
     code: 651967
     url: /works/651967/
+  - title: Shikiyoku no Kyoushitsu to Ikenie Shoujo
+    author: tetsuna
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651975.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 651975
+    url: /works/651975/
   - title: 'Onatomo: The Story of How My Room Became the Class Girls'' Masturbation
       Room - Part 3'
     author: hiyashi-makura
@@ -7259,6 +7266,13 @@ works:
     date: '2026-12-07'
     code: 703485
     url: /works/703485/
+  - title: Joushiki Kaihen Katsudou Kiroku
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703498.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703498
+    url: /works/703498/
   - title: Obenkyou Shiyou | Let's Study
     author: malcorond
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703501.jpg

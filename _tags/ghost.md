@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ghost"
-work_count: 12
+work_count: 13
 works:
   - title: Hairyokan de no Ero Kyoufu Taiken | A Terrifying Erotic Experience at an
       Abandoned Inn
@@ -25,6 +25,13 @@ works:
     date: '2026-03-09'
     code: 598144
     url: /works/598144/
+  - title: Shikiyoku no Kyoushitsu to Ikenie Shoujo
+    author: tetsuna
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651975.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 651975
+    url: /works/651975/
   - title: Muchi Muchi Tennen Joshidaisei no Dosukebe Jorei Taikenroku | The Chunky,
       Defenseless, Airheaded University Girl Get's A Crash Course In Perverted Exorcisms!
     author: inamimi
