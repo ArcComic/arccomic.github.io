@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "group"
-work_count: 60
+work_count: 61
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -387,4 +387,10 @@ works:
     date: '2026-11-14'
     code: 696949
     url: /works/696949/
+  - title: Nemuri Elf no Sainan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703682.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703682
+    url: /works/703682/
 ---

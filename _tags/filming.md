@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "filming"
-work_count: 187
+work_count: 188
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -1339,6 +1339,14 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Joushiki Kaihen!? Pakorase Joshi | Rewriting Reality!? Hooking Up Is the
+      New Norm!
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 702418
+    url: /works/702418/
   - title: Human Toilet Idol So Ye-jin
     author: luxsumildo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702674.jpg

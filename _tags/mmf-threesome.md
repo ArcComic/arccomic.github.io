@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mmf threesome"
-work_count: 122
+work_count: 123
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -893,4 +893,12 @@ works:
     date: '2026-11-29'
     code: 701336
     url: /works/701336/
+  - title: Joushiki Kaihen!? Pakorase Joshi | Rewriting Reality!? Hooking Up Is the
+      New Norm!
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 702418
+    url: /works/702418/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "harem"
-work_count: 81
+work_count: 82
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -582,6 +582,14 @@ works:
     date: '2026-12-04'
     code: 702088
     url: /works/702088/
+  - title: Joushiki Kaihen!? Pakorase Joshi | Rewriting Reality!? Hooking Up Is the
+      New Norm!
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 702418
+    url: /works/702418/
   - title: Joushiki Kaihen Katsudou Kiroku
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703498.jpg

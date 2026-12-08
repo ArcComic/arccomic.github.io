@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "double blowjob"
-work_count: 13
+work_count: 14
 works:
   - title: Nakayoku no Yu e Youkoso Ch. 2 & 3
     author: enomoto-heights
@@ -98,4 +98,12 @@ works:
     date: '2026-11-21'
     code: 698998
     url: /works/698998/
+  - title: Joushiki Kaihen!? Pakorase Joshi | Rewriting Reality!? Hooking Up Is the
+      New Norm!
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 702418
+    url: /works/702418/
 ---

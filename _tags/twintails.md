@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "twintails"
-work_count: 213
+work_count: 214
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -1542,6 +1542,14 @@ works:
     date: '2026-12-01'
     code: 701877
     url: /works/701877/
+  - title: Joushiki Kaihen!? Pakorase Joshi | Rewriting Reality!? Hooking Up Is the
+      New Norm!
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 702418
+    url: /works/702418/
   - title: Sena-chan to Aniki ni Naisho de Onsen Ryokou Hen | Sena-chan and Oni-chan
       Secret Hot Spring Trip
     author: yue

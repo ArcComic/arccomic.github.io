@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 541
+work_count: 543
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1475,6 +1475,13 @@ works:
     date: '2026-11-21'
     code: 567189
     url: /works/567189/
+  - title: Himuro Keika wa DQN kyoushi ni wakaraserareru!? 2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567318.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 567318
+    url: /works/567318/
   - title: Hitozuma Netorare Sugano Hinako Hen
     author: nerumesian
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/570215.jpg
@@ -4021,4 +4028,11 @@ works:
     date: '2026-12-08'
     code: 703518
     url: /works/703518/
+  - title: Nemuri Elf no Sainan
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703682.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703682
+    url: /works/703682/
 ---

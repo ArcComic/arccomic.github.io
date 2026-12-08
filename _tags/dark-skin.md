@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 286
+work_count: 287
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -607,6 +607,13 @@ works:
     date: '2026-05-07'
     code: 557052
     url: /works/557052/
+  - title: Himuro Keika wa DQN kyoushi ni wakaraserareru!? 2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567318.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 567318
+    url: /works/567318/
   - title: NIKKE Icha Love Ero Goudou "NIKKE☆Lover" | NIKKE Lovey-Dovey Ero Compendium
       "NIKKE☆Lover"
     author: kumakiti

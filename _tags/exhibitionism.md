@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exhibitionism"
-work_count: 155
+work_count: 156
 works:
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
@@ -1098,6 +1098,14 @@ works:
     date: '2026-12-03'
     code: 701884
     url: /works/701884/
+  - title: Joushiki Kaihen!? Pakorase Joshi | Rewriting Reality!? Hooking Up Is the
+      New Norm!
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 702418
+    url: /works/702418/
   - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | A Story About
       Masturbating Together With the Friend Who Sits Next to Me
     author: fuguta-ke

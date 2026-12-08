@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1896
+work_count: 1898
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -13837,6 +13837,14 @@ works:
     date: '2026-12-03'
     code: 702194
     url: /works/702194/
+  - title: Joushiki Kaihen!? Pakorase Joshi | Rewriting Reality!? Hooking Up Is the
+      New Norm!
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 702418
+    url: /works/702418/
   - title: Netorare Zakari Ch. 2
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
@@ -14042,6 +14050,13 @@ works:
     date: '2026-12-07'
     code: 703642
     url: /works/703642/
+  - title: Nemuri Elf no Sainan
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703682.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703682
+    url: /works/703682/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

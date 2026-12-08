@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2241
+work_count: 2244
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4614,6 +4614,13 @@ works:
     date: '2026-11-21'
     code: 567189
     url: /works/567189/
+  - title: Himuro Keika wa DQN kyoushi ni wakaraserareru!? 2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567318.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 567318
+    url: /works/567318/
   - title: Kouhai Joshi ni Nakaiki o Oshiete Morau Hanashi | Getting Taught How To Climax
       Vaginally By My Junior
     author: tarara
@@ -16385,6 +16392,14 @@ works:
     date: '2026-12-03'
     code: 702194
     url: /works/702194/
+  - title: Joushiki Kaihen!? Pakorase Joshi | Rewriting Reality!? Hooking Up Is the
+      New Norm!
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 702418
+    url: /works/702418/
   - title: Shiokaze no Melt Summer | Sea Breeze, Melt Summer
     author: momi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702650.jpg
@@ -16593,6 +16608,13 @@ works:
     date: '2026-12-07'
     code: 703642
     url: /works/703642/
+  - title: Nemuri Elf no Sainan
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703682.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703682
+    url: /works/703682/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

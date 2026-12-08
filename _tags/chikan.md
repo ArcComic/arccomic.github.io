@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "chikan"
-work_count: 38
+work_count: 39
 works:
   - title: Kyodou Fushin Joshi
     author: uds
@@ -75,6 +75,13 @@ works:
     date: '2026-12-07'
     code: 539246
     url: /works/539246/
+  - title: Himuro Keika wa DQN kyoushi ni wakaraserareru!? 2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567318.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 567318
+    url: /works/567318/
   - title: Koi no Gunfight | Love's Gunfight Ch.1-3
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574633.jpg

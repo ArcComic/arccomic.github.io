@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1439
+work_count: 1441
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -3093,6 +3093,13 @@ works:
     date: '2026-11-21'
     code: 567189
     url: /works/567189/
+  - title: Himuro Keika wa DQN kyoushi ni wakaraserareru!? 2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567318.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 567318
+    url: /works/567318/
   - title: Massage-ten de Futanari Bijo ni Portio Acme Shikomareru Onnanoko
     author: ginger-lily
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567532.jpg
@@ -10535,6 +10542,14 @@ works:
     date: '2026-12-02'
     code: 702139
     url: /works/702139/
+  - title: Joushiki Kaihen!? Pakorase Joshi | Rewriting Reality!? Hooking Up Is the
+      New Norm!
+    author: honshiro-nikori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 702418
+    url: /works/702418/
   - title: Netorare Zakari Ch. 2
     author: moririn-monson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702420.jpg
