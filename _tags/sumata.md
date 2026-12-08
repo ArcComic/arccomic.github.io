@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sumata"
-work_count: 54
+work_count: 55
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -45,6 +45,14 @@ works:
     date: '2026-10-09'
     code: 361286
     url: /works/361286/
+  - title: DL Doujin ga Urenasasugite Kusogaki ni Natte Shimatta Otoko | [True Account!]
+      The Man Whose DL Doujins Sold So Poorly He Turned Into A Brat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365281.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 365281
+    url: /works/365281/
   - title: Midara Midareru Hime Jijou | The Dirty And Confused Girl's Circumstances
     author: nekomata-naomi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/373952.jpg

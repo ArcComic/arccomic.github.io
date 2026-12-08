@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lactation"
-work_count: 69
+work_count: 70
 works:
   - title: Torawareshi Hitomi | The captive eye
     author: kh
@@ -53,6 +53,14 @@ works:
     date: '2026-10-10'
     code: 355274
     url: /works/355274/
+  - title: DL Doujin ga Urenasasugite Kusogaki ni Natte Shimatta Otoko | [True Account!]
+      The Man Whose DL Doujins Sold So Poorly He Turned Into A Brat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365281.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 365281
+    url: /works/365281/
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/374514.jpg

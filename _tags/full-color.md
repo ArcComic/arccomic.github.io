@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 401
+work_count: 402
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -96,6 +96,14 @@ works:
     date: '2026-11-21'
     code: 329864
     url: /works/329864/
+  - title: Yuuka -Tonari no Kinpatsu Musume ga Jitsu wa Otome datta Hanashi- | Yuka,
+      My Dangerous Blonde Neighbor, Was Actually a Virgin
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/333980.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 333980
+    url: /works/333980/
   - title: Age Ane Nachurul!! [Zenpen] | Natural Woman 1
     author: gunsryu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/333981.jpg

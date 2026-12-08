@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "body swap"
-work_count: 21
+work_count: 22
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -17,6 +17,14 @@ works:
     date: '2026-11-21'
     code: 292439
     url: /works/292439/
+  - title: DL Doujin ga Urenasasugite Kusogaki ni Natte Shimatta Otoko | [True Account!]
+      The Man Whose DL Doujins Sold So Poorly He Turned Into A Brat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365281.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 365281
+    url: /works/365281/
   - title: sequence irekaeru futari no karada
     author: iwashita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414040.jpg

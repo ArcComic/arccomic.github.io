@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1812
+work_count: 1814
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -313,6 +313,14 @@ works:
     date: '2026-09-18'
     code: 333923
     url: /works/333923/
+  - title: Yuuka -Tonari no Kinpatsu Musume ga Jitsu wa Otome datta Hanashi- | Yuka,
+      My Dangerous Blonde Neighbor, Was Actually a Virgin
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/333980.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 333980
+    url: /works/333980/
   - title: Age Ane Nachurul!! [Zenpen] | Natural Woman 1
     author: gunsryu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/333981.jpg
@@ -544,6 +552,14 @@ works:
     date: '2026-12-05'
     code: 365239
     url: /works/365239/
+  - title: DL Doujin ga Urenasasugite Kusogaki ni Natte Shimatta Otoko | [True Account!]
+      The Man Whose DL Doujins Sold So Poorly He Turned Into A Brat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365281.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 365281
+    url: /works/365281/
   - title: Mainichi Okaa-san de Seiyoku Shori! Onaho Gawari no Hahaoya ni Tairyou Nakadashi
       Hen | Mom Gets Me Off Every Day! Filling Mom With Cum
     author: natsume-benkei

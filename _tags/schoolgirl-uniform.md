@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 579
+work_count: 580
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -366,6 +366,14 @@ works:
     date: '2026-09-05'
     code: 363219
     url: /works/363219/
+  - title: DL Doujin ga Urenasasugite Kusogaki ni Natte Shimatta Otoko | [True Account!]
+      The Man Whose DL Doujins Sold So Poorly He Turned Into A Brat
+    author: bloiler-yachou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365281.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 365281
+    url: /works/365281/
   - title: Yuu x Rik True After
     author: ankoman
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/365667.jpg

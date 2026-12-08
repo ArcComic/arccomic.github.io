@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1627
+work_count: 1628
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -763,6 +763,14 @@ works:
     date: '2026-09-18'
     code: 333923
     url: /works/333923/
+  - title: Yuuka -Tonari no Kinpatsu Musume ga Jitsu wa Otome datta Hanashi- | Yuka,
+      My Dangerous Blonde Neighbor, Was Actually a Virgin
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/333980.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 333980
+    url: /works/333980/
   - title: Onee-chan ga Ecchi na Koto bakka Suru kara... | My older sister only does
       obscene things...
     author: danimaru
