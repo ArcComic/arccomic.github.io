@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 398
+work_count: 399
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -161,6 +161,13 @@ works:
     date: '2026-09-13'
     code: 369139
     url: /works/369139/
+  - title: Kore wa Yoi Anego desu ka? | Is This Tough Chick Drunk?
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370281.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 370281
+    url: /works/370281/
   - title: Kore wa Yoi Anego desu ka? | Is This Tough Chick Drunk?
     author: gunsryu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370390.jpg

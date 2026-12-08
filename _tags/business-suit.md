@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "business suit"
-work_count: 134
+work_count: 135
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -978,6 +978,14 @@ works:
     date: '2026-11-29'
     code: 701241
     url: /works/701241/
+  - title: Celeb de Takabisha na Ijimekko no Mama o Netoru Hanashi 2 | A Story About
+      Stealing the Mother of a Spoiled Celebrity Bully 2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703518.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703518
+    url: /works/703518/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1620
+work_count: 1622
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1148,6 +1148,13 @@ works:
     date: '2026-09-06'
     code: 370164
     url: /works/370164/
+  - title: Kore wa Yoi Anego desu ka? | Is This Tough Chick Drunk?
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370281.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 370281
+    url: /works/370281/
   - title: Kore wa Yoi Anego desu ka? | Is This Tough Chick Drunk?
     author: gunsryu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370390.jpg
@@ -11988,6 +11995,14 @@ works:
     date: '2026-12-08'
     code: 703512
     url: /works/703512/
+  - title: Celeb de Takabisha na Ijimekko no Mama o Netoru Hanashi 2 | A Story About
+      Stealing the Mother of a Spoiled Celebrity Bully 2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703518.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703518
+    url: /works/703518/
   - title: Dame na Kouhai o SEX de Shigoki Ageru Senpai | Training My Hopeless Kouhai
       Through Sex
     author: honshiro-nikori

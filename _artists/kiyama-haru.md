@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "kiyama-haru"
-work_count: 3
+work_count: 4
 works:
   - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg
@@ -22,4 +22,11 @@ works:
     date: '2026-12-08'
     code: 651277
     url: /works/651277/
+  - title: Celeb de Takabisha na Ijimekko no Mama o Netoru Hanashi 2 | A Story About
+      Stealing the Mother of a Spoiled Celebrity Bully 2
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703518.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703518
+    url: /works/703518/
 ---

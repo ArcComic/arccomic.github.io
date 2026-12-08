@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 535
+work_count: 537
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -320,6 +320,13 @@ works:
     date: '2026-10-15'
     code: 369712
     url: /works/369712/
+  - title: Kore wa Yoi Anego desu ka? | Is This Tough Chick Drunk?
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370281.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 370281
+    url: /works/370281/
   - title: Kore wa Yoi Anego desu ka? | Is This Tough Chick Drunk?
     author: gunsryu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370390.jpg
@@ -3977,4 +3984,12 @@ works:
     date: '2026-12-08'
     code: 703507
     url: /works/703507/
+  - title: Celeb de Takabisha na Ijimekko no Mama o Netoru Hanashi 2 | A Story About
+      Stealing the Mother of a Spoiled Celebrity Bully 2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703518.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703518
+    url: /works/703518/
 ---

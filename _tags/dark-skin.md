@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 284
+work_count: 285
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -2101,4 +2101,12 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Celeb de Takabisha na Ijimekko no Mama o Netoru Hanashi 2 | A Story About
+      Stealing the Mother of a Spoiled Celebrity Bully 2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703518.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703518
+    url: /works/703518/
 ---

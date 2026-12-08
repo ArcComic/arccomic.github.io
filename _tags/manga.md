@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 568
+work_count: 569
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -653,6 +653,13 @@ works:
     date: '2026-09-06'
     code: 370164
     url: /works/370164/
+  - title: Kore wa Yoi Anego desu ka? | Is This Tough Chick Drunk?
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370281.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 370281
+    url: /works/370281/
   - title: Kore wa Yoi Anego desu ka? | Is This Tough Chick Drunk?
     author: gunsryu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370390.jpg
