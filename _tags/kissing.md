@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 692
+work_count: 693
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1359,6 +1359,13 @@ works:
     date: '2026-12-05'
     code: 591254
     url: /works/591254/
+  - title: Himuro Keika wa DQN Kyoushi ni Wakaraserareru! 3
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591457.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 591457
+    url: /works/591457/
   - title: Nyuuin-chuu no Muramura wa Okaa-san de... 2
     author: natsume-benkei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/592039.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2719
+work_count: 2722
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1158,6 +1158,13 @@ works:
     date: '2026-10-18'
     code: 336370
     url: /works/336370/
+  - title: Natural Woman 2 -- Age Ane Nachurul!!
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/337008.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 337008
+    url: /works/337008/
   - title: Onee-chan ga Ecchi na Koto bakka Suru kara... | My older sister only does
       obscene things...
     author: danimaru
@@ -6857,6 +6864,13 @@ works:
     date: '2026-12-05'
     code: 591254
     url: /works/591254/
+  - title: Himuro Keika wa DQN Kyoushi ni Wakaraserareru! 3
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591457.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 591457
+    url: /works/591457/
   - title: Kanojo wa Boku no Taieki de Ugoiteiru Final Phase - Her Body is Driven by
       My Love [English] =NSS=
     author: nagareboshi
@@ -8827,6 +8841,13 @@ works:
     date: '2026-04-18'
     code: 635068
     url: /works/635068/
+  - title: Nyotaika Shitara Kuzuotoko no Omocha ni Saremashita
+    author: tetsuna
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/635120.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 635120
+    url: /works/635120/
   - title: Chijo Monogatari Bakunyuu Chijukujo to Doutei-kun
     author: enma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/635174.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 615
+work_count: 617
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -1282,6 +1282,13 @@ works:
     date: '2026-05-01'
     code: 591112
     url: /works/591112/
+  - title: Himuro Keika wa DQN Kyoushi ni Wakaraserareru! 3
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591457.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 591457
+    url: /works/591457/
   - title: Otouto no Musume  | My Little Brother's Daughter  [English] =LWB=
     author: jingrock
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/592707.jpg
@@ -1809,6 +1816,13 @@ works:
     date: '2026-04-18'
     code: 635068
     url: /works/635068/
+  - title: Nyotaika Shitara Kuzuotoko no Omocha ni Saremashita
+    author: tetsuna
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/635120.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 635120
+    url: /works/635120/
   - title: Chijo Monogatari Bakunyuu Chijukujo to Doutei-kun
     author: enma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/635174.jpg

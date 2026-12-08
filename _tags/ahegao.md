@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 608
+work_count: 609
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -1408,6 +1408,13 @@ works:
     date: '2026-04-18'
     code: 635068
     url: /works/635068/
+  - title: Nyotaika Shitara Kuzuotoko no Omocha ni Saremashita
+    author: tetsuna
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/635120.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 635120
+    url: /works/635120/
   - title: Siblings Shouldn't Do It! | Kyoudai de Shitara Ikemasen
     author: fence-14
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/635266.jpg

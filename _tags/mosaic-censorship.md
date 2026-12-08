@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 537
+work_count: 539
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -197,6 +197,13 @@ works:
     date: '2026-12-08'
     code: 333981
     url: /works/333981/
+  - title: Natural Woman 2 -- Age Ane Nachurul!!
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/337008.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 337008
+    url: /works/337008/
   - title: Yokkyuu Fuman na Danchizuma wa Ikenai Kairaku ni Oboreru
     author: yanagawa-rio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342500.jpg
@@ -1666,6 +1673,13 @@ works:
     date: '2026-11-10'
     code: 589792
     url: /works/589792/
+  - title: Himuro Keika wa DQN Kyoushi ni Wakaraserareru! 3
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591457.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 591457
+    url: /works/591457/
   - title: Nyuuin-chuu no Muramura wa Okaa-san de... 2
     author: natsume-benkei
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/592039.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 305
+work_count: 306
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -152,6 +152,13 @@ works:
     date: '2026-04-17'
     code: 335960
     url: /works/335960/
+  - title: Natural Woman 2 -- Age Ane Nachurul!!
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/337008.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 337008
+    url: /works/337008/
   - title: Love Divided Between a Rock and a Hard Place Ch.1
     author: cabin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342540.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 485
+work_count: 486
 works:
   - title: Tsuma no Imouto no Danna ga Ie ni Kiteiruyoudesu | My Sister-In-Law's Husband
       is Over
@@ -762,6 +762,13 @@ works:
     date: '2026-05-01'
     code: 591112
     url: /works/591112/
+  - title: Himuro Keika wa DQN Kyoushi ni Wakaraserareru! 3
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591457.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 591457
+    url: /works/591457/
   - title: Torohame "100-kai Iku made Hanasanai" Hajimete no Portio Kiss... Kizetsu
       suru made Renzoku Nou Iki | TOROHAME ~First Time Portio Kiss... Consecutive Braingasm
       Until You Faint~

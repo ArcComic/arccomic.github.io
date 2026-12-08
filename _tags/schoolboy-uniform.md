@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 187
+work_count: 188
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -601,6 +601,13 @@ works:
     date: '2026-03-07'
     code: 634328
     url: /works/634328/
+  - title: Nyotaika Shitara Kuzuotoko no Omocha ni Saremashita
+    author: tetsuna
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/635120.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 635120
+    url: /works/635120/
   - title: Houkago no Gohoubi
     author: roki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638293.jpg

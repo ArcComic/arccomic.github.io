@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "double penetration"
-work_count: 84
+work_count: 85
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -256,6 +256,13 @@ works:
     date: '2026-09-27'
     code: 631572
     url: /works/631572/
+  - title: Nyotaika Shitara Kuzuotoko no Omocha ni Saremashita
+    author: tetsuna
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/635120.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 635120
+    url: /works/635120/
   - title: Otoko Tomodachi no Youna Ore no Osananajimi ga, Yarichin ni Yotte Mesu ni
       Saserareru Hanashi. 1-3
     author: ubuo

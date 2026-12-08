@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gender bender"
-work_count: 73
+work_count: 74
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -188,6 +188,13 @@ works:
     date: '2026-11-10'
     code: 627260
     url: /works/627260/
+  - title: Nyotaika Shitara Kuzuotoko no Omocha ni Saremashita
+    author: tetsuna
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/635120.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 635120
+    url: /works/635120/
   - title: Boku ga Kayotteita no ha, Otokonoko wo Onnanoko ni Kaeteshimau Gakkou Deshita!
       | The School I Went to Was a School That Turned Boys Into Girls!
     author: yuukey

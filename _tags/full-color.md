@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 399
+work_count: 400
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -110,6 +110,13 @@ works:
     date: '2026-04-17'
     code: 335960
     url: /works/335960/
+  - title: Natural Woman 2 -- Age Ane Nachurul!!
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/337008.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 337008
+    url: /works/337008/
   - title: Saikin, Musuko no Yousu ga Hen nan desu | Lately my son has been acting Strangly
     author: matsumoto-jikyuuryoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342639.jpg
