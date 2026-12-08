@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 616
+work_count: 617
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -495,6 +495,13 @@ works:
     date: '2026-09-20'
     code: 388896
     url: /works/388896/
+  - title: Taninbou ni Aegu Tsuma 2
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/389653.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 389653
+    url: /works/389653/
   - title: Shiraishi-san Wa Yokkyu Fuman | Shiraishi-san's Frustrated
     author: carburetor
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/392617.jpg

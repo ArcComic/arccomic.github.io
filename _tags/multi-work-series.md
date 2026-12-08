@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 646
+work_count: 649
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -285,6 +285,13 @@ works:
     date: '2026-12-03'
     code: 387790
     url: /works/387790/
+  - title: Taninbou ni Aegu Tsuma 2
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/389653.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 389653
+    url: /works/389653/
   - title: Itabasami na Wakachi Ai 3 | Love Divided Between a Rock and a Hard Place
       3
     author: cabin
@@ -4798,6 +4805,14 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Kimi wa Kore Kara Boku no Kachiku 2 | You Will Be My Livestock From Now On
+      2
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703029.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703029
+    url: /works/703029/
   - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
     author: tatsuwaipu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
@@ -4812,6 +4827,14 @@ works:
     date: '2026-12-07'
     code: 703485
     url: /works/703485/
+  - title: Witch Lady-san ni Sinuhodo Aisareru Hon 2 | Loved to Death by Witch Lady-san
+      Book 2
+    author: nezumichiru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703502.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703502
+    url: /works/703502/
   - title: Kyonyuu na Gibo, Nyuuyoku-chuu 3 | The Big-Chested Mother-in-Law, Caught
       While Bathing 3
     author: ma-kurou-madou

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2619
+work_count: 2622
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1909,6 +1909,13 @@ works:
     date: '2026-09-20'
     code: 388896
     url: /works/388896/
+  - title: Taninbou ni Aegu Tsuma 2
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/389653.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 389653
+    url: /works/389653/
   - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko | A Girl Who Is Very
       Sexy But Will Ruin Me If I Ask Her Out
     author: 7zu7
@@ -19186,6 +19193,14 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Kimi wa Kore Kara Boku no Kachiku 2 | You Will Be My Livestock From Now On
+      2
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703029.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703029
+    url: /works/703029/
   - title: Kimi, Watashi no Koto "Okazu" ni Shitenai? ~Class no Deka Gal o Okazu ni
       Shiteitara Barete Shimatta Hanashi~ | Hey, aren't you using me as your "fap material"?
       ~The story of how I got caught using the tall, gal-type girl in my class as my
@@ -19233,6 +19248,14 @@ works:
     date: '2026-12-08'
     code: 703501
     url: /works/703501/
+  - title: Witch Lady-san ni Sinuhodo Aisareru Hon 2 | Loved to Death by Witch Lady-san
+      Book 2
+    author: nezumichiru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703502.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703502
+    url: /works/703502/
   - title: Machiawase wa Kyoushitsu ni | Let's Meet In The Classroom
     author: maple
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703507.jpg

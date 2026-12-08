@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gloves"
-work_count: 73
+work_count: 74
 works:
   - title: Yuri no o saifu ni shite agemasu ne, Senpai | I'll turn you into Yuri's wallet,
       Senpai
@@ -542,4 +542,12 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Kimi wa Kore Kara Boku no Kachiku 2 | You Will Be My Livestock From Now On
+      2
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703029.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703029
+    url: /works/703029/
 ---

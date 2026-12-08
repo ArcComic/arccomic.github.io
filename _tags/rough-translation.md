@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 996
+work_count: 997
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7243,6 +7243,14 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Kimi wa Kore Kara Boku no Kachiku 2 | You Will Be My Livestock From Now On
+      2
+    author: abi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703029.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703029
+    url: /works/703029/
   - title: Ninshiki Sogai de Ninshiki Sarenai Uchuujin ga Chikyuu de Hanshoku suru Hanashi
       2 | An Alien Who Can't Be Perceived Due to a Perception-Blocking Ability A Story
       About It Reproducing on Earth 2

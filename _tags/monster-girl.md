@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "monster girl"
-work_count: 5
+work_count: 6
 works:
   - title: Saikyou Shuzoku no Ryuu no Musume ga Shitsukoku Kozukuri o Nedatte Kuru node
       Futanari Chinchin de Wakaraseru Hanashi | The Daughter of the Strongest Dragon
@@ -42,4 +42,12 @@ works:
     date: '2026-09-12'
     code: 680555
     url: /works/680555/
+  - title: Witch Lady-san ni Sinuhodo Aisareru Hon 2 | Loved to Death by Witch Lady-san
+      Book 2
+    author: nezumichiru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703502.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703502
+    url: /works/703502/
 ---

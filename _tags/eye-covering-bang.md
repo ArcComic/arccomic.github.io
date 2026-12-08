@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "eye-covering bang"
-work_count: 143
+work_count: 144
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -1072,6 +1072,14 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
+  - title: Witch Lady-san ni Sinuhodo Aisareru Hon 2 | Loved to Death by Witch Lady-san
+      Book 2
+    author: nezumichiru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703502.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703502
+    url: /works/703502/
   - title: Ame ga Furu Yoru ni dake Gimai o Daku Hanashi | A STORY ABOUT EMBRACING MY
       STEPSISTER ONLY ON RAINY NIGHTS
     author: kotorakku
