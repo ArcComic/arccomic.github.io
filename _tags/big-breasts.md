@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1883
+work_count: 1884
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -667,6 +667,13 @@ works:
     date: '2026-08-20'
     code: 332781
     url: /works/332781/
+  - title: Age Ane Nachurul!! [Zenpen] | Natural Woman 1
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/333981.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 333981
+    url: /works/333981/
   - title: Sunao ni Narenai Bokura | We Can't Be Honest
     author: arima-kouichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338006.jpg
@@ -7315,9 +7322,9 @@ works:
     url: /works/651242/
   - title: I Called an Escort Service, and My Old Classmate Showed Up - Day 6 of Polynesian
       Sex
-    author: tatsuwaipu
+    author: kiyama-haru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651277.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-08'
     code: 651277
     url: /works/651277/
@@ -13878,9 +13885,9 @@ works:
     code: 703030
     url: /works/703030/
   - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
-    author: mashiro-shirako
+    author: tatsuwaipu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-08'
     code: 703304
     url: /works/703304/

@@ -2379,7 +2379,7 @@ works:
       Room - Part 3'
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652036.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-08'
     code: 652036
     url: /works/652036/
@@ -7246,9 +7246,9 @@ works:
     code: 703033
     url: /works/703033/
   - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
-    author: mashiro-shirako
+    author: tatsuwaipu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-08'
     code: 703304
     url: /works/703304/

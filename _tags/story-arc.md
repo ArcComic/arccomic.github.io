@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story arc"
-work_count: 314
+work_count: 316
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -129,6 +129,13 @@ works:
     date: '2026-04-12'
     code: 328805
     url: /works/328805/
+  - title: Age Ane Nachurul!! [Zenpen] | Natural Woman 1
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/333981.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 333981
+    url: /works/333981/
   - title: Karami Zakari vol. 3 | Entanglement vol. 3
     author: katsura-airi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/336370.jpg
@@ -2290,9 +2297,9 @@ works:
     code: 703020
     url: /works/703020/
   - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
-    author: mashiro-shirako
+    author: tatsuwaipu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-08'
     code: 703304
     url: /works/703304/
@@ -2311,6 +2318,13 @@ works:
     date: '2026-12-08'
     code: 703512
     url: /works/703512/
+  - title: Troublesome Employee Warning
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703580.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703580
+    url: /works/703580/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 687
+work_count: 688
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2611,9 +2611,9 @@ works:
     url: /works/651230/
   - title: I Called an Escort Service, and My Old Classmate Showed Up - Day 6 of Polynesian
       Sex
-    author: tatsuwaipu
+    author: kiyama-haru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651277.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-08'
     code: 651277
     url: /works/651277/
@@ -5160,6 +5160,14 @@ works:
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
+  - title: Ame ga Furu Yoru ni dake Gimai o Daku Hanashi | A STORY ABOUT EMBRACING MY
+      STEPSISTER ONLY ON RAINY NIGHTS
+    author: kotorakku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703630.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703630
+    url: /works/703630/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg

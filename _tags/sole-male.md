@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1521
+work_count: 1522
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -6458,9 +6458,9 @@ works:
     url: /works/651230/
   - title: I Called an Escort Service, and My Old Classmate Showed Up - Day 6 of Polynesian
       Sex
-    author: tatsuwaipu
+    author: kiyama-haru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651277.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-08'
     code: 651277
     url: /works/651277/
@@ -11246,9 +11246,9 @@ works:
     code: 703030
     url: /works/703030/
   - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
-    author: mashiro-shirako
+    author: tatsuwaipu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-08'
     code: 703304
     url: /works/703304/
@@ -11281,6 +11281,14 @@ works:
     date: '2026-12-08'
     code: 703512
     url: /works/703512/
+  - title: Ame ga Furu Yoru ni dake Gimai o Daku Hanashi | A STORY ABOUT EMBRACING MY
+      STEPSISTER ONLY ON RAINY NIGHTS
+    author: kotorakku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703630.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703630
+    url: /works/703630/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg

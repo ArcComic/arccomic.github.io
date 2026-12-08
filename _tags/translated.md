@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2614
+work_count: 2616
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1151,6 +1151,13 @@ works:
     date: '2026-09-18'
     code: 333923
     url: /works/333923/
+  - title: Age Ane Nachurul!! [Zenpen] | Natural Woman 1
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/333981.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 333981
+    url: /works/333981/
   - title: Karami Zakari vol. 3 | Entanglement vol. 3
     author: katsura-airi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/336370.jpg
@@ -10358,9 +10365,9 @@ works:
     url: /works/651242/
   - title: I Called an Escort Service, and My Old Classmate Showed Up - Day 6 of Polynesian
       Sex
-    author: tatsuwaipu
+    author: kiyama-haru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651277.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-08'
     code: 651277
     url: /works/651277/
@@ -10507,7 +10514,7 @@ works:
       Room - Part 3'
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652036.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-08'
     code: 652036
     url: /works/652036/
@@ -19184,9 +19191,9 @@ works:
     code: 703033
     url: /works/703033/
   - title: Yappari Kimi o Haramasetai - I Still Want to Get You Pregnant + C108 Omakebon
-    author: mashiro-shirako
+    author: tatsuwaipu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703304.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-08'
     code: 703304
     url: /works/703304/
@@ -19248,6 +19255,14 @@ works:
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
+  - title: Ame ga Furu Yoru ni dake Gimai o Daku Hanashi | A STORY ABOUT EMBRACING MY
+      STEPSISTER ONLY ON RAINY NIGHTS
+    author: kotorakku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703630.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703630
+    url: /works/703630/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg

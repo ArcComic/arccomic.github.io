@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 529
+work_count: 530
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -190,6 +190,13 @@ works:
     date: '2026-11-21'
     code: 329864
     url: /works/329864/
+  - title: Age Ane Nachurul!! [Zenpen] | Natural Woman 1
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/333981.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 333981
+    url: /works/333981/
   - title: Yokkyuu Fuman na Danchizuma wa Ikenai Kairaku ni Oboreru
     author: yanagawa-rio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/342500.jpg

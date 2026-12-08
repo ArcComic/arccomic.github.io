@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "kiyama-haru"
-work_count: 1
+work_count: 2
 works:
   - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg
@@ -9,4 +9,11 @@ works:
     date: '2026-12-08'
     code: 527418
     url: /works/527418/
+  - title: I Called an Escort Service, and My Old Classmate Showed Up - Day 6 of Polynesian
+      Sex
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651277.jpg
+    rating: 4.6
+    date: '2026-12-08'
+    code: 651277
+    url: /works/651277/
 ---

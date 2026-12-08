@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 575
+work_count: 576
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4276,6 +4276,14 @@ works:
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
+  - title: Ame ga Furu Yoru ni dake Gimai o Daku Hanashi | A STORY ABOUT EMBRACING MY
+      STEPSISTER ONLY ON RAINY NIGHTS
+    author: kotorakku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703630.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703630
+    url: /works/703630/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg
