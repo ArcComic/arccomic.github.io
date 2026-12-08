@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "condom"
-work_count: 368
+work_count: 369
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -1125,6 +1125,14 @@ works:
     date: '2026-11-13'
     code: 598483
     url: /works/598483/
+  - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Machida-san-hen
+      | My Naughty Lovey-Dovey Day Off With My Female Friends Continued ~Machida~
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601970.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 601970
+    url: /works/601970/
   - title: Senpai, Tabete mo Ii desu ka? | Senpai, is it okay for me to eat you up?
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602617.jpg

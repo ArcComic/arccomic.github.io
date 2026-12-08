@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "hiyashi-makura"
-work_count: 7
+work_count: 8
 works:
   - title: Densha Tsuugaku-chuu Kossori Nakadashi Sasetekureru Classmate no Kuroi-san
       | Quietly Cumming in My Classmate on a Packed Train
@@ -10,6 +10,13 @@ works:
     date: '2026-12-07'
     code: 539246
     url: /works/539246/
+  - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Machida-san-hen
+      | My Naughty Lovey-Dovey Day Off With My Female Friends Continued ~Machida~
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601970.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 601970
+    url: /works/601970/
   - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Hashimoto-hen
       | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602335.jpg

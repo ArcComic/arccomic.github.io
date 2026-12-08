@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1517
+work_count: 1519
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4328,6 +4328,14 @@ works:
     date: '2026-09-18'
     code: 601357
     url: /works/601357/
+  - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Machida-san-hen
+      | My Naughty Lovey-Dovey Day Off With My Female Friends Continued ~Machida~
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601970.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 601970
+    url: /works/601970/
   - title: Zutto Issho ni Ite Ageru kara
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602074.jpg
@@ -6448,6 +6456,14 @@ works:
     date: '2026-11-25'
     code: 651230
     url: /works/651230/
+  - title: I Called an Escort Service, and My Old Classmate Showed Up - Day 6 of Polynesian
+      Sex
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651277.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 651277
+    url: /works/651277/
   - title: DRUG MONSTER
     author: nagisano-usagi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651298.jpg

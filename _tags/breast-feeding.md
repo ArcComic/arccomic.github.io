@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 159
+work_count: 160
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -1203,4 +1203,11 @@ works:
     date: '2026-12-05'
     code: 702989
     url: /works/702989/
+  - title: Motto Mawashite Ura Kairanban Ch. 1-7
+    author: yano-toshinori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703511.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703511
+    url: /works/703511/
 ---

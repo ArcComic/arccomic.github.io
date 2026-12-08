@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 481
+work_count: 482
 works:
   - title: Tsuma no Imouto no Danna ga Ie ni Kiteiruyoudesu | My Sister-In-Law's Husband
       is Over
@@ -3579,6 +3579,13 @@ works:
     date: '2026-12-07'
     code: 703508
     url: /works/703508/
+  - title: Motto Mawashite Ura Kairanban Ch. 1-7
+    author: yano-toshinori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703511.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703511
+    url: /works/703511/
   - title: COMIC HOTMILK 2027-01
     author: eb110ss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg

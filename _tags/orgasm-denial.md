@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "orgasm denial"
-work_count: 35
+work_count: 36
 works:
   - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
     author: himino
@@ -173,6 +173,14 @@ works:
     date: '2026-05-03'
     code: 647608
     url: /works/647608/
+  - title: I Called an Escort Service, and My Old Classmate Showed Up - Day 6 of Polynesian
+      Sex
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651277.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 651277
+    url: /works/651277/
   - title: Mukashi Kara Otokoppoi Osananajimi mo Chanto Mesu ni Sodachimashita | Even
       My Tomboy Childhood Friend Matured Into a Proper Woman
     author: natsuzo

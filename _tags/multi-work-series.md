@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 641
+work_count: 643
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -1764,6 +1764,14 @@ works:
     date: '2026-10-11'
     code: 599165
     url: /works/599165/
+  - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Machida-san-hen
+      | My Naughty Lovey-Dovey Day Off With My Female Friends Continued ~Machida~
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601970.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 601970
+    url: /works/601970/
   - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Hashimoto-hen
       | My Naughty Lovey-Dovey Day Off With My Female Freinds Continued ~Hashimoto Route~
     author: hiyashi-makura
@@ -2704,6 +2712,14 @@ works:
     date: '2026-11-25'
     code: 651230
     url: /works/651230/
+  - title: I Called an Escort Service, and My Old Classmate Showed Up - Day 6 of Polynesian
+      Sex
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651277.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 651277
+    url: /works/651277/
   - title: 'Namaiki Gal o Succubus ni Shite Oshioki Shitatta Ken 4  | Turning a Bratty
       Gal into a Succubus for Punishment #4'
     author: takurowo

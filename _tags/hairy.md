@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 553
+work_count: 555
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -1629,6 +1629,14 @@ works:
     date: '2026-09-29'
     code: 601711
     url: /works/601711/
+  - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Machida-san-hen
+      | My Naughty Lovey-Dovey Day Off With My Female Friends Continued ~Machida~
+    author: hiyashi-makura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601970.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 601970
+    url: /works/601970/
   - title: Okaasan Ha Soap No Nioi | Mommy Smells Like Soap
     author: sakai-hamachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602651.jpg
@@ -4076,6 +4084,13 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
+  - title: Motto Mawashite Ura Kairanban Ch. 1-7
+    author: yano-toshinori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703511.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703511
+    url: /works/703511/
   - title: Mienai Anata
     author: kibi-anmitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg

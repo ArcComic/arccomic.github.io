@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "domination loss"
-work_count: 64
+work_count: 65
 works:
   - title: My Only Princess
     author: mackgee
@@ -261,6 +261,14 @@ works:
     date: '2026-05-20'
     code: 651197
     url: /works/651197/
+  - title: I Called an Escort Service, and My Old Classmate Showed Up - Day 6 of Polynesian
+      Sex
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651277.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 651277
+    url: /works/651277/
   - title: My Impertinent and Curt Kouhai Becomes Surprisingly Clingy???
     author: buki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652667.jpg

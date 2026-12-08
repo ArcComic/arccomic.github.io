@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "prostitution"
-work_count: 129
+work_count: 130
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -552,6 +552,14 @@ works:
     date: '2026-05-20'
     code: 651197
     url: /works/651197/
+  - title: I Called an Escort Service, and My Old Classmate Showed Up - Day 6 of Polynesian
+      Sex
+    author: tatsuwaipu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651277.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 651277
+    url: /works/651277/
   - title: Iki Jigoku Refle ni Tokeru Otto Tanshinfunin Hitozuma Inmou Ari
     author: kotoyoshi-yumisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651442.jpg

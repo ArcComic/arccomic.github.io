@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 304
+work_count: 305
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -2252,4 +2252,11 @@ works:
     date: '2026-12-05'
     code: 702927
     url: /works/702927/
+  - title: Motto Mawashite Ura Kairanban Ch. 1-7
+    author: yano-toshinori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703511.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703511
+    url: /works/703511/
 ---

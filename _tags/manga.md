@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 564
+work_count: 565
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4023,6 +4023,13 @@ works:
     date: '2026-12-08'
     code: 703507
     url: /works/703507/
+  - title: Motto Mawashite Ura Kairanban Ch. 1-7
+    author: yano-toshinori
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703511.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703511
+    url: /works/703511/
   - title: Mienai Anata
     author: kibi-anmitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg
