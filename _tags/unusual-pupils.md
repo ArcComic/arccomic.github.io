@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "unusual pupils"
-work_count: 145
+work_count: 146
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -1084,6 +1084,14 @@ works:
     date: '2026-12-05'
     code: 702927
     url: /works/702927/
+  - title: Ie no Fuuki wa Midareteru! -Jitsumai Hen- | The House’s Morals Are in Disarray!
+      – Sister Edition
+    author: purintai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703512.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703512
+    url: /works/703512/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg

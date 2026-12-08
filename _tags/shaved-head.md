@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shaved head"
-work_count: 29
+work_count: 30
 works:
   - title: Natsu Asobi | Summer Play
     author: ame-arare
@@ -33,6 +33,13 @@ works:
     date: '2026-11-13'
     code: 493234
     url: /works/493234/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 527418
+    url: /works/527418/
   - title: Nazo no Agent
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/534937.jpg

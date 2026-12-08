@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "business suit"
-work_count: 132
+work_count: 133
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -349,6 +349,13 @@ works:
     date: '2026-08-19'
     code: 525085
     url: /works/525085/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 527418
+    url: /works/527418/
   - title: Tsuma ga, Tanin no Mesu ni naru made -Short Cut Kyonyuu Tsuma Sasaki Misaki
       Hen-
     author: haruhisky

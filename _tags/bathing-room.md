@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bathing room"
-work_count: 50
+work_count: 51
 works:
   - title: Homestay-chu no Doitsu Musume ga Issho ni Furo ni Haitte Kuru Wake | The
       Reason Why a German Girl Takes a Bath Together With Me on Her Homestay
@@ -384,4 +384,12 @@ works:
     date: '2026-12-07'
     code: 703508
     url: /works/703508/
+  - title: Ie no Fuuki wa Midareteru! -Jitsumai Hen- | The House’s Morals Are in Disarray!
+      – Sister Edition
+    author: purintai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703512.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703512
+    url: /works/703512/
 ---

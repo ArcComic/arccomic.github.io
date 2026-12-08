@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tanlines"
-work_count: 51
+work_count: 52
 works:
   - title: Mizugi no Shita no Yuuwaku | Temptation Beneath The Swimsuit
     author: gustav
@@ -381,4 +381,11 @@ works:
     date: '2026-12-04'
     code: 702088
     url: /works/702088/
+  - title: Obenkyou Shiyou | Let's Study
+    author: malcorond
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703501.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703501
+    url: /works/703501/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1132
+work_count: 1134
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1819,6 +1819,13 @@ works:
     date: '2026-11-25'
     code: 524054
     url: /works/524054/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 527418
+    url: /works/527418/
   - title: A Married Woman Tricked Into Filming ~ Former Gravure Idol Wife Gets NTR'd
       By The President's Son For Her Husbands Sake ~
     author: izuminoaru
@@ -8397,6 +8404,14 @@ works:
     date: '2026-12-08'
     code: 703511
     url: /works/703511/
+  - title: Ie no Fuuki wa Midareteru! -Jitsumai Hen- | The House’s Morals Are in Disarray!
+      – Sister Edition
+    author: purintai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703512.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703512
+    url: /works/703512/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg

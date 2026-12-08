@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hidden sex"
-work_count: 154
+work_count: 155
 works:
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi
@@ -279,6 +279,13 @@ works:
     date: '2026-10-15'
     code: 526431
     url: /works/526431/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 527418
+    url: /works/527418/
   - title: Netorareru.~ Tsuma ga Ochi Yuku Hen'ai Kairaku no Hate ni...1-5 | NETORARERU,
       A Wife's Descent Into Sinful Pleasures 1-5
     author: yuuki-ryo

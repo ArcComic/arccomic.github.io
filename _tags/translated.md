@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2611
+work_count: 2614
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4621,6 +4621,13 @@ works:
     date: '2026-04-16'
     code: 527171
     url: /works/527171/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 527418
+    url: /works/527418/
   - title: A Married Woman Tricked Into Filming ~ Former Gravure Idol Wife Gets NTR'd
       By The President's Son For Her Husbands Sake ~
     author: izuminoaru
@@ -19190,6 +19197,13 @@ works:
     date: '2026-12-07'
     code: 703485
     url: /works/703485/
+  - title: Obenkyou Shiyou | Let's Study
+    author: malcorond
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703501.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703501
+    url: /works/703501/
   - title: Machiawase wa Kyoushitsu ni | Let's Meet In The Classroom
     author: maple
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703507.jpg
@@ -19212,6 +19226,14 @@ works:
     date: '2026-12-08'
     code: 703511
     url: /works/703511/
+  - title: Ie no Fuuki wa Midareteru! -Jitsumai Hen- | The House’s Morals Are in Disarray!
+      – Sister Edition
+    author: purintai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703512.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703512
+    url: /works/703512/
   - title: Mienai Anata
     author: kibi-anmitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg

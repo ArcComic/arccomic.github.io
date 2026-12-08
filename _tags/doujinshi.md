@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2221
+work_count: 2224
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -3446,6 +3446,13 @@ works:
     date: '2026-09-17'
     code: 526619
     url: /works/526619/
+  - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 527418
+    url: /works/527418/
   - title: A Married Woman Tricked Into Filming ~ Former Gravure Idol Wife Gets NTR'd
       By The President's Son For Her Husbands Sake ~
     author: izuminoaru
@@ -16418,6 +16425,13 @@ works:
     date: '2026-12-07'
     code: 703485
     url: /works/703485/
+  - title: Obenkyou Shiyou | Let's Study
+    author: malcorond
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703501.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703501
+    url: /works/703501/
   - title: Kyonyuu na Gibo, Nyuuyoku-chuu 3 | The Big-Chested Mother-in-Law, Caught
       While Bathing 3
     author: ma-kurou-madou
@@ -16426,6 +16440,14 @@ works:
     date: '2026-12-07'
     code: 703508
     url: /works/703508/
+  - title: Ie no Fuuki wa Midareteru! -Jitsumai Hen- | The House’s Morals Are in Disarray!
+      – Sister Edition
+    author: purintai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703512.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703512
+    url: /works/703512/
   - title: Mienai Anata
     author: kibi-anmitsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703527.jpg

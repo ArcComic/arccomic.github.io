@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "malcorond"
-work_count: 6
+work_count: 7
 works:
   - title: Atashi ga Nuite Ageyo kka?
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/547250.jpg
@@ -40,4 +40,10 @@ works:
     date: '2026-08-28'
     code: 676183
     url: /works/676183/
+  - title: Obenkyou Shiyou | Let's Study
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703501.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703501
+    url: /works/703501/
 ---

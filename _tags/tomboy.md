@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tomboy"
-work_count: 107
+work_count: 108
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -806,4 +806,11 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Obenkyou Shiyou | Let's Study
+    author: malcorond
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703501.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703501
+    url: /works/703501/
 ---
