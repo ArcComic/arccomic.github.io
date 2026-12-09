@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 621
+work_count: 622
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -4650,6 +4650,14 @@ works:
     date: '2026-12-07'
     code: 703642
     url: /works/703642/
+  - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
+      Be Corrupted by an Otaku Like This...”'
+    author: zeroyama
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704296.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704296
+    url: /works/704296/
   - title: '"Omae ga Futta InCha Onna, Ima ja Follower 100-mannin Goe no Bakunyuu Gravure
       Idol dazo? w" 4 -Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku shite
       kite Gyaku NTR- | The Gravure Idol With A Million Followers You Dumped Is Now

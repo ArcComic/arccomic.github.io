@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "drugs"
-work_count: 73
+work_count: 74
 works:
   - title: A-part | Apartment
     author: zero-no-mono
@@ -142,6 +142,14 @@ works:
     date: '2026-10-15'
     code: 474458
     url: /works/474458/
+  - title: Doushite Aitsu Nanka Ni... + Valentine Sabun Komi | Why Did You Go with That
+      Guy...? + Valentine's Day
+    author: tarenagashi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502078.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 502078
+    url: /works/502078/
   - title: Monster Mother Exorcists 1
     author: drd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504150.jpg

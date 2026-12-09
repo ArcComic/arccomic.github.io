@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gokkun"
-work_count: 135
+work_count: 136
 works:
   - title: Virgin Chauwa! | I'm No Virgin!
     author: herio
@@ -1019,6 +1019,14 @@ works:
     date: '2026-12-09'
     code: 703537
     url: /works/703537/
+  - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
+      Be Corrupted by an Otaku Like This...”'
+    author: zeroyama
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704296.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704296
+    url: /works/704296/
   - title: '"Omae ga Futta InCha Onna, Ima ja Follower 100-mannin Goe no Bakunyuu Gravure
       Idol dazo? w" 4 -Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku shite
       kite Gyaku NTR- | The Gravure Idol With A Million Followers You Dumped Is Now

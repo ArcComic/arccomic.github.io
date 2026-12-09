@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big ass"
-work_count: 499
+work_count: 500
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -3705,6 +3705,14 @@ works:
     date: '2026-12-07'
     code: 703642
     url: /works/703642/
+  - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
+      Be Corrupted by an Otaku Like This...”'
+    author: zeroyama
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704296.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704296
+    url: /works/704296/
   - title: 'Wife vs. Mistress: Hot Spring Edition'
     author: mochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704319.jpg

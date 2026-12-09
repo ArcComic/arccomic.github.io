@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blackmail"
-work_count: 231
+work_count: 233
 works:
   - title: Birthday
     author: hashiba-yachi
@@ -386,6 +386,14 @@ works:
     date: '2026-07-11'
     code: 501709
     url: /works/501709/
+  - title: Doushite Aitsu Nanka Ni... + Valentine Sabun Komi | Why Did You Go with That
+      Guy...? + Valentine's Day
+    author: tarenagashi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502078.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 502078
+    url: /works/502078/
   - title: 1 Once iku goto ni penalty 1 manen oshioki papakatsu jyoshi
     author: crimson
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/503556.jpg
@@ -1720,6 +1728,14 @@ works:
     date: '2026-12-08'
     code: 703518
     url: /works/703518/
+  - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
+      Be Corrupted by an Otaku Like This...”'
+    author: zeroyama
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704296.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704296
+    url: /works/704296/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

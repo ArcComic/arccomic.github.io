@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2749
+work_count: 2752
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -3933,6 +3933,14 @@ works:
     date: '2026-07-11'
     code: 501709
     url: /works/501709/
+  - title: Doushite Aitsu Nanka Ni... + Valentine Sabun Komi | Why Did You Go with That
+      Guy...? + Valentine's Day
+    author: tarenagashi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502078.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 502078
+    url: /works/502078/
   - title: Shinyuu no Haha wa Hatsujouki
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502080.jpg
@@ -19344,6 +19352,13 @@ works:
     date: '2026-12-04'
     code: 698781
     url: /works/698781/
+  - title: Mari to Sugosu Ecchi na Futari Tabi Zenpen  | Lovey-Dovey Trip with Mari
+    author: gairou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698832.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 698832
+    url: /works/698832/
   - title: Souken Shimai ~Anetorare~
     author: neko-samurai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698880.jpg
@@ -20190,6 +20205,14 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
+      Be Corrupted by an Otaku Like This...”'
+    author: zeroyama
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704296.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704296
+    url: /works/704296/
   - title: 'Wife vs. Mistress: Hot Spring Edition'
     author: mochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704319.jpg

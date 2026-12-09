@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big nipples"
-work_count: 26
+work_count: 27
 works:
   - title: Anmoku no Ryoukai de Oba-san to H Shita Hanashi | The Story of an Unspoken
       Sex Agreement With Oba-San
@@ -11,6 +11,14 @@ works:
     date: '2026-10-30'
     code: 414003
     url: /works/414003/
+  - title: Doushite Aitsu Nanka Ni... + Valentine Sabun Komi | Why Did You Go with That
+      Guy...? + Valentine's Day
+    author: tarenagashi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502078.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 502078
+    url: /works/502078/
   - title: Ane no Tomodachi to SeFri ni Natta | My Big Sister's Friends And I Became
       Sex Friends
     author: rinrikoko

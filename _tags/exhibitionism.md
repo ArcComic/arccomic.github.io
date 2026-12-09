@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exhibitionism"
-work_count: 156
+work_count: 157
 works:
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
@@ -170,6 +170,14 @@ works:
     date: '2026-03-09'
     code: 494440
     url: /works/494440/
+  - title: Doushite Aitsu Nanka Ni... + Valentine Sabun Komi | Why Did You Go with That
+      Guy...? + Valentine's Day
+    author: tarenagashi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502078.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 502078
+    url: /works/502078/
   - title: Itte mo Owaranai Shain Ryokou "Watashi / Osananajimi ni Sounyuu re Rare Chatteru...!"
       1-3 | Company Outing That Never Ends Even if I Cum - “I’m Fucked by My Childhood
       Friend…!” 1-3

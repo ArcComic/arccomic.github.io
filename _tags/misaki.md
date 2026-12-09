@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "misaki"
-work_count: 16
+work_count: 17
 works:
   - title: Oppai na Natsuyasumi 2 | The Summer Break of Boobs 2
     author: higashino-mikan
@@ -123,4 +123,12 @@ works:
     date: '2026-11-28'
     code: 700851
     url: /works/700851/
+  - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
+      Be Corrupted by an Otaku Like This...”'
+    author: zeroyama
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704296.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704296
+    url: /works/704296/
 ---

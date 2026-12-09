@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1541
+work_count: 1543
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -10921,6 +10921,13 @@ works:
     date: '2026-12-02'
     code: 698473
     url: /works/698473/
+  - title: Mari to Sugosu Ecchi na Futari Tabi Zenpen  | Lovey-Dovey Trip with Mari
+    author: gairou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698832.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 698832
+    url: /works/698832/
   - title: Souken Shimai ~Anetorare~
     author: neko-samurai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698880.jpg
@@ -11426,6 +11433,14 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
+      Be Corrupted by an Otaku Like This...”'
+    author: zeroyama
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704296.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704296
+    url: /works/704296/
   - title: '"Omae ga Futta InCha Onna, Ima ja Follower 100-mannin Goe no Bakunyuu Gravure
       Idol dazo? w" 4 -Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku shite
       kite Gyaku NTR- | The Gravure Idol With A Million Followers You Dumped Is Now

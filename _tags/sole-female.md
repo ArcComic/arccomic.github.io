@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1637
+work_count: 1640
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2644,6 +2644,14 @@ works:
     date: '2026-11-21'
     code: 501637
     url: /works/501637/
+  - title: Doushite Aitsu Nanka Ni... + Valentine Sabun Komi | Why Did You Go with That
+      Guy...? + Valentine's Day
+    author: tarenagashi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502078.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 502078
+    url: /works/502078/
   - title: Shinyuu no Haha wa Hatsujouki
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/502080.jpg
@@ -11655,6 +11663,13 @@ works:
     date: '2026-12-02'
     code: 698473
     url: /works/698473/
+  - title: Mari to Sugosu Ecchi na Futari Tabi Zenpen  | Lovey-Dovey Trip with Mari
+    author: gairou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698832.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 698832
+    url: /works/698832/
   - title: Kimi no Mae de Kimi Igai o Daku Ch. 45 | Having Sex with Someone Else in
       Front of You 45
     author: nakao
@@ -12117,6 +12132,14 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
+      Be Corrupted by an Otaku Like This...”'
+    author: zeroyama
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704296.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704296
+    url: /works/704296/
   - title: '"Omae ga Futta InCha Onna, Ima ja Follower 100-mannin Goe no Bakunyuu Gravure
       Idol dazo? w" 4 -Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku shite
       kite Gyaku NTR- | The Gravure Idol With A Million Followers You Dumped Is Now

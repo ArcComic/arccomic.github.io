@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru"
-work_count: 235
+work_count: 236
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1761,4 +1761,12 @@ works:
     date: '2026-12-08'
     code: 703506
     url: /works/703506/
+  - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
+      Be Corrupted by an Otaku Like This...”'
+    author: zeroyama
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704296.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704296
+    url: /works/704296/
 ---
