@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 287
+work_count: 288
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -2149,4 +2149,12 @@ works:
     date: '2026-12-08'
     code: 703630
     url: /works/703630/
+  - title: Musuko no Seishori o Suru Koto ni Narimashita. | It Has Become My Responsibility
+      to Take Care of My Son's Sexual Needs.
+    author: purintai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703832.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 703832
+    url: /works/703832/
 ---

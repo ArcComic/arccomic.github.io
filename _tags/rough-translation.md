@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1004
+work_count: 1006
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7369,6 +7369,21 @@ works:
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
+  - title: Musuko no Seishori o Suru Koto ni Narimashita. | It Has Become My Responsibility
+      to Take Care of My Son's Sexual Needs.
+    author: purintai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703832.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 703832
+    url: /works/703832/
+  - title: Mono Kasaseru Te 1 - 3
+    author: inaka-no-keshin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704339.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704339
+    url: /works/704339/
   - title: Matsunaga-ke no Boujitsu
     author: athu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704370.jpg
