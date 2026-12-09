@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1636
+work_count: 1637
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -12117,6 +12117,16 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Follower 100-mannin Goe no Bakunyuu Gravure
+      Idol dazo? w" 4 -Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku shite
+      kite Gyaku NTR- | The Gravure Idol With A Million Followers You Dumped Is Now
+      Tempting Me With Her Juicy Big-Boobed Body, Reversing the NTR - Vol. 4'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704335.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704335
+    url: /works/704335/
   - title: Eiyabiyori Tsuki ni Utareshi Yokubou no Kase
     author: korotasuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704348.jpg

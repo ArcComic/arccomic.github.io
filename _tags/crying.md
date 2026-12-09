@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "crying"
-work_count: 47
+work_count: 48
 works:
   - title: Inbi na Doukutsu no Sono Oku de 1 | Inside the Cave of Obscenity 2022-06
       Vol.1
@@ -351,4 +351,11 @@ works:
     date: '2026-12-05'
     code: 702927
     url: /works/702927/
+  - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
+    author: ikumo-taisuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704337.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704337
+    url: /works/704337/
 ---

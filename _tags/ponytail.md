@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 313
+work_count: 314
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -2309,6 +2309,13 @@ works:
     date: '2026-12-09'
     code: 703537
     url: /works/703537/
+  - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
+    author: ikumo-taisuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704337.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704337
+    url: /works/704337/
   - title: Matsunaga-ke no Boujitsu
     author: athu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704370.jpg

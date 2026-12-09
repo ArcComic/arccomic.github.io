@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "clit stimulation"
-work_count: 54
+work_count: 55
 works:
   - title: Tanesaki Kaori (39), Musume no Kawari ni Doujin AV Debut  | Tanesaki Kaori
       (39) Makes Her Doujin AV Debut in Place of Her Daughter
@@ -412,4 +412,11 @@ works:
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
+  - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
+    author: ikumo-taisuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704337.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704337
+    url: /works/704337/
 ---

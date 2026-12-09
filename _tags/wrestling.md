@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wrestling"
-work_count: 7
+work_count: 8
 works:
   - title: Ningen Sandbag | Human Punching Bag
     author: yamahata-rian
@@ -54,4 +54,11 @@ works:
     date: '2026-12-04'
     code: 649900
     url: /works/649900/
+  - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
+    author: ikumo-taisuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704337.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704337
+    url: /works/704337/
 ---

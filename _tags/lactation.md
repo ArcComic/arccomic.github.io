@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lactation"
-work_count: 70
+work_count: 71
 works:
   - title: Torawareshi Hitomi | The captive eye
     author: kh
@@ -503,6 +503,13 @@ works:
     date: '2026-12-08'
     code: 703029
     url: /works/703029/
+  - title: 'Wife vs. Mistress: Hot Spring Edition'
+    author: mochi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704319.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704319
+    url: /works/704319/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

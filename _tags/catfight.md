@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "catfight"
-work_count: 8
+work_count: 9
 works:
   - title: LesFes Co -Candid Reporting- Vol. 001
     author: meriko
@@ -60,4 +60,11 @@ works:
     date: '2026-07-06'
     code: 661586
     url: /works/661586/
+  - title: 'Wife vs. Mistress: Hot Spring Edition'
+    author: mochi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704319.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704319
+    url: /works/704319/
 ---

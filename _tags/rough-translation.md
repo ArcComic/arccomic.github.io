@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1006
+work_count: 1008
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7377,6 +7377,23 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: 'Wife vs. Mistress: Hot Spring Edition'
+    author: mochi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704319.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704319
+    url: /works/704319/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Follower 100-mannin Goe no Bakunyuu Gravure
+      Idol dazo? w" 4 -Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku shite
+      kite Gyaku NTR- | The Gravure Idol With A Million Followers You Dumped Is Now
+      Tempting Me With Her Juicy Big-Boobed Body, Reversing the NTR - Vol. 4'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704335.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704335
+    url: /works/704335/
   - title: Mono Kasaseru Te 1 - 3
     author: inaka-no-keshin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704339.jpg

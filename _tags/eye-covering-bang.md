@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "eye-covering bang"
-work_count: 145
+work_count: 146
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -1103,4 +1103,11 @@ works:
     date: '2026-12-07'
     code: 703642
     url: /works/703642/
+  - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
+    author: ikumo-taisuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704337.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704337
+    url: /works/704337/
 ---
