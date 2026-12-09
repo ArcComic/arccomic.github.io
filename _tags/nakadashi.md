@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1443
+work_count: 1445
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2454,6 +2454,13 @@ works:
     date: '2026-09-12'
     code: 524436
     url: /works/524436/
+  - title: Tsugunai Tsuma 2
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526025.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 526025
+    url: /works/526025/
   - title: Mesu no Ie - Married Woman's House ~Tsuma wa Midare Ubawareru~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526431.jpg
@@ -10711,6 +10718,13 @@ works:
     date: '2026-12-07'
     code: 703527
     url: /works/703527/
+  - title: Scandal Out ~Kono Gossip Hou ni wa 'Ura' ga Aru~
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703537.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 703537
+    url: /works/703537/
   - title: Ame ga Furu Yoru ni dake Gimai o Daku Hanashi | A STORY ABOUT EMBRACING MY
       STEPSISTER ONLY ON RAINY NIGHTS
     author: kotorakku

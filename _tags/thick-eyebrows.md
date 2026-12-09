@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "thick eyebrows"
-work_count: 18
+work_count: 19
 works:
   - title: Osananajimi wa Owari｜End of a Childhood Friendship
     author: henkuma
@@ -138,4 +138,11 @@ works:
     date: '2026-12-03'
     code: 702670
     url: /works/702670/
+  - title: Obenkyou Shiyou | Let's Study
+    author: malcorond
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703501.jpg
+    rating: 0.0
+    date: '2026-12-08'
+    code: 703501
+    url: /works/703501/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "muscle"
-work_count: 215
+work_count: 216
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1614,6 +1614,13 @@ works:
     date: '2026-12-07'
     code: 703508
     url: /works/703508/
+  - title: Scandal Out ~Kono Gossip Hou ni wa 'Ura' ga Aru~
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703537.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 703537
+    url: /works/703537/
   - title: Ichinengo, Ore no Ko o Haramu Imouto no Kiroku. 4
     author: hyocorou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703642.jpg

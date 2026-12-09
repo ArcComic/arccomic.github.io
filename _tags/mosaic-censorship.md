@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 546
+work_count: 548
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1009,6 +1009,13 @@ works:
     date: '2026-08-18'
     code: 508818
     url: /works/508818/
+  - title: Ranbou Oji-san 2 | Rough Uncle Vol.2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/510210.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 510210
+    url: /works/510210/
   - title: Kekkon Majika no Misoji OL , Deisui Shite Kitaku go Soku Sex Shita Aite wa
       Rinjin Deshita!? 1 | A 30 year old Office Lady on the verge of Marriage comes
       Home Intoxicated, and has Sex with her Neighbor! 1
@@ -1145,6 +1152,13 @@ works:
     date: '2026-04-23'
     code: 526024
     url: /works/526024/
+  - title: Tsugunai Tsuma 2
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526025.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 526025
+    url: /works/526025/
   - title: Tsugunai Tsuma 5
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526028.jpg

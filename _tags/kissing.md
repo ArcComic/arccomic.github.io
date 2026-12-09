@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 696
+work_count: 698
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -794,6 +794,13 @@ works:
     date: '2026-08-20'
     code: 510022
     url: /works/510022/
+  - title: Ranbou Oji-san 2 | Rough Uncle Vol.2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/510210.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 510210
+    url: /works/510210/
   - title: Katei Kyoushi no Yuuwaku Sex "Gomu... Nakunaru made Tsukaou ne" 1 | My Private
       Tutor's Tempting Sex - "Let's Do It To Our Hearts' Content Until We Run Out Of
       Condoms" 1
@@ -5214,6 +5221,13 @@ works:
     date: '2026-12-08'
     code: 703524
     url: /works/703524/
+  - title: Scandal Out ~Kono Gossip Hou ni wa 'Ura' ga Aru~
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703537.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 703537
+    url: /works/703537/
   - title: COMIC HOTMILK 2027-01
     author: eb110ss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg

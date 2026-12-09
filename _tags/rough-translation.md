@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 999
+work_count: 1001
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -109,6 +109,13 @@ works:
     date: '2026-03-03'
     code: 509474
     url: /works/509474/
+  - title: Ranbou Oji-san 2 | Rough Uncle Vol.2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/510210.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 510210
+    url: /works/510210/
   - title: Nonke datta Kanojo ga Futanari Shinyuu ni NTR made | My Girlfriend and Her
       Best Friend Who NTR'd Me
     author: kuroshiba-suko
@@ -7334,6 +7341,13 @@ works:
     date: '2026-12-07'
     code: 703527
     url: /works/703527/
+  - title: Scandal Out ~Kono Gossip Hou ni wa 'Ura' ga Aru~
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703537.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 703537
+    url: /works/703537/
   - title: COMIC HOTMILK 2027-01
     author: eb110ss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2733
+work_count: 2736
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4223,6 +4223,13 @@ works:
     date: '2026-11-06'
     code: 510101
     url: /works/510101/
+  - title: Ranbou Oji-san 2 | Rough Uncle Vol.2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/510210.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 510210
+    url: /works/510210/
   - title: Watashi de Sukkiri Sasechaina ~Hatsukoi Aite ni Tsurareru Ore~
     author: ishikarian
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/510698.jpg
@@ -4726,6 +4733,13 @@ works:
     date: '2026-04-23'
     code: 526024
     url: /works/526024/
+  - title: Tsugunai Tsuma 2
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526025.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 526025
+    url: /works/526025/
   - title: Tsugunai Tsuma 3
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526026.jpg
@@ -20082,6 +20096,13 @@ works:
     date: '2026-12-07'
     code: 703527
     url: /works/703527/
+  - title: Scandal Out ~Kono Gossip Hou ni wa 'Ura' ga Aru~
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703537.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 703537
+    url: /works/703537/
   - title: COMIC HOTMILK 2027-01
     author: eb110ss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703559.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ren suru"
-work_count: 8
+work_count: 9
 works:
   - title: Inma Toubatsu Daisakusen Final I
     author: ren-suru
@@ -17,6 +17,13 @@ works:
     date: '2026-04-23'
     code: 526024
     url: /works/526024/
+  - title: Tsugunai Tsuma 2
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526025.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 526025
+    url: /works/526025/
   - title: Tsugunai Tsuma 3
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526026.jpg

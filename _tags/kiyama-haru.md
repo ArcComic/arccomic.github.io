@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kiyama haru"
-work_count: 7
+work_count: 8
 works:
   - title: BariCare Kaa-san ga DQN ni Netorareta Vol.1
     author: unknown
@@ -10,6 +10,13 @@ works:
     date: '2026-09-17'
     code: 470682
     url: /works/470682/
+  - title: Ranbou Oji-san 2 | Rough Uncle Vol.2
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/510210.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 510210
+    url: /works/510210/
   - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
     author: kiyama-haru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg

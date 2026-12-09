@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gokkun"
-work_count: 133
+work_count: 134
 works:
   - title: Virgin Chauwa! | I'm No Virgin!
     author: herio
@@ -1012,4 +1012,11 @@ works:
     date: '2026-12-08'
     code: 703524
     url: /works/703524/
+  - title: Scandal Out ~Kono Gossip Hou ni wa 'Ura' ga Aru~
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703537.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 703537
+    url: /works/703537/
 ---
