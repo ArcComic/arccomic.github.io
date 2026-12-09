@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 548
+work_count: 549
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -4058,6 +4058,14 @@ works:
     date: '2026-12-08'
     code: 703507
     url: /works/703507/
+  - title: Celeb de Takabisha na Ijimekko no Mama o Netoru Hanashi | A Story About Stealing
+      the Mother of a Spoiled Celebrity Bully
+    author: kiyama-haru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703517.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 703517
+    url: /works/703517/
   - title: Celeb de Takabisha na Ijimekko no Mama o Netoru Hanashi 2 | A Story About
       Stealing the Mother of a Spoiled Celebrity Bully 2
     author: kiyama-haru

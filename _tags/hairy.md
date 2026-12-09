@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 559
+work_count: 560
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -4098,6 +4098,13 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
+  - title: Boku no Kangaeta Saikyou no Shuugakuryokou
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703410.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 703410
+    url: /works/703410/
   - title: Tsuma ga Ossan ni Netorareta Hanashi || The Story of How My Wife Was Stolen
       by an old man
     author: tatsuwaipu

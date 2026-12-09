@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 622
+work_count: 623
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -546,6 +546,13 @@ works:
     date: '2026-09-23'
     code: 402019
     url: /works/402019/
+  - title: Taninbou ni Aegu Tsuma 3
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/404767.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 404767
+    url: /works/404767/
   - title: Watashito Iikoto Shiyo? | Will You Have Sex With Me?
     author: asagi-ryu-amano-miki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/408137.jpg

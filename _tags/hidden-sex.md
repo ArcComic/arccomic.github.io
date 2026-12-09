@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hidden sex"
-work_count: 158
+work_count: 159
 works:
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi
@@ -1158,6 +1158,13 @@ works:
     date: '2026-12-05'
     code: 703033
     url: /works/703033/
+  - title: Boku no Kangaeta Saikyou no Shuugakuryokou
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703410.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 703410
+    url: /works/703410/
   - title: Do-M Nagachichi Gal ga Ippouteki ni Gohoushi Shite Kita Hanashi | The Big-Chested
       Submissive Gyaru Who Came to Serve One-Sidedly
     author: ichika-to-umi

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 309
+work_count: 311
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -223,6 +223,13 @@ works:
     date: '2026-11-20'
     code: 398240
     url: /works/398240/
+  - title: Taninbou ni Aegu Tsuma 3
+    author: gunsryu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/404767.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 404767
+    url: /works/404767/
   - title: 'Misunderstanding Love Hotel Netorare [Arakure] & Kimi no na wa: After Story
       - Mitsuha ~Netorare~'
     author: arakure
@@ -2274,6 +2281,13 @@ works:
     date: '2026-12-05'
     code: 702927
     url: /works/702927/
+  - title: Boku no Kangaeta Saikyou no Shuugakuryokou
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703410.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 703410
+    url: /works/703410/
   - title: Motto Mawashite Ura Kairanban Ch. 1-7
     author: yano-toshinori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703511.jpg
