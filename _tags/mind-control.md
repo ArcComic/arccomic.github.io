@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mind control"
-work_count: 110
+work_count: 112
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -522,6 +522,13 @@ works:
     date: '2026-08-18'
     code: 673561
     url: /works/673561/
+  - title: Even If Love Is Blind...!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674850.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 674850
+    url: /works/674850/
   - title: Seiso Celeb na Hitozuma no Honshou o Saimin de Mezame Sasete Mitara Hametsu
       Ganbou Mochi no Inran Bitch Datta | When I used hypnosis to awaken the true nature
       of a chaste, upper-class housewife...She turned out to be a self- destructive,
@@ -717,6 +724,13 @@ works:
     date: '2026-10-15'
     code: 687667
     url: /works/687667/
+  - title: Ningen Sousa RemoCon 4 | Human Remote Control 4
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/687747.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 687747
+    url: /works/687747/
   - title: Ero Situ Jidou Seisei Appli de Juujitsu no Ero SuppoLife | Enhance your erotic
       life with an app that auto-generates erotic scenarios.
     author: mangetsu-wasabi

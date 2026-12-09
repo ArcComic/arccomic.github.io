@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "twintails"
-work_count: 214
+work_count: 215
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -961,6 +961,13 @@ works:
     date: '2026-08-22'
     code: 674830
     url: /works/674830/
+  - title: Even If Love Is Blind...!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674850.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 674850
+    url: /works/674850/
   - title: 'Katechou! #1'
     author: shinkaida-tetsuyarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674974.jpg

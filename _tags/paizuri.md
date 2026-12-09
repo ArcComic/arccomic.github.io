@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 431
+work_count: 432
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -609,6 +609,13 @@ works:
     date: '2026-09-12'
     code: 524436
     url: /works/524436/
+  - title: Tsugunai Tsuma 6 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526029.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 526029
+    url: /works/526029/
   - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
     author: kiyama-haru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg

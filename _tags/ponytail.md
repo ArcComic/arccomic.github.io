@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 311
+work_count: 312
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -1463,6 +1463,13 @@ works:
     date: '2026-08-21'
     code: 674569
     url: /works/674569/
+  - title: Even If Love Is Blind...!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674850.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 674850
+    url: /works/674850/
   - title: Single Mother Aoki-san no Kakeijutsu｜Single Mother Aoki-san's Budgeting Hacks
     author: fujinoe13b
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674927.jpg

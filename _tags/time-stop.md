@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "time stop"
-work_count: 4
+work_count: 5
 works:
   - title: Kono Smapho Appli de Sex wa Risouka Sareru! ~Kozakura Kumaneko Full Color
       Sakuhinshuu~
@@ -25,6 +25,13 @@ works:
     date: '2026-04-30'
     code: 615835
     url: /works/615835/
+  - title: Ningen Sousa RemoCon 4 | Human Remote Control 4
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/687747.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 687747
+    url: /works/687747/
   - title: 'Jikan Teishi! Akuyou Chuui | Time Stop! Caution: Misuse♡'
     author: ya-ki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/701877.jpg

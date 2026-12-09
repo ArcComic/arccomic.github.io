@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 434
+work_count: 436
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1996,6 +1996,13 @@ works:
     date: '2026-08-21'
     code: 674719
     url: /works/674719/
+  - title: Even If Love Is Blind...!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674850.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 674850
+    url: /works/674850/
   - title: Chibikko Nurunuru Harem Seikatsu
     author: ippon-lolicon-trap
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674984.jpg
@@ -2711,6 +2718,13 @@ works:
     date: '2026-10-15'
     code: 687667
     url: /works/687667/
+  - title: Ningen Sousa RemoCon 4 | Human Remote Control 4
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/687747.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 687747
+    url: /works/687747/
   - title: Mesu no Ie III ~Oyako wa Midare Aisareru~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/687781.jpg

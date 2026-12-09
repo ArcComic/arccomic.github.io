@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 188
+work_count: 189
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -949,6 +949,13 @@ works:
     date: '2026-08-22'
     code: 674830
     url: /works/674830/
+  - title: Even If Love Is Blind...!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674850.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 674850
+    url: /works/674850/
   - title: Toshokan demo Kossori Nakadashi sasete Kureru Classmate no Kuroi-san
     author: hiyashi-makura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/675691.jpg

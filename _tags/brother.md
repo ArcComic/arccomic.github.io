@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "brother"
-work_count: 16
+work_count: 17
 works:
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
@@ -119,6 +119,13 @@ works:
     date: '2026-09-17'
     code: 681687
     url: /works/681687/
+  - title: Ningen Sousa RemoCon 4 | Human Remote Control 4
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/687747.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 687747
+    url: /works/687747/
   - title: Sukisuki Onii-chan Imouto to Ecchi -Asadachi Onii-chan no Ochinchin o Shirabete
       Icha Love-
     author: nekonume

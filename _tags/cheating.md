@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 623
+work_count: 625
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1303,6 +1303,13 @@ works:
     date: '2026-12-07'
     code: 526028
     url: /works/526028/
+  - title: Tsugunai Tsuma 6 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526029.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 526029
+    url: /works/526029/
   - title: Tsugunai Tsuma Bangaihen
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526032.jpg
@@ -3403,6 +3410,13 @@ works:
     date: '2026-08-21'
     code: 674702
     url: /works/674702/
+  - title: Even If Love Is Blind...!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674850.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 674850
+    url: /works/674850/
   - title: Seiso Celeb na Hitozuma no Honshou o Saimin de Mezame Sasete Mitara Hametsu
       Ganbou Mochi no Inran Bitch Datta | When I used hypnosis to awaken the true nature
       of a chaste, upper-class housewife...She turned out to be a self- destructive,

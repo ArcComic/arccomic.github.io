@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2649
+work_count: 2652
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4650,6 +4650,13 @@ works:
     date: '2026-12-07'
     code: 526028
     url: /works/526028/
+  - title: Tsugunai Tsuma 6 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
+    author: ren-suru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526029.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 526029
+    url: /works/526029/
   - title: Tsugunai Tsuma 7
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526030.jpg
@@ -13658,6 +13665,13 @@ works:
     date: '2026-08-22'
     code: 674830
     url: /works/674830/
+  - title: Even If Love Is Blind...!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674850.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 674850
+    url: /works/674850/
   - title: Mayu dake no Mono ni...
     author: tomekichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/674866.jpg
@@ -17114,6 +17128,13 @@ works:
     date: '2026-10-15'
     code: 687740
     url: /works/687740/
+  - title: Ningen Sousa RemoCon 4 | Human Remote Control 4
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/687747.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 687747
+    url: /works/687747/
   - title: Jitsu wa Mutsuri Kyudo-bu no Senpai ga Ore ni Dake Ecchi o Shikakete Kuru!
       | Turns Out the Seemingly Reserved Kyudo Club Senpai Only Wants to Have Sex with
       Me

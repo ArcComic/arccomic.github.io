@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "ren-suru"
-work_count: 9
+work_count: 10
 works:
   - title: Inma Toubatsu Daisakusen Final I
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/493085.jpg
@@ -39,6 +39,12 @@ works:
     date: '2026-12-07'
     code: 526028
     url: /works/526028/
+  - title: Tsugunai Tsuma 6 ~Otto no Tsumi o Karada de Tsugunau Hitozuma~
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526029.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 526029
+    url: /works/526029/
   - title: Tsugunai Tsuma 7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526030.jpg
     rating: 0.0
