@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1633
+work_count: 1635
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -12109,6 +12109,20 @@ works:
     date: '2026-12-08'
     code: 703682
     url: /works/703682/
+  - title: Eiyabiyori Tsuki ni Utareshi Yokubou no Kase
+    author: korotasuke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704348.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704348
+    url: /works/704348/
+  - title: Matsunaga-ke no Boujitsu
+    author: athu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704370.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704370
+    url: /works/704370/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

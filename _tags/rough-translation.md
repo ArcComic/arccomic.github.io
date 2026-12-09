@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1003
+work_count: 1004
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7369,4 +7369,11 @@ works:
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
+  - title: Matsunaga-ke no Boujitsu
+    author: athu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704370.jpg
+    rating: 0.0
+    date: '2026-12-09'
+    code: 704370
+    url: /works/704370/
 ---
