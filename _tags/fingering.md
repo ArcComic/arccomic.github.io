@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fingering"
-work_count: 357
+work_count: 359
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2656,6 +2656,20 @@ works:
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
+  - title: Junai Strategy - pure love strategy
+    author: homunculus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704282.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704282
+    url: /works/704282/
+  - title: Real no Watashi ni SuperCha Shite! | Superchat the Real Me!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704297.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704297
+    url: /works/704297/
   - title: 'Wife vs. Mistress: Hot Spring Edition'
     author: mochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704319.jpg

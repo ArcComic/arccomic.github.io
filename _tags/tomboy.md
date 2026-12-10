@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tomboy"
-work_count: 108
+work_count: 109
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -813,4 +813,11 @@ works:
     date: '2026-12-08'
     code: 703501
     url: /works/703501/
+  - title: Junai Strategy - pure love strategy
+    author: homunculus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704282.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704282
+    url: /works/704282/
 ---

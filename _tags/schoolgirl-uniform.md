@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 588
+work_count: 590
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4351,6 +4351,13 @@ works:
     date: '2026-12-07'
     code: 703642
     url: /works/703642/
+  - title: Junai Strategy - pure love strategy
+    author: homunculus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704282.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704282
+    url: /works/704282/
   - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
       Be Corrupted by an Otaku Like This...”'
     author: zeroyama
@@ -4359,6 +4366,13 @@ works:
     date: '2026-12-09'
     code: 704296
     url: /works/704296/
+  - title: Real no Watashi ni SuperCha Shite! | Superchat the Real Me!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704297.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704297
+    url: /works/704297/
   - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
     author: ikumo-taisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704337.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1009
+work_count: 1011
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -5302,6 +5302,14 @@ works:
     date: '2026-11-22'
     code: 682782
     url: /works/682782/
+  - title: Babangida Yanagida] Kiseki no Hana wa Enmu Tomo ni Kiete Yuku Zenpen | The
+      Miracle Flower Fades Away with an Alluring Dream — Part 1
+    author: babangida-yanagida
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682784.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 682784
+    url: /works/682784/
   - title: Toshiue Onee-san no Oshioki. ...de Iku!!
     author: technician
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682790.jpg
@@ -7377,6 +7385,13 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: Junai Strategy - pure love strategy
+    author: homunculus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704282.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704282
+    url: /works/704282/
   - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
       Be Corrupted by an Otaku Like This...”'
     author: zeroyama

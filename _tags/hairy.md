@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 563
+work_count: 564
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -4156,6 +4156,13 @@ works:
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
+  - title: Junai Strategy - pure love strategy
+    author: homunculus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704282.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704282
+    url: /works/704282/
   - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
     author: ikumo-taisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704337.jpg

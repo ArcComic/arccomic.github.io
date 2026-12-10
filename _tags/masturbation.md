@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 277
+work_count: 278
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -2067,4 +2067,11 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: Junai Strategy - pure love strategy
+    author: homunculus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704282.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704282
+    url: /works/704282/
 ---

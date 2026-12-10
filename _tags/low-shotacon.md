@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "low shotacon"
-work_count: 10
+work_count: 11
 works:
   - title: Komorebi no Ori
     author: hitoi
@@ -75,4 +75,11 @@ works:
     date: '2026-11-30'
     code: 701590
     url: /works/701590/
+  - title: Junai Strategy - pure love strategy
+    author: homunculus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704282.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704282
+    url: /works/704282/
 ---

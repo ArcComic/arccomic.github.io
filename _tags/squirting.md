@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 291
+work_count: 292
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2169,6 +2169,13 @@ works:
     date: '2026-12-09'
     code: 704296
     url: /works/704296/
+  - title: Real no Watashi ni SuperCha Shite! | Superchat the Real Me!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704297.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704297
+    url: /works/704297/
   - title: 'Wife vs. Mistress: Hot Spring Edition'
     author: mochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704319.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "scanmark"
-work_count: 321
+work_count: 323
 works:
   - title: NTR Anniversary + ) [Syukurin] Mitsuha ~Netorare~ (Kimi no Na wa.) [English]
       [Colorized] by Mikaku
@@ -1857,6 +1857,14 @@ works:
     date: '2026-11-22'
     code: 682782
     url: /works/682782/
+  - title: Babangida Yanagida] Kiseki no Hana wa Enmu Tomo ni Kiete Yuku Zenpen | The
+      Miracle Flower Fades Away with an Alluring Dream — Part 1
+    author: babangida-yanagida
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682784.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 682784
+    url: /works/682784/
   - title: Toshiue Onee-san no Oshioki. ...de Iku!!
     author: technician
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682790.jpg
@@ -2331,4 +2339,11 @@ works:
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
+  - title: Junai Strategy - pure love strategy
+    author: homunculus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704282.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704282
+    url: /works/704282/
 ---

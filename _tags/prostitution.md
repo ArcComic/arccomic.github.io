@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "prostitution"
-work_count: 132
+work_count: 133
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -972,6 +972,13 @@ works:
     date: '2026-12-05'
     code: 702757
     url: /works/702757/
+  - title: Real no Watashi ni SuperCha Shite! | Superchat the Real Me!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704297.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704297
+    url: /works/704297/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

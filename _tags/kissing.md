@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 702
+work_count: 704
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -5258,6 +5258,13 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: Junai Strategy - pure love strategy
+    author: homunculus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704282.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704282
+    url: /works/704282/
   - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
       Be Corrupted by an Otaku Like This...”'
     author: zeroyama
@@ -5266,6 +5273,13 @@ works:
     date: '2026-12-09'
     code: 704296
     url: /works/704296/
+  - title: Real no Watashi ni SuperCha Shite! | Superchat the Real Me!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704297.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704297
+    url: /works/704297/
   - title: 'Wife vs. Mistress: Hot Spring Edition'
     author: mochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704319.jpg
