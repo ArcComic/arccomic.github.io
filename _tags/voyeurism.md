@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "voyeurism"
-work_count: 98
+work_count: 99
 works:
   - title: Tsutomesaki no Musume-san o Oishiku Itadaku Hon Minshuku Hen
     author: aya
@@ -724,4 +724,11 @@ works:
     date: '2026-11-29'
     code: 701336
     url: /works/701336/
+  - title: Otomarikai wa Tanoshii na
+    author: toshiue-onee-san-tengoku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704671
+    url: /works/704671/
 ---

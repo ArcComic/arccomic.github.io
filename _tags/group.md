@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 437
+work_count: 438
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3215,4 +3215,11 @@ works:
     date: '2026-12-10'
     code: 704282
     url: /works/704282/
+  - title: Onna to Futanari no Gakuen 3 Tennis-bu to Suiei-bu
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704695.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704695
+    url: /works/704695/
 ---

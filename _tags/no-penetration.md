@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "no penetration"
-work_count: 63
+work_count: 64
 works:
   - title: Watashi-tachi no Seikoui Tokubetsu Jisshuu -Zengi Hen-
     author: guglielmo
@@ -458,4 +458,11 @@ works:
     date: '2026-11-17'
     code: 697834
     url: /works/697834/
+  - title: Bokura no Libido - CHAPTER 1-17
+    author: itsumoto-roi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704682.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704682
+    url: /works/704682/
 ---

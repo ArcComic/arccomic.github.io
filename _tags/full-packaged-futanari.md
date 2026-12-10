@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full-packaged futanari"
-work_count: 14
+work_count: 15
 works:
   - title: Shojo Gal, Futanari Ojou-sama no Onaho ni Naru | Virgin Gal who Becomes a
       Pocket Pussy for a Futanari Young Lady
@@ -108,4 +108,11 @@ works:
     date: '2026-11-09'
     code: 694781
     url: /works/694781/
+  - title: Onna to Futanari no Gakuen 3 Tennis-bu to Suiei-bu
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704695.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704695
+    url: /works/704695/
 ---

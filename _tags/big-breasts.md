@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1912
+work_count: 1915
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -14165,6 +14165,27 @@ works:
     date: '2026-12-09'
     code: 704348
     url: /works/704348/
+  - title: Otomarikai wa Tanoshii na
+    author: toshiue-onee-san-tengoku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704671
+    url: /works/704671/
+  - title: Bokura no Libido - CHAPTER 1-17
+    author: itsumoto-roi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704682.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704682
+    url: /works/704682/
+  - title: Onna to Futanari no Gakuen 3 Tennis-bu to Suiei-bu
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704695.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704695
+    url: /works/704695/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "low lolicon"
-work_count: 5
+work_count: 6
 works:
   - title: Bunkasai de Danjoshuudan Irekawari!! | A group of boys and girls switch places
       at the school festival!!
@@ -39,4 +39,11 @@ works:
     date: '2026-12-10'
     code: 704282
     url: /works/704282/
+  - title: Bokura no Libido - CHAPTER 1-17
+    author: itsumoto-roi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704682.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704682
+    url: /works/704682/
 ---

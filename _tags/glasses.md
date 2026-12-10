@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 442
+work_count: 443
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -3245,6 +3245,13 @@ works:
     date: '2026-12-10'
     code: 704282
     url: /works/704282/
+  - title: Otomarikai wa Tanoshii na
+    author: toshiue-onee-san-tengoku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704671
+    url: /works/704671/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

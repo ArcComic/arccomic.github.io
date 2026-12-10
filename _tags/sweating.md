@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 288
+work_count: 289
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -2157,4 +2157,11 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: Otomarikai wa Tanoshii na
+    author: toshiue-onee-san-tengoku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704671
+    url: /works/704671/
 ---

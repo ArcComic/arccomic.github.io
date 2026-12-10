@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bathing room"
-work_count: 52
+work_count: 53
 works:
   - title: Homestay-chu no Doitsu Musume ga Issho ni Furo ni Haitte Kuru Wake | The
       Reason Why a German Girl Takes a Bath Together With Me on Her Homestay
@@ -399,4 +399,11 @@ works:
     date: '2026-12-08'
     code: 703512
     url: /works/703512/
+  - title: Otomarikai wa Tanoshii na
+    author: toshiue-onee-san-tengoku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704671
+    url: /works/704671/
 ---
