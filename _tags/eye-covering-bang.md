@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "eye-covering bang"
-work_count: 147
+work_count: 148
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -1110,6 +1110,13 @@ works:
     date: '2026-12-09'
     code: 704337
     url: /works/704337/
+  - title: Fudeoroshi no Gishiki no Aite wa Hatsukoi Toshiue Onee-san
+    author: sodebeam
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704560.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704560
+    url: /works/704560/
   - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
     author: shomu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg

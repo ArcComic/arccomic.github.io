@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "eyemask"
-work_count: 2
+work_count: 3
 works:
   - title: Wari no Ii Beit Nante Sonzai Shinai | This job was too good to be true
     author: hikitogu
@@ -17,4 +17,11 @@ works:
     date: '2026-10-28'
     code: 691651
     url: /works/691651/
+  - title: Makumo no Yakata ~Hentai Bijotachi no Shitsuyouna Kangei~
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704608.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704608
+    url: /works/704608/
 ---

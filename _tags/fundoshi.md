@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fundoshi"
-work_count: 5
+work_count: 6
 works:
   - title: CHOCO x LOVE
     author: highlow
@@ -40,4 +40,11 @@ works:
     date: '2026-11-30'
     code: 701406
     url: /works/701406/
+  - title: Fudeoroshi no Gishiki no Aite wa Hatsukoi Toshiue Onee-san
+    author: sodebeam
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704560.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704560
+    url: /works/704560/
 ---

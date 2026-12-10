@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bdsm"
-work_count: 28
+work_count: 29
 works:
   - title: Wakazuma Kyousei Zecchou Jigoku | Young Wife’s Forced Orgasm Hell
     author: bloiler-yachou
@@ -214,4 +214,11 @@ works:
     date: '2026-11-21'
     code: 698640
     url: /works/698640/
+  - title: Makumo no Yakata ~Hentai Bijotachi no Shitsuyouna Kangei~
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704608.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704608
+    url: /works/704608/
 ---

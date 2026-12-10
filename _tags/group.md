@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 438
+work_count: 440
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3215,6 +3215,23 @@ works:
     date: '2026-12-10'
     code: 704282
     url: /works/704282/
+  - title: EroPay ~Shoushika Taisaku de Ore o Muramura Sasete kuru Gal-tachi to Gaman
+      Genkai Icha Love Sei Hame SEX~ | EroPay ~The Gal Gang Who Makes Me Thrill As Part
+      of the Declining-Birthrate Countermeasure, And Icha-Love Raw-Sex At My Limit of
+      Restraint~
+    author: harigane-shinshi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704336.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704336
+    url: /works/704336/
+  - title: Makumo no Yakata ~Hentai Bijotachi no Shitsuyouna Kangei~
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704608.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704608
+    url: /works/704608/
   - title: Onna to Futanari no Gakuen 3 Tennis-bu to Suiei-bu
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704695.jpg

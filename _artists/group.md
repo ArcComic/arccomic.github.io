@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "group"
-work_count: 63
+work_count: 64
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -399,6 +399,12 @@ works:
     date: '2026-12-08'
     code: 703682
     url: /works/703682/
+  - title: Makumo no Yakata ~Hentai Bijotachi no Shitsuyouna Kangei~
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704608.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704608
+    url: /works/704608/
   - title: Onna to Futanari no Gakuen 3 Tennis-bu to Suiei-bu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704695.jpg
     rating: 0.0

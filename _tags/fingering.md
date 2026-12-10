@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fingering"
-work_count: 361
+work_count: 363
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2677,6 +2677,16 @@ works:
     date: '2026-12-09'
     code: 704319
     url: /works/704319/
+  - title: EroPay ~Shoushika Taisaku de Ore o Muramura Sasete kuru Gal-tachi to Gaman
+      Genkai Icha Love Sei Hame SEX~ | EroPay ~The Gal Gang Who Makes Me Thrill As Part
+      of the Declining-Birthrate Countermeasure, And Icha-Love Raw-Sex At My Limit of
+      Restraint~
+    author: harigane-shinshi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704336.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704336
+    url: /works/704336/
   - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
     author: ikumo-taisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704337.jpg
@@ -2684,6 +2694,13 @@ works:
     date: '2026-12-09'
     code: 704337
     url: /works/704337/
+  - title: Makumo no Yakata ~Hentai Bijotachi no Shitsuyouna Kangei~
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704608.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704608
+    url: /works/704608/
   - title: Bokura no Libido - CHAPTER 1-17
     author: itsumoto-roi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704682.jpg

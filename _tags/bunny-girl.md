@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bunny girl"
-work_count: 64
+work_count: 65
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -477,6 +477,16 @@ works:
     date: '2026-12-07'
     code: 703508
     url: /works/703508/
+  - title: EroPay ~Shoushika Taisaku de Ore o Muramura Sasete kuru Gal-tachi to Gaman
+      Genkai Icha Love Sei Hame SEX~ | EroPay ~The Gal Gang Who Makes Me Thrill As Part
+      of the Declining-Birthrate Countermeasure, And Icha-Love Raw-Sex At My Limit of
+      Restraint~
+    author: harigane-shinshi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704336.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704336
+    url: /works/704336/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

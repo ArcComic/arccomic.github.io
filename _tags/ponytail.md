@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 317
+work_count: 318
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -2324,6 +2324,16 @@ works:
     date: '2026-12-10'
     code: 704282
     url: /works/704282/
+  - title: EroPay ~Shoushika Taisaku de Ore o Muramura Sasete kuru Gal-tachi to Gaman
+      Genkai Icha Love Sei Hame SEX~ | EroPay ~The Gal Gang Who Makes Me Thrill As Part
+      of the Declining-Birthrate Countermeasure, And Icha-Love Raw-Sex At My Limit of
+      Restraint~
+    author: harigane-shinshi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704336.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704336
+    url: /works/704336/
   - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
     author: ikumo-taisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704337.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "school gym uniform"
-work_count: 20
+work_count: 21
 works:
   - title: Namaiki TS Yankee ga Zetsurin Taiiku Kyoushi no Onaho ni natte Akume Shiofuki
       Mesu Ochi Ninshin! [TS Delinquent becomes a gym teacher's onahole and Cums ❤ Squirts
@@ -153,4 +153,14 @@ works:
     date: '2026-11-28'
     code: 700827
     url: /works/700827/
+  - title: EroPay ~Shoushika Taisaku de Ore o Muramura Sasete kuru Gal-tachi to Gaman
+      Genkai Icha Love Sei Hame SEX~ | EroPay ~The Gal Gang Who Makes Me Thrill As Part
+      of the Declining-Birthrate Countermeasure, And Icha-Love Raw-Sex At My Limit of
+      Restraint~
+    author: harigane-shinshi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704336.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704336
+    url: /works/704336/
 ---
