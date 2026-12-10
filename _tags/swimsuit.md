@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 152
+work_count: 153
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -1146,6 +1146,13 @@ works:
     date: '2026-12-08'
     code: 703304
     url: /works/703304/
+  - title: Make Heroine demo Niowasetai! | Even a Losing Heroine Wants to Drop Hints!
+    author: fujima-takuya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704638.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704638
+    url: /works/704638/
   - title: Onna to Futanari no Gakuen 3 Tennis-bu to Suiei-bu
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704695.jpg

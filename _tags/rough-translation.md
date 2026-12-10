@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1013
+work_count: 1015
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7431,6 +7431,20 @@ works:
     date: '2026-12-09'
     code: 704370
     url: /works/704370/
+  - title: Make Heroine demo Niowasetai! | Even a Losing Heroine Wants to Drop Hints!
+    author: fujima-takuya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704638.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704638
+    url: /works/704638/
+  - title: Oni no Yome
+    author: ponfaz
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704670.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704670
+    url: /works/704670/
   - title: Otomarikai wa Tanoshii na
     author: toshiue-onee-san-tengoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg

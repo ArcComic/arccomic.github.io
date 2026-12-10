@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1642
+work_count: 1643
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -12171,6 +12171,15 @@ works:
     date: '2026-12-09'
     code: 704370
     url: /works/704370/
+  - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito to Kuruma de H
+      na Date o Tanoshinda Hanashi ~Dakara Boku wa Katei Kyoushi o Yameta If 2~ | If
+      I Let Her Ruin My Life 2
+    author: kindatsu-qal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704639.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704639
+    url: /works/704639/
   - title: Otomarikai wa Tanoshii na
     author: toshiue-onee-san-tengoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
