@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gokkun"
-work_count: 138
+work_count: 139
 works:
   - title: Virgin Chauwa! | I'm No Virgin!
     author: herio
@@ -1053,4 +1053,11 @@ works:
     date: '2026-12-10'
     code: 704639
     url: /works/704639/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
 ---

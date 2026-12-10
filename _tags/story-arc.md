@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story arc"
-work_count: 321
+work_count: 322
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2363,6 +2363,13 @@ works:
     date: '2026-12-10'
     code: 704682
     url: /works/704682/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

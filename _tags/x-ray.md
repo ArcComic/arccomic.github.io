@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 624
+work_count: 625
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -4691,4 +4691,11 @@ works:
     date: '2026-12-10'
     code: 704639
     url: /works/704639/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
 ---

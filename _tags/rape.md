@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 361
+work_count: 362
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -2637,4 +2637,11 @@ works:
     date: '2026-12-08'
     code: 703682
     url: /works/703682/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
 ---

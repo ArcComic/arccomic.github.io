@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incest"
-work_count: 468
+work_count: 469
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -3430,6 +3430,13 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
   - title: Onee-chan no SM Kouza | Onee-chan's S&M Lecture
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/88750.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big ass"
-work_count: 504
+work_count: 506
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -3751,6 +3751,13 @@ works:
     date: '2026-12-09'
     code: 704337
     url: /works/704337/
+  - title: 朝チュウ | Morning kiss
+    author: karma-tatsurou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704603.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704603
+    url: /works/704603/
   - title: Otomarikai wa Tanoshii na
     author: toshiue-onee-san-tengoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
@@ -3765,6 +3772,13 @@ works:
     date: '2026-12-10'
     code: 704695
     url: /works/704695/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exposed clothing"
-work_count: 51
+work_count: 52
 works:
   - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
     author: tomohiro-kai
@@ -383,4 +383,11 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
 ---

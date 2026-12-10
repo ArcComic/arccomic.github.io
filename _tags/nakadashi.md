@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1454
+work_count: 1456
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -10794,6 +10794,13 @@ works:
     date: '2026-12-09'
     code: 704337
     url: /works/704337/
+  - title: 朝チュウ | Morning kiss
+    author: karma-tatsurou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704603.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704603
+    url: /works/704603/
   - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito to Kuruma de H
       na Date o Tanoshinda Hanashi ~Dakara Boku wa Katei Kyoushi o Yameta If 2~ | If
       I Let Her Ruin My Life 2
@@ -10810,6 +10817,13 @@ works:
     date: '2026-12-10'
     code: 704671
     url: /works/704671/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

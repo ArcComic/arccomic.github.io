@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1015
+work_count: 1018
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7400,6 +7400,13 @@ works:
     date: '2026-12-09'
     code: 704296
     url: /works/704296/
+  - title: The Murder at Yamajimi Village
+    author: kabuki-shigeyuki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704315.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704315
+    url: /works/704315/
   - title: 'Wife vs. Mistress: Hot Spring Edition'
     author: mochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704319.jpg
@@ -7431,6 +7438,13 @@ works:
     date: '2026-12-09'
     code: 704370
     url: /works/704370/
+  - title: 朝チュウ | Morning kiss
+    author: karma-tatsurou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704603.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704603
+    url: /works/704603/
   - title: Make Heroine demo Niowasetai! | Even a Losing Heroine Wants to Drop Hints!
     author: fujima-takuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704638.jpg
@@ -7459,4 +7473,11 @@ works:
     date: '2026-12-10'
     code: 704695
     url: /works/704695/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
 ---

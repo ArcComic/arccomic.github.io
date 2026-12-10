@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 289
+work_count: 291
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -2157,6 +2157,13 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: 朝チュウ | Morning kiss
+    author: karma-tatsurou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704603.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704603
+    url: /works/704603/
   - title: Otomarikai wa Tanoshii na
     author: toshiue-onee-san-tengoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
@@ -2164,4 +2171,11 @@ works:
     date: '2026-12-10'
     code: 704671
     url: /works/704671/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
 ---

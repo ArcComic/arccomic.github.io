@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kimono"
-work_count: 83
+work_count: 84
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -628,4 +628,11 @@ works:
     date: '2026-12-05'
     code: 702989
     url: /works/702989/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
 ---

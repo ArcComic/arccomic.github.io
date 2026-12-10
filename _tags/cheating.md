@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 628
+work_count: 630
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4620,6 +4620,13 @@ works:
     date: '2026-12-09'
     code: 704319
     url: /works/704319/
+  - title: 朝チュウ | Morning kiss
+    author: karma-tatsurou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704603.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704603
+    url: /works/704603/
   - title: Otomarikai wa Tanoshii na
     author: toshiue-onee-san-tengoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
@@ -4627,6 +4634,13 @@ works:
     date: '2026-12-10'
     code: 704671
     url: /works/704671/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

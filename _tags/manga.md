@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 577
+work_count: 580
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4100,6 +4100,13 @@ works:
     date: '2026-12-10'
     code: 704282
     url: /works/704282/
+  - title: The Murder at Yamajimi Village
+    author: kabuki-shigeyuki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704315.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704315
+    url: /works/704315/
   - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
     author: ikumo-taisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704337.jpg
@@ -4107,6 +4114,13 @@ works:
     date: '2026-12-09'
     code: 704337
     url: /works/704337/
+  - title: 朝チュウ | Morning kiss
+    author: karma-tatsurou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704603.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704603
+    url: /works/704603/
   - title: Oni no Yome
     author: ponfaz
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704670.jpg
@@ -4128,6 +4142,13 @@ works:
     date: '2026-12-10'
     code: 704682
     url: /works/704682/
+  - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704707
+    url: /works/704707/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg
