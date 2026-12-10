@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "business suit"
-work_count: 135
+work_count: 136
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -986,6 +986,14 @@ works:
     date: '2026-12-08'
     code: 703518
     url: /works/703518/
+  - title: Shachiku OL wa Choukyou o Kotowarenai After 3 ~Oshiri Choukyou Hen~ | The
+      Corporate Slave Office Lady Can't Refuse Training After 3 ~Butt Training Edition~
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704179.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704179
+    url: /works/704179/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

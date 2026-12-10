@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "urination"
-work_count: 77
+work_count: 78
 works:
   - title: Boku no Kazoku o Sarashimasu Ch. 3
     author: tanaka-aji
@@ -553,6 +553,14 @@ works:
     date: '2026-12-08'
     code: 703498
     url: /works/703498/
+  - title: Shachiku OL wa Choukyou o Kotowarenai After 3 ~Oshiri Choukyou Hen~ | The
+      Corporate Slave Office Lady Can't Refuse Training After 3 ~Butt Training Edition~
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704179.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704179
+    url: /works/704179/
   - title: 'Wife vs. Mistress: Hot Spring Edition'
     author: mochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704319.jpg

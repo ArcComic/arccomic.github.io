@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sex toys"
-work_count: 212
+work_count: 213
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -1550,6 +1550,14 @@ works:
     date: '2026-12-07'
     code: 703508
     url: /works/703508/
+  - title: Shachiku OL wa Choukyou o Kotowarenai After 3 ~Oshiri Choukyou Hen~ | The
+      Corporate Slave Office Lady Can't Refuse Training After 3 ~Butt Training Edition~
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704179.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704179
+    url: /works/704179/
   - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
     author: ikumo-taisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704337.jpg

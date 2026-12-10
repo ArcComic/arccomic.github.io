@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1837
+work_count: 1840
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -8282,6 +8282,13 @@ works:
     date: '2026-10-29'
     code: 662715
     url: /works/662715/
+  - title: 2026年1、2、4月更新分
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662746.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 662746
+    url: /works/662746/
   - title: Zecchou Kenchi Appli ~Nariyamanai Netorare Tsuuchi~
     author: sora-paprika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662766.jpg
@@ -13641,6 +13648,14 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: Shachiku OL wa Choukyou o Kotowarenai After 3 ~Oshiri Choukyou Hen~ | The
+      Corporate Slave Office Lady Can't Refuse Training After 3 ~Butt Training Edition~
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704179.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704179
+    url: /works/704179/
   - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
       Be Corrupted by an Otaku Like This...”'
     author: zeroyama
@@ -13704,6 +13719,13 @@ works:
     date: '2026-12-10'
     code: 704560
     url: /works/704560/
+  - title: Atsumare! Tontoko Farmers 1-11
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704562.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704562
+    url: /works/704562/
   - title: Makumo no Yakata ~Hentai Bijotachi no Shitsuyouna Kangei~
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704608.jpg

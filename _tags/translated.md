@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2677
+work_count: 2680
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -12189,6 +12189,13 @@ works:
     date: '2026-10-29'
     code: 662715
     url: /works/662715/
+  - title: 2026年1、2、4月更新分
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662746.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 662746
+    url: /works/662746/
   - title: Tonikaku Sex ga Shitai Oba-san, Ryouko | Auntie Ryouko Wants to Have Sex
       Everyday
     author: mokuzou
@@ -19570,6 +19577,14 @@ works:
     date: '2026-12-09'
     code: 703832
     url: /works/703832/
+  - title: Shachiku OL wa Choukyou o Kotowarenai After 3 ~Oshiri Choukyou Hen~ | The
+      Corporate Slave Office Lady Can't Refuse Training After 3 ~Butt Training Edition~
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704179.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704179
+    url: /works/704179/
   - title: Junai Strategy - pure love strategy
     author: homunculus
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704282.jpg
@@ -19661,6 +19676,13 @@ works:
     date: '2026-12-10'
     code: 704560
     url: /works/704560/
+  - title: Atsumare! Tontoko Farmers 1-11
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704562.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704562
+    url: /works/704562/
   - title: 朝チュウ | Morning kiss
     author: karma-tatsurou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704603.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1164
+work_count: 1166
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -8570,6 +8570,14 @@ works:
     date: '2026-12-07'
     code: 703642
     url: /works/703642/
+  - title: Shachiku OL wa Choukyou o Kotowarenai After 3 ~Oshiri Choukyou Hen~ | The
+      Corporate Slave Office Lady Can't Refuse Training After 3 ~Butt Training Edition~
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704179.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704179
+    url: /works/704179/
   - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
       Be Corrupted by an Otaku Like This...”'
     author: zeroyama
@@ -8612,6 +8620,13 @@ works:
     date: '2026-12-09'
     code: 704337
     url: /works/704337/
+  - title: Atsumare! Tontoko Farmers 1-11
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704562.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704562
+    url: /works/704562/
   - title: 朝チュウ | Morning kiss
     author: karma-tatsurou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704603.jpg

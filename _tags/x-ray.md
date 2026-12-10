@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 626
+work_count: 627
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -4692,6 +4692,13 @@ works:
     date: '2026-12-09'
     code: 704337
     url: /works/704337/
+  - title: Atsumare! Tontoko Farmers 1-11
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704562.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704562
+    url: /works/704562/
   - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito to Kuruma de H
       na Date o Tanoshinda Hanashi ~Dakara Boku wa Katei Kyoushi o Yameta If 2~ | If
       I Let Her Ruin My Life 2

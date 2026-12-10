@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "smalldom"
-work_count: 50
+work_count: 52
 works:
   - title: Isekai no Onnatachi 2.0 [English] =LWB=
     author: butachang
@@ -192,6 +192,13 @@ works:
     date: '2026-10-09'
     code: 662291
     url: /works/662291/
+  - title: 2026年1、2、4月更新分
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662746.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 662746
+    url: /works/662746/
   - title: Y-kun
     author: kireina-mochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/663130.jpg
@@ -363,6 +370,14 @@ works:
     date: '2026-11-28'
     code: 700863
     url: /works/700863/
+  - title: Shachiku OL wa Choukyou o Kotowarenai After 3 ~Oshiri Choukyou Hen~ | The
+      Corporate Slave Office Lady Can't Refuse Training After 3 ~Butt Training Edition~
+    author: shomu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704179.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704179
+    url: /works/704179/
   - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
     author: shomu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg

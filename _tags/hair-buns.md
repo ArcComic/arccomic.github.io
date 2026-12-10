@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hair buns"
-work_count: 79
+work_count: 80
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -357,6 +357,13 @@ works:
     date: '2026-07-08'
     code: 662356
     url: /works/662356/
+  - title: 2026年1、2、4月更新分
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662746.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 662746
+    url: /works/662746/
   - title: Ryuu no Gekirin
     author: p-n
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/664626.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 440
+work_count: 441
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1777,6 +1777,13 @@ works:
     date: '2026-09-19'
     code: 662706
     url: /works/662706/
+  - title: 2026年1、2、4月更新分
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662746.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 662746
+    url: /works/662746/
   - title: Natsu Loli Ism Ch. 1-4
     author: molokonomi-hiraya-nobori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/663056.jpg

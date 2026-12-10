@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "teacher"
-work_count: 156
+work_count: 157
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -722,6 +722,13 @@ works:
     date: '2026-07-09'
     code: 662658
     url: /works/662658/
+  - title: 2026年1、2、4月更新分
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662746.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 662746
+    url: /works/662746/
   - title: Y-kun
     author: kireina-mochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/663130.jpg
