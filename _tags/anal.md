@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal"
-work_count: 263
+work_count: 264
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -1782,6 +1782,13 @@ works:
     date: '2026-11-11'
     code: 695890
     url: /works/695890/
+  - title: Kaneda wa nani mo Warukunai Vol.2 | Kaneda did nothing wrong Vol.2
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696237.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 696237
+    url: /works/696237/
   - title: Shibarareta no wa Kokoro 3 ~Chijoku no Doutei~
     author: orita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696513.jpg

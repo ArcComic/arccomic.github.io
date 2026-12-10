@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "beauty mark"
-work_count: 328
+work_count: 329
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -743,6 +743,13 @@ works:
     date: '2026-09-08'
     code: 548015
     url: /works/548015/
+  - title: Yarichin JK to Hokenshitsu no Sensei
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/548793.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 548793
+    url: /works/548793/
   - title: Kanrakugai ~Neon Kagayaku Uragawa de~ 3
     author: oobayashi-mori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/549597.jpg

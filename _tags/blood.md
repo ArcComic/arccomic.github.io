@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blood"
-work_count: 6
+work_count: 7
 works:
   - title: Kono Furin wa Otto no Tame "Anata, Yurushite…." To, Netorareru Tsuma | 這場外遇是為了老公「親愛的，原諒我…」這樣說著，為老公戴綠帽的妻子
     author: korosuke
@@ -38,6 +38,13 @@ works:
     date: '2026-10-03'
     code: 685785
     url: /works/685785/
+  - title: Kaneda wa nani mo Warukunai Vol.2 | Kaneda did nothing wrong Vol.2
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696237.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 696237
+    url: /works/696237/
   - title: 'Sugar Dating Diary ~Record (1): M-chan''s First Experience XX~'
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/700225.jpg

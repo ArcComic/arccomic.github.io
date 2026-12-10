@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tall girl"
-work_count: 85
+work_count: 86
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -134,6 +134,13 @@ works:
     date: '2026-11-10'
     code: 524896
     url: /works/524896/
+  - title: Yarichin JK to Hokenshitsu no Sensei
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/548793.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 548793
+    url: /works/548793/
   - title: Seijo-sama no Jakuten | The Saintess' Weakness
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569841.jpg

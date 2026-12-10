@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "deepthroat"
-work_count: 183
+work_count: 184
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1126,6 +1126,13 @@ works:
     date: '2026-11-11'
     code: 695890
     url: /works/695890/
+  - title: Kaneda wa nani mo Warukunai Vol.2 | Kaneda did nothing wrong Vol.2
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696237.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 696237
+    url: /works/696237/
   - title: '"Sekai no Owarix" o Shiyou | Let''s have "end-of-the-world sex."'
     author: yonayona
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696362.jpg

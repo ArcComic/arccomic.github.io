@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hidden sex"
-work_count: 161
+work_count: 162
 works:
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi
@@ -1022,6 +1022,13 @@ works:
     date: '2026-11-12'
     code: 696030
     url: /works/696030/
+  - title: Kaneda wa nani mo Warukunai Vol.2 | Kaneda did nothing wrong Vol.2
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696237.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 696237
+    url: /works/696237/
   - title: I thought it was just going to be a date at home…
     author: enari
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696375.jpg

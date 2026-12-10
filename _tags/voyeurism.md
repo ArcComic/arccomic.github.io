@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "voyeurism"
-work_count: 100
+work_count: 101
 works:
   - title: Tsutomesaki no Musume-san o Oishiku Itadaku Hon Minshuku Hen
     author: aya
@@ -687,6 +687,13 @@ works:
     date: '2026-11-10'
     code: 695711
     url: /works/695711/
+  - title: Kaneda wa nani mo Warukunai Vol.2 | Kaneda did nothing wrong Vol.2
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696237.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 696237
+    url: /works/696237/
   - title: Jinkouchinou wa Namida o Nagasu. ~Shinderu Aida ni Tsuma o Netorareta Otto
       no Monogatari~｜Artificial Tears -While I Was Dead, Someone Else Claimed My Wife-
     author: technician

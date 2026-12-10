@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole dickgirl"
-work_count: 32
+work_count: 33
 works:
   - title: Tempt & Throb
     author: mushihara
@@ -78,6 +78,13 @@ works:
     date: '2026-10-02'
     code: 545591
     url: /works/545591/
+  - title: Yarichin JK to Hokenshitsu no Sensei
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/548793.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 548793
+    url: /works/548793/
   - title: Sono Karada de Sister wa Muri desho | No Way She's A Nun With THAT Bod
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552548.jpg

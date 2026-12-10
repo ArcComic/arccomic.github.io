@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 593
+work_count: 594
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4071,6 +4071,13 @@ works:
     date: '2026-11-13'
     code: 696116
     url: /works/696116/
+  - title: Kaneda wa nani mo Warukunai Vol.2 | Kaneda did nothing wrong Vol.2
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696237.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 696237
+    url: /works/696237/
   - title: Taisetsu ni Ningen Toshite Sodate te Itadaita no ni Onaho de Gomennasai |
       I'm Sorry for the Onaho, Even Though You Raised Me Carefully as a Human
     author: santa

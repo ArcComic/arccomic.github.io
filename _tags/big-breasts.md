@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1922
+work_count: 1925
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3510,6 +3510,13 @@ works:
     date: '2026-09-08'
     code: 548015
     url: /works/548015/
+  - title: Yarichin JK to Hokenshitsu no Sensei
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/548793.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 548793
+    url: /works/548793/
   - title: Ero Cos OL to Jiraikei Joshi ~Iki Nuresaseru Moto Kare no Amai Koshi Zukai~
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/548852.jpg
@@ -13169,6 +13176,13 @@ works:
     date: '2026-12-03'
     code: 696121
     url: /works/696121/
+  - title: Kaneda wa nani mo Warukunai Vol.2 | Kaneda did nothing wrong Vol.2
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696237.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 696237
+    url: /works/696237/
   - title: Kateinai NTR ~Boku Igai, Zenin Shiteta ~(2) "Daini Wa Natsuko (Ane)" | Domestic
       NTR ~Everyone but me was Fucking (2)~ Ep2 Natsuko
     author: sharin-ya
@@ -14197,6 +14211,13 @@ works:
     date: '2026-12-10'
     code: 704562
     url: /works/704562/
+  - title: Shotaimen no Ero Eshi Nakama to Off-Pako Suru Hon 2
+    author: rinri-kan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704565.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 704565
+    url: /works/704565/
   - title: 朝チュウ | Morning kiss
     author: karma-tatsurou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704603.jpg

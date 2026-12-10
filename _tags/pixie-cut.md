@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pixie cut"
-work_count: 157
+work_count: 158
 works:
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
@@ -250,6 +250,13 @@ works:
     date: '2026-12-05'
     code: 544486
     url: /works/544486/
+  - title: Yarichin JK to Hokenshitsu no Sensei
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/548793.jpg
+    rating: 0.0
+    date: '2026-12-10'
+    code: 548793
+    url: /works/548793/
   - title: Sashida Sareta Hokenshitsu | How I Offered Her Up In The Nurse's Office
     author: kasumi-kaori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/551076.jpg
