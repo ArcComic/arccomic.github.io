@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "natsuzame"
-work_count: 1
+work_count: 2
 works:
   - title: Real no Watashi ni SuperCha Shite! | Superchat the Real Me!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704297.jpg
@@ -9,4 +9,10 @@ works:
     date: '2026-12-10'
     code: 704297
     url: /works/704297/
+  - title: Makumo no Yakata ~Hentai Bijotachi no Shitsuyouna Kangei~
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704608.jpg
+    rating: 4.7
+    date: '2026-12-10'
+    code: 704608
+    url: /works/704608/
 ---

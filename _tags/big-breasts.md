@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1925
+work_count: 1926
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -14156,6 +14156,13 @@ works:
     date: '2026-12-10'
     code: 704297
     url: /works/704297/
+  - title: The Murder at Yamajimi Village
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704315.jpg
+    rating: 4.6
+    date: '2026-12-10'
+    code: 704315
+    url: /works/704315/
   - title: 'Wife vs. Mistress: Hot Spring Edition'
     author: mochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704319.jpg
@@ -14177,9 +14184,9 @@ works:
       Genkai Icha Love Sei Hame SEX~ | EroPay ~The Gal Gang Who Makes Me Thrill As Part
       of the Declining-Birthrate Countermeasure, And Icha-Love Raw-Sex At My Limit of
       Restraint~
-    author: harigane-shinshi
+    author: mo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704336.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-10'
     code: 704336
     url: /works/704336/
@@ -14198,65 +14205,65 @@ works:
     code: 704348
     url: /works/704348/
   - title: Fudeoroshi no Gishiki no Aite wa Hatsukoi Toshiue Onee-san
-    author: sodebeam
+    author: babangida-yanagida
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704560.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-10'
     code: 704560
     url: /works/704560/
   - title: Atsumare! Tontoko Farmers 1-11
-    author: nigiri-usagi
+    author: haruharudo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704562.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-10'
     code: 704562
     url: /works/704562/
   - title: Shotaimen no Ero Eshi Nakama to Off-Pako Suru Hon 2
-    author: rinri-kan
+    author: shomu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704565.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-10'
     code: 704565
     url: /works/704565/
   - title: 朝チュウ | Morning kiss
-    author: karma-tatsurou
+    author: homunculus
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704603.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-10'
     code: 704603
     url: /works/704603/
   - title: Makumo no Yakata ~Hentai Bijotachi no Shitsuyouna Kangei~
-    author: group
+    author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704608.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-10'
     code: 704608
     url: /works/704608/
   - title: Otomarikai wa Tanoshii na
-    author: toshiue-onee-san-tengoku
+    author: nigiri-usagi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-10'
     code: 704671
     url: /works/704671/
   - title: Bokura no Libido - CHAPTER 1-17
-    author: itsumoto-roi
+    author: rinri-kan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704682.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-10'
     code: 704682
     url: /works/704682/
   - title: Onna to Futanari no Gakuen 3 Tennis-bu to Suiei-bu
-    author: group
+    author: karma-tatsurou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704695.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-10'
     code: 704695
     url: /works/704695/
   - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
-    author: shomu
+    author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-10'
     code: 704707
     url: /works/704707/

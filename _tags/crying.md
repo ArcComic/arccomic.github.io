@@ -369,16 +369,16 @@ works:
   - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito to Kuruma de H
       na Date o Tanoshinda Hanashi ~Dakara Boku wa Katei Kyoushi o Yameta If 2~ | If
       I Let Her Ruin My Life 2
-    author: kindatsu-qal
+    author: harigane-shinshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704639.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-10'
     code: 704639
     url: /works/704639/
   - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
-    author: shomu
+    author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-10'
     code: 704707
     url: /works/704707/

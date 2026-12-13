@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "haruharudo"
-work_count: 4
+work_count: 5
 works:
   - title: Aitsu, Kotowarenai kara.. Remake-ban no Tsuzuki dewa Arimasu ga, Konsaku
       wa Yakinaoshi ja Nai yo. Settei Igai wa Sinsaku da yo. Sonna Kanji no Vol. 2 desu
@@ -28,4 +28,10 @@ works:
     date: '2026-12-10'
     code: 696237
     url: /works/696237/
+  - title: Atsumare! Tontoko Farmers 1-11
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704562.jpg
+    rating: 4.9
+    date: '2026-12-10'
+    code: 704562
+    url: /works/704562/
 ---

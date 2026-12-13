@@ -26,9 +26,9 @@ works:
     code: 665919
     url: /works/665919/
   - title: Otomarikai wa Tanoshii na
-    author: toshiue-onee-san-tengoku
+    author: nigiri-usagi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-10'
     code: 704671
     url: /works/704671/

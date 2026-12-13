@@ -4101,9 +4101,9 @@ works:
     code: 704282
     url: /works/704282/
   - title: The Murder at Yamajimi Village
-    author: kabuki-shigeyuki
+    author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704315.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-10'
     code: 704315
     url: /works/704315/
@@ -4115,44 +4115,44 @@ works:
     code: 704337
     url: /works/704337/
   - title: Shotaimen no Ero Eshi Nakama to Off-Pako Suru Hon 2
-    author: rinri-kan
+    author: shomu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704565.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-10'
     code: 704565
     url: /works/704565/
   - title: 朝チュウ | Morning kiss
-    author: karma-tatsurou
+    author: homunculus
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704603.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-10'
     code: 704603
     url: /works/704603/
   - title: Oni no Yome
-    author: ponfaz
+    author: sodebeam
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704670.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-10'
     code: 704670
     url: /works/704670/
   - title: Otomarikai wa Tanoshii na
-    author: toshiue-onee-san-tengoku
+    author: nigiri-usagi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-10'
     code: 704671
     url: /works/704671/
   - title: Bokura no Libido - CHAPTER 1-17
-    author: itsumoto-roi
+    author: rinri-kan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704682.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-10'
     code: 704682
     url: /works/704682/
   - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
-    author: shomu
+    author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-10'
     code: 704707
     url: /works/704707/

@@ -732,16 +732,16 @@ works:
     code: 701336
     url: /works/701336/
   - title: Otomarikai wa Tanoshii na
-    author: toshiue-onee-san-tengoku
+    author: nigiri-usagi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-10'
     code: 704671
     url: /works/704671/
   - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
-    author: shomu
+    author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-10'
     code: 704707
     url: /works/704707/

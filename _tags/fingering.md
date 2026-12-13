@@ -2696,9 +2696,9 @@ works:
       Genkai Icha Love Sei Hame SEX~ | EroPay ~The Gal Gang Who Makes Me Thrill As Part
       of the Declining-Birthrate Countermeasure, And Icha-Love Raw-Sex At My Limit of
       Restraint~
-    author: harigane-shinshi
+    author: mo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704336.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-10'
     code: 704336
     url: /works/704336/
@@ -2710,30 +2710,30 @@ works:
     code: 704337
     url: /works/704337/
   - title: Shotaimen no Ero Eshi Nakama to Off-Pako Suru Hon 2
-    author: rinri-kan
+    author: shomu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704565.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-10'
     code: 704565
     url: /works/704565/
   - title: Makumo no Yakata ~Hentai Bijotachi no Shitsuyouna Kangei~
-    author: group
+    author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704608.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-10'
     code: 704608
     url: /works/704608/
   - title: Bokura no Libido - CHAPTER 1-17
-    author: itsumoto-roi
+    author: rinri-kan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704682.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-10'
     code: 704682
     url: /works/704682/
   - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
-    author: shomu
+    author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-10'
     code: 704707
     url: /works/704707/

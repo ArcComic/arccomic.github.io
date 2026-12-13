@@ -13706,9 +13706,9 @@ works:
       Genkai Icha Love Sei Hame SEX~ | EroPay ~The Gal Gang Who Makes Me Thrill As Part
       of the Declining-Birthrate Countermeasure, And Icha-Love Raw-Sex At My Limit of
       Restraint~
-    author: harigane-shinshi
+    author: mo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704336.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-10'
     code: 704336
     url: /works/704336/
@@ -13727,39 +13727,39 @@ works:
     code: 704370
     url: /works/704370/
   - title: Fudeoroshi no Gishiki no Aite wa Hatsukoi Toshiue Onee-san
-    author: sodebeam
+    author: babangida-yanagida
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704560.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-10'
     code: 704560
     url: /works/704560/
   - title: Atsumare! Tontoko Farmers 1-11
-    author: nigiri-usagi
+    author: haruharudo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704562.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-10'
     code: 704562
     url: /works/704562/
   - title: Makumo no Yakata ~Hentai Bijotachi no Shitsuyouna Kangei~
-    author: group
+    author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704608.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-10'
     code: 704608
     url: /works/704608/
   - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito to Kuruma de H
       na Date o Tanoshinda Hanashi ~Dakara Boku wa Katei Kyoushi o Yameta If 2~ | If
       I Let Her Ruin My Life 2
-    author: kindatsu-qal
+    author: harigane-shinshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704639.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-10'
     code: 704639
     url: /works/704639/
   - title: Onna to Futanari no Gakuen 3 Tennis-bu to Suiei-bu
-    author: group
+    author: karma-tatsurou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704695.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-10'
     code: 704695
     url: /works/704695/

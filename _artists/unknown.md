@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "unknown"
-work_count: 101
+work_count: 102
 works:
   - title: Hajimete Kanojo Ga Dekita No Ni
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/316579.jpg
@@ -636,4 +636,10 @@ works:
     date: '2026-12-08'
     code: 703580
     url: /works/703580/
+  - title: The Murder at Yamajimi Village
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704315.jpg
+    rating: 4.6
+    date: '2026-12-10'
+    code: 704315
+    url: /works/704315/
 ---

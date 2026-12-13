@@ -569,16 +569,16 @@ works:
     code: 704319
     url: /works/704319/
   - title: Onna to Futanari no Gakuen 3 Tennis-bu to Suiei-bu
-    author: group
+    author: karma-tatsurou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704695.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-10'
     code: 704695
     url: /works/704695/
   - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
-    author: shomu
+    author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-10'
     code: 704707
     url: /works/704707/
