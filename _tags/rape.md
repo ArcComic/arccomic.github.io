@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 362
+work_count: 363
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -2644,4 +2644,11 @@ works:
     date: '2026-12-10'
     code: 704707
     url: /works/704707/
+  - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
+    author: sink
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705757
+    url: /works/705757/
 ---

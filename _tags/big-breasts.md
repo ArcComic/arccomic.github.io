@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1932
+work_count: 1934
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -14310,6 +14310,20 @@ works:
     date: '2026-12-10'
     code: 704707
     url: /works/704707/
+  - title: Chakui Nakadashi! ~JK Osananajimi ni Itsudemo Dashihoudai~
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705336.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705336
+    url: /works/705336/
+  - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
+    author: sink
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705757
+    url: /works/705757/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg
