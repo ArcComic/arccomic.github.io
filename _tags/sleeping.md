@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sleeping"
-work_count: 86
+work_count: 87
 works:
   - title: Kurashiki-sensei wa Hatsujouki (Fujiyama-san wa Shishunki) | Kurashiki-sensei
       is in heat
@@ -629,4 +629,11 @@ works:
     date: '2026-12-10'
     code: 704707
     url: /works/704707/
+  - title: Mahou no Onaho ~Anoko no Asoko to Tsunagacchatta!?~
+    author: katase-aoko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705815.jpg
+    rating: 4.4
+    date: '2026-12-15'
+    code: 705815
+    url: /works/705815/
 ---

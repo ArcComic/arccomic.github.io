@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defloration"
-work_count: 368
+work_count: 369
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -2733,4 +2733,11 @@ works:
     date: '2026-12-15'
     code: 704559
     url: /works/704559/
+  - title: Mahou no Onaho ~Anoko no Asoko to Tsunagacchatta!?~
+    author: katase-aoko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705815.jpg
+    rating: 4.4
+    date: '2026-12-15'
+    code: 705815
+    url: /works/705815/
 ---
