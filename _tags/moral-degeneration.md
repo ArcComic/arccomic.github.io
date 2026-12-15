@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "moral degeneration"
-work_count: 63
+work_count: 65
 works:
   - title: Kanojo no SmaPho o Nozoita dake nano ni | I Just Snooped through Her Smartphone
     author: chocoro
@@ -117,6 +117,14 @@ works:
     date: '2026-11-21'
     code: 597610
     url: /works/597610/
+  - title: Select Works from Hyoui Catalog ~Onna no Karada ga Nottorare Makuru Godou
+      Hon~
+    author: date
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598044.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 598044
+    url: /works/598044/
   - title: Seishun Soushitsu
     author: pinkjoe
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610017.jpg
@@ -479,4 +487,11 @@ works:
     date: '2026-12-10'
     code: 704707
     url: /works/704707/
+  - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
+    author: sink
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705757
+    url: /works/705757/
 ---

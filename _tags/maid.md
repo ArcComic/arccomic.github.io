@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "maid"
-work_count: 78
+work_count: 79
 works:
   - title: Maid no Oshigoto. II | Maid's Work II
     author: alexi-laiho
@@ -579,6 +579,13 @@ works:
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
+  - title: Succubus-kun to no Seikatsu 4 | Life with the Succubus Boy 4
+    author: toitoi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705806.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705806
+    url: /works/705806/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

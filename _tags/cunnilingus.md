@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 333
+work_count: 335
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -2458,6 +2458,13 @@ works:
     date: '2026-12-15'
     code: 704559
     url: /works/704559/
+  - title: Ittara Make dayo? - Iroiro Dekai Tsukimori-san no Ecchi na Jakuten 1-3
+    author: sazanami-wasabi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704567.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704567
+    url: /works/704567/
   - title: Makumo no Yakata ~Hentai Bijotachi no Shitsuyouna Kangei~
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704608.jpg
@@ -2465,6 +2472,14 @@ works:
     date: '2026-12-10'
     code: 704608
     url: /works/704608/
+  - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
+      +
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704632
+    url: /works/704632/
   - title: Otomarikai wa Tanoshii na
     author: nigiri-usagi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg

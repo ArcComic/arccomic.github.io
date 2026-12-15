@@ -1,8 +1,16 @@
 ---
 layout: tag
 tag_name: "karamomo tart"
-work_count: 1
+work_count: 2
 works:
+  - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito ni Seiheki o Guchagucha
+      ni Yugama sareta Hanashi 2 ~Dakara Boku wa Katei Kyoushi o Yameta 2~ Part 1
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659382.jpg
+    rating: 4.0
+    date: '2026-12-15'
+    code: 659382
+    url: /works/659382/
   - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito to Kuruma de H
       na Date o Tanoshinda Hanashi ~Dakara Boku wa Katei Kyoushi o Yameta If 2~ | If
       I Let Her Ruin My Life 2

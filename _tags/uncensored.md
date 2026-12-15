@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "uncensored"
-work_count: 202
+work_count: 204
 works:
   - title: I'll be your cat
     author: napata
@@ -411,6 +411,13 @@ works:
     date: '2026-08-31'
     code: 550359
     url: /works/550359/
+  - title: Jiraikei Joshi to Yatte Mitai! After
+    author: mushi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/557434.jpg
+    rating: 4.2
+    date: '2026-12-15'
+    code: 557434
+    url: /works/557434/
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
@@ -1485,4 +1492,11 @@ works:
     date: '2026-12-10'
     code: 704639
     url: /works/704639/
+  - title: Succubus-kun to no Seikatsu 4 | Life with the Succubus Boy 4
+    author: toitoi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705806.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705806
+    url: /works/705806/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "very long hair"
-work_count: 112
+work_count: 113
 works:
   - title: Otakuhime to Ichaicha Furo | Otakuhime and the Lovey-Dovey Bath
     author: hijiri-tsukasa
@@ -839,4 +839,12 @@ works:
     date: '2026-12-09'
     code: 704370
     url: /works/704370/
+  - title: Sono Seifuku o Mechakucha ni Shitai 3 ~Hontou wa Amaetagari na Namaiki Shoujo
+      ni Himitsu no Tokubetsu Shidou Hen~
+    author: kotorakku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704559.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704559
+    url: /works/704559/
 ---

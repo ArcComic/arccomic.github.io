@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "saliva"
-work_count: 20
+work_count: 21
 works:
   - title: Shinchou 211cm no Jirai-kei Joshi ni Nerawarete Mou Nigerarenai | A 211cm
       Tall Jirai-kei Girl Has Her Eyes on Me, and I Can't Escape♡
@@ -147,4 +147,12 @@ works:
     date: '2026-12-10'
     code: 704179
     url: /works/704179/
+  - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
+      +
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704632
+    url: /works/704632/
 ---

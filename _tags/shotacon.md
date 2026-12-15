@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shotacon"
-work_count: 223
+work_count: 224
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -1046,6 +1046,14 @@ works:
     date: '2026-12-04'
     code: 656324
     url: /works/656324/
+  - title: Natsuyasumi wa Inaka de Ayano-san ni Amaetai. |  Want To Spend My Summer
+      Vacation In The Countryside And Be Spoiled By Ayano-San
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656606.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 656606
+    url: /works/656606/
   - title: Akogare no Oppai wa Ane no Aji
     author: emine-kendama
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/657256.jpg

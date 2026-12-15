@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "double penetration"
-work_count: 85
+work_count: 86
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -607,6 +607,13 @@ works:
     date: '2026-12-03'
     code: 702677
     url: /works/702677/
+  - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
+    author: sink
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705757
+    url: /works/705757/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

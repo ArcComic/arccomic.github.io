@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "painted nails"
-work_count: 76
+work_count: 79
 works:
   - title: Rakki Taishyaku
     author: fushoku
@@ -306,6 +306,14 @@ works:
     date: '2026-09-22'
     code: 655339
     url: /works/655339/
+  - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito ni Seiheki o Guchagucha
+      ni Yugama sareta Hanashi 2 ~Dakara Boku wa Katei Kyoushi o Yameta 2~ Part 1
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659382.jpg
+    rating: 4.0
+    date: '2026-12-15'
+    code: 659382
+    url: /works/659382/
   - title: 'Jirai Inu-kei Kanojo #Kimi to Tsunagaritai Jirai de Inukei de Juujun na
       Kimi dake no Pet | Jirai-kei Puppy Girlfriend'
     author: shimofuji-jun
@@ -506,6 +514,13 @@ works:
     date: '2026-11-13'
     code: 696116
     url: /works/696116/
+  - title: On the Night of the Festival Music
+    author: kontetsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696488.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 696488
+    url: /works/696488/
   - title: 100-nichi-go ni Ninshin suru OL-san! 2 | Pregnant Office Lady in 100 Days!
       2
     author: velokisss
@@ -570,4 +585,12 @@ works:
     date: '2026-12-10'
     code: 704639
     url: /works/704639/
+  - title: 100-nichi-go ni Ninshin suru OL-san! | This Office Lady Will Get Pregnant
+      in 100 Days!
+    author: velokisss
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704645.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704645
+    url: /works/704645/
 ---

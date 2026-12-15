@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tail"
-work_count: 40
+work_count: 42
 works:
   - title: CHOCO x LOVE
     author: highlow
@@ -268,6 +268,13 @@ works:
     date: '2026-11-11'
     code: 695883
     url: /works/695883/
+  - title: On the Night of the Festival Music
+    author: kontetsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696488.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 696488
+    url: /works/696488/
   - title: Taisetsu ni Ningen Toshite Sodate te Itadaita no ni Onaho de Gomennasai |
       I'm Sorry for the Onaho, Even Though You Raised Me Carefully as a Human
     author: santa
@@ -297,4 +304,11 @@ works:
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
+  - title: Succubus-kun to no Seikatsu 4 | Life with the Succubus Boy 4
+    author: toitoi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705806.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705806
+    url: /works/705806/
 ---

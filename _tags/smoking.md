@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "smoking"
-work_count: 18
+work_count: 19
 works:
   - title: Yuuka -Tonari no Kinpatsu Musume ga Jitsu wa Otome datta Hanashi- | Yuka,
       My Dangerous Blonde Neighbor, Was Actually a Virgin
@@ -133,4 +133,11 @@ works:
     date: '2026-12-05'
     code: 703020
     url: /works/703020/
+  - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
+    author: sink
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705757
+    url: /works/705757/
 ---

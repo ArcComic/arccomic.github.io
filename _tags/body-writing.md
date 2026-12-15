@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "body writing"
-work_count: 13
+work_count: 14
 works:
   - title: My Dress Up Corpse
     author: mr-kurz
@@ -98,4 +98,11 @@ works:
     date: '2026-09-30'
     code: 684898
     url: /works/684898/
+  - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
+    author: sink
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705757
+    url: /works/705757/
 ---

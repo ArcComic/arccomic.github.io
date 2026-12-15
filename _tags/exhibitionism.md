@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exhibitionism"
-work_count: 159
+work_count: 164
 works:
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
@@ -1160,6 +1160,21 @@ works:
     date: '2026-12-07'
     code: 703642
     url: /works/703642/
+  - title: Ittara Make dayo? - Iroiro Dekai Tsukimori-san no Ecchi na Jakuten 1-3
+    author: sazanami-wasabi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704567.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704567
+    url: /works/704567/
+  - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
+      +
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704632
+    url: /works/704632/
   - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito to Kuruma de H
       na Date o Tanoshinda Hanashi ~Dakara Boku wa Katei Kyoushi o Yameta If 2~ | If
       I Let Her Ruin My Life 2
@@ -1176,4 +1191,25 @@ works:
     date: '2026-12-10'
     code: 704707
     url: /works/704707/
+  - title: Chakui Nakadashi! ~JK Osananajimi ni Itsudemo Dashihoudai~
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705336.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705336
+    url: /works/705336/
+  - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
+    author: sink
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705757
+    url: /works/705757/
+  - title: Succubus-kun to no Seikatsu 4 | Life with the Succubus Boy 4
+    author: toitoi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705806.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705806
+    url: /works/705806/
 ---

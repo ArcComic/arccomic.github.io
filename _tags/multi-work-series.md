@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 676
+work_count: 680
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -1424,6 +1424,13 @@ works:
     date: '2026-08-31'
     code: 556767
     url: /works/556767/
+  - title: Jiraikei Joshi to Yatte Mitai! After
+    author: mushi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/557434.jpg
+    rating: 4.2
+    date: '2026-12-15'
+    code: 557434
+    url: /works/557434/
   - title: Kichiku Kyoushi ni Otosareta Boku no Seitokaichou Part.3
     author: norakuro-nero
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/557452.jpg
@@ -5038,6 +5045,14 @@ works:
     date: '2026-12-10'
     code: 704562
     url: /works/704562/
+  - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
+      +
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704632
+    url: /works/704632/
   - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito to Kuruma de H
       na Date o Tanoshinda Hanashi ~Dakara Boku wa Katei Kyoushi o Yameta If 2~ | If
       I Let Her Ruin My Life 2
@@ -5054,6 +5069,14 @@ works:
     date: '2026-12-15'
     code: 704641
     url: /works/704641/
+  - title: 100-nichi-go ni Ninshin suru OL-san! | This Office Lady Will Get Pregnant
+      in 100 Days!
+    author: velokisss
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704645.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704645
+    url: /works/704645/
   - title: Bokura no Libido - CHAPTER 1-17
     author: rinri-kan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704682.jpg
@@ -5061,4 +5084,11 @@ works:
     date: '2026-12-10'
     code: 704682
     url: /works/704682/
+  - title: Succubus-kun to no Seikatsu 4 | Life with the Succubus Boy 4
+    author: toitoi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705806.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705806
+    url: /works/705806/
 ---

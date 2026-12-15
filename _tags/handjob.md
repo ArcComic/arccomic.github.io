@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "handjob"
-work_count: 281
+work_count: 283
 works:
   - title: Rin to P
     author: simon
@@ -1161,6 +1161,14 @@ works:
     date: '2026-12-04'
     code: 656324
     url: /works/656324/
+  - title: Natsuyasumi wa Inaka de Ayano-san ni Amaetai. |  Want To Spend My Summer
+      Vacation In The Countryside And Be Spoiled By Ayano-San
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656606.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 656606
+    url: /works/656606/
   - title: Mukashi Kara Otokoppoi Osananajimi mo Chanto Mesu ni Sodachimashita | Even
       My Tomboy Childhood Friend Matured Into a Proper Woman
     author: natsuzo
@@ -2105,6 +2113,13 @@ works:
     date: '2026-12-10'
     code: 704562
     url: /works/704562/
+  - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
+    author: sink
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705757
+    url: /works/705757/
   - title: Onee-chan no SM Kouza | Onee-chan's S&M Lecture
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/88750.jpg

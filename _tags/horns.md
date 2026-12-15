@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "horns"
-work_count: 41
+work_count: 42
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -304,4 +304,11 @@ works:
     date: '2026-12-09'
     code: 704348
     url: /works/704348/
+  - title: Succubus-kun to no Seikatsu 4 | Life with the Succubus Boy 4
+    author: toitoi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705806.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705806
+    url: /works/705806/
 ---

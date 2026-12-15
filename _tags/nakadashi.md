@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1471
+work_count: 1473
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -6480,6 +6480,14 @@ works:
     date: '2026-09-29'
     code: 656459
     url: /works/656459/
+  - title: Natsuyasumi wa Inaka de Ayano-san ni Amaetai. |  Want To Spend My Summer
+      Vacation In The Countryside And Be Spoiled By Ayano-San
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656606.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 656606
+    url: /works/656606/
   - title: Mukashi Kara Otokoppoi Osananajimi mo Chanto Mesu ni Sodachimashita | Even
       My Tomboy Childhood Friend Matured Into a Proper Woman
     author: natsuzo
@@ -10893,6 +10901,14 @@ works:
     date: '2026-12-15'
     code: 704641
     url: /works/704641/
+  - title: 100-nichi-go ni Ninshin suru OL-san! | This Office Lady Will Get Pregnant
+      in 100 Days!
+    author: velokisss
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704645.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704645
+    url: /works/704645/
   - title: Otomarikai wa Tanoshii na
     author: nigiri-usagi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg

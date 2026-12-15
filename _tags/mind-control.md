@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mind control"
-work_count: 114
+work_count: 115
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -237,6 +237,14 @@ works:
     date: '2026-09-30'
     code: 596562
     url: /works/596562/
+  - title: Select Works from Hyoui Catalog ~Onna no Karada ga Nottorare Makuru Godou
+      Hon~
+    author: date
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598044.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 598044
+    url: /works/598044/
   - title: Onna Shachou to Koibito ni Naru Houhou | How To Become Lover's With A Female
       CEO
     author: fan

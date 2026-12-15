@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbm"
-work_count: 199
+work_count: 200
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -1469,4 +1469,11 @@ works:
     date: '2026-12-10'
     code: 704562
     url: /works/704562/
+  - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
+    author: sink
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705757
+    url: /works/705757/
 ---

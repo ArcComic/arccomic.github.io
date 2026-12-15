@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fanny packing"
-work_count: 4
+work_count: 5
 works:
   - title: Haha to iu Kaibutsu ~M Otoko Aka-chan toshite Sodate rareta Boku wa Yasashii
       Mama ni Dekiai sareru~ | Mother, the Monster ~I was raised as a masochistic baby
@@ -34,4 +34,11 @@ works:
     date: '2026-09-25'
     code: 683992
     url: /works/683992/
+  - title: Seichishiki Zero no Oikko ga, Oba-san no Omanko o Oboete Shimatta Hanashi
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704285.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704285
+    url: /works/704285/
 ---

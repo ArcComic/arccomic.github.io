@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fox girl"
-work_count: 3
+work_count: 4
 works:
   - title: Granbyuru Fantasy
     author: yozo
@@ -24,4 +24,11 @@ works:
     date: '2026-09-24'
     code: 683610
     url: /works/683610/
+  - title: On the Night of the Festival Music
+    author: kontetsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696488.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 696488
+    url: /works/696488/
 ---

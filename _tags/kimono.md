@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kimono"
-work_count: 84
+work_count: 86
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -18,6 +18,13 @@ works:
     date: '2026-11-21'
     code: 203238
     url: /works/203238/
+  - title: Hamakaze Biyori 2
+    author: aoi-tiduru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/215648.jpg
+    rating: 4.0
+    date: '2026-12-15'
+    code: 215648
+    url: /works/215648/
   - title: Watashi ni Mawashite Ura Kairanban
     author: yano-toshinori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/238471.jpg
@@ -598,6 +605,13 @@ works:
     date: '2026-11-09'
     code: 694781
     url: /works/694781/
+  - title: On the Night of the Festival Music
+    author: kontetsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696488.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 696488
+    url: /works/696488/
   - title: Kakkou no Hi Takuran Sareta Tsuma Sono 3 | Day of The Cuck 3!
     author: nanashi-novel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698911.jpg

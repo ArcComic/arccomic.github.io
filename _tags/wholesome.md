@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 296
+work_count: 299
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -634,6 +634,13 @@ works:
     date: '2026-04-19'
     code: 556036
     url: /works/556036/
+  - title: Jiraikei Joshi to Yatte Mitai! After
+    author: mushi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/557434.jpg
+    rating: 4.2
+    date: '2026-12-15'
+    code: 557434
+    url: /works/557434/
   - title: Boku no Kimochi o Mote Asobu Doutei Kari Onee-san ni Shiboraremakuru Hanashi  |
       The Story of When a Virgin-Hunter Lady Played with My Feelings and Sucked Me Dry
     author: menbou
@@ -1555,6 +1562,14 @@ works:
     date: '2026-09-29'
     code: 656459
     url: /works/656459/
+  - title: Natsuyasumi wa Inaka de Ayano-san ni Amaetai. |  Want To Spend My Summer
+      Vacation In The Countryside And Be Spoiled By Ayano-San
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656606.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 656606
+    url: /works/656606/
   - title: Mukashi Kara Otokoppoi Osananajimi mo Chanto Mesu ni Sodachimashita | Even
       My Tomboy Childhood Friend Matured Into a Proper Woman
     author: natsuzo
@@ -2220,4 +2235,11 @@ works:
     date: '2026-12-08'
     code: 703501
     url: /works/703501/
+  - title: Chakui Nakadashi! ~JK Osananajimi ni Itsudemo Dashihoudai~
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705336.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705336
+    url: /works/705336/
 ---

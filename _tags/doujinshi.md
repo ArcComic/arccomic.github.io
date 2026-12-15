@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2291
+work_count: 2293
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -9684,6 +9684,14 @@ works:
     date: '2026-10-09'
     code: 656583
     url: /works/656583/
+  - title: Natsuyasumi wa Inaka de Ayano-san ni Amaetai. |  Want To Spend My Summer
+      Vacation In The Countryside And Be Spoiled By Ayano-San
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656606.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 656606
+    url: /works/656606/
   - title: Kaa-san o Oshitaoshita Hi
     author: daidai-shikibu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656615.jpg
@@ -16931,6 +16939,14 @@ works:
     date: '2026-12-15'
     code: 704641
     url: /works/704641/
+  - title: 100-nichi-go ni Ninshin suru OL-san! | This Office Lady Will Get Pregnant
+      in 100 Days!
+    author: velokisss
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704645.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704645
+    url: /works/704645/
   - title: Oni no Yome
     author: sodebeam
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704670.jpg

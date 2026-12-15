@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1842
+work_count: 1853
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -3257,6 +3257,13 @@ works:
     date: '2026-05-07'
     code: 557052
     url: /works/557052/
+  - title: Jiraikei Joshi to Yatte Mitai! After
+    author: mushi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/557434.jpg
+    rating: 4.2
+    date: '2026-12-15'
+    code: 557434
+    url: /works/557434/
   - title: Josei no Kenri ga Ushinawareta Kuni | The Country Where Women's Rights have
       been Lost
     author: mokataki
@@ -4323,6 +4330,14 @@ works:
     date: '2026-07-13'
     code: 598010
     url: /works/598010/
+  - title: Select Works from Hyoui Catalog ~Onna no Karada ga Nottorare Makuru Godou
+      Hon~
+    author: date
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598044.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 598044
+    url: /works/598044/
   - title: Seishun to Backyard | The Youth and The Backyard
     author: mokuyama-hito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598084.jpg
@@ -7751,6 +7766,14 @@ works:
     date: '2026-09-11'
     code: 656460
     url: /works/656460/
+  - title: Natsuyasumi wa Inaka de Ayano-san ni Amaetai. |  Want To Spend My Summer
+      Vacation In The Countryside And Be Spoiled By Ayano-San
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656606.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 656606
+    url: /works/656606/
   - title: Kaa-san o Oshitaoshita Hi
     author: daidai-shikibu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656615.jpg
@@ -7919,6 +7942,14 @@ works:
     date: '2026-09-13'
     code: 659199
     url: /works/659199/
+  - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito ni Seiheki o Guchagucha
+      ni Yugama sareta Hanashi 2 ~Dakara Boku wa Katei Kyoushi o Yameta 2~ Part 1
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659382.jpg
+    rating: 4.0
+    date: '2026-12-15'
+    code: 659382
+    url: /works/659382/
   - title: Make Love Rank match!!③
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659484.jpg
@@ -12993,6 +13024,13 @@ works:
     date: '2026-11-14'
     code: 696375
     url: /works/696375/
+  - title: On the Night of the Festival Music
+    author: kontetsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696488.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 696488
+    url: /works/696488/
   - title: Karume no Kanojo ga NTRreru made
     author: bear-red-blue-soda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696502.jpg
@@ -13726,6 +13764,14 @@ works:
     date: '2026-12-09'
     code: 704370
     url: /works/704370/
+  - title: Sono Seifuku o Mechakucha ni Shitai 3 ~Hontou wa Amaetagari na Namaiki Shoujo
+      ni Himitsu no Tokubetsu Shidou Hen~
+    author: kotorakku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704559.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704559
+    url: /works/704559/
   - title: Fudeoroshi no Gishiki no Aite wa Hatsukoi Toshiue Onee-san
     author: babangida-yanagida
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704560.jpg
@@ -13747,6 +13793,14 @@ works:
     date: '2026-12-10'
     code: 704608
     url: /works/704608/
+  - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
+      +
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704632
+    url: /works/704632/
   - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito to Kuruma de H
       na Date o Tanoshinda Hanashi ~Dakara Boku wa Katei Kyoushi o Yameta If 2~ | If
       I Let Her Ruin My Life 2
@@ -13756,6 +13810,21 @@ works:
     date: '2026-12-10'
     code: 704639
     url: /works/704639/
+  - title: Atsumare! Tontoko Farmers 1-11
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704641.jpg
+    rating: 4.5
+    date: '2026-12-15'
+    code: 704641
+    url: /works/704641/
+  - title: 100-nichi-go ni Ninshin suru OL-san! | This Office Lady Will Get Pregnant
+      in 100 Days!
+    author: velokisss
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704645.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704645
+    url: /works/704645/
   - title: Onna to Futanari no Gakuen 3 Tennis-bu to Suiei-bu
     author: karma-tatsurou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704695.jpg
@@ -13763,4 +13832,18 @@ works:
     date: '2026-12-10'
     code: 704695
     url: /works/704695/
+  - title: Chakui Nakadashi! ~JK Osananajimi ni Itsudemo Dashihoudai~
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705336.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705336
+    url: /works/705336/
+  - title: Succubus-kun to no Seikatsu 4 | Life with the Succubus Boy 4
+    author: toitoi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705806.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705806
+    url: /works/705806/
 ---

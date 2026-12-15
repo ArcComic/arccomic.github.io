@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 320
+work_count: 322
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -1267,6 +1267,14 @@ works:
     date: '2026-08-18'
     code: 656319
     url: /works/656319/
+  - title: Natsuyasumi wa Inaka de Ayano-san ni Amaetai. |  Want To Spend My Summer
+      Vacation In The Countryside And Be Spoiled By Ayano-San
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656606.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 656606
+    url: /works/656606/
   - title: Numarase! Nori Tai Shufu Matsuko
     author: o-p-com
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/657499.jpg
@@ -2370,4 +2378,11 @@ works:
     date: '2026-12-10'
     code: 704707
     url: /works/704707/
+  - title: Chakui Nakadashi! ~JK Osananajimi ni Itsudemo Dashihoudai~
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705336.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705336
+    url: /works/705336/
 ---

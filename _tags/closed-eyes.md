@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "closed eyes"
-work_count: 13
+work_count: 14
 works:
   - title: Sokukan Delivery
     author: ice
@@ -99,4 +99,11 @@ works:
     date: '2026-12-10'
     code: 704560
     url: /works/704560/
+  - title: Atsumare! Tontoko Farmers 1-11
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704641.jpg
+    rating: 4.5
+    date: '2026-12-15'
+    code: 704641
+    url: /works/704641/
 ---

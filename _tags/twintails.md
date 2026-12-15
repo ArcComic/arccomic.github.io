@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "twintails"
-work_count: 217
+work_count: 219
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -761,6 +761,14 @@ works:
     date: '2026-09-13'
     code: 659068
     url: /works/659068/
+  - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito ni Seiheki o Guchagucha
+      ni Yugama sareta Hanashi 2 ~Dakara Boku wa Katei Kyoushi o Yameta 2~ Part 1
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659382.jpg
+    rating: 4.0
+    date: '2026-12-15'
+    code: 659382
+    url: /works/659382/
   - title: Karui Kimochi de, Shokushu o Tsuuhan de Kattara Tomodachi to Issho ni Potehara
       Shussan Onanie suru made Dohamari Shichatta Ken
     author: ruri-rarako
@@ -1606,4 +1614,11 @@ works:
     date: '2026-12-10'
     code: 704639
     url: /works/704639/
+  - title: Mahou no Onaho ~Anoko no Asoko to Tsunagacchatta!?~
+    author: katase-aoko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705815.jpg
+    rating: 4.4
+    date: '2026-12-15'
+    code: 705815
+    url: /works/705815/
 ---

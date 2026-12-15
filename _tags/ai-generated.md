@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ai generated"
-work_count: 8
+work_count: 9
 works:
   - title: 橘さん家ノ脅迫NTR事情
     author: group
@@ -61,4 +61,11 @@ works:
     date: '2026-12-08'
     code: 703506
     url: /works/703506/
+  - title: Chakui Nakadashi! ~JK Osananajimi ni Itsudemo Dashihoudai~
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705336.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 705336
+    url: /works/705336/
 ---
