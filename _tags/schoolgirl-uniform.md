@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 596
+work_count: 597
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4419,6 +4419,14 @@ works:
     date: '2026-12-15'
     code: 704559
     url: /works/704559/
+  - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
+      +
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704632
+    url: /works/704632/
   - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito to Kuruma de H
       na Date o Tanoshinda Hanashi ~Dakara Boku wa Katei Kyoushi o Yameta If 2~ | If
       I Let Her Ruin My Life 2

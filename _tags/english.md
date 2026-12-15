@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2780
+work_count: 2782
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -20271,6 +20271,13 @@ works:
     date: '2026-12-10'
     code: 704282
     url: /works/704282/
+  - title: Seichishiki Zero no Oikko ga, Oba-san no Omanko o Oboete Shimatta Hanashi
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704285.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704285
+    url: /works/704285/
   - title: 'Maso Gal ~Konna Otaku ni Otosareru Nante | Masochistic Gal: “To Think I''d
       Be Corrupted by an Otaku Like This...”'
     author: zeroyama
@@ -20391,6 +20398,14 @@ works:
     date: '2026-12-10'
     code: 704608
     url: /works/704608/
+  - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
+      +
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704632
+    url: /works/704632/
   - title: Make Heroine demo Niowasetai! | Even a Losing Heroine Wants to Drop Hints!
     author: kabuki-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704638.jpg

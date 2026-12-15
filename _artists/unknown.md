@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "unknown"
-work_count: 102
+work_count: 103
 works:
   - title: Hajimete Kanojo Ga Dekita No Ni
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/316579.jpg
@@ -636,6 +636,12 @@ works:
     date: '2026-12-08'
     code: 703580
     url: /works/703580/
+  - title: Seichishiki Zero no Oikko ga, Oba-san no Omanko o Oboete Shimatta Hanashi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704285.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704285
+    url: /works/704285/
   - title: The Murder at Yamajimi Village
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704315.jpg
     rating: 4.6

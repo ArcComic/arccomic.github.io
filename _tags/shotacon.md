@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shotacon"
-work_count: 220
+work_count: 222
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -1595,6 +1595,21 @@ works:
     date: '2026-12-07'
     code: 703559
     url: /works/703559/
+  - title: Seichishiki Zero no Oikko ga, Oba-san no Omanko o Oboete Shimatta Hanashi
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704285.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704285
+    url: /works/704285/
+  - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
+      +
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704632
+    url: /works/704632/
   - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg

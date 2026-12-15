@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 570
+work_count: 572
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -4178,6 +4178,13 @@ works:
     date: '2026-12-10'
     code: 704282
     url: /works/704282/
+  - title: Seichishiki Zero no Oikko ga, Oba-san no Omanko o Oboete Shimatta Hanashi
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704285.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704285
+    url: /works/704285/
   - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
     author: ikumo-taisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704337.jpg
@@ -4192,6 +4199,14 @@ works:
     date: '2026-12-10'
     code: 704603
     url: /works/704603/
+  - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
+      +
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704632
+    url: /works/704632/
   - title: Otomarikai wa Tanoshii na
     author: nigiri-usagi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg

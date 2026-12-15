@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story arc"
-work_count: 325
+work_count: 326
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2371,6 +2371,14 @@ works:
     date: '2026-12-09'
     code: 704337
     url: /works/704337/
+  - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
+      +
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704632
+    url: /works/704632/
   - title: Bokura no Libido - CHAPTER 1-17
     author: rinri-kan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704682.jpg

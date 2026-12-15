@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 555
+work_count: 557
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -4095,6 +4095,13 @@ works:
     date: '2026-12-08'
     code: 703682
     url: /works/703682/
+  - title: Seichishiki Zero no Oikko ga, Oba-san no Omanko o Oboete Shimatta Hanashi
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704285.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704285
+    url: /works/704285/
   - title: EroPay ~Shoushika Taisaku de Ore o Muramura Sasete kuru Gal-tachi to Gaman
       Genkai Icha Love Sei Hame SEX~ | EroPay ~The Gal Gang Who Makes Me Thrill As Part
       of the Declining-Birthrate Countermeasure, And Icha-Love Raw-Sex At My Limit of
@@ -4112,6 +4119,14 @@ works:
     date: '2026-12-09'
     code: 704370
     url: /works/704370/
+  - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
+      +
+    author: haruharudo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704632
+    url: /works/704632/
   - title: Oni no Yome
     author: sodebeam
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704670.jpg
