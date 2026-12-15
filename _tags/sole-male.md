@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1559
+work_count: 1561
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -3428,6 +3428,13 @@ works:
     date: '2026-05-07'
     code: 557052
     url: /works/557052/
+  - title: Jiraikei Joshi to Yatte Mitai! After
+    author: mushi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/557434.jpg
+    rating: 4.2
+    date: '2026-12-15'
+    code: 557434
+    url: /works/557434/
   - title: 'Buka ni #UraAcc o Shiraretara | If My Subordinate Finds Out About My Secret
       Alt Account'
     author: gar
@@ -11534,6 +11541,13 @@ works:
     date: '2026-12-10'
     code: 704562
     url: /works/704562/
+  - title: Ittara Make dayo? - Iroiro Dekai Tsukimori-san no Ecchi na Jakuten 1-3
+    author: sazanami-wasabi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704567.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704567
+    url: /works/704567/
   - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
       +
     author: haruharudo

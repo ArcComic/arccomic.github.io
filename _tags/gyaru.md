@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru"
-work_count: 238
+work_count: 239
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -364,6 +364,14 @@ works:
     date: '2026-10-12'
     code: 591165
     url: /works/591165/
+  - title: Select Works from Hyoui Catalog ~Onna no Karada ga Nottorare Makuru Godou
+      Hon~
+    author: date
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598044.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 598044
+    url: /works/598044/
   - title: Onna Gal Joushi to Furin suru Hanashi 3 | Having an Affair with My Blonde
       Bombshell Boss – Part 3
     author: nakamo

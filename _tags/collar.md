@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "collar"
-work_count: 173
+work_count: 174
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -237,6 +237,13 @@ works:
     date: '2026-04-19'
     code: 556036
     url: /works/556036/
+  - title: Jiraikei Joshi to Yatte Mitai! After
+    author: mushi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/557434.jpg
+    rating: 4.2
+    date: '2026-12-15'
+    code: 557434
+    url: /works/557434/
   - title: Josei no Kenri ga Ushinawareta Kuni | The Country Where Women's Rights have
       been Lost
     author: mokataki

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "teacher"
-work_count: 157
+work_count: 158
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -429,6 +429,14 @@ works:
     date: '2026-11-28'
     code: 595955
     url: /works/595955/
+  - title: Select Works from Hyoui Catalog ~Onna no Karada ga Nottorare Makuru Godou
+      Hon~
+    author: date
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598044.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 598044
+    url: /works/598044/
   - title: Misshitsu-kyō ￮-Sei to Shidō 1 | Closed Room Sex Education 1
     author: tachibana-naoki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/604135.jpg
