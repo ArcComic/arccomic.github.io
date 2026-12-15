@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 192
+work_count: 193
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1411,6 +1411,14 @@ works:
     date: '2026-12-09'
     code: 704296
     url: /works/704296/
+  - title: Sono Seifuku o Mechakucha ni Shitai 3 ~Hontou wa Amaetagari na Namaiki Shoujo
+      ni Himitsu no Tokubetsu Shidou Hen~
+    author: kotorakku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704559.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704559
+    url: /works/704559/
   - title: Mukashi no Uwaki Aite no ko ga Jitsu wa Watashi no Musuko no Doukyuusei de...
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704707.jpg

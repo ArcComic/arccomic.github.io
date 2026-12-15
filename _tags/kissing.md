@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 713
+work_count: 716
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -4692,6 +4692,13 @@ works:
     date: '2026-11-13'
     code: 696362
     url: /works/696362/
+  - title: On the Night of the Festival Music
+    author: kontetsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696488.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 696488
+    url: /works/696488/
   - title: Karume no Kanojo ga NTRreru made
     author: bear-red-blue-soda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696502.jpg
@@ -5322,6 +5329,14 @@ works:
     date: '2026-12-10'
     code: 704336
     url: /works/704336/
+  - title: Sono Seifuku o Mechakucha ni Shitai 3 ~Hontou wa Amaetagari na Namaiki Shoujo
+      ni Himitsu no Tokubetsu Shidou Hen~
+    author: kotorakku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704559.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704559
+    url: /works/704559/
   - title: Atsumare! Tontoko Farmers 1-11
     author: haruharudo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704562.jpg
@@ -5343,6 +5358,13 @@ works:
     date: '2026-12-10'
     code: 704603
     url: /works/704603/
+  - title: Atsumare! Tontoko Farmers 1-11
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704641.jpg
+    rating: 4.5
+    date: '2026-12-15'
+    code: 704641
+    url: /works/704641/
   - title: Otomarikai wa Tanoshii na
     author: nigiri-usagi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 672
+work_count: 676
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -10,6 +10,13 @@ works:
     date: '2026-10-09'
     code: 179622
     url: /works/179622/
+  - title: Hamakaze Biyori 2
+    author: aoi-tiduru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/215648.jpg
+    rating: 4.0
+    date: '2026-12-15'
+    code: 215648
+    url: /works/215648/
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi
     author: edogawa-koubou
@@ -3033,6 +3040,14 @@ works:
     date: '2026-09-13'
     code: 659068
     url: /works/659068/
+  - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito ni Seiheki o Guchagucha
+      ni Yugama sareta Hanashi 2 ~Dakara Boku wa Katei Kyoushi o Yameta 2~ Part 1
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659382.jpg
+    rating: 4.0
+    date: '2026-12-15'
+    code: 659382
+    url: /works/659382/
   - title: Make Love Rank match!!③
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659484.jpg
@@ -5008,6 +5023,14 @@ works:
     date: '2026-12-09'
     code: 704335
     url: /works/704335/
+  - title: Sono Seifuku o Mechakucha ni Shitai 3 ~Hontou wa Amaetagari na Namaiki Shoujo
+      ni Himitsu no Tokubetsu Shidou Hen~
+    author: kotorakku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704559.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704559
+    url: /works/704559/
   - title: Atsumare! Tontoko Farmers 1-11
     author: haruharudo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704562.jpg
@@ -5024,6 +5047,13 @@ works:
     date: '2026-12-10'
     code: 704639
     url: /works/704639/
+  - title: Atsumare! Tontoko Farmers 1-11
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704641.jpg
+    rating: 4.5
+    date: '2026-12-15'
+    code: 704641
+    url: /works/704641/
   - title: Bokura no Libido - CHAPTER 1-17
     author: rinri-kan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704682.jpg

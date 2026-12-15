@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 242
+work_count: 243
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1751,6 +1751,13 @@ works:
     date: '2026-11-12'
     code: 696030
     url: /works/696030/
+  - title: On the Night of the Festival Music
+    author: kontetsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696488.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 696488
+    url: /works/696488/
   - title: Slut-Only Car ~BITCH ONLY~
     author: indo-curry-in-ka-of-the-dead
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696693.jpg

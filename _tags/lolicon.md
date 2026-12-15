@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lolicon"
-work_count: 117
+work_count: 120
 works:
   - title: Gakincho Tamashii | Preteen Spirit
     author: redlight
@@ -346,6 +346,14 @@ works:
     date: '2026-07-07'
     code: 653978
     url: /works/653978/
+  - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito ni Seiheki o Guchagucha
+      ni Yugama sareta Hanashi 2 ~Dakara Boku wa Katei Kyoushi o Yameta 2~ Part 1
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659382.jpg
+    rating: 4.0
+    date: '2026-12-15'
+    code: 659382
+    url: /works/659382/
   - title: Shoujo Osotte Mita ~Ooame ga Warui n janai~
     author: yoko-juusuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661894.jpg
@@ -845,6 +853,21 @@ works:
     date: '2026-12-04'
     code: 702088
     url: /works/702088/
+  - title: Sono Seifuku o Mechakucha ni Shitai 3 ~Hontou wa Amaetagari na Namaiki Shoujo
+      ni Himitsu no Tokubetsu Shidou Hen~
+    author: kotorakku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704559.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 704559
+    url: /works/704559/
+  - title: Atsumare! Tontoko Farmers 1-11
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704641.jpg
+    rating: 4.5
+    date: '2026-12-15'
+    code: 704641
+    url: /works/704641/
   - title: Bokura no Libido - CHAPTER 1-17
     author: rinri-kan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704682.jpg

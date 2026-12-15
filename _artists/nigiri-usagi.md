@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "nigiri-usagi"
-work_count: 3
+work_count: 4
 works:
   - title: Noroi no Sei de MP ga Tarimasen!! Kouhen | "MP is Depleted Because of a Curse!!
       - last part
@@ -16,6 +16,12 @@ works:
     date: '2026-09-19'
     code: 662706
     url: /works/662706/
+  - title: Atsumare! Tontoko Farmers 1-11
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704641.jpg
+    rating: 4.5
+    date: '2026-12-15'
+    code: 704641
+    url: /works/704641/
   - title: Otomarikai wa Tanoshii na
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704671.jpg
     rating: 4.9

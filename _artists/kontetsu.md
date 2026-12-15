@@ -1,0 +1,12 @@
+---
+layout: artist
+artist_name: "kontetsu"
+work_count: 1
+works:
+  - title: On the Night of the Festival Music
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696488.jpg
+    rating: 0.0
+    date: '2026-12-15'
+    code: 696488
+    url: /works/696488/
+---
