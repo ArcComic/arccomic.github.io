@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://arccomic.github.io/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://arccomic.github.io/artists/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://arccomic.github.io/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://arccomic.github.io/artists/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/works/103606/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://arccomic.github.io/works/103680/</loc><lastmod>2026-04-17</lastmod></url>
   <url><loc>https://arccomic.github.io/works/105637/</loc><lastmod>2026-11-25</lastmod></url>
@@ -55,6 +55,7 @@
   <url><loc>https://arccomic.github.io/works/209822/</loc><lastmod>2026-10-10</lastmod></url>
   <url><loc>https://arccomic.github.io/works/210672/</loc><lastmod>2026-09-04</lastmod></url>
   <url><loc>https://arccomic.github.io/works/215019/</loc><lastmod>2026-09-25</lastmod></url>
+  <url><loc>https://arccomic.github.io/works/215648/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/works/219225/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://arccomic.github.io/works/226386/</loc><lastmod>2026-03-09</lastmod></url>
   <url><loc>https://arccomic.github.io/works/227666/</loc><lastmod>2026-12-01</lastmod></url>
@@ -1726,6 +1727,7 @@
   <url><loc>https://arccomic.github.io/works/659164/</loc><lastmod>2026-08-24</lastmod></url>
   <url><loc>https://arccomic.github.io/works/659199/</loc><lastmod>2026-09-13</lastmod></url>
   <url><loc>https://arccomic.github.io/works/659204/</loc><lastmod>2026-09-20</lastmod></url>
+  <url><loc>https://arccomic.github.io/works/659382/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/works/659476/</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://arccomic.github.io/works/659484/</loc><lastmod>2026-08-22</lastmod></url>
   <url><loc>https://arccomic.github.io/works/659643/</loc><lastmod>2026-09-08</lastmod></url>
@@ -2884,6 +2886,7 @@
   <url><loc>https://arccomic.github.io/works/704608/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/works/704638/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/works/704639/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/works/704641/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/works/704670/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/works/704671/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/works/704682/</loc><lastmod>2026-12-10</lastmod></url>
@@ -2932,7 +2935,7 @@
   <url><loc>https://arccomic.github.io/tags/ageage/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/agetama/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/aheazif/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/ahegao/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/ahegao/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/ahugan-sugita/</loc><lastmod>2026-07-07</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/ai-generated/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/ai-sugimoto/</loc><lastmod>2026-09-25</lastmod></url>
@@ -3031,9 +3034,11 @@
   <url><loc>https://arccomic.github.io/tags/aoba-suzukaze/</loc><lastmod>2026-03-04</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/aohimo-familia/</loc><lastmod>2026-04-27</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/aohimo/</loc><lastmod>2026-04-27</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/aoi-dennou/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/aoi-hinami/</loc><lastmod>2026-09-25</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/aoi-hitori/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/aoi-shou/</loc><lastmod>2026-08-29</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/aoi-tiduru/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/aoiten/</loc><lastmod>2026-09-06</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/aoki-kanji/</loc><lastmod>2026-09-29</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/aoko-aozaki/</loc><lastmod>2026-11-14</lastmod></url>
@@ -3088,7 +3093,7 @@
   <url><loc>https://arccomic.github.io/tags/ash-ketchum/</loc><lastmod>2026-05-03</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/ashley-graham/</loc><lastmod>2026-09-12</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/aspergillus/</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/asphyxiation/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/asphyxiation/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/ass-expansion/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/assjob/</loc><lastmod>2026-11-23</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/astra-yao/</loc><lastmod>2026-12-04</lastmod></url>
@@ -3126,7 +3131,7 @@
   <url><loc>https://arccomic.github.io/tags/bakatare/</loc><lastmod>2026-09-25</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/bakemonogatari/</loc><lastmod>2026-09-26</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/baketsu-purin/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/bald/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/bald/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/balgitt/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/ball-caressing/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/ball-sucking/</loc><lastmod>2026-12-10</lastmod></url>
@@ -3145,7 +3150,7 @@
   <url><loc>https://arccomic.github.io/tags/batsu/</loc><lastmod>2026-10-26</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/bbm/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/bbw/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/bdsm/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/bdsm/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/beach/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/beans-mame/</loc><lastmod>2026-09-25</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/bear-red-blue-soda/</loc><lastmod>2026-11-14</lastmod></url>
@@ -3161,12 +3166,12 @@
   <url><loc>https://arccomic.github.io/tags/big-areolae/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/big-ass/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/big-balls/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/big-breasts/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/big-breasts/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/big-clit/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/big-lips/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/big-muscles/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/big-nipples/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/big-penis/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/big-penis/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/big-vagina/</loc><lastmod>2026-09-19</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/bijin-onna-joushi-takizawa-san/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/bike-shorts/</loc><lastmod>2026-11-20</lastmod></url>
@@ -3188,7 +3193,7 @@
   <url><loc>https://arccomic.github.io/tags/bloomers/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/blossom-sphere/</loc><lastmod>2026-10-26</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/blowjob-face/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/blowjob/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/blowjob/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/blue-archive/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/blue-gk/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/bocchi-the-rock/</loc><lastmod>2026-10-26</lastmod></url>
@@ -3204,7 +3209,7 @@
   <url><loc>https://arccomic.github.io/tags/bokoman/</loc><lastmod>2026-08-22</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/boku-no-kokoro-no-yabai-yatsu/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/bon/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/bondage/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/bondage/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/bonnou-sousaku/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/bonske/</loc><lastmod>2026-07-09</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/bonsketch/</loc><lastmod>2026-07-09</lastmod></url>
@@ -3271,7 +3276,7 @@
   <url><loc>https://arccomic.github.io/tags/chainsaw-man/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/charm-point/</loc><lastmod>2026-04-30</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/chastity-belt/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/cheating/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/cheating/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/cheerleader/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/chi-ra-rhyzhm/</loc><lastmod>2026-08-21</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/chiba-shuusaku/</loc><lastmod>2026-04-17</lastmod></url>
@@ -3330,7 +3335,7 @@
   <url><loc>https://arccomic.github.io/tags/clit-insertion/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/clit-stimulation/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/clone/</loc><lastmod>2026-10-12</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/closed-eyes/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/closed-eyes/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/clothed-female-nude-male/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/clothed-male-nude-female/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/clothed-paizuri/</loc><lastmod>2026-12-03</lastmod></url>
@@ -3407,7 +3412,7 @@
   <url><loc>https://arccomic.github.io/tags/date-roku/</loc><lastmod>2026-08-20</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/date/</loc><lastmod>2026-09-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/daughter/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/deepthroat/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/deepthroat/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/deer-boy/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/defaced/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/defloration/</loc><lastmod>2026-12-10</lastmod></url>
@@ -3431,7 +3436,7 @@
   <url><loc>https://arccomic.github.io/tags/digianko/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/diisuke/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/diletta/</loc><lastmod>2026-09-18</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/dilf/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/dilf/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/djeeta/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/dl-mate/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/do-well/</loc><lastmod>2026-04-15</lastmod></url>
@@ -3464,7 +3469,7 @@
   <url><loc>https://arccomic.github.io/tags/double-penetration/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/double-vaginal/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/dougi/</loc><lastmod>2026-12-09</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/doujinshi/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/doujinshi/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/doumou/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/doushia/</loc><lastmod>2026-09-23</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/doushoku-doutei-shokudou/</loc><lastmod>2026-11-09</lastmod></url>
@@ -3526,7 +3531,7 @@
   <url><loc>https://arccomic.github.io/tags/enari/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/end/</loc><lastmod>2026-05-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/enema/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/english/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/english/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/enishi/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/enji/</loc><lastmod>2026-04-27</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/enma/</loc><lastmod>2026-09-15</lastmod></url>
@@ -3572,7 +3577,7 @@
   <url><loc>https://arccomic.github.io/tags/females-only/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/femdom/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/feminization/</loc><lastmod>2026-11-25</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/femsub/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/femsub/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/fence-14/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/fetio/</loc><lastmod>2026-09-23</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/fff-threesome/</loc><lastmod>2026-12-10</lastmod></url>
@@ -3581,7 +3586,7 @@
   <url><loc>https://arccomic.github.io/tags/fight-fight-chiharu/</loc><lastmod>2026-09-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/fighter/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/filming/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/fingering/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/fingering/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/fire-emblem-if/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/fire-emblem-three-houses/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/fire-emblem/</loc><lastmod>2026-11-28</lastmod></url>
@@ -3699,7 +3704,7 @@
   <url><loc>https://arccomic.github.io/tags/girls-band-cry/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/girls-frontline/</loc><lastmod>2026-04-17</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/girls-und-panzer/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/glasses/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/glasses/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/glory-hole/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/gloves/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/glowmercury/</loc><lastmod>2026-09-17</lastmod></url>
@@ -3707,7 +3712,7 @@
   <url><loc>https://arccomic.github.io/tags/goberazzo/</loc><lastmod>2026-10-03</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/goblin/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/goddess-of-victory-nikke/</loc><lastmod>2026-09-23</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/gokkun/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/gokkun/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/gokusaishiki/</loc><lastmod>2026-09-07</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/golden-bazooka/</loc><lastmod>2026-09-07</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/goma-gorilla/</loc><lastmod>2026-11-22</lastmod></url>
@@ -3777,7 +3782,7 @@
   <url><loc>https://arccomic.github.io/tags/hala/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/halo/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/hamachi/</loc><lastmod>2026-08-22</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/hamakaze/</loc><lastmod>2026-11-25</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/hamakaze/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/hamemie-tei/</loc><lastmod>2026-09-18</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/hamo/</loc><lastmod>2026-11-09</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/hamu-chan-daisuki/</loc><lastmod>2026-12-03</lastmod></url>
@@ -3795,7 +3800,7 @@
   <url><loc>https://arccomic.github.io/tags/hara-shigeyuki/</loc><lastmod>2026-04-19</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/hara-tsumoi/</loc><lastmod>2026-08-18</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/haraheridou/</loc><lastmod>2026-11-24</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/harem/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/harem/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/harigane-shinshi/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/harness/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/harufumi/</loc><lastmod>2026-09-12</lastmod></url>
@@ -3985,7 +3990,7 @@
   <url><loc>https://arccomic.github.io/tags/inumori-shirou/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/inuyasha/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/inuyoukan/</loc><lastmod>2026-09-17</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/inverted-nipples/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/inverted-nipples/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/invisible/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/ippan-seijin/</loc><lastmod>2026-07-05</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/ippon/</loc><lastmod>2026-08-23</lastmod></url>
@@ -4038,7 +4043,7 @@
   <url><loc>https://arccomic.github.io/tags/jingei/</loc><lastmod>2026-09-09</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/jingrock/</loc><lastmod>2026-10-20</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/jinsei-yokosuberi/</loc><lastmod>2026-04-23</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/jirai-kei/</loc><lastmod>2026-11-17</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/jirai-kei/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/jirou/</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/jjune/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/johnny/</loc><lastmod>2026-11-29</lastmod></url>
@@ -4108,14 +4113,14 @@
   <url><loc>https://arccomic.github.io/tags/kanons-november/</loc><lastmod>2026-11-14</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kansai-gyogyou-kyoudou-kumiai/</loc><lastmod>2026-02-26</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kansai-orange/</loc><lastmod>2026-07-09</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/kantai-collection/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/kantai-collection/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kantori/</loc><lastmod>2026-05-04</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kaoinshou-zero/</loc><lastmod>2026-07-17</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kaoruko-nishi/</loc><lastmod>2026-08-22</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/karaage-chan/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/karakai-jouzu-no-takagi-san/</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/karakuri-korokke/</loc><lastmod>2026-10-05</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/karamomo-tart/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/karamomo-tart/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/karashina-en/</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/karin-asaka/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/karin-kakudate/</loc><lastmod>2026-10-05</lastmod></url>
@@ -4167,9 +4172,10 @@
   <url><loc>https://arccomic.github.io/tags/kikuichi-monji/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kikunosukemaru/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kimi-no-na-wa/</loc><lastmod>2026-04-27</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/kimono/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/kimono/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kimura-neito/</loc><lastmod>2026-09-18</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kindatsu-qal/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/kindatsu/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kindergarten-uniform/</loc><lastmod>2026-08-28</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kinengusa/</loc><lastmod>2026-07-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kinnikutei/</loc><lastmod>2026-07-13</lastmod></url>
@@ -4193,7 +4199,7 @@
   <url><loc>https://arccomic.github.io/tags/kishi-torajirou/</loc><lastmod>2026-10-13</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kishiwada-base/</loc><lastmod>2026-04-23</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kishizuka-kenji/</loc><lastmod>2026-05-04</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/kissing/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/kissing/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kitahana/</loc><lastmod>2026-11-06</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kitaku-jikan/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/kitaku/</loc><lastmod>2026-10-09</lastmod></url>
@@ -4317,7 +4323,7 @@
   <url><loc>https://arccomic.github.io/tags/liz-project/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/locus/</loc><lastmod>2026-10-05</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/loflat/</loc><lastmod>2026-04-16</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/lolicon/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/lolicon/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/long-tongue/</loc><lastmod>2026-12-06</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/longlong-de-cangku/</loc><lastmod>2026-09-17</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/louis-and-visee/</loc><lastmod>2026-08-21</lastmod></url>
@@ -4607,7 +4613,7 @@
   <url><loc>https://arccomic.github.io/tags/mothman/</loc><lastmod>2026-04-25</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/mousou-aria/</loc><lastmod>2026-07-13</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/mousou-sanmyaku/</loc><lastmod>2026-11-11</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/mouth-mask/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/mouth-mask/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/movefromoneplacetoheaven/</loc><lastmod>2026-09-12</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/mr-hokke/</loc><lastmod>2026-07-11</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/mr-kurz/</loc><lastmod>2026-09-25</lastmod></url>
@@ -4624,7 +4630,7 @@
   <url><loc>https://arccomic.github.io/tags/mukimoto-koko/</loc><lastmod>2026-12-07</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/muku/</loc><lastmod>2026-08-19</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/mukuton-kyouju-to-soratobu-potato/</loc><lastmod>2026-08-19</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/multi-work-series/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/multi-work-series/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/multimouth-blowjob/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/multipanel-sequence/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/multiple-assjob/</loc><lastmod>2026-11-22</lastmod></url>
@@ -4667,7 +4673,7 @@
   <url><loc>https://arccomic.github.io/tags/nagisano-usagi/</loc><lastmod>2026-05-20</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/naitou-haruto/</loc><lastmod>2026-11-04</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/naive/</loc><lastmod>2026-12-06</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/nakadashi/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/nakadashi/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/nakadera-akira/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/nakajima-uota/</loc><lastmod>2026-10-28</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/nakakazu/</loc><lastmod>2026-08-28</lastmod></url>
@@ -4761,7 +4767,7 @@
   <url><loc>https://arccomic.github.io/tags/nico-robin/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/niece/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/nightingale/</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/nigiri-usagi/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/nigiri-usagi/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/niikyuu/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/niji-teru/</loc><lastmod>2026-07-13</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/nijisanji/</loc><lastmod>2026-10-13</lastmod></url>
@@ -4853,7 +4859,7 @@
   <url><loc>https://arccomic.github.io/tags/okuoku/</loc><lastmod>2026-09-09</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/okusan/</loc><lastmod>2026-09-20</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/old-lady/</loc><lastmod>2026-11-20</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/old-man/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/old-man/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/omanjuu-teikoku-no-gyakushuu/</loc><lastmod>2026-10-18</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/omizu-chihiro/</loc><lastmod>2026-10-07</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/omochi-fry-ya-san/</loc><lastmod>2026-03-05</lastmod></url>
@@ -4894,7 +4900,7 @@
   <url><loc>https://arccomic.github.io/tags/ore-no-sasakure/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/orgasm-denial/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/orgy/</loc><lastmod>2026-11-10</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/original/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/original/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/orihi-chihiro/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/orikuchi/</loc><lastmod>2026-04-17</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/orita/</loc><lastmod>2026-11-24</lastmod></url>
@@ -4937,9 +4943,9 @@
   <url><loc>https://arccomic.github.io/tags/ozy/</loc><lastmod>2026-10-08</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/p-and-i/</loc><lastmod>2026-09-25</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/p-n/</loc><lastmod>2026-07-16</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/painted-nails/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/painted-nails/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/pairesshu/</loc><lastmod>2026-11-04</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/paizuri/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/paizuri/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/palco-nagashima/</loc><lastmod>2026-08-31</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/panda-cotta/</loc><lastmod>2026-12-03</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/panda-ekisu/</loc><lastmod>2026-10-07</lastmod></url>
@@ -5085,7 +5091,7 @@
   <url><loc>https://arccomic.github.io/tags/rikka-takarada/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/riko-sakurauchi/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/rim/</loc><lastmod>2026-09-02</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/rimjob/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/rimjob/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/rin-shibuya/</loc><lastmod>2026-10-09</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/rin-tosaka/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/rin/</loc><lastmod>2026-09-11</lastmod></url>
@@ -5358,7 +5364,7 @@
   <url><loc>https://arccomic.github.io/tags/sleeping/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/slime-milk/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/slime/</loc><lastmod>2026-12-05</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/small-breasts/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/small-breasts/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/small-penis/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/smalldom/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/smegma/</loc><lastmod>2026-12-08</lastmod></url>
@@ -5377,8 +5383,8 @@
   <url><loc>https://arccomic.github.io/tags/sokumaru/</loc><lastmod>2026-09-18</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/sokuochi-shoujo/</loc><lastmod>2026-08-21</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/sole-dickgirl/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/sole-female/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/sole-male/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/sole-female/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/sole-male/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/sole-pussyboy/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/sollyz/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/solo-action/</loc><lastmod>2026-12-05</lastmod></url>
@@ -5412,7 +5418,7 @@
   <url><loc>https://arccomic.github.io/tags/stanky/</loc><lastmod>2026-11-28</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/stewardess/</loc><lastmod>2026-10-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/stirrup-legwear/</loc><lastmod>2026-12-10</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/stockings/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/stockings/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/stomach-deformation/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/story-arc/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/story-rich/</loc><lastmod>2026-12-06</lastmod></url>
@@ -5458,7 +5464,7 @@
   <url><loc>https://arccomic.github.io/tags/survival-knife/</loc><lastmod>2026-09-05</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/suzuki-takeo/</loc><lastmod>2026-04-19</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/suzuya/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/sweating/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/sweating/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/swimming-pool/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/swimsuit/</loc><lastmod>2026-12-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/swinging/</loc><lastmod>2026-12-05</lastmod></url>
@@ -5557,7 +5563,7 @@
   <url><loc>https://arccomic.github.io/tags/team-lucky/</loc><lastmod>2026-11-17</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/technician/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/tegomental/</loc><lastmod>2026-10-17</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/teitoku/</loc><lastmod>2026-11-27</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/teitoku/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/tel/</loc><lastmod>2026-07-17</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/telomerena/</loc><lastmod>2026-10-02</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/temperature/</loc><lastmod>2026-11-11</lastmod></url>
@@ -5576,7 +5582,7 @@
   <url><loc>https://arccomic.github.io/tags/the-monthly-istanbul/</loc><lastmod>2026-07-07</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/the-waidan/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/theremin/</loc><lastmod>2026-09-27</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/thick-eyebrows/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/thick-eyebrows/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/thigh-high-boots/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/thomson/</loc><lastmod>2026-10-29</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/tia/</loc><lastmod>2026-09-23</lastmod></url>
@@ -5650,7 +5656,7 @@
   <url><loc>https://arccomic.github.io/tags/trampling/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/trans/</loc><lastmod>2026-09-10</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/transformation/</loc><lastmod>2026-11-21</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/translated/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/translated/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/transparent-clothing/</loc><lastmod>2026-12-01</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/tribadism/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/trigger/</loc><lastmod>2026-12-04</lastmod></url>
@@ -5680,13 +5686,13 @@
   <url><loc>https://arccomic.github.io/tags/ttf-threesome/</loc><lastmod>2026-08-20</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/tumami/</loc><lastmod>2026-11-12</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/tuned-by-aiu/</loc><lastmod>2026-09-27</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/tutor/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/tutor/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/twilight-dusk/</loc><lastmod>2026-09-25</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/twilight-road/</loc><lastmod>2026-09-09</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/twilight/</loc><lastmod>2026-08-29</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/twinbox/</loc><lastmod>2026-09-30</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/twins/</loc><lastmod>2026-11-27</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/twintails/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/twintails/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/ty/</loc><lastmod>2026-10-08</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/type-g/</loc><lastmod>2026-04-21</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/type-yamada/</loc><lastmod>2026-07-16</lastmod></url>
@@ -5790,7 +5796,7 @@
   <url><loc>https://arccomic.github.io/tags/wrestling/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/wushui/</loc><lastmod>2026-07-17</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/x-pierrot/</loc><lastmod>2026-09-29</lastmod></url>
-  <url><loc>https://arccomic.github.io/tags/x-ray/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/tags/x-ray/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/x36marubox/</loc><lastmod>2026-09-30</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/xenoms/</loc><lastmod>2026-10-26</lastmod></url>
   <url><loc>https://arccomic.github.io/tags/y-no-kobako/</loc><lastmod>2026-12-08</lastmod></url>
@@ -5989,6 +5995,7 @@
   <url><loc>https://arccomic.github.io/artists/ankoman/</loc><lastmod>2026-11-27</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/aoi-hitori/</loc><lastmod>2026-09-28</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/aoi-shou/</loc><lastmod>2026-08-29</lastmod></url>
+  <url><loc>https://arccomic.github.io/artists/aoi-tiduru/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/aoki-kanji/</loc><lastmod>2026-09-29</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/aono-akira/</loc><lastmod>2026-10-03</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/aoten/</loc><lastmod>2026-09-06</lastmod></url>
@@ -6434,6 +6441,7 @@
   <url><loc>https://arccomic.github.io/artists/kijima-daisyarin-yoisho53/</loc><lastmod>2026-09-11</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/kikuichi-monji/</loc><lastmod>2026-11-30</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/kimura-neito/</loc><lastmod>2026-09-18</lastmod></url>
+  <url><loc>https://arccomic.github.io/artists/kindatsu/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/kinengusa/</loc><lastmod>2026-07-15</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/kinntarou/</loc><lastmod>2026-11-10</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/kinokomushi/</loc><lastmod>2026-05-26</lastmod></url>
@@ -6464,12 +6472,13 @@
   <url><loc>https://arccomic.github.io/artists/konnyaku/</loc><lastmod>2026-08-28</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/konohana/</loc><lastmod>2026-04-19</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/konparu/</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://arccomic.github.io/artists/kontetsu/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/korosuke/</loc><lastmod>2026-04-12</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/korotasuke/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/kosyo/</loc><lastmod>2026-10-01</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/kotobuki-maimu/</loc><lastmod>2026-09-25</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/kotobuki-mairo-zubrowk/</loc><lastmod>2026-09-23</lastmod></url>
-  <url><loc>https://arccomic.github.io/artists/kotorakku/</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://arccomic.github.io/artists/kotorakku/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/kotoyoshi-yumisuke/</loc><lastmod>2026-05-21</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/kozakura-kumaneko/</loc><lastmod>2026-11-11</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/ksyum/</loc><lastmod>2026-09-17</lastmod></url>
@@ -6713,7 +6722,7 @@
   <url><loc>https://arccomic.github.io/artists/nezumi/</loc><lastmod>2026-11-29</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/nezumichiru/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/nichijou/</loc><lastmod>2026-09-20</lastmod></url>
-  <url><loc>https://arccomic.github.io/artists/nigiri-usagi/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://arccomic.github.io/artists/nigiri-usagi/</loc><lastmod>2026-12-15</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/niji-teru/</loc><lastmod>2026-07-13</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/niki/</loc><lastmod>2026-10-26</lastmod></url>
   <url><loc>https://arccomic.github.io/artists/nise/</loc><lastmod>2026-09-13</lastmod></url>
