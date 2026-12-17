@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 680
+work_count: 682
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -1284,6 +1284,13 @@ works:
     date: '2026-09-29'
     code: 539661
     url: /works/539661/
+  - title: Butterfly P 0
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541573.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 541573
+    url: /works/541573/
   - title: Musume no Tomodachi ga Yuuwaku Suru | My Daughter's Friend is Seducing Me
     author: jingrock
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541582.jpg
@@ -3309,6 +3316,13 @@ works:
     date: '2026-09-18'
     code: 668045
     url: /works/668045/
+  - title: I Became the Master of My Arrogant Busty Boss!? 07
+    author: sazanami-wasabi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668506.jpg
+    rating: 4.8
+    date: '2026-12-17'
+    code: 668506
+    url: /works/668506/
   - title: Niizuma Nanaka no Roshutsu Office
     author: fukurou-naru-tori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668605.jpg
@@ -5034,7 +5048,7 @@ works:
       ni Himitsu no Tokubetsu Shidou Hen~
     author: kotorakku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704559.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-15'
     code: 704559
     url: /works/704559/
@@ -5049,7 +5063,7 @@ works:
       +
     author: haruharudo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 704632
     url: /works/704632/
@@ -5073,7 +5087,7 @@ works:
       in 100 Days!
     author: velokisss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704645.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 704645
     url: /works/704645/
@@ -5087,7 +5101,7 @@ works:
   - title: Succubus-kun to no Seikatsu 4 | Life with the Succubus Boy 4
     author: toitoi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705806.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-15'
     code: 705806
     url: /works/705806/

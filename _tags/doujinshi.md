@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2293
+work_count: 2295
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4028,6 +4028,13 @@ works:
     date: '2026-11-14'
     code: 541553
     url: /works/541553/
+  - title: Butterfly P 0
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541573.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 541573
+    url: /works/541573/
   - title: Musume no Tomodachi ga Yuuwaku Suru | My Daughter's Friend is Seducing Me
     author: jingrock
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541582.jpg
@@ -5648,7 +5655,7 @@ works:
       Hon~
     author: date
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598044.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 598044
     url: /works/598044/
@@ -9688,7 +9695,7 @@ works:
       Vacation In The Countryside And Be Spoiled By Ayano-San
     author: nora-higuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656606.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 656606
     url: /works/656606/
@@ -10937,6 +10944,13 @@ works:
     date: '2026-09-04'
     code: 668297
     url: /works/668297/
+  - title: I Became the Master of My Arrogant Busty Boss!? 07
+    author: sazanami-wasabi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668506.jpg
+    rating: 4.8
+    date: '2026-12-17'
+    code: 668506
+    url: /works/668506/
   - title: Niizuma Nanaka no Roshutsu Office
     author: fukurou-naru-tori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668605.jpg
@@ -15878,7 +15892,7 @@ works:
   - title: On the Night of the Festival Music
     author: kontetsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696488.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-15'
     code: 696488
     url: /works/696488/
@@ -16876,7 +16890,7 @@ works:
       ni Himitsu no Tokubetsu Shidou Hen~
     author: kotorakku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704559.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-15'
     code: 704559
     url: /works/704559/
@@ -16912,7 +16926,7 @@ works:
       +
     author: haruharudo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 704632
     url: /works/704632/
@@ -16943,7 +16957,7 @@ works:
       in 100 Days!
     author: velokisss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704645.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 704645
     url: /works/704645/
@@ -16971,14 +16985,14 @@ works:
   - title: Chakui Nakadashi! ~JK Osananajimi ni Itsudemo Dashihoudai~
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705336.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-15'
     code: 705336
     url: /works/705336/
   - title: Succubus-kun to no Seikatsu 4 | Life with the Succubus Boy 4
     author: toitoi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705806.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-15'
     code: 705806
     url: /works/705806/

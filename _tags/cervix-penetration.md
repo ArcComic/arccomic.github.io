@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cervix penetration"
-work_count: 13
+work_count: 14
 works:
   - title: Shojo Gal, Futanari Ojou-sama no Onaho ni Naru | Virgin Gal who Becomes a
       Pocket Pussy for a Futanari Young Lady
@@ -26,6 +26,13 @@ works:
     date: '2026-12-05'
     code: 523500
     url: /works/523500/
+  - title: Butterfly P 0
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541573.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 541573
+    url: /works/541573/
   - title: Okaasan Ha Soap No Nioi | Mommy Smells Like Soap
     author: sakai-hamachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602651.jpg

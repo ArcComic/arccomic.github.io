@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 285
+work_count: 287
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -458,6 +458,13 @@ works:
     date: '2026-11-22'
     code: 539660
     url: /works/539660/
+  - title: Butterfly P 0
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541573.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 541573
+    url: /works/541573/
   - title: Kanojo Netorase Isshuukan | One Week of Letting My Girlfriend Be Taken
     author: muripoyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541673.jpg
@@ -574,6 +581,13 @@ works:
     date: '2026-04-17'
     code: 566835
     url: /works/566835/
+  - title: Ane Tsuki
+    author: kure-ichirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569475.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 569475
+    url: /works/569475/
   - title: Kogare Tsuma, Haha Ijiri
     author: ohsaka-minami
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569678.jpg
@@ -738,7 +752,7 @@ works:
       Hon~
     author: date
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598044.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 598044
     url: /works/598044/
@@ -2094,7 +2108,7 @@ works:
       +
     author: haruharudo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 704632
     url: /works/704632/

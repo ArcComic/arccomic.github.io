@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "teacher"
-work_count: 158
+work_count: 160
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -334,6 +334,13 @@ works:
     date: '2026-08-20'
     code: 537794
     url: /works/537794/
+  - title: Butterfly P 0
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541573.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 541573
+    url: /works/541573/
   - title: Yokujou Shugakuryokou | Horny School Trip
     author: shiono-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/545885.jpg
@@ -385,6 +392,13 @@ works:
     date: '2026-04-30'
     code: 566052
     url: /works/566052/
+  - title: Ane Tsuki
+    author: kure-ichirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569475.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 569475
+    url: /works/569475/
   - title: Jibun ni dake Atari ga Tsuyoi Seito ni Saiminjutsu o Kaketa Hanashi | A story
       of how I hypnotized a student who was only mean to me.
     author: akahito
@@ -433,7 +447,7 @@ works:
       Hon~
     author: date
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598044.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 598044
     url: /works/598044/

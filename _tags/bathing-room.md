@@ -131,7 +131,7 @@ works:
       Vacation In The Countryside And Be Spoiled By Ayano-San
     author: nora-higuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/656606.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 656606
     url: /works/656606/
@@ -410,14 +410,14 @@ works:
   - title: Seichishiki Zero no Oikko ga, Oba-san no Omanko o Oboete Shimatta Hanashi
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704285.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-15'
     code: 704285
     url: /works/704285/
   - title: Ittara Make dayo? - Iroiro Dekai Tsukimori-san no Ecchi na Jakuten 1-3
     author: sazanami-wasabi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704567.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-15'
     code: 704567
     url: /works/704567/

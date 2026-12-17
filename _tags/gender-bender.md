@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gender bender"
-work_count: 75
+work_count: 76
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -133,6 +133,13 @@ works:
     date: '2026-11-21'
     code: 567189
     url: /works/567189/
+  - title: Ane Tsuki
+    author: kure-ichirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569475.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 569475
+    url: /works/569475/
   - title: Seiki Gyakuten Kanojo ni Dakareru Nanokakan | Genital Swap ~Being Fucked
       By My Girlfriend For A Week~
     author: onaka-emi
@@ -161,7 +168,7 @@ works:
       Hon~
     author: date
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598044.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 598044
     url: /works/598044/

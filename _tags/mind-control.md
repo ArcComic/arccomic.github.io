@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mind control"
-work_count: 115
+work_count: 116
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -201,6 +201,13 @@ works:
     date: '2026-08-19'
     code: 569375
     url: /works/569375/
+  - title: Ane Tsuki
+    author: kure-ichirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569475.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 569475
+    url: /works/569475/
   - title: Hyoui de Gravure Idol o Ore no Mono ni Someageru Hanashi | Gravure Idol Possession
     author: comichi-pota
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/579368.jpg
@@ -241,7 +248,7 @@ works:
       Hon~
     author: date
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598044.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 598044
     url: /works/598044/

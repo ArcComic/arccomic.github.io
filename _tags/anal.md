@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal"
-work_count: 267
+work_count: 268
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -497,6 +497,13 @@ works:
     date: '2026-10-12'
     code: 568871
     url: /works/568871/
+  - title: Ane Tsuki
+    author: kure-ichirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569475.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 569475
+    url: /works/569475/
   - title: Natsudashi kasshoku bijōfu hori ni ikko | 興起適逢烈夏至 相尋佳郎正當時
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569575.jpg
@@ -1938,7 +1945,7 @@ works:
       +
     author: haruharudo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 704632
     url: /works/704632/
@@ -1952,14 +1959,14 @@ works:
   - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
     author: sink
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-15'
     code: 705757
     url: /works/705757/
   - title: Succubus-kun to no Seikatsu 4 | Life with the Succubus Boy 4
     author: toitoi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705806.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-15'
     code: 705806
     url: /works/705806/

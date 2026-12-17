@@ -3738,7 +3738,7 @@ works:
       ni Himitsu no Tokubetsu Shidou Hen~
     author: kotorakku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704559.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-15'
     code: 704559
     url: /works/704559/
@@ -3759,7 +3759,7 @@ works:
   - title: Ittara Make dayo? - Iroiro Dekai Tsukimori-san no Ecchi na Jakuten 1-3
     author: sazanami-wasabi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704567.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-15'
     code: 704567
     url: /works/704567/
@@ -3767,7 +3767,7 @@ works:
       +
     author: haruharudo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 704632
     url: /works/704632/
@@ -3791,7 +3791,7 @@ works:
       in 100 Days!
     author: velokisss
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704645.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 704645
     url: /works/704645/
@@ -3805,14 +3805,14 @@ works:
   - title: Chakui Nakadashi! ~JK Osananajimi ni Itsudemo Dashihoudai~
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705336.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-15'
     code: 705336
     url: /works/705336/
   - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
     author: sink
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-15'
     code: 705757
     url: /works/705757/

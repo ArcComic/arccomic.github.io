@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sister"
-work_count: 164
+work_count: 165
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -300,6 +300,13 @@ works:
     date: '2026-12-05'
     code: 560381
     url: /works/560381/
+  - title: Ane Tsuki
+    author: kure-ichirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569475.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 569475
+    url: /works/569475/
   - title: Kogare Tsuma, Haha Ijiri
     author: ohsaka-minami
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569678.jpg

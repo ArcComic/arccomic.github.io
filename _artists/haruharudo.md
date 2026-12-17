@@ -37,7 +37,7 @@ works:
   - title: Kaneda did nothing wrong Vol.(1-4) [English] [Translation] + [Linear timeline]
       +
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 704632
     url: /works/704632/

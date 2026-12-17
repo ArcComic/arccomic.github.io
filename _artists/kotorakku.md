@@ -13,7 +13,7 @@ works:
   - title: Sono Seifuku o Mechakucha ni Shitai 3 ~Hontou wa Amaetagari na Namaiki Shoujo
       ni Himitsu no Tokubetsu Shidou Hen~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704559.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-15'
     code: 704559
     url: /works/704559/

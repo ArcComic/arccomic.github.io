@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 196
+work_count: 197
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -414,6 +414,13 @@ works:
     date: '2026-10-11'
     code: 564656
     url: /works/564656/
+  - title: Ane Tsuki
+    author: kure-ichirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569475.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 569475
+    url: /works/569475/
   - title: Zero Kyori no Manazashi
     author: momoko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/578371.jpg
@@ -492,7 +499,7 @@ works:
       Hon~
     author: date
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598044.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 598044
     url: /works/598044/
@@ -1423,7 +1430,7 @@ works:
       ni Himitsu no Tokubetsu Shidou Hen~
     author: kotorakku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704559.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-15'
     code: 704559
     url: /works/704559/
@@ -1431,7 +1438,7 @@ works:
       +
     author: haruharudo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704632.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-15'
     code: 704632
     url: /works/704632/
@@ -1445,7 +1452,7 @@ works:
   - title: Chakui Nakadashi! ~JK Osananajimi ni Itsudemo Dashihoudai~
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705336.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-15'
     code: 705336
     url: /works/705336/

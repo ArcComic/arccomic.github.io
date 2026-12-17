@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 300
+work_count: 301
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1075,6 +1075,13 @@ works:
     date: '2026-09-26'
     code: 666941
     url: /works/666941/
+  - title: I Became the Master of My Arrogant Busty Boss!? 07
+    author: sazanami-wasabi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668506.jpg
+    rating: 4.8
+    date: '2026-12-17'
+    code: 668506
+    url: /works/668506/
   - title: Igyou Koubi Kairaku Jigoku 1 + 2
     author: allegro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668880.jpg
@@ -2172,7 +2179,7 @@ works:
   - title: Seichishiki Zero no Oikko ga, Oba-san no Omanko o Oboete Shimatta Hanashi
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704285.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-15'
     code: 704285
     url: /works/704285/
@@ -2218,7 +2225,7 @@ works:
   - title: Ittara Make dayo? - Iroiro Dekai Tsukimori-san no Ecchi na Jakuten 1-3
     author: sazanami-wasabi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704567.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-15'
     code: 704567
     url: /works/704567/
@@ -2255,7 +2262,7 @@ works:
   - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
     author: sink
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-15'
     code: 705757
     url: /works/705757/

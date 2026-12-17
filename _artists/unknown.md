@@ -638,7 +638,7 @@ works:
     url: /works/703580/
   - title: Seichishiki Zero no Oikko ga, Oba-san no Omanko o Oboete Shimatta Hanashi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704285.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-15'
     code: 704285
     url: /works/704285/
@@ -650,7 +650,7 @@ works:
     url: /works/704315/
   - title: Chakui Nakadashi! ~JK Osananajimi ni Itsudemo Dashihoudai~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705336.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-15'
     code: 705336
     url: /works/705336/

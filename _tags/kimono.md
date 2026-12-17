@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kimono"
-work_count: 86
+work_count: 87
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -441,6 +441,13 @@ works:
     date: '2026-09-26'
     code: 666941
     url: /works/666941/
+  - title: I Became the Master of My Arrogant Busty Boss!? 07
+    author: sazanami-wasabi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668506.jpg
+    rating: 4.8
+    date: '2026-12-17'
+    code: 668506
+    url: /works/668506/
   - title: Totsuzen Ane ga Dekita Hanashi 4 | The Story of How I Suddenly Got Older
       Sisters 4
     author: oshima-aki
@@ -608,7 +615,7 @@ works:
   - title: On the Night of the Festival Music
     author: kontetsu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/696488.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-15'
     code: 696488
     url: /works/696488/
