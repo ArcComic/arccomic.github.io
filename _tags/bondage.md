@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bondage"
-work_count: 160
+work_count: 161
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -157,6 +157,13 @@ works:
     date: '2026-04-19'
     code: 465602
     url: /works/465602/
+  - title: The Melancholy of Maruo Kazama
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 466221
+    url: /works/466221/
   - title: Kakine Tsuma II Daiichiwa | Wife on the Fence II - Chapter 1
     author: ntr-system
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471387.jpg

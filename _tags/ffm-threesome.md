@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 243
+work_count: 244
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -181,6 +181,13 @@ works:
     date: '2026-11-25'
     code: 462102
     url: /works/462102/
+  - title: The Melancholy of Maruo Kazama
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 466221
+    url: /works/466221/
   - title: Kanojo wa Boku no Taieki de Ugoiteiru Phase. 05 [English] =NSS=
     author: nagareboshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/470025.jpg

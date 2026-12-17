@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 199
+work_count: 200
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -320,6 +320,13 @@ works:
     date: '2026-04-23'
     code: 448503
     url: /works/448503/
+  - title: The Melancholy of Maruo Kazama
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 466221
+    url: /works/466221/
   - title: Anoko wa Boku ga Suki ja Nai Boku dake ga Kizuiteta Hazu no Loli Kyonyuu
       Jimikei Bungaku Shoujo | She Doesn't Like Me ~ I thought I was the only one~ Plain
       Busty Bookworm Girl

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 590
+work_count: 593
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -199,6 +199,15 @@ works:
     date: '2026-10-10'
     code: 209822
     url: /works/209822/
+  - title: Doutei Tsumamigui Counselor ~Yuujin no Musuko ni Kindan Fudeoroshi~ | The
+      Counselor Who Eats Virgins for Breakfast ~Deflowering Her Friend's Son~ (COMIC
+      Grape Vol. 48) [English] =Dark Mac + CW=
+    author: yamamoto-yammy
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/211112.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 211112
+    url: /works/211112/
   - title: A-part | Apartment
     author: zero-no-mono
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/215019.jpg
@@ -1138,6 +1147,13 @@ works:
     date: '2026-09-04'
     code: 464782
     url: /works/464782/
+  - title: The Melancholy of Maruo Kazama
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 466221
+    url: /works/466221/
   - title: Kinou Kantoku to Sex Shita | Yesterday, I Had Sex with the Supervisor
     author: hatch
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466685.jpg
@@ -4219,6 +4235,13 @@ works:
     date: '2026-12-15'
     code: 705815
     url: /works/705815/
+  - title: Torajo to Usao | The Tigress and Mr. Rabbit
+    author: gurida-soumu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706043.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 706043
+    url: /works/706043/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

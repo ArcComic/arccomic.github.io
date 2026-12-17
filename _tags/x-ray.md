@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 644
+work_count: 646
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -24,6 +24,15 @@ works:
     date: '2026-10-09'
     code: 179622
     url: /works/179622/
+  - title: Doutei Tsumamigui Counselor ~Yuujin no Musuko ni Kindan Fudeoroshi~ | The
+      Counselor Who Eats Virgins for Breakfast ~Deflowering Her Friend's Son~ (COMIC
+      Grape Vol. 48) [English] =Dark Mac + CW=
+    author: yamamoto-yammy
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/211112.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 211112
+    url: /works/211112/
   - title: Hamakaze Biyori 2
     author: aoi-tiduru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/215648.jpg
@@ -4841,4 +4850,11 @@ works:
     date: '2026-12-15'
     code: 705815
     url: /works/705815/
+  - title: Torajo to Usao | The Tigress and Mr. Rabbit
+    author: gurida-soumu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706043.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 706043
+    url: /works/706043/
 ---

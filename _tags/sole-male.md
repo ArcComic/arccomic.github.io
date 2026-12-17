@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1574
+work_count: 1577
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -150,6 +150,15 @@ works:
     date: '2026-09-04'
     code: 210672
     url: /works/210672/
+  - title: Doutei Tsumamigui Counselor ~Yuujin no Musuko ni Kindan Fudeoroshi~ | The
+      Counselor Who Eats Virgins for Breakfast ~Deflowering Her Friend's Son~ (COMIC
+      Grape Vol. 48) [English] =Dark Mac + CW=
+    author: yamamoto-yammy
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/211112.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 211112
+    url: /works/211112/
   - title: Hamakaze Biyori 2
     author: aoi-tiduru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/215648.jpg
@@ -2013,6 +2022,13 @@ works:
     date: '2026-11-24'
     code: 465424
     url: /works/465424/
+  - title: The Melancholy of Maruo Kazama
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 466221
+    url: /works/466221/
   - title: Kinou Kantoku to Sex Shita | Yesterday, I Had Sex with the Supervisor
     author: hatch
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466685.jpg
@@ -11690,6 +11706,13 @@ works:
     date: '2026-12-15'
     code: 705815
     url: /works/705815/
+  - title: Torajo to Usao | The Tigress and Mr. Rabbit
+    author: gurida-soumu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706043.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 706043
+    url: /works/706043/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

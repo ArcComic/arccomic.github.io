@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 166
+work_count: 167
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -17,6 +17,15 @@ works:
     date: '2026-11-29'
     code: 191052
     url: /works/191052/
+  - title: Doutei Tsumamigui Counselor ~Yuujin no Musuko ni Kindan Fudeoroshi~ | The
+      Counselor Who Eats Virgins for Breakfast ~Deflowering Her Friend's Son~ (COMIC
+      Grape Vol. 48) [English] =Dark Mac + CW=
+    author: yamamoto-yammy
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/211112.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 211112
+    url: /works/211112/
   - title: Oppai na Natsuyasumi 2 | The Summer Break of Boobs 2
     author: higashino-mikan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/292454.jpg

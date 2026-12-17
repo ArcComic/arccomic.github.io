@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 633
+work_count: 634
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -87,6 +87,15 @@ works:
     date: '2026-10-10'
     code: 209822
     url: /works/209822/
+  - title: Doutei Tsumamigui Counselor ~Yuujin no Musuko ni Kindan Fudeoroshi~ | The
+      Counselor Who Eats Virgins for Breakfast ~Deflowering Her Friend's Son~ (COMIC
+      Grape Vol. 48) [English] =Dark Mac + CW=
+    author: yamamoto-yammy
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/211112.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 211112
+    url: /works/211112/
   - title: Kizashi
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/226386.jpg

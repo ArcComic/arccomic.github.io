@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 445
+work_count: 446
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -464,6 +464,13 @@ works:
     date: '2026-04-19'
     code: 465602
     url: /works/465602/
+  - title: The Melancholy of Maruo Kazama
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 466221
+    url: /works/466221/
   - title: Uchi de wa Kazoku Sex wa Joushiki Rashii | In My House, Family Sex Is the
       Norm
     author: group

@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "gurida-soumu"
-work_count: 5
+work_count: 6
 works:
   - title: Menhera Gitei no Muyuubyou Ecchi "Yobai Daisakusen!" Comicalize Ban | Sleepwalk
       Sex with your Crazy Stepbrother
@@ -34,4 +34,10 @@ works:
     date: '2026-11-14'
     code: 696916
     url: /works/696916/
+  - title: Torajo to Usao | The Tigress and Mr. Rabbit
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706043.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 706043
+    url: /works/706043/
 ---

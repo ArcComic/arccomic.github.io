@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1188
+work_count: 1190
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -73,6 +73,15 @@ works:
     date: '2026-10-10'
     code: 209822
     url: /works/209822/
+  - title: Doutei Tsumamigui Counselor ~Yuujin no Musuko ni Kindan Fudeoroshi~ | The
+      Counselor Who Eats Virgins for Breakfast ~Deflowering Her Friend's Son~ (COMIC
+      Grape Vol. 48) [English] =Dark Mac + CW=
+    author: yamamoto-yammy
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/211112.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 211112
+    url: /works/211112/
   - title: Hamakaze Biyori 2
     author: aoi-tiduru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/215648.jpg
@@ -8824,6 +8833,13 @@ works:
     date: '2026-12-15'
     code: 705806
     url: /works/705806/
+  - title: Torajo to Usao | The Tigress and Mr. Rabbit
+    author: gurida-soumu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706043.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 706043
+    url: /works/706043/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

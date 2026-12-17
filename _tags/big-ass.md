@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big ass"
-work_count: 520
+work_count: 521
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -3885,6 +3885,13 @@ works:
     date: '2026-12-15'
     code: 705757
     url: /works/705757/
+  - title: Torajo to Usao | The Tigress and Mr. Rabbit
+    author: gurida-soumu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706043.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 706043
+    url: /works/706043/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg
