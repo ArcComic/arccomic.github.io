@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2295
+work_count: 2296
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -6323,6 +6323,14 @@ works:
     date: '2026-10-30'
     code: 617074
     url: /works/617074/
+  - title: Succubus-san Chi no Kazoku Kankei - The Succubus Family Chronicles | Succubus
+      Family Relationships
+    author: amagasa-ikuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/617491.jpg
+    rating: 4.1
+    date: '2026-12-17'
+    code: 617491
+    url: /works/617491/
   - title: Shanai no Himegoto ~Stress Kaishou ni Kaisha no Toilet de Onani shite itara,
       Kouhai ni Kikarete shimatte ita Hanashi~ | Workplace Rendezvous ~Caught Masturbating
       in the Company Restroom by My Subordinate~

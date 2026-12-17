@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "amazon position"
-work_count: 13
+work_count: 14
 works:
   - title: Gakkou to Bed ja Seihantai no, Okkina Kanojo. | My Big Girlfriend Acts the
       Polar Opposite in Bed and at School.
@@ -71,6 +71,14 @@ works:
     date: '2026-12-05'
     code: 595060
     url: /works/595060/
+  - title: Succubus-san Chi no Kazoku Kankei - The Succubus Family Chronicles | Succubus
+      Family Relationships
+    author: amagasa-ikuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/617491.jpg
+    rating: 4.1
+    date: '2026-12-17'
+    code: 617491
+    url: /works/617491/
   - title: Gyakuten Enkou 3 ~Ore ga Kawareru Sekai~
     author: nectar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655121.jpg

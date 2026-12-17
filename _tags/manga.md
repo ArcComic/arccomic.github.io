@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 586
+work_count: 587
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -276,6 +276,13 @@ works:
     date: '2026-09-30'
     code: 246449
     url: /works/246449/
+  - title: Somerare - Mizu Yari 1-3
+    author: etuzan-jakusui
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258549.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 258549
+    url: /works/258549/
   - title: Virgin Chauwa! | I'm No Virgin!
     author: herio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/267270.jpg

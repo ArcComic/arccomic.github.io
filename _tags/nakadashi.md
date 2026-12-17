@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1476
+work_count: 1478
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -151,6 +151,13 @@ works:
     date: '2026-11-28'
     code: 236277
     url: /works/236277/
+  - title: Somerare - Mizu Yari 1-3
+    author: etuzan-jakusui
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258549.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 258549
+    url: /works/258549/
   - title: Mash to Issho ni
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/263825.jpg
@@ -4317,6 +4324,14 @@ works:
     date: '2026-10-30'
     code: 617074
     url: /works/617074/
+  - title: Succubus-san Chi no Kazoku Kankei - The Succubus Family Chronicles | Succubus
+      Family Relationships
+    author: amagasa-ikuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/617491.jpg
+    rating: 4.1
+    date: '2026-12-17'
+    code: 617491
+    url: /works/617491/
   - title: Caught in the Act
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/617511.jpg

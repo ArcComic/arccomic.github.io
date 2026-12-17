@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "demon girl"
-work_count: 22
+work_count: 23
 works:
   - title: Kono Smapho Appli de Sex wa Risouka Sareru! ~Kozakura Kumaneko Full Color
       Sakuhinshuu~
@@ -32,6 +32,14 @@ works:
     date: '2026-12-05'
     code: 569841
     url: /works/569841/
+  - title: Succubus-san Chi no Kazoku Kankei - The Succubus Family Chronicles | Succubus
+      Family Relationships
+    author: amagasa-ikuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/617491.jpg
+    rating: 4.1
+    date: '2026-12-17'
+    code: 617491
+    url: /works/617491/
   - title: Junpaku Terrarium - Garden of Lovers
     author: sakuma-tsukasa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/635795.jpg

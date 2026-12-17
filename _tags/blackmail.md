@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blackmail"
-work_count: 237
+work_count: 238
 works:
   - title: Birthday
     author: hashiba-yachi
@@ -24,6 +24,13 @@ works:
     date: '2026-02-26'
     code: 179531
     url: /works/179531/
+  - title: Somerare - Mizu Yari 1-3
+    author: etuzan-jakusui
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258549.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 258549
+    url: /works/258549/
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi
     author: edogawa-koubou

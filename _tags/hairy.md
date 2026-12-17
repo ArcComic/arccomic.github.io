@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 575
+work_count: 577
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -102,6 +102,13 @@ works:
     date: '2026-11-23'
     code: 246753
     url: /works/246753/
+  - title: Somerare - Mizu Yari 1-3
+    author: etuzan-jakusui
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258549.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 258549
+    url: /works/258549/
   - title: Virgin Chauwa! | I'm No Virgin!
     author: herio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/267270.jpg
@@ -1822,6 +1829,14 @@ works:
     date: '2026-07-15'
     code: 616358
     url: /works/616358/
+  - title: Succubus-san Chi no Kazoku Kankei - The Succubus Family Chronicles | Succubus
+      Family Relationships
+    author: amagasa-ikuta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/617491.jpg
+    rating: 4.1
+    date: '2026-12-17'
+    code: 617491
+    url: /works/617491/
   - title: Mousukoshi dake, Konomama de - Stay together for a little longer. + Seishun
       no Tsunagarikata
     author: syoukaki

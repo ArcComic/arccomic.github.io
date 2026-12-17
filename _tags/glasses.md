@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 447
+work_count: 448
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -144,6 +144,13 @@ works:
     date: '2026-11-23'
     code: 246753
     url: /works/246753/
+  - title: Somerare - Mizu Yari 1-3
+    author: etuzan-jakusui
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258549.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 258549
+    url: /works/258549/
   - title: Chokkan Netorare Hotline | Intuition Netorare Hotline
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/268518.jpg
