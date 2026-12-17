@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "piercing"
-work_count: 60
+work_count: 61
 works:
   - title: Makai Kishi Ingrid ni Nakadashi Dekiru Soapland | A Soapland Where You Can
       Creampie Dark Knight Ingrid
@@ -432,6 +432,15 @@ works:
     date: '2026-12-01'
     code: 701922
     url: /works/701922/
+  - title: Tenkou Shitara Seishori Volunteer no Onee-san no Osewa ni Naru Koto ni Natta
+      Hanashi | The Story of How I Got an Older Sex-Relief Volunteer to Take Care of
+      Me After Transferring Schools
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705632.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 705632
+    url: /works/705632/
   - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
     author: sink
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg

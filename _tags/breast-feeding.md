@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 165
+work_count: 166
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -1249,4 +1249,13 @@ works:
     date: '2026-12-10'
     code: 704562
     url: /works/704562/
+  - title: Tenkou Shitara Seishori Volunteer no Onee-san no Osewa ni Naru Koto ni Natta
+      Hanashi | The Story of How I Got an Older Sex-Relief Volunteer to Take Care of
+      Me After Transferring Schools
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705632.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 705632
+    url: /works/705632/
 ---

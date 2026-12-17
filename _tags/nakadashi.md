@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1478
+work_count: 1480
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1516,6 +1516,13 @@ works:
     date: '2026-04-19'
     code: 460565
     url: /works/460565/
+  - title: Ooya-san no Ii tokoro | The Landlady's Good Point
+    author: maeda-momo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/461298.jpg
+    rating: 4.9
+    date: '2026-12-17'
+    code: 461298
+    url: /works/461298/
   - title: Hypnotic Domination ~ The Fall of Tennis Club Ace ~
     author: danchino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/461537.jpg
@@ -10966,6 +10973,15 @@ works:
     date: '2026-12-15'
     code: 705336
     url: /works/705336/
+  - title: Tenkou Shitara Seishori Volunteer no Onee-san no Osewa ni Naru Koto ni Natta
+      Hanashi | The Story of How I Got an Older Sex-Relief Volunteer to Take Care of
+      Me After Transferring Schools
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705632.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 705632
+    url: /works/705632/
   - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
     author: sink
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nipple stimulation"
-work_count: 298
+work_count: 299
 works:
   - title: bust top secret
     author: plum
@@ -2247,6 +2247,15 @@ works:
     date: '2026-12-10'
     code: 704682
     url: /works/704682/
+  - title: Tenkou Shitara Seishori Volunteer no Onee-san no Osewa ni Naru Koto ni Natta
+      Hanashi | The Story of How I Got an Older Sex-Relief Volunteer to Take Care of
+      Me After Transferring Schools
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705632.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 705632
+    url: /works/705632/
   - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
     author: sink
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg

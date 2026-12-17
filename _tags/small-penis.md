@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "small penis"
-work_count: 51
+work_count: 52
 works:
   - title: Toshoshitsu no Kanojo 3~Seiso na Kimi ga Ochiru made~
     author: ame-arare
@@ -380,4 +380,13 @@ works:
     date: '2026-12-04'
     code: 703030
     url: /works/703030/
+  - title: Tenkou Shitara Seishori Volunteer no Onee-san no Osewa ni Naru Koto ni Natta
+      Hanashi | The Story of How I Got an Older Sex-Relief Volunteer to Take Care of
+      Me After Transferring Schools
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705632.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 705632
+    url: /works/705632/
 ---

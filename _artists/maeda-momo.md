@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "maeda-momo"
-work_count: 3
+work_count: 4
 works:
   - title: Harinezumi no Dilemma ① | A Hedgehog's Dilemma, Part 1
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/388627.jpg
@@ -9,6 +9,12 @@ works:
     date: '2026-09-13'
     code: 388627
     url: /works/388627/
+  - title: Ooya-san no Ii tokoro | The Landlady's Good Point
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/461298.jpg
+    rating: 4.9
+    date: '2026-12-17'
+    code: 461298
+    url: /works/461298/
   - title: Hiyoko-san wa Sewazuki | Hiyoko is a Busybody
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/480065.jpg
     rating: 4.0

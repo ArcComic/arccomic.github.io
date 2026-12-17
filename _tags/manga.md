@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 587
+work_count: 588
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1110,6 +1110,13 @@ works:
     date: '2026-04-19'
     code: 460565
     url: /works/460565/
+  - title: Ooya-san no Ii tokoro | The Landlady's Good Point
+    author: maeda-momo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/461298.jpg
+    rating: 4.9
+    date: '2026-12-17'
+    code: 461298
+    url: /works/461298/
   - title: Hypnotic Domination ~ The Fall of Tennis Club Ace ~
     author: danchino
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/461537.jpg

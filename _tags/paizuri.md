@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 442
+work_count: 443
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -400,6 +400,13 @@ works:
     date: '2026-10-30'
     code: 459857
     url: /works/459857/
+  - title: Ooya-san no Ii tokoro | The Landlady's Good Point
+    author: maeda-momo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/461298.jpg
+    rating: 4.9
+    date: '2026-12-17'
+    code: 461298
+    url: /works/461298/
   - title: Hitozuma Kanrinin Kyoko 10 | The Perils of Married Manger Kyoko Part 10
     author: hoshino-ryuichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/465424.jpg

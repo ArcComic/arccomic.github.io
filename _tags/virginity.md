@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 246
+work_count: 248
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -489,6 +489,13 @@ works:
     date: '2026-10-08'
     code: 457980
     url: /works/457980/
+  - title: Ooya-san no Ii tokoro | The Landlady's Good Point
+    author: maeda-momo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/461298.jpg
+    rating: 4.9
+    date: '2026-12-17'
+    code: 461298
+    url: /works/461298/
   - title: Oba no Uwa Kitsu Cosplay Onanie o Mokugeki Shita Ken | That Time I Saw My
       Aunt Masturbating in a Cosplay She’s Too Old For
     author: motchie
@@ -1840,4 +1847,13 @@ works:
     date: '2026-12-10'
     code: 704560
     url: /works/704560/
+  - title: Tenkou Shitara Seishori Volunteer no Onee-san no Osewa ni Naru Koto ni Natta
+      Hanashi | The Story of How I Got an Older Sex-Relief Volunteer to Take Care of
+      Me After Transferring Schools
+    author: nora-higuma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705632.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 705632
+    url: /works/705632/
 ---
