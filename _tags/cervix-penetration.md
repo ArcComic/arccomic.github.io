@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cervix penetration"
-work_count: 14
+work_count: 15
 works:
   - title: Shojo Gal, Futanari Ojou-sama no Onaho ni Naru | Virgin Gal who Becomes a
       Pocket Pussy for a Futanari Young Lady
@@ -48,6 +48,13 @@ works:
     date: '2026-09-30'
     code: 604775
     url: /works/604775/
+  - title: Mezame ~Mesu no Honnou~
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610981.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 610981
+    url: /works/610981/
   - title: Dad stole my gf so i try to steal his wife - CH3
     author: alamama
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613292.jpg

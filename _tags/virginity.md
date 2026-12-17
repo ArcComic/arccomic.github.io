@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 248
+work_count: 249
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -428,6 +428,13 @@ works:
     date: '2026-11-12'
     code: 435899
     url: /works/435899/
+  - title: Doukyo Seikatsu Ijou Ari! | Abnormal Cohabitation!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/437036.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 437036
+    url: /works/437036/
   - title: Nekura Kyonyuu no Onee-chan wa, Saiminshite de mo Otouto Chinpo o Netoritai
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/438138.jpg

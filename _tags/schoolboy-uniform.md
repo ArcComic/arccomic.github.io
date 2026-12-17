@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 198
+work_count: 199
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -297,6 +297,13 @@ works:
     date: '2026-11-21'
     code: 434238
     url: /works/434238/
+  - title: Doukyo Seikatsu Ijou Ari! | Abnormal Cohabitation!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/437036.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 437036
+    url: /works/437036/
   - title: Kokuhaku -Muteikou na Osananajimi- | Confession - A Childhood Friend Who
       Has No Resistance -
     author: group

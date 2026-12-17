@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "nazunaya honpo"
-work_count: 3
+work_count: 4
 works:
+  - title: Idol Refle Sex.
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/264061.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 264061
+    url: /works/264061/
   - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko | A Girl Who Is Very
       Sexy But Will Ruin Me If I Ask Her Out
     author: 7zu7

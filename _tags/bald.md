@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bald"
-work_count: 128
+work_count: 129
 works:
   - title: Overwrite
     author: ojo
@@ -10,6 +10,13 @@ works:
     date: '2026-04-12'
     code: 240721
     url: /works/240721/
+  - title: Idol Refle Sex.
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/264061.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 264061
+    url: /works/264061/
   - title: Tsuma wo Yariman ni Shimasu Shakkin no Tame desu kara.
     author: pietoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293478.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 632
+work_count: 633
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2062,6 +2062,13 @@ works:
     date: '2026-03-03'
     code: 609714
     url: /works/609714/
+  - title: Mezame ~Mesu no Honnou~
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610981.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 610981
+    url: /works/610981/
   - title: Ottori Itome no Oba o Odoshite Hamete Iinari Onaho-ka Keikaku | Gentle Slit-Eyed
       Aunty Blackmail & Obedient Fuckhole Training Project
     author: ginen

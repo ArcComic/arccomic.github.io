@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incest"
-work_count: 472
+work_count: 474
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -389,6 +389,13 @@ works:
     date: '2026-12-01'
     code: 431991
     url: /works/431991/
+  - title: Doukyo Seikatsu Ijou Ari! | Abnormal Cohabitation!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/437036.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 437036
+    url: /works/437036/
   - title: Nekura Kyonyuu no Onee-chan wa, Saiminshite de mo Otouto Chinpo o Netoritai
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/438138.jpg
@@ -1248,6 +1255,13 @@ works:
     date: '2026-07-10'
     code: 608868
     url: /works/608868/
+  - title: Mezame ~Mesu no Honnou~
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610981.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 610981
+    url: /works/610981/
   - title: TS Goods Panic ~Iritani Kyoudai no Baai~ | TS Goods Panic ~The Case of the
       Iriya's Siblings~
     author: regdic

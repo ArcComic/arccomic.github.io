@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob face"
-work_count: 142
+work_count: 143
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -173,6 +173,13 @@ works:
     date: '2026-10-11'
     code: 603141
     url: /works/603141/
+  - title: Mezame ~Mesu no Honnou~
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610981.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 610981
+    url: /works/610981/
   - title: Mesu Etsu Toiki Nemoto made Fukaku…
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/612957.jpg

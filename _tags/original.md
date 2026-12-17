@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1860
+work_count: 1861
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -40,6 +40,13 @@ works:
     date: '2026-11-30'
     code: 258910
     url: /works/258910/
+  - title: Idol Refle Sex.
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/264061.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 264061
+    url: /works/264061/
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi
     author: edogawa-koubou

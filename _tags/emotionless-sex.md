@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "emotionless sex"
-work_count: 43
+work_count: 44
 works:
   - title: Maid no Oshigoto. II | Maid's Work II
     author: alexi-laiho
@@ -19,6 +19,13 @@ works:
     date: '2026-07-13'
     code: 358168
     url: /works/358168/
+  - title: Doukyo Seikatsu Ijou Ari! | Abnormal Cohabitation!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/437036.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 437036
+    url: /works/437036/
   - title: 'Portio Switch CASE: Varicata Portio | Cervix Switch CASE - Extra-hard Cervix'
     author: bang-you-didori
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/452141.jpg

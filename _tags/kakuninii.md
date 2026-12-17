@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "kakuninii"
-work_count: 5
+work_count: 6
 works:
+  - title: Doukyo Seikatsu Ijou Ari! | Abnormal Cohabitation!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/437036.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 437036
+    url: /works/437036/
   - title: Select Works from Hyoui Catalog ~Onna no Karada ga Nottorare Makuru Godou
       Hon~
     author: date

@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "urico-take"
-work_count: 2
+work_count: 3
 works:
   - title: Butterfly P 0
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541573.jpg
@@ -9,6 +9,12 @@ works:
     date: '2026-12-17'
     code: 541573
     url: /works/541573/
+  - title: Mezame ~Mesu no Honnou~
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610981.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 610981
+    url: /works/610981/
   - title: Cr##ked Raw Until Knocked Up In A Room You Can Leave Without Having S#x.(G-Edge
       Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705586.jpg

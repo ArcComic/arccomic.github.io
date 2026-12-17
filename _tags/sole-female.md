@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1667
+work_count: 1669
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -249,6 +249,13 @@ works:
     date: '2026-11-21'
     code: 263825
     url: /works/263825/
+  - title: Idol Refle Sex.
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/264061.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 264061
+    url: /works/264061/
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi
     author: edogawa-koubou
@@ -1808,6 +1815,13 @@ works:
     date: '2026-09-23'
     code: 436140
     url: /works/436140/
+  - title: Doukyo Seikatsu Ijou Ari! | Abnormal Cohabitation!
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/437036.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 437036
+    url: /works/437036/
   - title: Dame na Otoko ni Yasashii Elf Manga | A Manga About a Hopeless Man Who Has
       Sex With a Kind Elf
     author: kekemotsu

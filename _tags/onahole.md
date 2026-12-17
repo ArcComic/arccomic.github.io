@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "onahole"
-work_count: 7
+work_count: 8
 works:
   - title: My AR glasses can see various stats about my foster sister?!
     author: pz-x
@@ -18,6 +18,13 @@ works:
     date: '2026-09-12'
     code: 606563
     url: /works/606563/
+  - title: Mezame ~Mesu no Honnou~
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610981.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 610981
+    url: /works/610981/
   - title: If I Have a Chance, I Want to Warp My Boyfriend's Fetishes!
     author: meeko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/647619.jpg

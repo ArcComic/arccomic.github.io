@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1186
+work_count: 1188
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -122,6 +122,13 @@ works:
     date: '2026-11-21'
     code: 263825
     url: /works/263825/
+  - title: Idol Refle Sex.
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/264061.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 264061
+    url: /works/264061/
   - title: Tsuma no Imouto no Danna ga Ie ni Kiteiruyoudesu | My Sister-In-Law's Husband
       is Over
     author: arakure
@@ -3215,6 +3222,13 @@ works:
     date: '2026-04-23'
     code: 610041
     url: /works/610041/
+  - title: Mezame ~Mesu no Honnou~
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610981.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 610981
+    url: /works/610981/
   - title: Tannin no Meido ni Nacchatta KURO GAL 2 | The Black Gal Who Became The Homeroom
       Teacher's Maid 2
     author: ootsuka-kotora
