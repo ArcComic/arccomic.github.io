@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "smell"
-work_count: 67
+work_count: 68
 works:
   - title: Natsu Jiru Ch. 1-2
     author: sena-youtarou
@@ -502,4 +502,12 @@ works:
     date: '2026-12-10'
     code: 704682
     url: /works/704682/
+  - title: Cr##ked Raw Until Knocked Up In A Room You Can Leave Without Having S#x.(G-Edge
+      Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705586.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 705586
+    url: /works/705586/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bikini"
-work_count: 148
+work_count: 150
 works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
@@ -1113,6 +1113,21 @@ works:
     date: '2026-12-09'
     code: 704335
     url: /works/704335/
+  - title: Y-kun
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 704561
+    url: /works/704561/
+  - title: Cr##ked Raw Until Knocked Up In A Room You Can Leave Without Having S#x.(G-Edge
+      Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705586.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 705586
+    url: /works/705586/
   - title: Tenkou Shitara Seishori Volunteer no Onee-san no Osewa ni Naru Koto ni Natta
       Hanashi | The Story of How I Got an Older Sex-Relief Volunteer to Take Care of
       Me After Transferring Schools

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "amazon position"
-work_count: 14
+work_count: 15
 works:
   - title: Gakkou to Bed ja Seihantai no, Okkina Kanojo. | My Big Girlfriend Acts the
       Polar Opposite in Bed and at School.
@@ -94,6 +94,13 @@ works:
     date: '2026-10-21'
     code: 655991
     url: /works/655991/
+  - title: A Secret Sketch Session with My Favorite Gyaru
+    author: poriuretan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/663268.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 663268
+    url: /works/663268/
   - title: Zenin Mukuwarenai Harem | A Harem Where No One Is Reciprocated 2
     author: cabin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669856.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 242
+work_count: 243
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -1794,4 +1794,11 @@ works:
     date: '2026-12-10'
     code: 704336
     url: /works/704336/
+  - title: Y-kun
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 704561
+    url: /works/704561/
 ---

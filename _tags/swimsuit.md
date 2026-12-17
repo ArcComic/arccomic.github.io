@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 155
+work_count: 156
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -1153,6 +1153,13 @@ works:
     date: '2026-12-08'
     code: 703304
     url: /works/703304/
+  - title: Y-kun
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 704561
+    url: /works/704561/
   - title: Make Heroine demo Niowasetai! | Even a Losing Heroine Wants to Drop Hints!
     author: kabuki-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704638.jpg

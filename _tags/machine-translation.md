@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "machine translation"
-work_count: 55
+work_count: 56
 works:
   - title: My part-time coworker ran away from home and came to work here, but she was
       too sexy...
@@ -252,6 +252,13 @@ works:
     date: '2026-07-09'
     code: 662525
     url: /works/662525/
+  - title: A Secret Sketch Session with My Favorite Gyaru
+    author: poriuretan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/663268.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 663268
+    url: /works/663268/
   - title: Boku ni Yuuki ga Atta nara | If only I had the courage
     author: kamakiri-akagi-ryouichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/663672.jpg

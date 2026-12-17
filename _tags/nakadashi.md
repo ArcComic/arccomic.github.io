@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1480
+work_count: 1483
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -6988,6 +6988,13 @@ works:
     date: '2026-07-11'
     code: 663192
     url: /works/663192/
+  - title: A Secret Sketch Session with My Favorite Gyaru
+    author: poriuretan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/663268.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 663268
+    url: /works/663268/
   - title: Gal to Otaku no Idenshi Aishou Batsugun H | The Superb Genetic Compatibility
       Between a Gyaru and an Otaku
     author: joucho
@@ -10892,6 +10899,13 @@ works:
     date: '2026-12-15'
     code: 704559
     url: /works/704559/
+  - title: Y-kun
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 704561
+    url: /works/704561/
   - title: Atsumare! Tontoko Farmers 1-11
     author: haruharudo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704562.jpg
@@ -10973,6 +10987,14 @@ works:
     date: '2026-12-15'
     code: 705336
     url: /works/705336/
+  - title: Cr##ked Raw Until Knocked Up In A Room You Can Leave Without Having S#x.(G-Edge
+      Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705586.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 705586
+    url: /works/705586/
   - title: Tenkou Shitara Seishori Volunteer no Onee-san no Osewa ni Naru Koto ni Natta
       Hanashi | The Story of How I Got an Older Sex-Relief Volunteer to Take Care of
       Me After Transferring Schools

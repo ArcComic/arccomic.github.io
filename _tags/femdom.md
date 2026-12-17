@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 314
+work_count: 315
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -1380,6 +1380,13 @@ works:
     date: '2026-07-08'
     code: 662370
     url: /works/662370/
+  - title: A Secret Sketch Session with My Favorite Gyaru
+    author: poriuretan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/663268.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 663268
+    url: /works/663268/
   - title: Gal to Otaku no Idenshi Aishou Batsugun H | The Superb Genetic Compatibility
       Between a Gyaru and an Otaku
     author: joucho

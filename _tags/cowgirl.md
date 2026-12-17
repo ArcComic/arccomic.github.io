@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cowgirl"
-work_count: 34
+work_count: 35
 works:
   - title: Homestay-chu no Doitsu Musume ga Issho ni Furo ni Haitte Kuru Wake | The
       Reason Why a German Girl Takes a Bath Together With Me on Her Homestay
@@ -252,4 +252,11 @@ works:
     date: '2026-12-08'
     code: 703029
     url: /works/703029/
+  - title: Y-kun
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 704561
+    url: /works/704561/
 ---

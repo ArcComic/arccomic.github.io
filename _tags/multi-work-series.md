@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 682
+work_count: 683
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -5052,6 +5052,13 @@ works:
     date: '2026-12-15'
     code: 704559
     url: /works/704559/
+  - title: Y-kun
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 704561
+    url: /works/704561/
   - title: Atsumare! Tontoko Farmers 1-11
     author: haruharudo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704562.jpg

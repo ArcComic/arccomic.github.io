@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "impregnation"
-work_count: 262
+work_count: 263
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1939,6 +1939,14 @@ works:
     date: '2026-12-15'
     code: 705336
     url: /works/705336/
+  - title: Cr##ked Raw Until Knocked Up In A Room You Can Leave Without Having S#x.(G-Edge
+      Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705586.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 705586
+    url: /works/705586/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

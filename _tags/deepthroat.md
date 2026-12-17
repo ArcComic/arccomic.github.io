@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "deepthroat"
-work_count: 189
+work_count: 190
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1427,6 +1427,14 @@ works:
     date: '2026-12-15'
     code: 704645
     url: /works/704645/
+  - title: Cr##ked Raw Until Knocked Up In A Room You Can Leave Without Having S#x.(G-Edge
+      Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
+    author: urico-take
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705586.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 705586
+    url: /works/705586/
   - title: Kaa-san wa Onahole | My Mom Is a Fleshlight
     author: sink
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705757.jpg

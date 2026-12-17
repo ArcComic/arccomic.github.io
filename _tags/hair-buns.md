@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hair buns"
-work_count: 82
+work_count: 83
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -612,6 +612,13 @@ works:
     date: '2026-12-15'
     code: 704285
     url: /works/704285/
+  - title: Y-kun
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 704561
+    url: /works/704561/
   - title: Chakui Nakadashi! ~JK Osananajimi ni Itsudemo Dashihoudai~
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705336.jpg
