@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "monster girl"
-work_count: 6
+work_count: 7
 works:
+  - title: Omae no You na Maou ga Iru ka!!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/357612.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 357612
+    url: /works/357612/
   - title: Saikyou Shuzoku no Ryuu no Musume ga Shitsukoku Kozukuri o Nedatte Kuru node
       Futanari Chinchin de Wakaraseru Hanashi | The Daughter of the Strongest Dragon
       Race Won't Stop Begging for a Baby, So I'll Teach Her a Lesson with My Futanari

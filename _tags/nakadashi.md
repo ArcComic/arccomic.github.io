@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1487
+work_count: 1489
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -653,6 +653,13 @@ works:
     date: '2026-11-12'
     code: 357477
     url: /works/357477/
+  - title: Omae no You na Maou ga Iru ka!!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/357612.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 357612
+    url: /works/357612/
   - title: Senpai Refrain
     author: spiritus-tarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/357616.jpg
@@ -11055,6 +11062,13 @@ works:
     date: '2026-12-17'
     code: 706043
     url: /works/706043/
+  - title: Isekai Elf Hatsujou no Magan | Eyeing the Hot Elf in Another World 1-11
+    author: ayakawa-riku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706467.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 706467
+    url: /works/706467/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

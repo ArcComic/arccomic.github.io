@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "horns"
-work_count: 42
+work_count: 43
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -17,6 +17,13 @@ works:
     date: '2026-10-15'
     code: 322268
     url: /works/322268/
+  - title: Omae no You na Maou ga Iru ka!!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/357612.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 357612
+    url: /works/357612/
   - title: Listen! You Are Going To Sleep With Me!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg

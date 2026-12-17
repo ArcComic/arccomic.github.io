@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pregnant"
-work_count: 104
+work_count: 105
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -67,6 +67,13 @@ works:
     date: '2026-10-15'
     code: 352581
     url: /works/352581/
+  - title: Omae no You na Maou ga Iru ka!!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/357612.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 357612
+    url: /works/357612/
   - title: Netorase ~Tsuma no Ichiban Kirei na Hi~ | Netorase - My wife's most beautiful
       day
     author: sakagami-umi

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 593
+work_count: 594
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -590,6 +590,13 @@ works:
     date: '2026-11-12'
     code: 357477
     url: /works/357477/
+  - title: Omae no You na Maou ga Iru ka!!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/357612.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 357612
+    url: /works/357612/
   - title: Senpai Refrain
     author: spiritus-tarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/357616.jpg

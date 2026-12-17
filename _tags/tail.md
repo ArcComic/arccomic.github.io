@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tail"
-work_count: 43
+work_count: 45
 works:
   - title: CHOCO x LOVE
     author: highlow
@@ -10,6 +10,13 @@ works:
     date: '2026-07-09'
     code: 317673
     url: /works/317673/
+  - title: Omae no You na Maou ga Iru ka!!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/357612.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 357612
+    url: /works/357612/
   - title: Listen! You Are Going To Sleep With Me!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg
@@ -319,4 +326,11 @@ works:
     date: '2026-12-15'
     code: 705806
     url: /works/705806/
+  - title: Isekai Elf Hatsujou no Magan | Eyeing the Hot Elf in Another World 1-11
+    author: ayakawa-riku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706467.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 706467
+    url: /works/706467/
 ---

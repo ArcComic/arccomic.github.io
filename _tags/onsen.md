@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "onsen"
-work_count: 20
+work_count: 21
 works:
   - title: Boku dake ni Amaesasete Kureru Kyonyuu JK Tsuma o Hoka no Otoko ni Dakasete
       Mita 11
@@ -154,4 +154,11 @@ works:
     date: '2026-11-30'
     code: 701409
     url: /works/701409/
+  - title: Isekai Elf Hatsujou no Magan | Eyeing the Hot Elf in Another World 1-11
+    author: ayakawa-riku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706467.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 706467
+    url: /works/706467/
 ---

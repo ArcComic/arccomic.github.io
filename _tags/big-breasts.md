@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1952
+work_count: 1954
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -877,6 +877,13 @@ works:
     date: '2026-04-23'
     code: 356516
     url: /works/356516/
+  - title: Omae no You na Maou ga Iru ka!!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/357612.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 357612
+    url: /works/357612/
   - title: Kono Koi ni Kiduite
     author: danimaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/357965.jpg
@@ -14458,6 +14465,13 @@ works:
     date: '2026-12-17'
     code: 706043
     url: /works/706043/
+  - title: Isekai Elf Hatsujou no Magan | Eyeing the Hot Elf in Another World 1-11
+    author: ayakawa-riku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706467.jpg
+    rating: 0.0
+    date: '2026-12-17'
+    code: 706467
+    url: /works/706467/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg
