@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "comic"
-work_count: 7
+work_count: 8
 works:
   - title: When My Friend Became a Tomboy
     author: rudy-saki
@@ -31,6 +31,13 @@ works:
     date: '2026-05-07'
     code: 648310
     url: /works/648310/
+  - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 669867
+    url: /works/669867/
   - title: My Sister's Perfect Feet Book 2 Ep. 1-20
     author: baba
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682326.jpg

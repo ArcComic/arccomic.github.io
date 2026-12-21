@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru"
-work_count: 244
+work_count: 245
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1025,6 +1025,13 @@ works:
     date: '2026-09-04'
     code: 669459
     url: /works/669459/
+  - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 669867
+    url: /works/669867/
   - title: Kareshi Mochi Kyonyuu Beit Gal to Mechakucha Sex shita Hanashi | I Had Wild
       Sex with a Taken Busty Gyaru Part-Timer!
     author: bs3

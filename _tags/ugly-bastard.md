@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ugly bastard"
-work_count: 46
+work_count: 47
 works:
   - title: A-part | Apartment
     author: zero-no-mono
@@ -288,6 +288,13 @@ works:
     date: '2026-09-24'
     code: 667990
     url: /works/667990/
+  - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 669867
+    url: /works/669867/
   - title: Tenshi Hirotta kara Haramaseru ~Ojii-san Senyou Botebara Onaho ni Naru made
       no Kiroku~ | I Met an Angel, and then I Knocked Her Up ~A Record of Becoming Oji-san’s
       Personal Preggo Belly Onahole~

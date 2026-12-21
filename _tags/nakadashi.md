@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1502
+work_count: 1503
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -7370,6 +7370,13 @@ works:
     date: '2026-10-11'
     code: 669744
     url: /works/669744/
+  - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 669867
+    url: /works/669867/
   - title: Drip Coffee→From♡You |
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/670438.jpg

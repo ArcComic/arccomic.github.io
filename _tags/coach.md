@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "coach"
-work_count: 10
+work_count: 11
 works:
   - title: Tsuki ga Noboru | Moonrise
     author: rocket-monkey
@@ -63,6 +63,13 @@ works:
     date: '2026-07-09'
     code: 661954
     url: /works/661954/
+  - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 669867
+    url: /works/669867/
   - title: Rikujoubu no Boyish na Osananajimi ga suru Dare ni mo Ienai Koto | The Secret
       Thing My Tomboyish Childhood Friend From The Track Team Does That She Can’t Tell
       Anyone About.

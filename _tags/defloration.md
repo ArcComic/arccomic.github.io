@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defloration"
-work_count: 376
+work_count: 378
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -95,6 +95,13 @@ works:
     date: '2026-11-20'
     code: 267270
     url: /works/267270/
+  - title: Amaku, Sasayakizaku. | Sweet Whispers
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/275306.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 275306
+    url: /works/275306/
   - title: Watashi no Producer-san
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/288439.jpg
@@ -1983,6 +1990,13 @@ works:
     date: '2026-10-11'
     code: 668182
     url: /works/668182/
+  - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 669867
+    url: /works/669867/
   - title: Koitsu Maji de Chorokatta | This Chick Was Totally Easy
     author: doron
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671419.jpg

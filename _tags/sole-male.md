@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1589
+work_count: 1591
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -309,6 +309,13 @@ works:
     date: '2026-11-29'
     code: 273817
     url: /works/273817/
+  - title: Amaku, Sasayakizaku. | Sweet Whispers
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/275306.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 275306
+    url: /works/275306/
   - title: Colorful Ritsuko
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/275768.jpg
@@ -7942,6 +7949,13 @@ works:
     date: '2026-10-21'
     code: 669856
     url: /works/669856/
+  - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 669867
+    url: /works/669867/
   - title: Drip Coffee→From♡You |
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/670438.jpg

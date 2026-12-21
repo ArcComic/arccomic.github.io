@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1874
+work_count: 1875
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -85,6 +85,13 @@ works:
     date: '2026-09-29'
     code: 269224
     url: /works/269224/
+  - title: Amaku, Sasayakizaku. | Sweet Whispers
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/275306.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 275306
+    url: /works/275306/
   - title: Watashi-tachi no Seikoui Tokubetsu Jisshuu -Zengi Hen-
     author: guglielmo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/278500.jpg

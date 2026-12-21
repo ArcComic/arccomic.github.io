@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big areolae"
-work_count: 220
+work_count: 221
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -761,6 +761,13 @@ works:
     date: '2026-10-29'
     code: 669135
     url: /works/669135/
+  - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 669867
+    url: /works/669867/
   - title: Kanojo no Imouto o SeFri ni shita Hanashi | The story of how I turned my
       girlfriend's younger sister into my sex friend
     author: taniguchi-daisuke
