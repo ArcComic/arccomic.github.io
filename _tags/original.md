@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1868
+work_count: 1870
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -523,6 +523,13 @@ works:
     date: '2026-12-04'
     code: 359378
     url: /works/359378/
+  - title: Settei Henkou Appli | Settings Change App
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359590.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 359590
+    url: /works/359590/
   - title: Kagesawa Mura no Akai Kagi tada <hottan>
     author: chiba-shuusaku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359864.jpg
@@ -13963,4 +13970,11 @@ works:
     date: '2026-12-21'
     code: 706479
     url: /works/706479/
+  - title: Seieki Tensou ~Hanareta Tokoro kara Dashimakuri-!~
+    author: motomushi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706481.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706481
+    url: /works/706481/
 ---

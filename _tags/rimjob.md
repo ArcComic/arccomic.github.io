@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rimjob"
-work_count: 96
+work_count: 97
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -25,6 +25,13 @@ works:
     date: '2026-09-24'
     code: 296131
     url: /works/296131/
+  - title: Settei Henkou Appli | Settings Change App
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359590.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 359590
+    url: /works/359590/
   - title: Iro no Ie -Hitozuma ga Sex Suru Hon II- | Erotic House - Married Women Sex
       Book 2
     author: miho-rei

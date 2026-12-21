@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bisexual"
-work_count: 73
+work_count: 74
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -24,6 +24,13 @@ works:
     date: '2026-11-25'
     code: 339457
     url: /works/339457/
+  - title: Settei Henkou Appli | Settings Change App
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359590.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 359590
+    url: /works/359590/
   - title: Gal ni Houkago Oppai Sawatte ku? te Sasowareru Hanashi | That Time Gyarus
       Asked Me to Grope their Tits After Class
     author: ono-hiroki

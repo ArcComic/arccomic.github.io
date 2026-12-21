@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 450
+work_count: 451
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -203,6 +203,13 @@ works:
     date: '2026-07-13'
     code: 358168
     url: /works/358168/
+  - title: Settei Henkou Appli | Settings Change App
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359590.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 359590
+    url: /works/359590/
   - title: Kagesawa Mura no Akai Kagi tada <hottan>
     author: chiba-shuusaku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359864.jpg

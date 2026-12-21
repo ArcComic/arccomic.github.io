@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "teacher"
-work_count: 160
+work_count: 161
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -104,6 +104,13 @@ works:
     date: '2026-07-13'
     code: 358168
     url: /works/358168/
+  - title: Settei Henkou Appli | Settings Change App
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359590.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 359590
+    url: /works/359590/
   - title: DL Doujin ga Urenasasugite Kusogaki ni Natte Shimatta Otoko | [True Account!]
       The Man Whose DL Doujins Sold So Poorly He Turned Into A Brat
     author: bloiler-yachou
