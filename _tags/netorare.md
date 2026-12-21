@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 702
+work_count: 703
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1090,6 +1090,14 @@ works:
     date: '2026-07-17'
     code: 512326
     url: /works/512326/
+  - title: Ike Mesu Shitsuji no Maso Ochi Tettei Kenshuu | Charming Female Butler Undergoes
+      A Ruthless Masochist Corruption Induction Course
+    author: yanagihara-mitsuki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513833.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 513833
+    url: /works/513833/
   - title: Doukyuusei Joshi no Iinari | As my female classmates says
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/515185.jpg

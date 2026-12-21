@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "facial hair"
-work_count: 61
+work_count: 62
 works:
   - title: Asuna-san ga Agil ni Netorareru Ohanashi
     author: fujimiya-siryu
@@ -73,6 +73,14 @@ works:
     date: '2026-07-11'
     code: 501709
     url: /works/501709/
+  - title: Ike Mesu Shitsuji no Maso Ochi Tettei Kenshuu | Charming Female Butler Undergoes
+      A Ruthless Masochist Corruption Induction Course
+    author: yanagihara-mitsuki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513833.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 513833
+    url: /works/513833/
   - title: '"Koko Ijirareru no Sukidatta yona?" Rinjin wa, Hitozuma no Moto SeFri 1-2
       | My Neighbor Was My Former Sex Friend 1-2'
     author: icelatte

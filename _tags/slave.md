@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "slave"
-work_count: 30
+work_count: 31
 works:
   - title: Komorebi no Ori
     author: hitoi
@@ -52,6 +52,14 @@ works:
     date: '2026-12-03'
     code: 504150
     url: /works/504150/
+  - title: Ike Mesu Shitsuji no Maso Ochi Tettei Kenshuu | Charming Female Butler Undergoes
+      A Ruthless Masochist Corruption Induction Course
+    author: yanagihara-mitsuki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513833.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 513833
+    url: /works/513833/
   - title: Josei no Kenri ga Ushinawareta Kuni | The Country Where Women's Rights have
       been Lost
     author: mokataki

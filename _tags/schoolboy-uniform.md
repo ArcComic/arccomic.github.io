@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 201
+work_count: 203
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -379,6 +379,14 @@ works:
     date: '2026-11-06'
     code: 510101
     url: /works/510101/
+  - title: Ike Mesu Shitsuji no Maso Ochi Tettei Kenshuu | Charming Female Butler Undergoes
+      A Ruthless Masochist Corruption Induction Course
+    author: yanagihara-mitsuki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513833.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 513833
+    url: /works/513833/
   - title: Tomodachi no Mama ga Boku no Dekachin de Ikimakutta Sotsugyoushiki
     author: rk-2
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513981.jpg
@@ -1486,6 +1494,13 @@ works:
     date: '2026-12-21'
     code: 706364
     url: /works/706364/
+  - title: Gokinjo Onee-san to 4P tte Maji!
+    author: narushima-godou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706435.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706435
+    url: /works/706435/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "twintails"
-work_count: 219
+work_count: 220
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -1621,4 +1621,13 @@ works:
     date: '2026-12-15'
     code: 705815
     url: /works/705815/
+  - title: Mahou Gakuin no Ochikobore. Tensai Elf Shoujo ni Zenra Kaihou no Mahou o
+      Kaketemita 2 |  The Fallen of the Magic Academy. I Bought the Magic of Zenra Kaihou
+      for the Genius Elf Girl 2.
+    author: ayakawa-riku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706479.jpg
+    rating: 4.7
+    date: '2026-12-21'
+    code: 706479
+    url: /works/706479/
 ---

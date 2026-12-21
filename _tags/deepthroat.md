@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "deepthroat"
-work_count: 192
+work_count: 193
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1456,4 +1456,11 @@ works:
     date: '2026-12-21'
     code: 706364
     url: /works/706364/
+  - title: Gokinjo Onee-san to 4P tte Maji!
+    author: narushima-godou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706435.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706435
+    url: /works/706435/
 ---

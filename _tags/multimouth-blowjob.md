@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multimouth blowjob"
-work_count: 55
+work_count: 56
 works:
   - title: Kanojo wa Boku no Taieki de Ugoiteiru Phase. 05 [English] =NSS=
     author: nagareboshi
@@ -406,6 +406,13 @@ works:
     date: '2026-12-10'
     code: 704336
     url: /works/704336/
+  - title: Gokinjo Onee-san to 4P tte Maji!
+    author: narushima-godou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706435.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706435
+    url: /works/706435/
   - title: Isekai Elf Hatsujou no Magan | Eyeing the Hot Elf in Another World 1-11
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706467.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tomboy"
-work_count: 110
+work_count: 112
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -226,6 +226,14 @@ works:
     date: '2026-07-11'
     code: 501709
     url: /works/501709/
+  - title: Ike Mesu Shitsuji no Maso Ochi Tettei Kenshuu | Charming Female Butler Undergoes
+      A Ruthless Masochist Corruption Induction Course
+    author: yanagihara-mitsuki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513833.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 513833
+    url: /works/513833/
   - title: Ecchi na Omise ni Ittara Osananajimi ga Detekita Hanashi - Sex Establishment
       Series
     author: akahito
@@ -827,4 +835,11 @@ works:
     date: '2026-12-10'
     code: 704695
     url: /works/704695/
+  - title: Gokinjo Onee-san to 4P tte Maji!
+    author: narushima-godou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706435.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706435
+    url: /works/706435/
 ---

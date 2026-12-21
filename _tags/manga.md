@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 594
+work_count: 595
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4249,6 +4249,13 @@ works:
     date: '2026-12-17'
     code: 706043
     url: /works/706043/
+  - title: Gokinjo Onee-san to 4P tte Maji!
+    author: narushima-godou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706435.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706435
+    url: /works/706435/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

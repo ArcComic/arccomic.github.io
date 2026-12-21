@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "spanking"
-work_count: 29
+work_count: 30
 works:
   - title: LesFes Co -Candid Reporting- Vol. 001
     author: meriko
@@ -25,6 +25,14 @@ works:
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
+  - title: Ike Mesu Shitsuji no Maso Ochi Tettei Kenshuu | Charming Female Butler Undergoes
+      A Ruthless Masochist Corruption Induction Course
+    author: yanagihara-mitsuki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513833.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 513833
+    url: /works/513833/
   - title: Na, shounen? | Hey, boy?
     author: orita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/534101.jpg

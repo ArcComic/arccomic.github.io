@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 731
+work_count: 732
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -5483,6 +5483,13 @@ works:
     date: '2026-12-21'
     code: 706364
     url: /works/706364/
+  - title: Gokinjo Onee-san to 4P tte Maji!
+    author: narushima-godou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706435.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706435
+    url: /works/706435/
   - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
       Your Sister Until You Creampie Her 100 Times
     author: airandou

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tall girl"
-work_count: 87
+work_count: 88
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -649,4 +649,11 @@ works:
     date: '2026-12-21'
     code: 706364
     url: /works/706364/
+  - title: Gokinjo Onee-san to 4P tte Maji!
+    author: narushima-godou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706435.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706435
+    url: /works/706435/
 ---

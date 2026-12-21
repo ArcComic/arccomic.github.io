@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1581
+work_count: 1583
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -11727,6 +11727,13 @@ works:
     date: '2026-12-21'
     code: 706364
     url: /works/706364/
+  - title: Gokinjo Onee-san to 4P tte Maji!
+    author: narushima-godou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706435.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706435
+    url: /works/706435/
   - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
       Your Sister Until You Creampie Her 100 Times
     author: airandou
@@ -11742,6 +11749,15 @@ works:
     date: '2026-12-17'
     code: 706467
     url: /works/706467/
+  - title: Mahou Gakuin no Ochikobore. Tensai Elf Shoujo ni Zenra Kaihou no Mahou o
+      Kaketemita 2 |  The Fallen of the Magic Academy. I Bought the Magic of Zenra Kaihou
+      for the Genius Elf Girl 2.
+    author: ayakawa-riku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706479.jpg
+    rating: 4.7
+    date: '2026-12-21'
+    code: 706479
+    url: /works/706479/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

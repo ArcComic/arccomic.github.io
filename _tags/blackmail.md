@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blackmail"
-work_count: 238
+work_count: 239
 works:
   - title: Birthday
     author: hashiba-yachi
@@ -446,6 +446,14 @@ works:
     date: '2026-08-18'
     code: 511662
     url: /works/511662/
+  - title: Ike Mesu Shitsuji no Maso Ochi Tettei Kenshuu | Charming Female Butler Undergoes
+      A Ruthless Masochist Corruption Induction Course
+    author: yanagihara-mitsuki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513833.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 513833
+    url: /works/513833/
   - title: Corrupted Innocence - A story about a long-distance, pure and innocent girlfriend
       being defiled by a playboy.
     author: sora-paprika
