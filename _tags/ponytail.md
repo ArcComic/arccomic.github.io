@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 325
+work_count: 326
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -2399,6 +2399,13 @@ works:
     date: '2026-12-15'
     code: 705336
     url: /works/705336/
+  - title: Sex Suru to SP o Kaifuku Shitekureru Kuro Gyaru Healer
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705484.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 705484
+    url: /works/705484/
   - title: Isekai Elf Hatsujou no Magan | Eyeing the Hot Elf in Another World 1-11
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706467.jpg

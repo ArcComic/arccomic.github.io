@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "clit stimulation"
-work_count: 55
+work_count: 56
 works:
   - title: Tanesaki Kaori (39), Musume no Kawari ni Doujin AV Debut  | Tanesaki Kaori
       (39) Makes Her Doujin AV Debut in Place of Her Daughter
@@ -77,6 +77,15 @@ works:
     date: '2026-04-23'
     code: 548852
     url: /works/548852/
+  - title: Gakeppuchi Idol, Hajimete no Gravure Satsuei de Zecchou!? ~Mizugi no Naka
+      Made Massage Sareru nante Kiitemasen!~ | Desperate Idol, Climaxing During Her
+      First Gravure Shoot!? ~Nobody Told Me the Massage Would Groping Inside My Swimsuit!~
+    author: ababari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/565580.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 565580
+    url: /works/565580/
   - title: Massage-ten de Futanari Bijo ni Portio Acme Shikomareru Onnanoko
     author: ginger-lily
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567532.jpg

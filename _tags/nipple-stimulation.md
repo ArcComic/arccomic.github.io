@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nipple stimulation"
-work_count: 304
+work_count: 306
 works:
   - title: bust top secret
     author: plum
@@ -264,6 +264,15 @@ works:
     date: '2026-12-08'
     code: 563842
     url: /works/563842/
+  - title: Gakeppuchi Idol, Hajimete no Gravure Satsuei de Zecchou!? ~Mizugi no Naka
+      Made Massage Sareru nante Kiitemasen!~ | Desperate Idol, Climaxing During Her
+      First Gravure Shoot!? ~Nobody Told Me the Massage Would Groping Inside My Swimsuit!~
+    author: ababari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/565580.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 565580
+    url: /works/565580/
   - title: Himuro Keika wa DQN kyoushi ni wakaraserareru!? 2
     author: kiyama-haru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567318.jpg
@@ -2284,6 +2293,15 @@ works:
     date: '2026-12-21'
     code: 706435
     url: /works/706435/
+  - title: Mahou Gakuin no Ochikobore. Tensai Elf Shoujo ni Zenra Kaihou no Mahou o
+      Kaketemita | The Fallen of the Magic Academy. I Bought the Magic of the Heavenly
+      Elf Girl
+    author: ayakawa-riku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706459.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706459
+    url: /works/706459/
   - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
       Your Sister Until You Creampie Her 100 Times
     author: airandou

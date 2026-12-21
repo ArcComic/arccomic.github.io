@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 299
+work_count: 301
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -2215,6 +2215,13 @@ works:
     date: '2026-12-10'
     code: 704707
     url: /works/704707/
+  - title: Sex Suru to SP o Kaifuku Shitekureru Kuro Gyaru Healer
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705484.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 705484
+    url: /works/705484/
   - title: Cr##ked Raw Until Knocked Up In A Room You Can Leave Without Having S#x.(G-Edge
       Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
     author: urico-take
@@ -2230,6 +2237,15 @@ works:
     date: '2026-12-15'
     code: 705757
     url: /works/705757/
+  - title: Mahou Gakuin no Ochikobore. Tensai Elf Shoujo ni Zenra Kaihou no Mahou o
+      Kaketemita | The Fallen of the Magic Academy. I Bought the Magic of the Heavenly
+      Elf Girl
+    author: ayakawa-riku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706459.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706459
+    url: /works/706459/
   - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
       Your Sister Until You Creampie Her 100 Times
     author: airandou

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 451
+work_count: 452
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -3297,6 +3297,13 @@ works:
     date: '2026-12-10'
     code: 704671
     url: /works/704671/
+  - title: Sex Suru to SP o Kaifuku Shitekureru Kuro Gyaru Healer
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705484.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 705484
+    url: /works/705484/
   - title: Kimi no Sukinishiteiiyo | You Can Do Whatever You Like
     author: harufumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706364.jpg

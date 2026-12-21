@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "twintails"
-work_count: 220
+work_count: 221
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -1614,6 +1614,13 @@ works:
     date: '2026-12-10'
     code: 704639
     url: /works/704639/
+  - title: Sex Suru to SP o Kaifuku Shitekureru Kuro Gyaru Healer
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705484.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 705484
+    url: /works/705484/
   - title: Mahou no Onaho ~Anoko no Asoko to Tsunagacchatta!?~
     author: katase-aoko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705815.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "unusual pupils"
-work_count: 152
+work_count: 154
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -350,6 +350,15 @@ works:
     date: '2026-08-18'
     code: 560097
     url: /works/560097/
+  - title: Gakeppuchi Idol, Hajimete no Gravure Satsuei de Zecchou!? ~Mizugi no Naka
+      Made Massage Sareru nante Kiitemasen!~ | Desperate Idol, Climaxing During Her
+      First Gravure Shoot!? ~Nobody Told Me the Massage Would Groping Inside My Swimsuit!~
+    author: ababari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/565580.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 565580
+    url: /works/565580/
   - title: Kimi to Himitsu no Upload 2 | Our Secret Upload 2
     author: shinima
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567876.jpg
@@ -1123,6 +1132,15 @@ works:
     date: '2026-12-15'
     code: 704645
     url: /works/704645/
+  - title: Mahou Gakuin no Ochikobore. Tensai Elf Shoujo ni Zenra Kaihou no Mahou o
+      Kaketemita | The Fallen of the Magic Academy. I Bought the Magic of the Heavenly
+      Elf Girl
+    author: ayakawa-riku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706459.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706459
+    url: /works/706459/
   - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
       Your Sister Until You Creampie Her 100 Times
     author: airandou

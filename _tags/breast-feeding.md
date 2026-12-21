@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 168
+work_count: 170
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -1258,6 +1258,13 @@ works:
     date: '2026-12-10'
     code: 704562
     url: /works/704562/
+  - title: Sex Suru to SP o Kaifuku Shitekureru Kuro Gyaru Healer
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705484.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 705484
+    url: /works/705484/
   - title: Tenkou Shitara Seishori Volunteer no Onee-san no Osewa ni Naru Koto ni Natta
       Hanashi | The Story of How I Got an Older Sex-Relief Volunteer to Take Care of
       Me After Transferring Schools
@@ -1267,6 +1274,15 @@ works:
     date: '2026-12-17'
     code: 705632
     url: /works/705632/
+  - title: Mahou Gakuin no Ochikobore. Tensai Elf Shoujo ni Zenra Kaihou no Mahou o
+      Kaketemita | The Fallen of the Magic Academy. I Bought the Magic of the Heavenly
+      Elf Girl
+    author: ayakawa-riku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706459.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706459
+    url: /works/706459/
   - title: Isekai Elf Hatsujou no Magan | Eyeing the Hot Elf in Another World 1-11
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706467.jpg

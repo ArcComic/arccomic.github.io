@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 294
+work_count: 296
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -630,6 +630,15 @@ works:
     date: '2026-12-08'
     code: 563842
     url: /works/563842/
+  - title: Gakeppuchi Idol, Hajimete no Gravure Satsuei de Zecchou!? ~Mizugi no Naka
+      Made Massage Sareru nante Kiitemasen!~ | Desperate Idol, Climaxing During Her
+      First Gravure Shoot!? ~Nobody Told Me the Massage Would Groping Inside My Swimsuit!~
+    author: ababari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/565580.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 565580
+    url: /works/565580/
   - title: Himuro Keika wa DQN kyoushi ni wakaraserareru!? 2
     author: kiyama-haru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567318.jpg
@@ -2154,6 +2163,13 @@ works:
     date: '2026-12-08'
     code: 703518
     url: /works/703518/
+  - title: Sex Suru to SP o Kaifuku Shitekureru Kuro Gyaru Healer
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705484.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 705484
+    url: /works/705484/
   - title: Cr##ked Raw Until Knocked Up In A Room You Can Leave Without Having S#x.(G-Edge
       Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
     author: urico-take

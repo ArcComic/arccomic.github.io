@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "painted nails"
-work_count: 80
+work_count: 81
 works:
   - title: Rakki Taishyaku
     author: fushoku
@@ -593,6 +593,13 @@ works:
     date: '2026-12-15'
     code: 704645
     url: /works/704645/
+  - title: Sex Suru to SP o Kaifuku Shitekureru Kuro Gyaru Healer
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705484.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 705484
+    url: /works/705484/
   - title: Tenkou Shitara Seishori Volunteer no Onee-san no Osewa ni Naru Koto ni Natta
       Hanashi | The Story of How I Got an Older Sex-Relief Volunteer to Take Care of
       Me After Transferring Schools

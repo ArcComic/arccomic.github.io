@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru"
-work_count: 243
+work_count: 244
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1808,6 +1808,13 @@ works:
     date: '2026-12-10'
     code: 704336
     url: /works/704336/
+  - title: Sex Suru to SP o Kaifuku Shitekureru Kuro Gyaru Healer
+    author: nigiri-usagi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705484.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 705484
+    url: /works/705484/
   - title: Tenkou Shitara Seishori Volunteer no Onee-san no Osewa ni Naru Koto ni Natta
       Hanashi | The Story of How I Got an Older Sex-Relief Volunteer to Take Care of
       Me After Transferring Schools

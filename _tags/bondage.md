@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bondage"
-work_count: 162
+work_count: 163
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -306,6 +306,15 @@ works:
     date: '2026-11-12'
     code: 563149
     url: /works/563149/
+  - title: Gakeppuchi Idol, Hajimete no Gravure Satsuei de Zecchou!? ~Mizugi no Naka
+      Made Massage Sareru nante Kiitemasen!~ | Desperate Idol, Climaxing During Her
+      First Gravure Shoot!? ~Nobody Told Me the Massage Would Groping Inside My Swimsuit!~
+    author: ababari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/565580.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 565580
+    url: /works/565580/
   - title: Tawawa de Akarui Yakyuubu Manager ga Inshitsu na Kyoushi no Wana ni... Kanketsuhen
     author: ohkura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566052.jpg
