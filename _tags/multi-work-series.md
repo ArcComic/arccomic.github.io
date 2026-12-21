@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 686
+work_count: 687
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -3942,6 +3942,13 @@ works:
     date: '2026-09-17'
     code: 681987
     url: /works/681987/
+  - title: Fuji no Hana ga Saku made 3 - Until the Wisteria Blooms
+    author: fangqiao-yepo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682205.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 682205
+    url: /works/682205/
   - title: Saimin Charao to Netorare Seitokai NTR Vol. 4
     author: sunagimo-dx
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682290.jpg

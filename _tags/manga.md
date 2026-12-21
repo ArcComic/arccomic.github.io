@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 595
+work_count: 596
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2023,6 +2023,13 @@ works:
     date: '2026-11-09'
     code: 594434
     url: /works/594434/
+  - title: Ouji-sama Hirottandaga? | So, We Picked Up a Little Prince, but...!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/594450.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 594450
+    url: /works/594450/
   - title: Karisome Immoralism | Temporary Immoralism
     author: memeyu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/596275.jpg

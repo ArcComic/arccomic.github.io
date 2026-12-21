@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 608
+work_count: 609
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1233,6 +1233,13 @@ works:
     date: '2026-09-23'
     code: 568114
     url: /works/568114/
+  - title: Ningen Sousa RemoCon | Human Manipulating Remote Control
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569274.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 569274
+    url: /works/569274/
   - title: Guard no Katai Ore no Kanojo ga Kyuu ni Shirigaru Onna ni Naru!? |  My Normally
       Uptight Girlfriend Suddenly Becomes a Slut!!
     author: gomu-gomu

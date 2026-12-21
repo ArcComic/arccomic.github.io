@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 451
+work_count: 452
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -970,6 +970,13 @@ works:
     date: '2026-03-05'
     code: 593456
     url: /works/593456/
+  - title: Ouji-sama Hirottandaga? | So, We Picked Up a Little Prince, but...!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/594450.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 594450
+    url: /works/594450/
   - title: ZenZero Icha Love Ero Goudou "ZenEro" Vol.2 | Zenless Zone Zero Lovey-Dovey
       Erotic Anthology "ZenEro" Vol.2
     author: marugoshi

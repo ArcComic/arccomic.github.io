@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mind control"
-work_count: 120
+work_count: 121
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -207,6 +207,13 @@ works:
     date: '2026-08-25'
     code: 563890
     url: /works/563890/
+  - title: Ningen Sousa RemoCon | Human Manipulating Remote Control
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569274.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 569274
+    url: /works/569274/
   - title: Ninshiki Kaihen Saimin Time Card + Joushiki Kaihen Saimin Time Card | Common
       Sense Altering Hypnosis Time Card 1+2
     author: pomi-sword

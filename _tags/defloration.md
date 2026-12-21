@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defloration"
-work_count: 375
+work_count: 376
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -884,6 +884,13 @@ works:
     date: '2026-11-25'
     code: 567876
     url: /works/567876/
+  - title: Ningen Sousa RemoCon | Human Manipulating Remote Control
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569274.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 569274
+    url: /works/569274/
   - title: Dekai Osananajimi-tachi ni Hasamarete Ase Daku Harem Ecchi | Harem Sex Sandwiched
       Between My Huge Childhood Friends
     author: group

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incest"
-work_count: 475
+work_count: 476
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -987,6 +987,13 @@ works:
     date: '2026-11-21'
     code: 567189
     url: /works/567189/
+  - title: Ningen Sousa RemoCon | Human Manipulating Remote Control
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569274.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 569274
+    url: /works/569274/
   - title: Ane Tsuki
     author: kure-ichirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569475.jpg

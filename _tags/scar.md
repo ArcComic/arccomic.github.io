@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "scar"
-work_count: 11
+work_count: 12
 works:
   - title: Kimi to Itami wo Wakachi "AI" tai | I Want to Share Your Pain
     author: betty
@@ -79,6 +79,13 @@ works:
     date: '2026-09-13'
     code: 680720
     url: /works/680720/
+  - title: Fuji no Hana ga Saku made 3 - Until the Wisteria Blooms
+    author: fangqiao-yepo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682205.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 682205
+    url: /works/682205/
   - title: lots of sex in the future! Bulma and Gohan manga colors
     author: yamamoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686031.jpg

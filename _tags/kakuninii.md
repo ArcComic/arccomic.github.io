@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kakuninii"
-work_count: 7
+work_count: 8
 works:
   - title: Settei Henkou Appli | Settings Change App
     author: kakuninii
@@ -17,6 +17,13 @@ works:
     date: '2026-12-17'
     code: 437036
     url: /works/437036/
+  - title: Ningen Sousa RemoCon | Human Manipulating Remote Control
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569274.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 569274
+    url: /works/569274/
   - title: Select Works from Hyoui Catalog ~Onna no Karada ga Nottorare Makuru Godou
       Hon~
     author: date

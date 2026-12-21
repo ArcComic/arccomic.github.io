@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 250
+work_count: 252
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -735,6 +735,13 @@ works:
     date: '2026-11-25'
     code: 567862
     url: /works/567862/
+  - title: Ningen Sousa RemoCon | Human Manipulating Remote Control
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569274.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 569274
+    url: /works/569274/
   - title: Dekai Osananajimi-tachi ni Hasamarete Ase Daku Harem Ecchi | Harem Sex Sandwiched
       Between My Huge Childhood Friends
     author: group
@@ -840,6 +847,13 @@ works:
     date: '2026-08-21'
     code: 593575
     url: /works/593575/
+  - title: Ouji-sama Hirottandaga? | So, We Picked Up a Little Prince, but...!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/594450.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 594450
+    url: /works/594450/
   - title: Sensei ga Sotsugyou Sasete Ageru | Sensei Will Help You Graduate Virginity
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595955.jpg

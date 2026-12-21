@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "footjob"
-work_count: 79
+work_count: 81
 works:
   - title: Sei no Kenryoku | The Power of Sex
     author: tomohiro-kai
@@ -152,6 +152,13 @@ works:
     date: '2026-11-10'
     code: 589792
     url: /works/589792/
+  - title: Ouji-sama Hirottandaga? | So, We Picked Up a Little Prince, but...!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/594450.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 594450
+    url: /works/594450/
   - title: Osananajimi no Himitsu 3 | My childhood friend's secret 3
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626684.jpg
@@ -383,6 +390,13 @@ works:
     date: '2026-09-16'
     code: 681510
     url: /works/681510/
+  - title: Fuji no Hana ga Saku made 3 - Until the Wisteria Blooms
+    author: fangqiao-yepo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682205.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 682205
+    url: /works/682205/
   - title: My Sister's Perfect Feet Book 2 Ep. 1-20
     author: baba
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682326.jpg

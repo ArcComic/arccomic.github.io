@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal intercourse"
-work_count: 157
+work_count: 158
 works:
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
@@ -752,6 +752,13 @@ works:
     date: '2026-11-11'
     code: 682146
     url: /works/682146/
+  - title: Fuji no Hana ga Saku made 3 - Until the Wisteria Blooms
+    author: fangqiao-yepo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682205.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 682205
+    url: /works/682205/
   - title: Shuugaku Ryokou, Kanojo Ubarareru Nettaiya Soushuuhen
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682212.jpg

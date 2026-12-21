@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 247
+work_count: 248
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -418,6 +418,13 @@ works:
     date: '2026-03-05'
     code: 593456
     url: /works/593456/
+  - title: Ouji-sama Hirottandaga? | So, We Picked Up a Little Prince, but...!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/594450.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 594450
+    url: /works/594450/
   - title: Side Sex
     author: nekoi-mie
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598715.jpg
