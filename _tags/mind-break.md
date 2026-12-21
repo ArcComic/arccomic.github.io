@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mind break"
-work_count: 118
+work_count: 119
 works:
   - title: Birthday
     author: hashiba-yachi
@@ -88,6 +88,13 @@ works:
     date: '2026-02-26'
     code: 393984
     url: /works/393984/
+  - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 418835
+    url: /works/418835/
   - title: Isekai no Onnatachi 2.0 [English] =LWB=
     author: butachang
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/422644.jpg

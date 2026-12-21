@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2731
+work_count: 2734
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2444,6 +2444,13 @@ works:
     date: '2026-11-14'
     code: 418819
     url: /works/418819/
+  - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 418835
+    url: /works/418835/
   - title: TomoKano Kaa-chan II ~Jitaku, Musuko no Tomodachi ni Ochita Natsu~ | My Mom
       Is My Friend's Girlfriend 2
     author: tarobaumu
@@ -8259,6 +8266,14 @@ works:
     date: '2026-05-26'
     code: 622857
     url: /works/622857/
+  - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko 2 | Serious Land Mine Vibes
+      but Deep Down She Seems Sweet 2
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/623004.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 623004
+    url: /works/623004/
   - title: Eigyou Saki no Yuuko-san - Part 3 -
     author: shiono-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/623377.jpg
@@ -20085,6 +20100,13 @@ works:
     date: '2026-12-21'
     code: 706435
     url: /works/706435/
+  - title: I want to date my boss who´s around forty!
+    author: matsui-yasutsugu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706438.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706438
+    url: /works/706438/
   - title: Mahou Gakuin no Ochikobore. Tensai Elf Shoujo ni Zenra Kaihou no Mahou o
       Kaketemita | The Fallen of the Magic Academy. I Bought the Magic of the Heavenly
       Elf Girl

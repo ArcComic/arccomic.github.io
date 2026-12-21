@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sister"
-work_count: 170
+work_count: 171
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -126,6 +126,13 @@ works:
     date: '2026-07-10'
     code: 407959
     url: /works/407959/
+  - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 418835
+    url: /works/418835/
   - title: Kanojo to no Kekkon Houkoku ni Kiseishita noni Gimai to Yarimakuri no Suujitsukan
       ga Hajimatteshimatta | I visited my in-laws to announce my marriage and ended
       up fucking my girlfriend's little sister silly!

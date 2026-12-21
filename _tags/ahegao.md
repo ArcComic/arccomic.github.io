@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 650
+work_count: 652
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -229,6 +229,13 @@ works:
     date: '2026-04-12'
     code: 415906
     url: /works/415906/
+  - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 418835
+    url: /works/418835/
   - title: 'Zoku Matching Appli de Deatta Aite wa Kaa-san deshita | I Matched Mom on
       My Dating App: The Sequel'
     author: kumo-no-ito
@@ -4849,6 +4856,13 @@ works:
     date: '2026-12-21'
     code: 706435
     url: /works/706435/
+  - title: I want to date my boss who´s around forty!
+    author: matsui-yasutsugu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706438.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706438
+    url: /works/706438/
   - title: Mahou Gakuin no Ochikobore. Tensai Elf Shoujo ni Zenra Kaihou no Mahou o
       Kaketemita | The Fallen of the Magic Academy. I Bought the Magic of the Heavenly
       Elf Girl

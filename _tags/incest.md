@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incest"
-work_count: 476
+work_count: 477
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -336,6 +336,13 @@ works:
     date: '2026-09-08'
     code: 415046
     url: /works/415046/
+  - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 418835
+    url: /works/418835/
   - title: Yasashii Bakunyuu Kaa-san to Irekawacchatta Hankouki na Ore no Hanashi ~Episode
       1~
     author: unknown

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1872
+work_count: 1874
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -5091,6 +5091,14 @@ works:
     date: '2026-09-29'
     code: 622211
     url: /works/622211/
+  - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko 2 | Serious Land Mine Vibes
+      but Deep Down She Seems Sweet 2
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/623004.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 623004
+    url: /works/623004/
   - title: 'My Neighbor Ayane: One of Those Rooms'
     author: herio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/623386.jpg
@@ -13951,6 +13959,13 @@ works:
     date: '2026-12-15'
     code: 705806
     url: /works/705806/
+  - title: I want to date my boss who´s around forty!
+    author: matsui-yasutsugu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706438.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706438
+    url: /works/706438/
   - title: Mahou Gakuin no Ochikobore. Tensai Elf Shoujo ni Zenra Kaihou no Mahou o
       Kaketemita | The Fallen of the Magic Academy. I Bought the Magic of the Heavenly
       Elf Girl

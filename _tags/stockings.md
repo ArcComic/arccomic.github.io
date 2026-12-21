@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 407
+work_count: 409
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -416,6 +416,13 @@ works:
     date: '2026-09-11'
     code: 414040
     url: /works/414040/
+  - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 418835
+    url: /works/418835/
   - title: Hana Yori Tsubomi
     author: redlight
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/41962.jpg
@@ -2950,6 +2957,13 @@ works:
     date: '2026-12-21'
     code: 706364
     url: /works/706364/
+  - title: I want to date my boss who´s around forty!
+    author: matsui-yasutsugu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706438.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706438
+    url: /works/706438/
   - title: Mahou Gakuin no Ochikobore. Tensai Elf Shoujo ni Zenra Kaihou no Mahou o
       Kaketemita | The Fallen of the Magic Academy. I Bought the Magic of the Heavenly
       Elf Girl

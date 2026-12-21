@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "collar"
-work_count: 177
+work_count: 178
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -471,6 +471,14 @@ works:
     date: '2026-12-05'
     code: 621850
     url: /works/621850/
+  - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko 2 | Serious Land Mine Vibes
+      but Deep Down She Seems Sweet 2
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/623004.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 623004
+    url: /works/623004/
   - title: Sono Bisque Doll wa H o Suru 2
     author: yahiro-pochi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626430.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal intercourse"
-work_count: 158
+work_count: 159
 works:
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
@@ -1169,4 +1169,11 @@ works:
     date: '2026-12-21'
     code: 706435
     url: /works/706435/
+  - title: I want to date my boss who´s around forty!
+    author: matsui-yasutsugu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706438.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706438
+    url: /works/706438/
 ---

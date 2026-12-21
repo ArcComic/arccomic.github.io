@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 596
+work_count: 597
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -942,6 +942,13 @@ works:
     date: '2026-11-21'
     code: 417687
     url: /works/417687/
+  - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 418835
+    url: /works/418835/
   - title: You Said Just the Tip… I Asked My Brother's Girlfriend to Have Sex With Me
       Without a Condom!!
     author: kotobuki-maimu

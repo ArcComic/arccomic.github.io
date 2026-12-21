@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pixie cut"
-work_count: 162
+work_count: 163
 works:
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
@@ -411,6 +411,14 @@ works:
     date: '2026-11-29'
     code: 622210
     url: /works/622210/
+  - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko 2 | Serious Land Mine Vibes
+      but Deep Down She Seems Sweet 2
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/623004.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 623004
+    url: /works/623004/
   - title: Osananajimi no Himitsu 3 | My childhood friend's secret 3
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626684.jpg
