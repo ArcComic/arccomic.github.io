@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story arc"
-work_count: 329
+work_count: 330
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -815,7 +815,7 @@ works:
   - title: Mezame ~Mesu no Honnou~
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610981.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-17'
     code: 610981
     url: /works/610981/
@@ -2381,7 +2381,7 @@ works:
   - title: Y-kun
     author: mo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-17'
     code: 704561
     url: /works/704561/
@@ -2421,6 +2421,14 @@ works:
     date: '2026-12-15'
     code: 705815
     url: /works/705815/
+  - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
+      Your Sister Until You Creampie Her 100 Times
+    author: airandou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706461
+    url: /works/706461/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

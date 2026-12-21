@@ -608,7 +608,7 @@ works:
   - title: Torajo to Usao | The Tigress and Mr. Rabbit
     author: gurida-soumu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706043.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-17'
     code: 706043
     url: /works/706043/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femsub"
-work_count: 41
+work_count: 42
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -318,4 +318,12 @@ works:
     date: '2026-11-20'
     code: 697728
     url: /works/697728/
+  - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
+      Your Sister Until You Creampie Her 100 Times
+    author: airandou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706461
+    url: /works/706461/
 ---

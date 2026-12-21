@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 337
+work_count: 338
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -337,7 +337,7 @@ works:
   - title: The Melancholy of Maruo Kazama
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-17'
     code: 466221
     url: /works/466221/
@@ -2501,10 +2501,18 @@ works:
     date: '2026-12-10'
     code: 704682
     url: /works/704682/
+  - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
+      Your Sister Until You Creampie Her 100 Times
+    author: airandou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706461
+    url: /works/706461/
   - title: Isekai Elf Hatsujou no Magan | Eyeing the Hot Elf in Another World 1-11
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706467.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-17'
     code: 706467
     url: /works/706467/

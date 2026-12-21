@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "harufumi"
-work_count: 2
+work_count: 3
 works:
   - title: Rikujoubu no Boyish na Osananajimi ga suru Dare ni mo Ienai Koto | The Secret
       Activity of My Boyish Childhood Friend from the Track Team
@@ -18,4 +18,10 @@ works:
     date: '2026-09-12'
     code: 680771
     url: /works/680771/
+  - title: Kimi no Sukinishiteiiyo | You Can Do Whatever You Like
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706364.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706364
+    url: /works/706364/
 ---

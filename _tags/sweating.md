@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 298
+work_count: 299
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -450,7 +450,7 @@ works:
   - title: The Melancholy of Maruo Kazama
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-17'
     code: 466221
     url: /works/466221/
@@ -2219,7 +2219,7 @@ works:
       Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705586.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-17'
     code: 705586
     url: /works/705586/
@@ -2230,4 +2230,12 @@ works:
     date: '2026-12-15'
     code: 705757
     url: /works/705757/
+  - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
+      Your Sister Until You Creampie Her 100 Times
+    author: airandou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706461
+    url: /works/706461/
 ---

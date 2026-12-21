@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "classroom"
-work_count: 22
+work_count: 23
 works:
   - title: About the New President of the Disciplinary Committee's Huge Tits 2
     author: try
@@ -164,4 +164,11 @@ works:
     date: '2026-12-09'
     code: 704296
     url: /works/704296/
+  - title: Kimi no Sukinishiteiiyo | You Can Do Whatever You Like
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706364.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706364
+    url: /works/706364/
 ---

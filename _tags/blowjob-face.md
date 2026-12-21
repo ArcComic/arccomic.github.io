@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob face"
-work_count: 143
+work_count: 144
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -176,7 +176,7 @@ works:
   - title: Mezame ~Mesu no Honnou~
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610981.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-17'
     code: 610981
     url: /works/610981/
@@ -1063,7 +1063,7 @@ works:
       Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705586.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-17'
     code: 705586
     url: /works/705586/
@@ -1074,4 +1074,11 @@ works:
     date: '2026-12-15'
     code: 705757
     url: /works/705757/
+  - title: Kimi no Sukinishiteiiyo | You Can Do Whatever You Like
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706364.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706364
+    url: /works/706364/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 156
+work_count: 157
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -261,7 +261,7 @@ works:
   - title: Butterfly P 0
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541573.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-17'
     code: 541573
     url: /works/541573/
@@ -1156,7 +1156,7 @@ works:
   - title: Y-kun
     author: mo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-17'
     code: 704561
     url: /works/704561/
@@ -1179,8 +1179,16 @@ works:
       Me After Transferring Schools
     author: nora-higuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705632.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-17'
     code: 705632
     url: /works/705632/
+  - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
+      Your Sister Until You Creampie Her 100 Times
+    author: airandou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706461
+    url: /works/706461/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "beauty mark"
-work_count: 332
+work_count: 333
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -41,7 +41,7 @@ works:
   - title: Somerare - Mizu Yari 1-3
     author: etuzan-jakusui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258549.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-17'
     code: 258549
     url: /works/258549/
@@ -2467,4 +2467,11 @@ works:
     date: '2026-12-10'
     code: 704707
     url: /works/704707/
+  - title: Kimi no Sukinishiteiiyo | You Can Do Whatever You Like
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706364.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706364
+    url: /works/706364/
 ---

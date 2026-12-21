@@ -86,7 +86,7 @@ works:
   - title: Doukyo Seikatsu Ijou Ari! | Abnormal Cohabitation!
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/437036.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-17'
     code: 437036
     url: /works/437036/
@@ -211,7 +211,7 @@ works:
   - title: Ane Tsuki
     author: kure-ichirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569475.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-17'
     code: 569475
     url: /works/569475/
@@ -874,14 +874,14 @@ works:
   - title: Y-kun
     author: mo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-17'
     code: 704561
     url: /works/704561/
   - title: Isekai Elf Hatsujou no Magan | Eyeing the Hot Elf in Another World 1-11
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706467.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-17'
     code: 706467
     url: /works/706467/

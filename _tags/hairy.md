@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 579
+work_count: 580
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -105,7 +105,7 @@ works:
   - title: Somerare - Mizu Yari 1-3
     author: etuzan-jakusui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258549.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-17'
     code: 258549
     url: /works/258549/
@@ -1233,7 +1233,7 @@ works:
   - title: Butterfly P 0
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541573.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-17'
     code: 541573
     url: /works/541573/
@@ -1739,7 +1739,7 @@ works:
   - title: Mezame ~Mesu no Honnou~
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610981.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-17'
     code: 610981
     url: /works/610981/
@@ -4268,7 +4268,7 @@ works:
       Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705586.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-17'
     code: 705586
     url: /works/705586/
@@ -4279,4 +4279,12 @@ works:
     date: '2026-12-15'
     code: 705757
     url: /works/705757/
+  - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
+      Your Sister Until You Creampie Her 100 Times
+    author: airandou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706461
+    url: /works/706461/
 ---

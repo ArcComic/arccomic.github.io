@@ -184,7 +184,7 @@ works:
   - title: The Melancholy of Maruo Kazama
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-17'
     code: 466221
     url: /works/466221/
@@ -1804,14 +1804,14 @@ works:
   - title: Y-kun
     author: mo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-17'
     code: 704561
     url: /works/704561/
   - title: Isekai Elf Hatsujou no Magan | Eyeing the Hot Elf in Another World 1-11
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706467.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-17'
     code: 706467
     url: /works/706467/

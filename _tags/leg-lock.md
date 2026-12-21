@@ -34,7 +34,7 @@ works:
   - title: Somerare - Mizu Yari 1-3
     author: etuzan-jakusui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258549.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-17'
     code: 258549
     url: /works/258549/
@@ -210,7 +210,7 @@ works:
   - title: The Melancholy of Maruo Kazama
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-17'
     code: 466221
     url: /works/466221/
@@ -500,7 +500,7 @@ works:
   - title: Mezame ~Mesu no Honnou~
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610981.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-17'
     code: 610981
     url: /works/610981/
@@ -810,7 +810,7 @@ works:
   - title: A Secret Sketch Session with My Favorite Gyaru
     author: poriuretan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/663268.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-17'
     code: 663268
     url: /works/663268/
@@ -1314,7 +1314,7 @@ works:
   - title: Isekai Elf Hatsujou no Magan | Eyeing the Hot Elf in Another World 1-11
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706467.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-17'
     code: 706467
     url: /works/706467/

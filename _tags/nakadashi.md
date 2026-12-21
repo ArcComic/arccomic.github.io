@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1489
+work_count: 1491
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -107,7 +107,7 @@ works:
       Grape Vol. 48) [English] =Dark Mac + CW=
     author: yamamoto-yammy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/211112.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-17'
     code: 211112
     url: /works/211112/
@@ -163,7 +163,7 @@ works:
   - title: Somerare - Mizu Yari 1-3
     author: etuzan-jakusui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258549.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-17'
     code: 258549
     url: /works/258549/
@@ -177,7 +177,7 @@ works:
   - title: Idol Refle Sex.
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/264061.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-17'
     code: 264061
     url: /works/264061/
@@ -656,7 +656,7 @@ works:
   - title: Omae no You na Maou ga Iru ka!!
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/357612.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-17'
     code: 357612
     url: /works/357612/
@@ -2749,7 +2749,7 @@ works:
   - title: Butterfly P 0
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/541573.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-17'
     code: 541573
     url: /works/541573/
@@ -3222,7 +3222,7 @@ works:
   - title: Ane Tsuki
     author: kure-ichirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569475.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-17'
     code: 569475
     url: /works/569475/
@@ -4153,7 +4153,7 @@ works:
   - title: Mezame ~Mesu no Honnou~
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610981.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-17'
     code: 610981
     url: /works/610981/
@@ -7021,7 +7021,7 @@ works:
   - title: A Secret Sketch Session with My Favorite Gyaru
     author: poriuretan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/663268.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-17'
     code: 663268
     url: /works/663268/
@@ -10932,7 +10932,7 @@ works:
   - title: Y-kun
     author: mo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-17'
     code: 704561
     url: /works/704561/
@@ -11021,7 +11021,7 @@ works:
       Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705586.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-17'
     code: 705586
     url: /works/705586/
@@ -11030,7 +11030,7 @@ works:
       Me After Transferring Schools
     author: nora-higuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705632.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-17'
     code: 705632
     url: /works/705632/
@@ -11058,14 +11058,29 @@ works:
   - title: Torajo to Usao | The Tigress and Mr. Rabbit
     author: gurida-soumu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706043.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-17'
     code: 706043
     url: /works/706043/
+  - title: Kimi no Sukinishiteiiyo | You Can Do Whatever You Like
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706364.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706364
+    url: /works/706364/
+  - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
+      Your Sister Until You Creampie Her 100 Times
+    author: airandou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706461
+    url: /works/706461/
   - title: Isekai Elf Hatsujou no Magan | Eyeing the Hot Elf in Another World 1-11
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706467.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-17'
     code: 706467
     url: /works/706467/

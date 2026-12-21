@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "jimiko"
-work_count: 30
+work_count: 31
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -235,4 +235,11 @@ works:
     date: '2026-12-05'
     code: 701847
     url: /works/701847/
+  - title: Kimi no Sukinishiteiiyo | You Can Do Whatever You Like
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706364.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706364
+    url: /works/706364/
 ---

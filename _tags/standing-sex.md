@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "standing sex"
-work_count: 11
+work_count: 12
 works:
   - title: Sentou no Onee-san to Majiwaru, 4-kakan no Natsu | Four Days of Summer With
       The Bathhouse Lady
@@ -88,4 +88,12 @@ works:
     date: '2026-12-05'
     code: 701847
     url: /works/701847/
+  - title: Imouto ni 100-kai Nakadashi Shinai to Derarenai Heya | Stuck in a Room With
+      Your Sister Until You Creampie Her 100 Times
+    author: airandou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706461
+    url: /works/706461/
 ---

@@ -1116,7 +1116,7 @@ works:
   - title: Y-kun
     author: mo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704561.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-17'
     code: 704561
     url: /works/704561/
@@ -1124,7 +1124,7 @@ works:
       Vol.081) | Sekkusu shinakute mo derareru heya de haramu made shita.
     author: urico-take
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705586.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-17'
     code: 705586
     url: /works/705586/
@@ -1133,7 +1133,7 @@ works:
       Me After Transferring Schools
     author: nora-higuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705632.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-17'
     code: 705632
     url: /works/705632/

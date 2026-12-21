@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 200
+work_count: 201
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -300,7 +300,7 @@ works:
   - title: Doukyo Seikatsu Ijou Ari! | Abnormal Cohabitation!
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/437036.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-17'
     code: 437036
     url: /works/437036/
@@ -323,7 +323,7 @@ works:
   - title: The Melancholy of Maruo Kazama
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-17'
     code: 466221
     url: /works/466221/
@@ -431,7 +431,7 @@ works:
   - title: Ane Tsuki
     author: kure-ichirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569475.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-17'
     code: 569475
     url: /works/569475/
@@ -1475,10 +1475,17 @@ works:
       Me After Transferring Schools
     author: nora-higuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705632.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-17'
     code: 705632
     url: /works/705632/
+  - title: Kimi no Sukinishiteiiyo | You Can Do Whatever You Like
+    author: harufumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706364.jpg
+    rating: 0.0
+    date: '2026-12-21'
+    code: 706364
+    url: /works/706364/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg
