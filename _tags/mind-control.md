@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mind control"
-work_count: 122
+work_count: 123
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -141,6 +141,13 @@ works:
     date: '2026-09-09'
     code: 461537
     url: /works/461537/
+  - title: Settei Henkou Appli 2 | Settings Change App 2
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/476884.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 476884
+    url: /works/476884/
   - title: Yasashii Kimi ni Ijiwaru Saretai | Gentle You, Bully Me
     author: kanashiro-no-hako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/485876.jpg

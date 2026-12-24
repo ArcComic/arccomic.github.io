@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 612
+work_count: 613
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -741,6 +741,13 @@ works:
     date: '2026-10-02'
     code: 472157
     url: /works/472157/
+  - title: Settei Henkou Appli 2 | Settings Change App 2
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/476884.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 476884
+    url: /works/476884/
   - title: Anoko wa Boku ga Suki ja Nai Boku dake ga Kizuiteta Hazu no Loli Kyonyuu
       Jimikei Bungaku Shoujo | She Doesn't Like Me ~ I thought I was the only one~ Plain
       Busty Bookworm Girl

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "possession"
-work_count: 26
+work_count: 27
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -46,6 +46,13 @@ works:
     date: '2026-07-08'
     code: 444819
     url: /works/444819/
+  - title: Settei Henkou Appli 2 | Settings Change App 2
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/476884.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 476884
+    url: /works/476884/
   - title: NTRrare Onsen Ryokou ~Tsukari Tsukareru Shinkon Tsuma~
     author: yuuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491822.jpg

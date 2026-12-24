@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "zenra"
-work_count: 9
+work_count: 10
 works:
   - title: Uchi de wa Kazoku Sex wa Joushiki Rashii | In My House, Family Sex Is the
       Norm
@@ -11,6 +11,13 @@ works:
     date: '2026-11-10'
     code: 469644
     url: /works/469644/
+  - title: Settei Henkou Appli 2 | Settings Change App 2
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/476884.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 476884
+    url: /works/476884/
   - title: About the New President of the Disciplinary Committee's Huge Tits 2
     author: try
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516219.jpg

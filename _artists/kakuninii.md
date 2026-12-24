@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "kakuninii"
-work_count: 8
+work_count: 9
 works:
   - title: Settei Henkou Appli | Settings Change App
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359590.jpg
@@ -22,6 +22,12 @@ works:
     date: '2026-12-17'
     code: 437036
     url: /works/437036/
+  - title: Settei Henkou Appli 2 | Settings Change App 2
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/476884.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 476884
+    url: /works/476884/
   - title: Ningen Sousa RemoCon | Human Manipulating Remote Control
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569274.jpg
     rating: 4.5

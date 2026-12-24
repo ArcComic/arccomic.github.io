@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1973
+work_count: 1975
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -14616,6 +14616,22 @@ works:
     date: '2026-12-21'
     code: 706481
     url: /works/706481/
+  - title: 'Keikenhoufu na Chijo ga Boku ni Muchuu ni natta Riyuu Hamerare Daisuki Bitch-chan
+      4 | Why an Experienced Slut Became Obsessed with Me: Fuck-Loving Slut 4'
+    author: takashima
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708510.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708510
+    url: /works/708510/
+  - title: Sakusei Byoutou ~Seikaku Saiaku no Nurse shika Inai Byouin de Shasei Kanri
+      Seikatsu~ Dai 10
+    author: kameyama-shiruko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708600.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708600
+    url: /works/708600/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg
