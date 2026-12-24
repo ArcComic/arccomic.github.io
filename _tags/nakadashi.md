@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1506
+work_count: 1508
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -11196,6 +11196,20 @@ works:
     date: '2026-12-21'
     code: 706479
     url: /works/706479/
+  - title: A Naughty Relationship with that Next Door Girl
+    author: hoshi-to-lucky
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708252
+    url: /works/708252/
+  - title: Butai no Uragawa 2 BEHIND THE STAGE
+    author: gsus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708509.jpg
+    rating: 4.4
+    date: '2026-12-24'
+    code: 708509
+    url: /works/708509/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

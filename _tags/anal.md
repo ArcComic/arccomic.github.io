@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal"
-work_count: 276
+work_count: 277
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -2028,6 +2028,13 @@ works:
     date: '2026-12-21'
     code: 706438
     url: /works/706438/
+  - title: Butai no Uragawa 2 BEHIND THE STAGE
+    author: gsus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708509.jpg
+    rating: 4.4
+    date: '2026-12-24'
+    code: 708509
+    url: /works/708509/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

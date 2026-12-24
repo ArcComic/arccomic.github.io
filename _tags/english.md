@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2832
+work_count: 2835
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -20834,6 +20834,20 @@ works:
     date: '2026-12-21'
     code: 706481
     url: /works/706481/
+  - title: A Naughty Relationship with that Next Door Girl
+    author: hoshi-to-lucky
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708252
+    url: /works/708252/
+  - title: Butai no Uragawa 2 BEHIND THE STAGE
+    author: gsus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708509.jpg
+    rating: 4.4
+    date: '2026-12-24'
+    code: 708509
+    url: /works/708509/
   - title: 'Keikenhoufu na Chijo ga Boku ni Muchuu ni natta Riyuu Hamerare Daisuki Bitch-chan
       4 | Why an Experienced Slut Became Obsessed with Me: Fuck-Loving Slut 4'
     author: takashima
@@ -20842,6 +20856,13 @@ works:
     date: '2026-12-24'
     code: 708510
     url: /works/708510/
+  - title: I Want to Sniff Mom's Fart!
+    author: kaze-no-koe
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708550.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708550
+    url: /works/708550/
   - title: Sakusei Byoutou ~Seikaku Saiaku no Nurse shika Inai Byouin de Shasei Kanri
       Seikatsu~ Dai 10
     author: kameyama-shiruko

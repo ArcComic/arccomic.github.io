@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ruby hoshino"
-work_count: 1
+work_count: 2
 works:
   - title: 'Oshi No Ko BEHIND THE STAGE #2'
     author: gsus
@@ -10,4 +10,11 @@ works:
     date: '2026-09-26'
     code: 655528
     url: /works/655528/
+  - title: Butai no Uragawa 2 BEHIND THE STAGE
+    author: gsus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708509.jpg
+    rating: 4.4
+    date: '2026-12-24'
+    code: 708509
+    url: /works/708509/
 ---

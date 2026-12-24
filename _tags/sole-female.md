@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1686
+work_count: 1687
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -12501,6 +12501,13 @@ works:
     date: '2026-12-21'
     code: 706481
     url: /works/706481/
+  - title: A Naughty Relationship with that Next Door Girl
+    author: hoshi-to-lucky
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708252
+    url: /works/708252/
   - title: 'Keikenhoufu na Chijo ga Boku ni Muchuu ni natta Riyuu Hamerare Daisuki Bitch-chan
       4 | Why an Experienced Slut Became Obsessed with Me: Fuck-Loving Slut 4'
     author: takashima

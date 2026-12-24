@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "business suit"
-work_count: 138
+work_count: 139
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -1009,6 +1009,13 @@ works:
     date: '2026-12-21'
     code: 706435
     url: /works/706435/
+  - title: A Naughty Relationship with that Next Door Girl
+    author: hoshi-to-lucky
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708252
+    url: /works/708252/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

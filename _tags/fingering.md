@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fingering"
-work_count: 375
+work_count: 376
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2807,4 +2807,11 @@ works:
     date: '2026-12-17'
     code: 706467
     url: /works/706467/
+  - title: Butai no Uragawa 2 BEHIND THE STAGE
+    author: gsus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708509.jpg
+    rating: 4.4
+    date: '2026-12-24'
+    code: 708509
+    url: /works/708509/
 ---

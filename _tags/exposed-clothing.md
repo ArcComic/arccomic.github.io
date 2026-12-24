@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exposed clothing"
-work_count: 52
+work_count: 53
 works:
   - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
     author: tomohiro-kai
@@ -390,4 +390,11 @@ works:
     date: '2026-12-10'
     code: 704707
     url: /works/704707/
+  - title: A Naughty Relationship with that Next Door Girl
+    author: hoshi-to-lucky
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708252
+    url: /works/708252/
 ---
