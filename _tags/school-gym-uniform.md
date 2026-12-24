@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "school gym uniform"
-work_count: 23
+work_count: 24
 works:
   - title: Namaiki TS Yankee ga Zetsurin Taiiku Kyoushi no Onaho ni natte Akume Shiofuki
       Mesu Ochi Ninshin! [TS Delinquent becomes a gym teacher's onahole and Cums ❤ Squirts
@@ -177,4 +177,11 @@ works:
     date: '2026-12-15'
     code: 705336
     url: /works/705336/
+  - title: Dare mo Danshi Houshi Iin Nanka ni Kyoumi Nai
+    author: ryoma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708243.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708243
+    url: /works/708243/
 ---

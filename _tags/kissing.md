@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 735
+work_count: 736
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -5521,6 +5521,13 @@ works:
     date: '2026-12-17'
     code: 706467
     url: /works/706467/
+  - title: Dare mo Danshi Houshi Iin Nanka ni Kyoumi Nai
+    author: ryoma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708243.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708243
+    url: /works/708243/
   - title: A Naughty Relationship with that Next Door Girl
     author: hoshi-to-lucky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg

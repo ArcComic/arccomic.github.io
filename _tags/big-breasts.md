@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1978
+work_count: 1979
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -14616,6 +14616,13 @@ works:
     date: '2026-12-21'
     code: 706481
     url: /works/706481/
+  - title: Dare mo Danshi Houshi Iin Nanka ni Kyoumi Nai
+    author: ryoma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708243.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708243
+    url: /works/708243/
   - title: A Naughty Relationship with that Next Door Girl
     author: hoshi-to-lucky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg

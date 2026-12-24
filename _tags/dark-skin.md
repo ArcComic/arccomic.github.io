@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 297
+work_count: 298
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -2194,6 +2194,13 @@ works:
     date: '2026-12-17'
     code: 706043
     url: /works/706043/
+  - title: Dare mo Danshi Houshi Iin Nanka ni Kyoumi Nai
+    author: ryoma
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708243.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708243
+    url: /works/708243/
   - title: A Naughty Relationship with that Next Door Girl
     author: hoshi-to-lucky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg

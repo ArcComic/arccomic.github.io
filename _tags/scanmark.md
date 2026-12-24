@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "scanmark"
-work_count: 340
+work_count: 341
 works:
   - title: NTR Anniversary + ) [Syukurin] Mitsuha ~Netorare~ (Kimi no Na wa.) [English]
       [Colorized] by Mikaku
@@ -2463,6 +2463,14 @@ works:
     date: '2026-12-21'
     code: 706481
     url: /works/706481/
+  - title: Sakusei Byoutou ~Seikaku Saiaku no Nurse shika Inai Byouin de Shasei Kanri
+      Seikatsu~ Dai 9
+    author: kameyama-shiruko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708582.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708582
+    url: /works/708582/
   - title: Sakusei Byoutou ~Seikaku Saiaku no Nurse shika Inai Byouin de Shasei Kanri
       Seikatsu~ Dai 10
     author: kameyama-shiruko
