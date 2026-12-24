@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 582
+work_count: 584
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -1731,6 +1731,13 @@ works:
     date: '2026-04-27'
     code: 606719
     url: /works/606719/
+  - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 607379
+    url: /works/607379/
   - title: Kanojo no Bad Luck ~Oya no Saikon, Dekita Gikei wa Seijuu Datta~
     author: yokoshima
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/608868.jpg
@@ -4303,4 +4310,11 @@ works:
     date: '2026-12-21'
     code: 706461
     url: /works/706461/
+  - title: Taishou Yotogi Roman - Kinyoubi no Hanayome CHAPTER 1-11
+    author: sumino-yuuji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708583.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708583
+    url: /works/708583/
 ---

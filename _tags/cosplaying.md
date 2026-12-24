@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cosplaying"
-work_count: 51
+work_count: 52
 works:
   - title: My Sugar Mama! 1-3
     author: azukiko
@@ -386,4 +386,12 @@ works:
     date: '2026-12-10'
     code: 704297
     url: /works/704297/
+  - title: Isshiki Iroha to Otanoshimi Satsueikai. - Iroha enjoys cosplay sex at a photo
+      session.
+    author: inanaki-shiki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708521.jpg
+    rating: 4.3
+    date: '2026-12-24'
+    code: 708521
+    url: /works/708521/
 ---

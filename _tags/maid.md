@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "maid"
-work_count: 80
+work_count: 81
 works:
   - title: Maid no Oshigoto. II | Maid's Work II
     author: alexi-laiho
@@ -594,6 +594,13 @@ works:
     date: '2026-12-15'
     code: 705806
     url: /works/705806/
+  - title: Taishou Yotogi Roman - Kinyoubi no Hanayome CHAPTER 1-11
+    author: sumino-yuuji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708583.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708583
+    url: /works/708583/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 309
+work_count: 310
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2329,4 +2329,11 @@ works:
     date: '2026-12-24'
     code: 708243
     url: /works/708243/
+  - title: Taishou Yotogi Roman - Kinyoubi no Hanayome CHAPTER 1-11
+    author: sumino-yuuji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708583.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708583
+    url: /works/708583/
 ---

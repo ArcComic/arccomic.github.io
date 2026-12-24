@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 171
+work_count: 172
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -1297,4 +1297,11 @@ works:
     date: '2026-12-17'
     code: 706467
     url: /works/706467/
+  - title: Taishou Yotogi Roman - Kinyoubi no Hanayome CHAPTER 1-11
+    author: sumino-yuuji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708583.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708583
+    url: /works/708583/
 ---

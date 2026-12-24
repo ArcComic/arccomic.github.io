@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tail plug"
-work_count: 18
+work_count: 19
 works:
   - title: Toshoshitsu no Kanojo 5 ~Onna Kyoushi ga Ochiru made (Zenpen)~
     author: ame-arare
@@ -137,4 +137,12 @@ works:
     date: '2026-12-10'
     code: 704707
     url: /works/704707/
+  - title: Isshiki Iroha to Otanoshimi Satsueikai. - Iroha enjoys cosplay sex at a photo
+      session.
+    author: inanaki-shiki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708521.jpg
+    rating: 4.3
+    date: '2026-12-24'
+    code: 708521
+    url: /works/708521/
 ---

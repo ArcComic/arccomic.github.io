@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "very long hair"
-work_count: 116
+work_count: 117
 works:
   - title: Otakuhime to Ichaicha Furo | Otakuhime and the Lovey-Dovey Bath
     author: hijiri-tsukasa
@@ -207,6 +207,13 @@ works:
     date: '2026-10-20'
     code: 599270
     url: /works/599270/
+  - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 607379
+    url: /works/607379/
   - title: Mugon Muhyoujou no Kasshoku Elf, Rental Shitemasu + Gojitsudan | Rent-an-Elf
       + Afterstory
     author: takurowo

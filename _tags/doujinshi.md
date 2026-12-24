@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2330
+work_count: 2332
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -5985,6 +5985,13 @@ works:
     date: '2026-07-13'
     code: 606725
     url: /works/606725/
+  - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 607379
+    url: /works/607379/
   - title: 'Haha Swapping 1 Zenpen | Mother Swapping 1: Part 1'
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607973.jpg
@@ -17223,6 +17230,14 @@ works:
     date: '2026-12-24'
     code: 708510
     url: /works/708510/
+  - title: Isshiki Iroha to Otanoshimi Satsueikai. - Iroha enjoys cosplay sex at a photo
+      session.
+    author: inanaki-shiki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708521.jpg
+    rating: 4.3
+    date: '2026-12-24'
+    code: 708521
+    url: /works/708521/
   - title: I Want to Sniff Mom's Fart!
     author: kaze-no-koe
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708550.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "unusual insertions"
-work_count: 5
+work_count: 6
 works:
   - title: Jinsei Hametsu JC ~Watashi no Jinsei, Doushite Kounacchattan daro?~ | Middle
       Schooler's Life Ruined - How Did My Life Turn Out Like This [English] =TB=
@@ -40,4 +40,11 @@ works:
     date: '2026-10-17'
     code: 688166
     url: /works/688166/
+  - title: Taishou Yotogi Roman - Kinyoubi no Hanayome CHAPTER 1-11
+    author: sumino-yuuji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708583.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708583
+    url: /works/708583/
 ---

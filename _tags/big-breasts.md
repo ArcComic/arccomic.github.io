@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1984
+work_count: 1985
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -14674,6 +14674,13 @@ works:
     date: '2026-12-24'
     code: 708574
     url: /works/708574/
+  - title: Taishou Yotogi Roman - Kinyoubi no Hanayome CHAPTER 1-11
+    author: sumino-yuuji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708583.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708583
+    url: /works/708583/
   - title: All Bitch Holes Belong to Me ~Daily Life of the World's Greatest Man~
     author: chinpan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708585.jpg

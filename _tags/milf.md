@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 787
+work_count: 788
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -2504,6 +2504,13 @@ works:
     date: '2026-11-08'
     code: 606648
     url: /works/606648/
+  - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 607379
+    url: /works/607379/
   - title: 'Haha Swapping 1 Zenpen | Mother Swapping 1: Part 1'
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607973.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "time stop"
-work_count: 5
+work_count: 6
 works:
   - title: Kono Smapho Appli de Sex wa Risouka Sareru! ~Kozakura Kumaneko Full Color
       Sakuhinshuu~
@@ -11,6 +11,13 @@ works:
     date: '2026-11-11'
     code: 399771
     url: /works/399771/
+  - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 607379
+    url: /works/607379/
   - title: Ingyaku Appli - In-gyaku Application
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613911.jpg
