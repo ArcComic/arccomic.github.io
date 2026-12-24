@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 327
+work_count: 328
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -2420,4 +2420,12 @@ works:
     date: '2026-12-17'
     code: 706467
     url: /works/706467/
+  - title: 'Degenerate Wife 3: A Story About Using a Degenerate Married Woman as My
+      Rent-Free Fuckbuddy 3'
+    author: kametaro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708560.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708560
+    url: /works/708560/
 ---

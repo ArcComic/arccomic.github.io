@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bikini"
-work_count: 151
+work_count: 152
 works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
@@ -1146,4 +1146,11 @@ works:
     date: '2026-12-17'
     code: 705632
     url: /works/705632/
+  - title: _Ensho yo, Arigatou
+    author: nagoyaka-jirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708574.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708574
+    url: /works/708574/
 ---

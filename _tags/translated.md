@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2747
+work_count: 2750
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4687,6 +4687,14 @@ works:
     date: '2026-09-27'
     code: 523955
     url: /works/523955/
+  - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko | The Kind of Girl Who
+      is Extremely Erotic But Would be a Disaster if You Asked Her Out
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524005.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 524005
+    url: /works/524005/
   - title: Joshiryou Kanrinin no Boku wa Gal Ryousei ni Furimawasarete masu 3 | Swayed
       by the Gals in the Girls' Dorm I Manage 3
     author: cielo
@@ -20227,6 +20235,21 @@ works:
     date: '2026-12-24'
     code: 708550
     url: /works/708550/
+  - title: 'Degenerate Wife 3: A Story About Using a Degenerate Married Woman as My
+      Rent-Free Fuckbuddy 3'
+    author: kametaro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708560.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708560
+    url: /works/708560/
+  - title: _Ensho yo, Arigatou
+    author: nagoyaka-jirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708574.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708574
+    url: /works/708574/
   - title: Sakusei Byoutou ~Seikaku Saiaku no Nurse shika Inai Byouin de Shasei Kanri
       Seikatsu~ Dai 9
     author: kameyama-shiruko

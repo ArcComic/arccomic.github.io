@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "condom"
-work_count: 387
+work_count: 388
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -833,6 +833,14 @@ works:
     date: '2026-11-12'
     code: 523730
     url: /works/523730/
+  - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko | The Kind of Girl Who
+      is Extremely Erotic But Would be a Disaster if You Asked Her Out
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524005.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 524005
+    url: /works/524005/
   - title: Mesu no Ie - Married Woman's House ~Tsuma wa Midare Ubawareru~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526431.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 638
+work_count: 639
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4703,6 +4703,14 @@ works:
     date: '2026-12-21'
     code: 706479
     url: /works/706479/
+  - title: 'Degenerate Wife 3: A Story About Using a Degenerate Married Woman as My
+      Rent-Free Fuckbuddy 3'
+    author: kametaro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708560.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708560
+    url: /works/708560/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

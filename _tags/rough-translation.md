@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1047
+work_count: 1049
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7680,6 +7680,21 @@ works:
     date: '2026-12-24'
     code: 708243
     url: /works/708243/
+  - title: 'Degenerate Wife 3: A Story About Using a Degenerate Married Woman as My
+      Rent-Free Fuckbuddy 3'
+    author: kametaro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708560.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708560
+    url: /works/708560/
+  - title: _Ensho yo, Arigatou
+    author: nagoyaka-jirou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708574.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708574
+    url: /works/708574/
   - title: Sakusei Byoutou ~Seikaku Saiaku no Nurse shika Inai Byouin de Shasei Kanri
       Seikatsu~ Dai 9
     author: kameyama-shiruko

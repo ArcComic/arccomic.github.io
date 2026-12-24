@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "jirai kei"
-work_count: 18
+work_count: 19
 works:
   - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko | A Girl Who Is Very
       Sexy But Will Ruin Me If I Ask Her Out
@@ -27,6 +27,14 @@ works:
     date: '2026-10-20'
     code: 500511
     url: /works/500511/
+  - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko | The Kind of Girl Who
+      is Extremely Erotic But Would be a Disaster if You Asked Her Out
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524005.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 524005
+    url: /works/524005/
   - title: Shinchou 211cm no Jirai-kei Joshi ni Nerawarete Mou Nigerarenai | A 211cm
       Tall Jirai-kei Girl Has Her Eyes on Me, and I Can't Escape♡
     author: kinntarou

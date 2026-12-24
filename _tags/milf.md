@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 785
+work_count: 786
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -5764,6 +5764,14 @@ works:
     date: '2026-12-24'
     code: 708550
     url: /works/708550/
+  - title: 'Degenerate Wife 3: A Story About Using a Degenerate Married Woman as My
+      Rent-Free Fuckbuddy 3'
+    author: kametaro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708560.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708560
+    url: /works/708560/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

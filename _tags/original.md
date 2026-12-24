@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1877
+work_count: 1878
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -2393,6 +2393,14 @@ works:
     date: '2026-09-27'
     code: 523955
     url: /works/523955/
+  - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko | The Kind of Girl Who
+      is Extremely Erotic But Would be a Disaster if You Asked Her Out
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524005.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 524005
+    url: /works/524005/
   - title: Joshiryou Kanrinin no Boku wa Gal Ryousei ni Furimawasarete masu 3 | Swayed
       by the Gals in the Girls' Dorm I Manage 3
     author: cielo
