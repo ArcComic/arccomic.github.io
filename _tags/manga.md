@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 601
+work_count: 602
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -676,6 +676,13 @@ works:
     date: '2026-11-24'
     code: 366626
     url: /works/366626/
+  - title: Erufu no Babubabu Rifure | The Elven Cuddly Reflexology
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/368080.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 368080
+    url: /works/368080/
   - title: Shirotaegiku | Dusty miller
     author: hiroya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/370164.jpg

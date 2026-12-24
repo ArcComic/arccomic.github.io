@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rimjob"
-work_count: 97
+work_count: 98
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -40,6 +40,13 @@ works:
     date: '2026-03-09'
     code: 361032
     url: /works/361032/
+  - title: Erufu no Babubabu Rifure | The Elven Cuddly Reflexology
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/368080.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 368080
+    url: /works/368080/
   - title: Kanojo to no Kekkon Houkoku ni Kiseishita noni Gimai to Yarimakuri no Suujitsukan
       ga Hajimatteshimatta | I visited my in-laws to announce my marriage and ended
       up fucking my girlfriend's little sister silly!

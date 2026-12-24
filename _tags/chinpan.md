@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "chinpan"
-work_count: 5
+work_count: 6
 works:
   - title: Niizuma Joushi wa Buka no Chinpo de Do-M Ochi
     author: chinpan
@@ -40,4 +40,11 @@ works:
     date: '2026-09-24'
     code: 654645
     url: /works/654645/
+  - title: All Bitch Holes Belong to Me ~Daily Life of the World's Greatest Man~
+    author: chinpan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708585.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708585
+    url: /works/708585/
 ---

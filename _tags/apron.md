@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "apron"
-work_count: 53
+work_count: 54
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -81,6 +81,13 @@ works:
     date: '2026-10-13'
     code: 363825
     url: /works/363825/
+  - title: Erufu no Babubabu Rifure | The Elven Cuddly Reflexology
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/368080.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 368080
+    url: /works/368080/
   - title: Tsuma no Fuyugomori  Kashidasareta Karada
     author: nanashi-novel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/376671.jpg

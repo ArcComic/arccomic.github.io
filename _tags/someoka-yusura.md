@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "someoka yusura"
-work_count: 5
+work_count: 6
 works:
   - title: Watashi-tachi wa Tsunagatteiru
     author: someoka-yusura
@@ -17,6 +17,13 @@ works:
     date: '2026-12-17'
     code: 357612
     url: /works/357612/
+  - title: Erufu no Babubabu Rifure | The Elven Cuddly Reflexology
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/368080.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 368080
+    url: /works/368080/
   - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg

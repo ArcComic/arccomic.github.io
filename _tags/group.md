@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 457
+work_count: 458
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -225,6 +225,13 @@ works:
     date: '2026-12-08'
     code: 365281
     url: /works/365281/
+  - title: Erufu no Babubabu Rifure | The Elven Cuddly Reflexology
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/368080.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 368080
+    url: /works/368080/
   - title: Joshi Kōsei Rich Thots
     author: sky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/372263.jpg

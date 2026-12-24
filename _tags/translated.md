@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2750
+work_count: 2753
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1727,6 +1727,13 @@ works:
     date: '2026-09-30'
     code: 367709
     url: /works/367709/
+  - title: Erufu no Babubabu Rifure | The Elven Cuddly Reflexology
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/368080.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 368080
+    url: /works/368080/
   - title: Ore no Osananajimi ga Uza Kawaii!! | My Childhood Friend Is Annoyingly Cute!!
     author: mataro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/369139.jpg
@@ -20258,6 +20265,20 @@ works:
     date: '2026-12-24'
     code: 708582
     url: /works/708582/
+  - title: All Bitch Holes Belong to Me ~Daily Life of the World's Greatest Man~
+    author: chinpan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708585.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708585
+    url: /works/708585/
+  - title: 'Wanna Do It With Onee-san? ~The Ecchi Card: Do What You Want!~'
+    author: minato-yuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708586.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 708586
+    url: /works/708586/
   - title: Sakusei Byoutou ~Seikaku Saiaku no Nurse shika Inai Byouin de Shasei Kanri
       Seikatsu~ Dai 10
     author: kameyama-shiruko
