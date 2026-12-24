@@ -172,7 +172,7 @@ works:
       A Ruthless Masochist Corruption Induction Course
     author: yanagihara-mitsuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513833.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-21'
     code: 513833
     url: /works/513833/
@@ -415,7 +415,7 @@ works:
       but Deep Down She Seems Sweet 2
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/623004.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-21'
     code: 623004
     url: /works/623004/
@@ -687,7 +687,7 @@ works:
   - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
     author: harufumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-21'
     code: 669867
     url: /works/669867/
@@ -1223,7 +1223,7 @@ works:
   - title: Gokinjo Onee-san to 4P tte Maji!
     author: narushima-godou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706435.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-21'
     code: 706435
     url: /works/706435/

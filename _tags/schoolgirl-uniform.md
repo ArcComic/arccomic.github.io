@@ -362,7 +362,7 @@ works:
   - title: Settei Henkou Appli | Settings Change App
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359590.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-21'
     code: 359590
     url: /works/359590/
@@ -561,7 +561,7 @@ works:
   - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-21'
     code: 418835
     url: /works/418835/
@@ -1243,7 +1243,7 @@ works:
   - title: Ningen Sousa RemoCon | Human Manipulating Remote Control
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569274.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-21'
     code: 569274
     url: /works/569274/
@@ -4517,7 +4517,7 @@ works:
   - title: Kimi no Sukinishiteiiyo | You Can Do Whatever You Like
     author: harufumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706364.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-21'
     code: 706364
     url: /works/706364/
@@ -4525,7 +4525,7 @@ works:
       Your Sister Until You Creampie Her 100 Times
     author: airandou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-21'
     code: 706461
     url: /works/706461/
@@ -4541,7 +4541,7 @@ works:
   - title: Seieki Tensou ~Hanareta Tokoro kara Dashimakuri-!~
     author: motomushi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706481.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-21'
     code: 706481
     url: /works/706481/

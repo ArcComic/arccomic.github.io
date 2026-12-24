@@ -11,7 +11,7 @@ works:
     url: /works/357612/
   - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-21'
     code: 418835
     url: /works/418835/
@@ -23,7 +23,7 @@ works:
     url: /works/466221/
   - title: Ouji-sama Hirottandaga? | So, We Picked Up a Little Prince, but...!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/594450.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-21'
     code: 594450
     url: /works/594450/

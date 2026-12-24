@@ -141,7 +141,7 @@ works:
   - title: Kimi no Sukinishiteiiyo | You Can Do Whatever You Like
     author: harufumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706364.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-21'
     code: 706364
     url: /works/706364/
@@ -150,7 +150,7 @@ works:
       Elf Girl
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706459.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-21'
     code: 706459
     url: /works/706459/

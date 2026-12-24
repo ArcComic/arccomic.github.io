@@ -288,7 +288,7 @@ works:
   - title: Settei Henkou Appli | Settings Change App
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359590.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-21'
     code: 359590
     url: /works/359590/
@@ -419,7 +419,7 @@ works:
   - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-21'
     code: 418835
     url: /works/418835/
@@ -1812,7 +1812,7 @@ works:
   - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
     author: harufumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-21'
     code: 669867
     url: /works/669867/
@@ -2098,7 +2098,7 @@ works:
   - title: Fuji no Hana ga Saku made 3 - Until the Wisteria Blooms
     author: fangqiao-yepo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682205.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-21'
     code: 682205
     url: /works/682205/
@@ -2960,14 +2960,14 @@ works:
   - title: Kimi no Sukinishiteiiyo | You Can Do Whatever You Like
     author: harufumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706364.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-21'
     code: 706364
     url: /works/706364/
   - title: I want to date my boss who´s around forty!
     author: matsui-yasutsugu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706438.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-21'
     code: 706438
     url: /works/706438/
@@ -2976,7 +2976,7 @@ works:
       Elf Girl
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706459.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-21'
     code: 706459
     url: /works/706459/
@@ -2984,7 +2984,7 @@ works:
       Your Sister Until You Creampie Her 100 Times
     author: airandou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-21'
     code: 706461
     url: /works/706461/
@@ -3007,7 +3007,7 @@ works:
   - title: Seieki Tensou ~Hanareta Tokoro kara Dashimakuri-!~
     author: motomushi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706481.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-21'
     code: 706481
     url: /works/706481/

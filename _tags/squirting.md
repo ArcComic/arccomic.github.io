@@ -352,7 +352,7 @@ works:
       First Gravure Shoot!? ~Nobody Told Me the Massage Would Groping Inside My Swimsuit!~
     author: ababari
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/565580.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-21'
     code: 565580
     url: /works/565580/
@@ -1123,7 +1123,7 @@ works:
   - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
     author: harufumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-21'
     code: 669867
     url: /works/669867/
@@ -2294,7 +2294,7 @@ works:
       Elf Girl
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706459.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-21'
     code: 706459
     url: /works/706459/
@@ -2302,7 +2302,7 @@ works:
       Your Sister Until You Creampie Her 100 Times
     author: airandou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-21'
     code: 706461
     url: /works/706461/

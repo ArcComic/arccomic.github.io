@@ -13,7 +13,7 @@ works:
   - title: Amaku, Sasayakizaku. | Sweet Whispers
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/275306.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-21'
     code: 275306
     url: /works/275306/
@@ -45,7 +45,7 @@ works:
       but Deep Down She Seems Sweet 2
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/623004.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-21'
     code: 623004
     url: /works/623004/

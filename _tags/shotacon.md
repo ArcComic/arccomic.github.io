@@ -596,7 +596,7 @@ works:
   - title: Ouji-sama Hirottandaga? | So, We Picked Up a Little Prince, but...!
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/594450.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-21'
     code: 594450
     url: /works/594450/

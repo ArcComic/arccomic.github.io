@@ -679,7 +679,7 @@ works:
   - title: Settei Henkou Appli | Settings Change App
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359590.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-21'
     code: 359590
     url: /works/359590/
@@ -1137,7 +1137,7 @@ works:
   - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-21'
     code: 418835
     url: /works/418835/
@@ -3141,7 +3141,7 @@ works:
       First Gravure Shoot!? ~Nobody Told Me the Massage Would Groping Inside My Swimsuit!~
     author: ababari
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/565580.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-21'
     code: 565580
     url: /works/565580/
@@ -3245,7 +3245,7 @@ works:
   - title: Ningen Sousa RemoCon | Human Manipulating Remote Control
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/569274.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-21'
     code: 569274
     url: /works/569274/
@@ -3816,7 +3816,7 @@ works:
   - title: Ouji-sama Hirottandaga? | So, We Picked Up a Little Prince, but...!
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/594450.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-21'
     code: 594450
     url: /works/594450/
@@ -7373,7 +7373,7 @@ works:
   - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
     author: harufumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-21'
     code: 669867
     url: /works/669867/
@@ -8378,7 +8378,7 @@ works:
   - title: Fuji no Hana ga Saku made 3 - Until the Wisteria Blooms
     author: fangqiao-yepo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682205.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-21'
     code: 682205
     url: /works/682205/
@@ -11071,7 +11071,7 @@ works:
   - title: Sex Suru to SP o Kaifuku Shitekureru Kuro Gyaru Healer
     author: nigiri-usagi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/705484.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-21'
     code: 705484
     url: /works/705484/
@@ -11123,21 +11123,21 @@ works:
   - title: Kimi no Sukinishiteiiyo | You Can Do Whatever You Like
     author: harufumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706364.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-21'
     code: 706364
     url: /works/706364/
   - title: Gokinjo Onee-san to 4P tte Maji!
     author: narushima-godou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706435.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-21'
     code: 706435
     url: /works/706435/
   - title: I want to date my boss who´s around forty!
     author: matsui-yasutsugu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706438.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-21'
     code: 706438
     url: /works/706438/
@@ -11146,7 +11146,7 @@ works:
       Elf Girl
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706459.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-21'
     code: 706459
     url: /works/706459/
@@ -11154,7 +11154,7 @@ works:
       Your Sister Until You Creampie Her 100 Times
     author: airandou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-21'
     code: 706461
     url: /works/706461/

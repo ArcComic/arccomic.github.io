@@ -91,7 +91,7 @@ works:
   - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/418835.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-21'
     code: 418835
     url: /works/418835/
@@ -856,7 +856,7 @@ works:
       Elf Girl
     author: ayakawa-riku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706459.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-21'
     code: 706459
     url: /works/706459/
@@ -864,7 +864,7 @@ works:
       Your Sister Until You Creampie Her 100 Times
     author: airandou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/706461.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-21'
     code: 706461
     url: /works/706461/
