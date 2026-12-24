@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1503
+work_count: 1505
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -203,6 +203,13 @@ works:
     date: '2026-09-29'
     code: 269224
     url: /works/269224/
+  - title: Watashi-tachi wa Tsunagatteiru
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 269749
+    url: /works/269749/
   - title: Netemo Sametemo | Be it Sleeping or Awake
     author: takasugi-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/272352.jpg
@@ -1307,6 +1314,14 @@ works:
     date: '2026-09-23'
     code: 436140
     url: /works/436140/
+  - title: Saimin Appli ga Honmono Kamo Shirenai node Tsukatte Miru  | This Hypno App
+      Might Be Legit, So Let’s Try It Out
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/436853.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 436853
+    url: /works/436853/
   - title: Dame na Otoko ni Yasashii Elf Manga | A Manga About a Hopeless Man Who Has
       Sex With a Kind Elf
     author: kekemotsu

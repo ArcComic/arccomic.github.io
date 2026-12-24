@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1683
+work_count: 1685
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -317,6 +317,13 @@ works:
     date: '2026-09-29'
     code: 269224
     url: /works/269224/
+  - title: Watashi-tachi wa Tsunagatteiru
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 269749
+    url: /works/269749/
   - title: Hayasui to Ichaicha Shitai!!
     author: saemon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/270628.jpg
@@ -5393,6 +5400,14 @@ works:
     date: '2026-08-18'
     code: 619648
     url: /works/619648/
+  - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko 3 | Serious Land Mine Vibes
+      but Deep Down She Seems Sweet 3
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/619881.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 619881
+    url: /works/619881/
   - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
       Ch.1-2
     author: ikumo-taisuke

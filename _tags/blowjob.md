@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1199
+work_count: 1200
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1040,6 +1040,14 @@ works:
     date: '2026-11-12'
     code: 435899
     url: /works/435899/
+  - title: Saimin Appli ga Honmono Kamo Shirenai node Tsukatte Miru  | This Hypno App
+      Might Be Legit, So Let’s Try It Out
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/436853.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 436853
+    url: /works/436853/
   - title: Dame na Otoko ni Yasashii Elf Manga | A Manga About a Hopeless Man Who Has
       Sex With a Kind Elf
     author: kekemotsu

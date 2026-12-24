@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2317
+work_count: 2319
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1832,6 +1832,14 @@ works:
     date: '2026-09-23'
     code: 436140
     url: /works/436140/
+  - title: Saimin Appli ga Honmono Kamo Shirenai node Tsukatte Miru  | This Hypno App
+      Might Be Legit, So Let’s Try It Out
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/436853.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 436853
+    url: /works/436853/
   - title: This Slouching Girl’s Nipples Are So Sensitive…!
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/437443.jpg
@@ -6448,6 +6456,14 @@ works:
     date: '2026-10-26'
     code: 618565
     url: /works/618565/
+  - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko 3 | Serious Land Mine Vibes
+      but Deep Down She Seems Sweet 3
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/619881.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 619881
+    url: /works/619881/
   - title: Boku dake ni Amaesasete Kureru Kyonyuu JK Tsuma o Hoka no Otoko ni Dakasete
       Mita 11
     author: akire

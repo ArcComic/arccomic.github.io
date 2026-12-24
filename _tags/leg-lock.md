@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "leg lock"
-work_count: 177
+work_count: 178
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -38,6 +38,13 @@ works:
     date: '2026-12-17'
     code: 258549
     url: /works/258549/
+  - title: Watashi-tachi wa Tsunagatteiru
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 269749
+    url: /works/269749/
   - title: Ereshkigal to Luluhawa Date | Luluhawa Date with Ereshkigal
     author: sasakuma-kyouta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/289689.jpg

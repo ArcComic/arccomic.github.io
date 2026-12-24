@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 454
+work_count: 455
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -538,6 +538,14 @@ works:
     date: '2026-11-12'
     code: 435899
     url: /works/435899/
+  - title: Saimin Appli ga Honmono Kamo Shirenai node Tsukatte Miru  | This Hypno App
+      Might Be Legit, So Let’s Try It Out
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/436853.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 436853
+    url: /works/436853/
   - title: Nekura Kyonyuu no Onee-chan wa, Saiminshite de mo Otouto Chinpo o Netoritai
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/438138.jpg

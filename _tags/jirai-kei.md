@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "jirai kei"
-work_count: 17
+work_count: 18
 works:
   - title: Mecha Eroi kedo Sasoi ni Nottara Hametsushisou na Ko | A Girl Who Is Very
       Sexy But Will Ruin Me If I Ask Her Out
@@ -79,6 +79,14 @@ works:
     date: '2026-09-09'
     code: 604569
     url: /works/604569/
+  - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko 3 | Serious Land Mine Vibes
+      but Deep Down She Seems Sweet 3
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/619881.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 619881
+    url: /works/619881/
   - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko 2 | Serious Land Mine Vibes
       but Deep Down She Seems Sweet 2
     author: 7zu7

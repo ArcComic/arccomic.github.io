@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 519
+work_count: 520
 works:
   - title: Somerare - Mizu Yari 1-3
     author: etuzan-jakusui
@@ -25,6 +25,13 @@ works:
     date: '2026-12-05'
     code: 268518
     url: /works/268518/
+  - title: Watashi-tachi wa Tsunagatteiru
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 269749
+    url: /works/269749/
   - title: Netorare Ibe Kiba Shizuka | The Netorare of Kiba Shizuka
     author: terasu-mc
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/288292.jpg

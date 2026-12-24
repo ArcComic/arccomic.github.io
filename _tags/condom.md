@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "condom"
-work_count: 384
+work_count: 386
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -102,6 +102,13 @@ works:
     date: '2026-11-20'
     code: 267270
     url: /works/267270/
+  - title: Watashi-tachi wa Tsunagatteiru
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 269749
+    url: /works/269749/
   - title: Netorare Ibe Kiba Shizuka
     author: terasu-mc
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/275108.jpg
@@ -525,6 +532,14 @@ works:
     date: '2026-11-12'
     code: 435899
     url: /works/435899/
+  - title: Saimin Appli ga Honmono Kamo Shirenai node Tsukatte Miru  | This Hypno App
+      Might Be Legit, So Let’s Try It Out
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/436853.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 436853
+    url: /works/436853/
   - title: Doukyo Seikatsu Ijou Ari! | Abnormal Cohabitation!
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/437036.jpg

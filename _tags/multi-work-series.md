@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 689
+work_count: 690
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -2090,6 +2090,14 @@ works:
     date: '2026-10-26'
     code: 618565
     url: /works/618565/
+  - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko 3 | Serious Land Mine Vibes
+      but Deep Down She Seems Sweet 3
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/619881.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 619881
+    url: /works/619881/
   - title: Boku dake ni Amaesasete Kureru Kyonyuu JK Tsuma o Hoka no Otoko ni Dakasete
       Mita 11
     author: akire

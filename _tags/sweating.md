@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 301
+work_count: 303
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -90,6 +90,13 @@ works:
     date: '2026-12-05'
     code: 268518
     url: /works/268518/
+  - title: Watashi-tachi wa Tsunagatteiru
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 269749
+    url: /works/269749/
   - title: Tsutomesaki no Musume-san o Oishiku Itadaku Hon Minshuku Hen
     author: aya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/284573.jpg
@@ -880,6 +887,14 @@ works:
     date: '2026-10-26'
     code: 618565
     url: /works/618565/
+  - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko 3 | Serious Land Mine Vibes
+      but Deep Down She Seems Sweet 3
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/619881.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 619881
+    url: /works/619881/
   - title: Yareba Yaru Hodo Suki ni Naru | The More We Fuck The More I Fall for You
       Ch.1-2
     author: ikumo-taisuke

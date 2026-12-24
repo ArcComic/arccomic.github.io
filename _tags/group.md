@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 454
+work_count: 455
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -355,6 +355,14 @@ works:
     date: '2026-03-07'
     code: 431578
     url: /works/431578/
+  - title: Saimin Appli ga Honmono Kamo Shirenai node Tsukatte Miru  | This Hypno App
+      Might Be Legit, So Let’s Try It Out
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/436853.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 436853
+    url: /works/436853/
   - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
     author: hatakeyama-tohya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg

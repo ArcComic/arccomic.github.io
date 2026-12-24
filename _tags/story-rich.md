@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story rich"
-work_count: 13
+work_count: 14
 works:
   - title: Seiyoku Tsuyo Tsuyo Elf wa Muriyari Okashite Hoshii | Lustful Elf Wants To
       Be Violated Against Her Will
@@ -61,6 +61,14 @@ works:
     date: '2026-07-15'
     code: 616358
     url: /works/616358/
+  - title: Mechakucha Jiraippoi kedo Ne wa Yasashisouna Ko 3 | Serious Land Mine Vibes
+      but Deep Down She Seems Sweet 3
+    author: 7zu7
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/619881.jpg
+    rating: 0.0
+    date: '2026-12-24'
+    code: 619881
+    url: /works/619881/
   - title: Douse Shinu kara, Suki ni Shite | Since i'm going to die anyway, do whatever
       you want with me
     author: yonayona
