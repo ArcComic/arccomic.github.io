@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 617
+work_count: 618
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -506,6 +506,15 @@ works:
     date: '2026-10-07'
     code: 409385
     url: /works/409385/
+  - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
+      Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
+      Brother In Their 30s
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 409699
+    url: /works/409699/
   - title: Toshoshitsu no Kanojo 5 ~Onna Kyoushi ga Ochiru made (Zenpen)~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/410909.jpg

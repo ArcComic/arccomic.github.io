@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2337
+work_count: 2340
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1487,6 +1487,15 @@ works:
     date: '2026-10-07'
     code: 409385
     url: /works/409385/
+  - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
+      Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
+      Brother In Their 30s
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 409699
+    url: /works/409699/
   - title: Kaisha no Iki Okure BBA Haramaseta | [Tragic News] I Knocked Up The Old Maid
       From My Office
     author: special-g
@@ -17297,6 +17306,13 @@ works:
     date: '2026-12-25'
     code: 708621
     url: /works/708621/
+  - title: Asaka no Kyuujitsu | Asaka's Day Off
+    author: alp
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708622.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708622
+    url: /works/708622/
   - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
     author: kurutarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
@@ -17304,6 +17320,15 @@ works:
     date: '2026-12-25'
     code: 708753
     url: /works/708753/
+  - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
+      | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
+      Directing Their Porn!
+    author: hanasaka-houcha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708817.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708817
+    url: /works/708817/
   - title: Cheating Wife - The Man Who Knows My Past
     author: akiha-at
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
