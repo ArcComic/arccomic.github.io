@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fate grand order"
-work_count: 22
+work_count: 23
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -66,6 +66,14 @@ works:
     date: '2026-11-21'
     code: 451938
     url: /works/451938/
+  - title: Jibun ni dake Eroi Kao o Misete Kureru Kawaii Kouhai | The Naughty Side That
+      My Adorable Kouhai Only Shows To Me!
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/456377.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 456377
+    url: /works/456377/
   - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg

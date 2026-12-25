@@ -332,9 +332,9 @@ works:
   - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
       Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
       Brother In Their 30s
-    author: someoka-yusura
+    author: okyou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-25'
     code: 409699
     url: /works/409699/
@@ -3526,9 +3526,9 @@ works:
     code: 708550
     url: /works/708550/
   - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
-    author: kuruto
+    author: kurutarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-25'
     code: 708790
     url: /works/708790/

@@ -586,9 +586,9 @@ works:
   - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
       Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
       Brother In Their 30s
-    author: someoka-yusura
+    author: okyou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-25'
     code: 409699
     url: /works/409699/
@@ -3066,9 +3066,9 @@ works:
     url: /works/660522/
   - title: Mama no H o Nozoita Hi kara Watashi wa Okashiku Narimashita - Peeping on
       My Mom Turned Me into a Pervert
-    author: kumonos
+    author: akisuko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660702.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-25'
     code: 660702
     url: /works/660702/
@@ -4737,16 +4737,16 @@ works:
     code: 708560
     url: /works/708560/
   - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
-    author: kuruto
+    author: kurutarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-25'
     code: 708790
     url: /works/708790/
   - title: Cheating Wife - The Man Who Knows My Past
-    author: akiha-at
+    author: hanasaka-houcha
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-25'
     code: 708822
     url: /works/708822/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gloves"
-work_count: 79
+work_count: 80
 works:
   - title: Yuri no o saifu ni shite agemasu ne, Senpai | I'll turn you into Yuri's wallet,
       Senpai
@@ -77,6 +77,14 @@ works:
     date: '2026-09-12'
     code: 449158
     url: /works/449158/
+  - title: Jibun ni dake Eroi Kao o Misete Kureru Kawaii Kouhai | The Naughty Side That
+      My Adorable Kouhai Only Shows To Me!
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/456377.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 456377
+    url: /works/456377/
   - title: Oba no Uwa Kitsu Cosplay Onanie o Mokugeki Shita Ken | That Time I Saw My
       Aunt Masturbating in a Cosplay She’s Too Old For
     author: motchie
@@ -574,18 +582,18 @@ works:
     url: /works/706467/
   - title: 'Erumero! 2: Super-Sweet, Erotic Rewards from a Lethargic, Big-Breasted Elf
       Teacher'
-    author: sinokuma-suketarou
+    author: fangqiao-yepo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708568.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-25'
     code: 708568
     url: /works/708568/
   - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
       | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
       Directing Their Porn!
-    author: hanasaka-houcha
+    author: itoh-anyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708817.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-25'
     code: 708817
     url: /works/708817/

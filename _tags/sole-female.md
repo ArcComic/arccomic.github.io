@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1700
+work_count: 1702
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1401,9 +1401,9 @@ works:
     code: 391732
     url: /works/391732/
   - title: Futari nomi banashi | An Exchange Between Two Drinkers
-    author: okyou
+    author: ababari
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/391811.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-25'
     code: 391811
     url: /works/391811/
@@ -1552,9 +1552,9 @@ works:
   - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
       Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
       Brother In Their 30s
-    author: someoka-yusura
+    author: okyou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-25'
     code: 409699
     url: /works/409699/
@@ -2093,6 +2093,14 @@ works:
     date: '2026-03-02'
     code: 455844
     url: /works/455844/
+  - title: Jibun ni dake Eroi Kao o Misete Kureru Kawaii Kouhai | The Naughty Side That
+      My Adorable Kouhai Only Shows To Me!
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/456377.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 456377
+    url: /works/456377/
   - title: Kagura Hypno
     author: yasuhiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/457733.jpg
@@ -6876,9 +6884,9 @@ works:
   - title: Ninshiki Sogai wa Saikou desu! ~Kininaru Anoko wa Touzen no You ni Okasareru~
       | Perception Interference Is the Best! ~The Girl I Like Gets Violated as If It's
       Only Natural~
-    author: akisuko
+    author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648047.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-25'
     code: 648047
     url: /works/648047/
@@ -9178,9 +9186,9 @@ works:
     code: 679368
     url: /works/679368/
   - title: Fuji no Hana ga Saku made - Until the Wisteria Blooms
-    author: fangqiao-yepo
+    author: kumonos
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/679418.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-25'
     code: 679418
     url: /works/679418/
@@ -12587,30 +12595,38 @@ works:
     code: 708621
     url: /works/708621/
   - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
-    author: kurutarou
+    author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-25'
     code: 708753
     url: /works/708753/
   - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
-    author: kuruto
+    author: kurutarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-25'
     code: 708790
     url: /works/708790/
-  - title: Cheating Wife - The Man Who Knows My Past
-    author: akiha-at
-    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+  - title: Savoring the Meat That Sinks to the Bottom as I Force Open the Busty Waitress's
+      Dormant Cunt
+    author: denpouya-chamaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708818.jpg
     rating: 0.0
+    date: '2026-12-25'
+    code: 708818
+    url: /works/708818/
+  - title: Cheating Wife - The Man Who Knows My Past
+    author: hanasaka-houcha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+    rating: 4.9
     date: '2026-12-25'
     code: 708822
     url: /works/708822/
   - title: Horoyoi Kogochi-chan wa Nade Raretai | The Tipsy Kogochi wants to be petted
-    author: yukkier
+    author: akiha-at
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708828.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-25'
     code: 708828
     url: /works/708828/

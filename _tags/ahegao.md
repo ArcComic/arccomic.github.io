@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 661
+work_count: 662
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -4926,39 +4926,47 @@ works:
     code: 708560
     url: /works/708560/
   - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
-    author: kurutarou
+    author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-25'
     code: 708753
     url: /works/708753/
   - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
-    author: kuruto
+    author: kurutarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-25'
     code: 708790
     url: /works/708790/
   - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
       | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
       Directing Their Porn!
-    author: hanasaka-houcha
+    author: itoh-anyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708817.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-25'
     code: 708817
     url: /works/708817/
-  - title: Cheating Wife - The Man Who Knows My Past
-    author: akiha-at
-    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+  - title: Savoring the Meat That Sinks to the Bottom as I Force Open the Busty Waitress's
+      Dormant Cunt
+    author: denpouya-chamaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708818.jpg
     rating: 0.0
+    date: '2026-12-25'
+    code: 708818
+    url: /works/708818/
+  - title: Cheating Wife - The Man Who Knows My Past
+    author: hanasaka-houcha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+    rating: 4.9
     date: '2026-12-25'
     code: 708822
     url: /works/708822/
   - title: Horoyoi Kogochi-chan wa Nade Raretai | The Tipsy Kogochi wants to be petted
-    author: yukkier
+    author: akiha-at
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708828.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-25'
     code: 708828
     url: /works/708828/

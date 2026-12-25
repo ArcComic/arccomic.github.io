@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defloration"
-work_count: 382
+work_count: 383
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -1879,9 +1879,9 @@ works:
     url: /works/660556/
   - title: Mama no H o Nozoita Hi kara Watashi wa Okashiku Narimashita - Peeping on
       My Mom Turned Me into a Pervert
-    author: kumonos
+    author: akisuko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660702.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-25'
     code: 660702
     url: /works/660702/
@@ -2831,10 +2831,18 @@ works:
     code: 708621
     url: /works/708621/
   - title: Parasite of Loneliness - CHAPTER 1-19
-    author: itoh-anyo
+    author: kuruto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708804.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-25'
     code: 708804
     url: /works/708804/
+  - title: Savoring the Meat That Sinks to the Bottom as I Force Open the Busty Waitress's
+      Dormant Cunt
+    author: denpouya-chamaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708818.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708818
+    url: /works/708818/
 ---

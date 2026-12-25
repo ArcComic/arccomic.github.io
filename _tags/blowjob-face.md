@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob face"
-work_count: 147
+work_count: 148
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -1103,4 +1103,12 @@ works:
     date: '2026-12-24'
     code: 708510
     url: /works/708510/
+  - title: Savoring the Meat That Sinks to the Bottom as I Force Open the Busty Waitress's
+      Dormant Cunt
+    author: denpouya-chamaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708818.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708818
+    url: /works/708818/
 ---

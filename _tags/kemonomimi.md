@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kemonomimi"
-work_count: 78
+work_count: 79
 works:
   - title: Datenshi Corruption II
     author: napo
@@ -41,6 +41,14 @@ works:
     date: '2026-04-13'
     code: 432301
     url: /works/432301/
+  - title: Jibun ni dake Eroi Kao o Misete Kureru Kawaii Kouhai | The Naughty Side That
+      My Adorable Kouhai Only Shows To Me!
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/456377.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 456377
+    url: /works/456377/
   - title: Genkai Drake-san DeliHeal Kaigyou Hen | Drake is at Her Limit. Starting Out
       As A Delivery Prostitute
     author: orita
@@ -571,16 +579,16 @@ works:
   - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
       | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
       Directing Their Porn!
-    author: hanasaka-houcha
+    author: itoh-anyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708817.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-25'
     code: 708817
     url: /works/708817/
   - title: Horoyoi Kogochi-chan wa Nade Raretai | The Tipsy Kogochi wants to be petted
-    author: yukkier
+    author: akiha-at
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708828.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-25'
     code: 708828
     url: /works/708828/

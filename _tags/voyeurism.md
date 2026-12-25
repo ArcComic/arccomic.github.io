@@ -497,9 +497,9 @@ works:
     url: /works/654638/
   - title: Mama no H o Nozoita Hi kara Watashi wa Okashiku Narimashita - Peeping on
       My Mom Turned Me into a Pervert
-    author: kumonos
+    author: akisuko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660702.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-25'
     code: 660702
     url: /works/660702/
@@ -776,9 +776,9 @@ works:
     code: 706467
     url: /works/706467/
   - title: Parasite of Loneliness - CHAPTER 1-19
-    author: itoh-anyo
+    author: kuruto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708804.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-25'
     code: 708804
     url: /works/708804/

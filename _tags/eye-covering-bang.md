@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "eye-covering bang"
-work_count: 157
+work_count: 158
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -20,9 +20,9 @@ works:
   - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
       Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
       Brother In Their 30s
-    author: someoka-yusura
+    author: okyou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-25'
     code: 409699
     url: /works/409699/
@@ -72,6 +72,14 @@ works:
     date: '2026-03-07'
     code: 452141
     url: /works/452141/
+  - title: Jibun ni dake Eroi Kao o Misete Kureru Kawaii Kouhai | The Naughty Side That
+      My Adorable Kouhai Only Shows To Me!
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/456377.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 456377
+    url: /works/456377/
   - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
@@ -1180,16 +1188,16 @@ works:
     url: /works/708560/
   - title: 'Erumero! 2: Super-Sweet, Erotic Rewards from a Lethargic, Big-Breasted Elf
       Teacher'
-    author: sinokuma-suketarou
+    author: fangqiao-yepo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708568.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-25'
     code: 708568
     url: /works/708568/
   - title: Parasite of Loneliness - CHAPTER 1-19
-    author: itoh-anyo
+    author: kuruto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708804.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-25'
     code: 708804
     url: /works/708804/

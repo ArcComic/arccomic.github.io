@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 663
+work_count: 665
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -510,6 +510,14 @@ works:
     date: '2026-03-02'
     code: 455844
     url: /works/455844/
+  - title: Jibun ni dake Eroi Kao o Misete Kureru Kawaii Kouhai | The Naughty Side That
+      My Adorable Kouhai Only Shows To Me!
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/456377.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 456377
+    url: /works/456377/
   - title: Bakunyuu Hitozuma Kinpatsu Gaikokujin Jokyoushi ga Mura no Inshuu de Kasshoku
       Shota no Fudeoroshi o Suru Hanashi
     author: mifune-seijirou
@@ -4954,32 +4962,40 @@ works:
     code: 706467
     url: /works/706467/
   - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
-    author: kurutarou
+    author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-25'
     code: 708753
     url: /works/708753/
   - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
       | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
       Directing Their Porn!
-    author: hanasaka-houcha
+    author: itoh-anyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708817.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-25'
     code: 708817
     url: /works/708817/
-  - title: Cheating Wife - The Man Who Knows My Past
-    author: akiha-at
-    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+  - title: Savoring the Meat That Sinks to the Bottom as I Force Open the Busty Waitress's
+      Dormant Cunt
+    author: denpouya-chamaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708818.jpg
     rating: 0.0
+    date: '2026-12-25'
+    code: 708818
+    url: /works/708818/
+  - title: Cheating Wife - The Man Who Knows My Past
+    author: hanasaka-houcha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+    rating: 4.9
     date: '2026-12-25'
     code: 708822
     url: /works/708822/
   - title: Horoyoi Kogochi-chan wa Nade Raretai | The Tipsy Kogochi wants to be petted
-    author: yukkier
+    author: akiha-at
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708828.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-25'
     code: 708828
     url: /works/708828/

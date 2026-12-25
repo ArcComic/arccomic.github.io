@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "impregnation"
-work_count: 269
+work_count: 270
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -232,9 +232,9 @@ works:
   - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
       Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
       Brother In Their 30s
-    author: someoka-yusura
+    author: okyou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-25'
     code: 409699
     url: /works/409699/
@@ -1986,12 +1986,20 @@ works:
     code: 706461
     url: /works/706461/
   - title: Parasite of Loneliness - CHAPTER 1-19
-    author: itoh-anyo
+    author: kuruto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708804.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-25'
     code: 708804
     url: /works/708804/
+  - title: Savoring the Meat That Sinks to the Bottom as I Force Open the Busty Waitress's
+      Dormant Cunt
+    author: denpouya-chamaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708818.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708818
+    url: /works/708818/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

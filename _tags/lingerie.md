@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lingerie"
-work_count: 182
+work_count: 183
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -240,6 +240,14 @@ works:
     date: '2026-04-19'
     code: 453749
     url: /works/453749/
+  - title: Jibun ni dake Eroi Kao o Misete Kureru Kawaii Kouhai | The Naughty Side That
+      My Adorable Kouhai Only Shows To Me!
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/456377.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 456377
+    url: /works/456377/
   - title: Koi no Gunfight Love Steal
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/460241.jpg
@@ -1334,9 +1342,9 @@ works:
     url: /works/708252/
   - title: 'Erumero! 2: Super-Sweet, Erotic Rewards from a Lethargic, Big-Breasted Elf
       Teacher'
-    author: sinokuma-suketarou
+    author: fangqiao-yepo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708568.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-25'
     code: 708568
     url: /works/708568/

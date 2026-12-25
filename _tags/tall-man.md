@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tall man"
-work_count: 58
+work_count: 59
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -429,10 +429,18 @@ works:
     date: '2026-12-02'
     code: 702139
     url: /works/702139/
-  - title: Cheating Wife - The Man Who Knows My Past
-    author: akiha-at
-    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+  - title: Savoring the Meat That Sinks to the Bottom as I Force Open the Busty Waitress's
+      Dormant Cunt
+    author: denpouya-chamaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708818.jpg
     rating: 0.0
+    date: '2026-12-25'
+    code: 708818
+    url: /works/708818/
+  - title: Cheating Wife - The Man Who Knows My Past
+    author: hanasaka-houcha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+    rating: 4.9
     date: '2026-12-25'
     code: 708822
     url: /works/708822/

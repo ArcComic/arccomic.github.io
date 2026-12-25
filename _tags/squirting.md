@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 312
+work_count: 313
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2339,16 +2339,24 @@ works:
   - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
       | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
       Directing Their Porn!
-    author: hanasaka-houcha
+    author: itoh-anyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708817.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-25'
     code: 708817
     url: /works/708817/
-  - title: Cheating Wife - The Man Who Knows My Past
-    author: akiha-at
-    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+  - title: Savoring the Meat That Sinks to the Bottom as I Force Open the Busty Waitress's
+      Dormant Cunt
+    author: denpouya-chamaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708818.jpg
     rating: 0.0
+    date: '2026-12-25'
+    code: 708818
+    url: /works/708818/
+  - title: Cheating Wife - The Man Who Knows My Past
+    author: hanasaka-houcha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+    rating: 4.9
     date: '2026-12-25'
     code: 708822
     url: /works/708822/

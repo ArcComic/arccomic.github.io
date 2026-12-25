@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 453
+work_count: 455
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -393,6 +393,14 @@ works:
     date: '2026-11-21'
     code: 452790
     url: /works/452790/
+  - title: Jibun ni dake Eroi Kao o Misete Kureru Kawaii Kouhai | The Naughty Side That
+      My Adorable Kouhai Only Shows To Me!
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/456377.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 456377
+    url: /works/456377/
   - title: Bakunyuu Hitozuma Kinpatsu Gaikokujin Jokyoushi ga Mura no Inshuu de Kasshoku
       Shota no Fudeoroshi o Suru Hanashi
     author: mifune-seijirou
@@ -3369,26 +3377,34 @@ works:
     code: 708583
     url: /works/708583/
   - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
-    author: kurutarou
+    author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-25'
     code: 708753
     url: /works/708753/
   - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
-    author: kuruto
+    author: kurutarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-25'
     code: 708790
     url: /works/708790/
   - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
       | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
       Directing Their Porn!
-    author: hanasaka-houcha
+    author: itoh-anyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708817.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-25'
     code: 708817
     url: /works/708817/
+  - title: Savoring the Meat That Sinks to the Bottom as I Force Open the Busty Waitress's
+      Dormant Cunt
+    author: denpouya-chamaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708818.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708818
+    url: /works/708818/
 ---

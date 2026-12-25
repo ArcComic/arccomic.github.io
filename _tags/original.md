@@ -877,9 +877,9 @@ works:
   - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
       Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
       Brother In Their 30s
-    author: someoka-yusura
+    author: okyou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-25'
     code: 409699
     url: /works/409699/
@@ -6939,9 +6939,9 @@ works:
   - title: Ninshiki Sogai wa Saikou desu! ~Kininaru Anoko wa Touzen no You ni Okasareru~
       | Perception Interference Is the Best! ~The Girl I Like Gets Violated as If It's
       Only Natural~
-    author: akisuko
+    author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648047.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-25'
     code: 648047
     url: /works/648047/
@@ -8167,9 +8167,9 @@ works:
     url: /works/660556/
   - title: Mama no H o Nozoita Hi kara Watashi wa Okashiku Narimashita - Peeping on
       My Mom Turned Me into a Pervert
-    author: kumonos
+    author: akisuko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660702.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-25'
     code: 660702
     url: /works/660702/
@@ -10008,9 +10008,9 @@ works:
     code: 679358
     url: /works/679358/
   - title: Fuji no Hana ga Saku made - Until the Wisteria Blooms
-    author: fangqiao-yepo
+    author: kumonos
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/679418.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-25'
     code: 679418
     url: /works/679418/

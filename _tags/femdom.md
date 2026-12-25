@@ -282,9 +282,9 @@ works:
     code: 388627
     url: /works/388627/
   - title: Futari nomi banashi | An Exchange Between Two Drinkers
-    author: okyou
+    author: ababari
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/391811.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-25'
     code: 391811
     url: /works/391811/
@@ -2354,9 +2354,9 @@ works:
     code: 708583
     url: /works/708583/
   - title: Parasite of Loneliness - CHAPTER 1-19
-    author: itoh-anyo
+    author: kuruto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708804.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-25'
     code: 708804
     url: /works/708804/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1054
+work_count: 1055
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7690,9 +7690,9 @@ works:
     url: /works/708560/
   - title: 'Erumero! 2: Super-Sweet, Erotic Rewards from a Lethargic, Big-Breasted Elf
       Teacher'
-    author: sinokuma-suketarou
+    author: fangqiao-yepo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708568.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-25'
     code: 708568
     url: /works/708568/
@@ -7733,18 +7733,26 @@ works:
     date: '2026-12-25'
     code: 708621
     url: /works/708621/
-  - title: Horoyoi Kogochi-chan wa Nade Raretai | The Tipsy Kogochi wants to be petted
-    author: yukkier
-    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708828.jpg
+  - title: Savoring the Meat That Sinks to the Bottom as I Force Open the Busty Waitress's
+      Dormant Cunt
+    author: denpouya-chamaru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708818.jpg
     rating: 0.0
+    date: '2026-12-25'
+    code: 708818
+    url: /works/708818/
+  - title: Horoyoi Kogochi-chan wa Nade Raretai | The Tipsy Kogochi wants to be petted
+    author: akiha-at
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708828.jpg
+    rating: 5.0
     date: '2026-12-25'
     code: 708828
     url: /works/708828/
   - title: I was supposed to be helping my senior with their love life, but I ended
       up sleeping with them first.
-    author: chiwawa
+    author: yukkier
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708841.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-25'
     code: 708841
     url: /works/708841/
