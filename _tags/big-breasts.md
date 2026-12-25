@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 1993
+work_count: 1995
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1203,6 +1203,13 @@ works:
     date: '2026-09-20'
     code: 388896
     url: /works/388896/
+  - title: Futari nomi banashi | An Exchange Between Two Drinkers
+    author: okyou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/391811.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 391811
+    url: /works/391811/
   - title: 'Kouen no Bench ni Suwatteru Kirei na Onee-san ga Boku ni "Ochinchin o Misete"
       to Itte Kuru no de... | A Pretty Onee-San, that''s sitting on a Bench in the Park...suddenly
       says to Me: [Show Me Your Dick].'
@@ -14767,6 +14774,13 @@ works:
     date: '2026-12-25'
     code: 708822
     url: /works/708822/
+  - title: Horoyoi Kogochi-chan wa Nade Raretai | The Tipsy Kogochi wants to be petted
+    author: yukkier
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708828.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708828
+    url: /works/708828/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

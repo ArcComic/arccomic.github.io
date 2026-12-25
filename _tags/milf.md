@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 791
+work_count: 792
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -3721,6 +3721,14 @@ works:
     date: '2026-11-20'
     code: 660522
     url: /works/660522/
+  - title: Mama no H o Nozoita Hi kara Watashi wa Okashiku Narimashita - Peeping on
+      My Mom Turned Me into a Pervert
+    author: kumonos
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660702.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 660702
+    url: /works/660702/
   - title: Nankai demo Kimochii Koto
     author: raita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661145.jpg

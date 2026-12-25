@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1212
+work_count: 1214
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -761,6 +761,13 @@ works:
     date: '2026-09-20'
     code: 388896
     url: /works/388896/
+  - title: Futari nomi banashi | An Exchange Between Two Drinkers
+    author: okyou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/391811.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 391811
+    url: /works/391811/
   - title: 'Kouen no Bench ni Suwatteru Kirei na Onee-san ga Boku ni "Ochinchin o Misete"
       to Itte Kuru no de... | A Pretty Onee-San, that''s sitting on a Bench in the Park...suddenly
       says to Me: [Show Me Your Dick].'
@@ -9006,6 +9013,13 @@ works:
     date: '2026-12-25'
     code: 708822
     url: /works/708822/
+  - title: Horoyoi Kogochi-chan wa Nade Raretai | The Tipsy Kogochi wants to be petted
+    author: yukkier
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708828.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708828
+    url: /works/708828/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

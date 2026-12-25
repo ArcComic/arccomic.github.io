@@ -1,0 +1,12 @@
+---
+layout: artist
+artist_name: "okyou"
+work_count: 1
+works:
+  - title: Futari nomi banashi | An Exchange Between Two Drinkers
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/391811.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 391811
+    url: /works/391811/
+---
