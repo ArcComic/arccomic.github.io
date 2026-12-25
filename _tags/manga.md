@@ -309,7 +309,7 @@ works:
   - title: Watashi-tachi wa Tsunagatteiru
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-24'
     code: 269749
     url: /works/269749/
@@ -679,7 +679,7 @@ works:
   - title: Erufu no Babubabu Rifure | The Elven Cuddly Reflexology
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/368080.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-24'
     code: 368080
     url: /works/368080/
@@ -4295,14 +4295,14 @@ works:
       Seikatsu~ Dai 9
     author: kameyama-shiruko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708582.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-24'
     code: 708582
     url: /works/708582/
   - title: Taishou Yotogi Roman - Kinyoubi no Hanayome CHAPTER 1-11
     author: sumino-yuuji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708583.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-24'
     code: 708583
     url: /works/708583/
@@ -4310,7 +4310,7 @@ works:
       Seikatsu~ Dai 10
     author: kameyama-shiruko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708600.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-24'
     code: 708600
     url: /works/708600/

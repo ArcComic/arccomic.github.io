@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 459
+work_count: 461
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -228,7 +228,7 @@ works:
   - title: Erufu no Babubabu Rifure | The Elven Cuddly Reflexology
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/368080.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-24'
     code: 368080
     url: /works/368080/
@@ -366,10 +366,18 @@ works:
       Might Be Legit, So Let’s Try It Out
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/436853.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-24'
     code: 436853
     url: /works/436853/
+  - title: Utsuru to Norinori de Nandemo Ukeirechau Video Camera | The Video Camera
+      that Makes You Happily Accept Anything
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441614.jpg
+    rating: 4.4
+    date: '2026-12-25'
+    code: 441614
+    url: /works/441614/
   - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
     author: hatakeyama-tohya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
@@ -547,7 +555,7 @@ works:
   - title: Settei Henkou Appli 2 | Settings Change App 2
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/476884.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-24'
     code: 476884
     url: /works/476884/
@@ -1076,7 +1084,7 @@ works:
   - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 607379
     url: /works/607379/
@@ -3375,4 +3383,12 @@ works:
     date: '2026-12-24'
     code: 708509
     url: /works/708509/
+  - title: 'Erumero! 2: Super-Sweet, Erotic Rewards from a Lethargic, Big-Breasted Elf
+      Teacher'
+    author: sinokuma-suketarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708568.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708568
+    url: /works/708568/
 ---

@@ -65,7 +65,7 @@ works:
       Might Be Legit, So Let’s Try It Out
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/436853.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-24'
     code: 436853
     url: /works/436853/

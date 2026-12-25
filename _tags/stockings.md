@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 411
+work_count: 413
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3014,10 +3014,25 @@ works:
   - title: Dare mo Danshi Houshi Iin Nanka ni Kyoumi Nai
     author: ryoma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708243.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 708243
     url: /works/708243/
+  - title: 'Erumero! 2: Super-Sweet, Erotic Rewards from a Lethargic, Big-Breasted Elf
+      Teacher'
+    author: sinokuma-suketarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708568.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708568
+    url: /works/708568/
+  - title: Starting Over in Life Wasn't as Easy as I Thought
+    author: kamiya-tomoe
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708621.jpg
+    rating: 4.8
+    date: '2026-12-25'
+    code: 708621
+    url: /works/708621/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

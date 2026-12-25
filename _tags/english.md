@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2846
+work_count: 2851
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -539,7 +539,7 @@ works:
   - title: Watashi-tachi wa Tsunagatteiru
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-24'
     code: 269749
     url: /works/269749/
@@ -1716,7 +1716,7 @@ works:
   - title: Erufu no Babubabu Rifure | The Elven Cuddly Reflexology
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/368080.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-24'
     code: 368080
     url: /works/368080/
@@ -2811,7 +2811,7 @@ works:
       Might Be Legit, So Let’s Try It Out
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/436853.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-24'
     code: 436853
     url: /works/436853/
@@ -2905,6 +2905,14 @@ works:
     date: '2026-05-10'
     code: 441339
     url: /works/441339/
+  - title: Utsuru to Norinori de Nandemo Ukeirechau Video Camera | The Video Camera
+      that Makes You Happily Accept Anything
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441614.jpg
+    rating: 4.4
+    date: '2026-12-25'
+    code: 441614
+    url: /works/441614/
   - title: Oba to Haha ga Ochiru Made | Until Aunt and Mother Are Mine
     author: hatakeyama-tohya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441820.jpg
@@ -3516,7 +3524,7 @@ works:
   - title: Settei Henkou Appli 2 | Settings Change App 2
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/476884.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-24'
     code: 476884
     url: /works/476884/
@@ -4809,7 +4817,7 @@ works:
       is Extremely Erotic But Would be a Disaster if You Asked Her Out
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524005.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 524005
     url: /works/524005/
@@ -7761,7 +7769,7 @@ works:
   - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 607379
     url: /works/607379/
@@ -8380,7 +8388,7 @@ works:
       but Deep Down She Seems Sweet 3
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/619881.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-24'
     code: 619881
     url: /works/619881/
@@ -20859,14 +20867,14 @@ works:
   - title: Dare mo Danshi Houshi Iin Nanka ni Kyoumi Nai
     author: ryoma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708243.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 708243
     url: /works/708243/
   - title: A Naughty Relationship with that Next Door Girl
     author: hoshi-to-lucky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-24'
     code: 708252
     url: /works/708252/
@@ -20881,7 +20889,7 @@ works:
       4 | Why an Experienced Slut Became Obsessed with Me: Fuck-Loving Slut 4'
     author: takashima
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708510.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-24'
     code: 708510
     url: /works/708510/
@@ -20896,7 +20904,7 @@ works:
   - title: I Want to Sniff Mom's Fart!
     author: kaze-no-koe
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708550.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-24'
     code: 708550
     url: /works/708550/
@@ -20904,14 +20912,22 @@ works:
       Rent-Free Fuckbuddy 3'
     author: kametaro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708560.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-24'
     code: 708560
     url: /works/708560/
+  - title: 'Erumero! 2: Super-Sweet, Erotic Rewards from a Lethargic, Big-Breasted Elf
+      Teacher'
+    author: sinokuma-suketarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708568.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708568
+    url: /works/708568/
   - title: _Ensho yo, Arigatou
     author: nagoyaka-jirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708574.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-24'
     code: 708574
     url: /works/708574/
@@ -20919,28 +20935,28 @@ works:
       Seikatsu~ Dai 9
     author: kameyama-shiruko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708582.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-24'
     code: 708582
     url: /works/708582/
   - title: Taishou Yotogi Roman - Kinyoubi no Hanayome CHAPTER 1-11
     author: sumino-yuuji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708583.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-24'
     code: 708583
     url: /works/708583/
   - title: All Bitch Holes Belong to Me ~Daily Life of the World's Greatest Man~
     author: chinpan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708585.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-24'
     code: 708585
     url: /works/708585/
   - title: 'Wanna Do It With Onee-san? ~The Ecchi Card: Do What You Want!~'
     author: minato-yuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708586.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-24'
     code: 708586
     url: /works/708586/
@@ -20948,10 +20964,31 @@ works:
       Seikatsu~ Dai 10
     author: kameyama-shiruko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708600.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-24'
     code: 708600
     url: /works/708600/
+  - title: Starting Over in Life Wasn't as Easy as I Thought
+    author: kamiya-tomoe
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708621.jpg
+    rating: 4.8
+    date: '2026-12-25'
+    code: 708621
+    url: /works/708621/
+  - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
+    author: kurutarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708753
+    url: /works/708753/
+  - title: Cheating Wife - The Man Who Knows My Past
+    author: akiha-at
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708822
+    url: /works/708822/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

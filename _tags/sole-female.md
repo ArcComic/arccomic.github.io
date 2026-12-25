@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1691
+work_count: 1694
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -320,7 +320,7 @@ works:
   - title: Watashi-tachi wa Tsunagatteiru
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-24'
     code: 269749
     url: /works/269749/
@@ -3223,7 +3223,7 @@ works:
       is Extremely Erotic But Would be a Disaster if You Asked Her Out
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524005.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 524005
     url: /works/524005/
@@ -5412,7 +5412,7 @@ works:
       but Deep Down She Seems Sweet 3
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/619881.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-24'
     code: 619881
     url: /works/619881/
@@ -12512,14 +12512,14 @@ works:
   - title: Dare mo Danshi Houshi Iin Nanka ni Kyoumi Nai
     author: ryoma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708243.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 708243
     url: /works/708243/
   - title: A Naughty Relationship with that Next Door Girl
     author: hoshi-to-lucky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-24'
     code: 708252
     url: /works/708252/
@@ -12527,7 +12527,7 @@ works:
       4 | Why an Experienced Slut Became Obsessed with Me: Fuck-Loving Slut 4'
     author: takashima
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708510.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-24'
     code: 708510
     url: /works/708510/
@@ -12543,10 +12543,31 @@ works:
       Rent-Free Fuckbuddy 3'
     author: kametaro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708560.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-24'
     code: 708560
     url: /works/708560/
+  - title: Starting Over in Life Wasn't as Easy as I Thought
+    author: kamiya-tomoe
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708621.jpg
+    rating: 4.8
+    date: '2026-12-25'
+    code: 708621
+    url: /works/708621/
+  - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
+    author: kurutarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708753
+    url: /works/708753/
+  - title: Cheating Wife - The Man Who Knows My Past
+    author: akiha-at
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708822
+    url: /works/708822/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

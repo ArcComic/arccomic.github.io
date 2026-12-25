@@ -174,7 +174,7 @@ works:
   - title: Erufu no Babubabu Rifure | The Elven Cuddly Reflexology
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/368080.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-24'
     code: 368080
     url: /works/368080/
@@ -1019,7 +1019,7 @@ works:
   - title: A Naughty Relationship with that Next Door Girl
     author: hoshi-to-lucky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-24'
     code: 708252
     url: /works/708252/
