@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1210
+work_count: 1212
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -5296,6 +5296,14 @@ works:
     date: '2026-11-12'
     code: 660556
     url: /works/660556/
+  - title: Mama no H o Nozoita Hi kara Watashi wa Okashiku Narimashita - Peeping on
+      My Mom Turned Me into a Pervert
+    author: kumonos
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660702.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 660702
+    url: /works/660702/
   - title: Murasaki no Shoumei ~Kuroi Muchuu~ | Purple Illumination ~Dark Trance~
     author: '3104'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660867.jpg
@@ -6335,6 +6343,13 @@ works:
     date: '2026-09-08'
     code: 679368
     url: /works/679368/
+  - title: Fuji no Hana ga Saku made - Until the Wisteria Blooms
+    author: fangqiao-yepo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/679418.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 679418
+    url: /works/679418/
   - title: Boyish Osananajimi to Tsukiatta Hi ni Sekkusu Suru Dake | Having Sex on the
       Day I Start Dating my Tomboyish Childhood Friend
     author: fuguta-ke

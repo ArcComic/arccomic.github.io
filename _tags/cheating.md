@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 642
+work_count: 643
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3064,6 +3064,14 @@ works:
     date: '2026-11-20'
     code: 660522
     url: /works/660522/
+  - title: Mama no H o Nozoita Hi kara Watashi wa Okashiku Narimashita - Peeping on
+      My Mom Turned Me into a Pervert
+    author: kumonos
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660702.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 660702
+    url: /works/660702/
   - title: All Night Long
     author: takasugi-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/662057.jpg

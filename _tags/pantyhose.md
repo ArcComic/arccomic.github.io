@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pantyhose"
-work_count: 133
+work_count: 134
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -729,6 +729,13 @@ works:
     date: '2026-08-21'
     code: 674704
     url: /works/674704/
+  - title: Fuji no Hana ga Saku made - Until the Wisteria Blooms
+    author: fangqiao-yepo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/679418.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 679418
+    url: /works/679418/
   - title: Gal-kei Joshi ni Kakikaerareta Ore | Rewritten as a Gyaru Girl
     author: nomu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/679992.jpg
