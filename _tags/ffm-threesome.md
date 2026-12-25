@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 256
+work_count: 258
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -73,6 +73,13 @@ works:
     date: '2026-10-18'
     code: 336370
     url: /works/336370/
+  - title: Shimai Kan
+    author: ababari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346353.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 346353
+    url: /works/346353/
   - title: Settei Henkou Appli | Settings Change App
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359590.jpg
@@ -187,6 +194,13 @@ works:
     date: '2026-11-13'
     code: 459385
     url: /works/459385/
+  - title: Gal Camp!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/460094.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 460094
+    url: /works/460094/
   - title: Jiraikei Imouto ni Kareshi Netorareterunda ga ~ReaJuu no Ane to Papakatsu
       Suru Imouto~
     author: cielo

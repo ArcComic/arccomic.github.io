@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bisexual"
-work_count: 79
+work_count: 80
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -24,6 +24,13 @@ works:
     date: '2026-11-25'
     code: 339457
     url: /works/339457/
+  - title: Shimai Kan
+    author: ababari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346353.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 346353
+    url: /works/346353/
   - title: Settei Henkou Appli | Settings Change App
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/359590.jpg

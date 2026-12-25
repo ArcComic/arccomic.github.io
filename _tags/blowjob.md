@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1214
+work_count: 1216
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -481,6 +481,13 @@ works:
     date: '2026-08-22'
     code: 344851
     url: /works/344851/
+  - title: Shimai Kan
+    author: ababari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346353.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 346353
+    url: /works/346353/
   - title: Majimeni Yarimasu (Seitokaichou) Ch. 1-3
     author: ikumo-taisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346416.jpg
@@ -8997,6 +9004,13 @@ works:
     date: '2026-12-25'
     code: 708753
     url: /works/708753/
+  - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
+    author: kuruto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708790
+    url: /works/708790/
   - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
       | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
       Directing Their Porn!

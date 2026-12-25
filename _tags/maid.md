@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "maid"
-work_count: 81
+work_count: 82
 works:
   - title: Maid no Oshigoto. II | Maid's Work II
     author: alexi-laiho
@@ -601,6 +601,13 @@ works:
     date: '2026-12-24'
     code: 708583
     url: /works/708583/
+  - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
+    author: kuruto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708790
+    url: /works/708790/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nipple stimulation"
-work_count: 307
+work_count: 308
 works:
   - title: bust top secret
     author: plum
@@ -2324,4 +2324,11 @@ works:
     date: '2026-12-24'
     code: 708583
     url: /works/708583/
+  - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
+    author: kuruto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708790
+    url: /works/708790/
 ---

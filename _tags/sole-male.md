@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1615
+work_count: 1618
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -821,6 +821,13 @@ works:
     date: '2026-07-13'
     code: 346126
     url: /works/346126/
+  - title: Shimai Kan
+    author: ababari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346353.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 346353
+    url: /works/346353/
   - title: Majimeni Yarimasu (Seitokaichou) Ch. 1-3
     author: ikumo-taisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346416.jpg
@@ -2023,6 +2030,13 @@ works:
     date: '2026-10-30'
     code: 459857
     url: /works/459857/
+  - title: Gal Camp!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/460094.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 460094
+    url: /works/460094/
   - title: Koi no Gunfight Love Steal
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/460241.jpg
@@ -11972,6 +11986,13 @@ works:
     date: '2026-12-25'
     code: 708753
     url: /works/708753/
+  - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
+    author: kuruto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708790
+    url: /works/708790/
   - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
       | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
       Directing Their Porn!

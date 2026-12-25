@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bondage"
-work_count: 163
+work_count: 164
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -75,6 +75,13 @@ works:
     date: '2026-12-05'
     code: 322624
     url: /works/322624/
+  - title: Shimai Kan
+    author: ababari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346353.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 346353
+    url: /works/346353/
   - title: Adlescence 06 Nozomi [English] =NSS=
     author: aoten
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/349379.jpg

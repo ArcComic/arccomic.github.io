@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gokkun"
-work_count: 153
+work_count: 154
 works:
   - title: Virgin Chauwa! | I'm No Virgin!
     author: herio
@@ -1151,6 +1151,13 @@ works:
     date: '2026-12-25'
     code: 708753
     url: /works/708753/
+  - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
+    author: kuruto
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708790
+    url: /works/708790/
   - title: Cheating Wife - The Man Who Knows My Past
     author: akiha-at
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 463
+work_count: 465
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -187,6 +187,13 @@ works:
     date: '2026-12-01'
     code: 344996
     url: /works/344996/
+  - title: Shimai Kan
+    author: ababari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346353.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 346353
+    url: /works/346353/
   - title: Nettori Netorare Ch. 1, 4-9
     author: sena-youtarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/353720.jpg
@@ -465,6 +472,13 @@ works:
     date: '2026-11-25'
     code: 460090
     url: /works/460090/
+  - title: Gal Camp!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/460094.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 460094
+    url: /works/460094/
   - title: Tomodachi, Osananajimi mo Kaa-san mo Netorareru
     author: sink
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/460565.jpg

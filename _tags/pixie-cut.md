@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pixie cut"
-work_count: 168
+work_count: 169
 works:
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
@@ -125,6 +125,13 @@ works:
     date: '2026-04-27'
     code: 452482
     url: /works/452482/
+  - title: Gal Camp!
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/460094.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 460094
+    url: /works/460094/
   - title: Kinou Kantoku to Sex Shita | Yesterday, I Had Sex with the Supervisor
     author: hatch
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466685.jpg

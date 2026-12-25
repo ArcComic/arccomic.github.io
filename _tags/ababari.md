@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "ababari"
-work_count: 2
+work_count: 3
 works:
+  - title: Shimai Kan
+    author: ababari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/346353.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 346353
+    url: /works/346353/
   - title: Ike Mesu Shitsuji no Maso Ochi Tettei Kenshuu | Charming Female Butler Undergoes
       A Ruthless Masochist Corruption Induction Course
     author: yanagihara-mitsuki
