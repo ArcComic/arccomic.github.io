@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 374
+work_count: 377
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -275,6 +275,15 @@ works:
     date: '2026-04-19'
     code: 408819
     url: /works/408819/
+  - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
+      Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
+      Brother In Their 30s
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 409699
+    url: /works/409699/
   - title: Kaisha no Iki Okure BBA Haramaseta | [Tragic News] I Knocked Up The Old Maid
       From My Office
     author: special-g
@@ -523,7 +532,7 @@ works:
   - title: Settei Henkou Appli 2 | Settings Change App 2
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/476884.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-24'
     code: 476884
     url: /works/476884/
@@ -1172,7 +1181,7 @@ works:
   - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 607379
     url: /works/607379/
@@ -1549,6 +1558,15 @@ works:
     date: '2026-05-05'
     code: 647938
     url: /works/647938/
+  - title: Ninshiki Sogai wa Saikou desu! ~Kininaru Anoko wa Touzen no You ni Okasareru~
+      | Perception Interference Is the Best! ~The Girl I Like Gets Violated as If It's
+      Only Natural~
+    author: akisuko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648047.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 648047
+    url: /works/648047/
   - title: Boku to Aitsu to Ano Ko to Kanojo. - Me, Him, the Girl and Her
     author: kameyama-cola
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648093.jpg
@@ -2735,4 +2753,11 @@ works:
     date: '2026-12-21'
     code: 706479
     url: /works/706479/
+  - title: Parasite of Loneliness - CHAPTER 1-19
+    author: itoh-anyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708804.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708804
+    url: /works/708804/
 ---

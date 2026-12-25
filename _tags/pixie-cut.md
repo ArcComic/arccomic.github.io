@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pixie cut"
-work_count: 165
+work_count: 168
 works:
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
@@ -45,6 +45,13 @@ works:
     date: '2026-09-13'
     code: 388627
     url: /works/388627/
+  - title: Futari nomi banashi | An Exchange Between Two Drinkers
+    author: okyou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/391811.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 391811
+    url: /works/391811/
   - title: Natsu Asobi | Summer Play
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/416852.jpg
@@ -180,7 +187,7 @@ works:
       is Extremely Erotic But Would be a Disaster if You Asked Her Out
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524005.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 524005
     url: /works/524005/
@@ -523,6 +530,15 @@ works:
     date: '2026-05-03'
     code: 647620
     url: /works/647620/
+  - title: Ninshiki Sogai wa Saikou desu! ~Kininaru Anoko wa Touzen no You ni Okasareru~
+      | Perception Interference Is the Best! ~The Girl I Like Gets Violated as If It's
+      Only Natural~
+    author: akisuko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648047.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 648047
+    url: /works/648047/
   - title: Good Teachers
     author: nodo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648310.jpg
@@ -1235,4 +1251,11 @@ works:
     date: '2026-12-21'
     code: 706435
     url: /works/706435/
+  - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
+    author: kurutarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708753
+    url: /works/708753/
 ---

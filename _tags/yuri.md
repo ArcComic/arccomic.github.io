@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "yuri"
-work_count: 97
+work_count: 98
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -696,8 +696,16 @@ works:
   - title: Taishou Yotogi Roman - Kinyoubi no Hanayome CHAPTER 1-11
     author: sumino-yuuji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708583.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-24'
     code: 708583
     url: /works/708583/
+  - title: I was supposed to be helping my senior with their love life, but I ended
+      up sleeping with them first.
+    author: chiwawa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708841.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708841
+    url: /works/708841/
 ---

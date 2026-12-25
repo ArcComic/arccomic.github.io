@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sagging breasts"
-work_count: 7
+work_count: 9
 works:
   - title: '"Yasashii Dake no Otoko" to Tsuma ni Sute Raretanode... | My Wife Left Me
       Because I was "Too Gentle"...'
@@ -56,4 +56,20 @@ works:
     date: '2026-12-21'
     code: 706461
     url: /works/706461/
+  - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
+    author: kurutarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708753
+    url: /works/708753/
+  - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
+      | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
+      Directing Their Porn!
+    author: hanasaka-houcha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708817.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708817
+    url: /works/708817/
 ---

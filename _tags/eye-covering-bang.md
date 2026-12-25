@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "eye-covering bang"
-work_count: 154
+work_count: 157
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -17,6 +17,15 @@ works:
     date: '2026-11-25'
     code: 384017
     url: /works/384017/
+  - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
+      Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
+      Brother In Their 30s
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 409699
+    url: /works/409699/
   - title: 'Harami samurai 01 Onna Douchuu Maguwai Tabi | Knocked Up Samurai 01: A Woman’s
       Journey to get pregnant'
     author: kakutou-oukoku
@@ -1157,7 +1166,7 @@ works:
   - title: Dare mo Danshi Houshi Iin Nanka ni Kyoumi Nai
     author: ryoma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708243.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 708243
     url: /works/708243/
@@ -1165,8 +1174,23 @@ works:
       Rent-Free Fuckbuddy 3'
     author: kametaro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708560.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-24'
     code: 708560
     url: /works/708560/
+  - title: 'Erumero! 2: Super-Sweet, Erotic Rewards from a Lethargic, Big-Breasted Elf
+      Teacher'
+    author: sinokuma-suketarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708568.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708568
+    url: /works/708568/
+  - title: Parasite of Loneliness - CHAPTER 1-19
+    author: itoh-anyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708804.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708804
+    url: /works/708804/
 ---

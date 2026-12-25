@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kakuninii"
-work_count: 11
+work_count: 12
 works:
   - title: Settei Henkou Appli | Settings Change App
     author: kakuninii
@@ -14,7 +14,7 @@ works:
       Might Be Legit, So Let’s Try It Out
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/436853.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-24'
     code: 436853
     url: /works/436853/
@@ -25,10 +25,18 @@ works:
     date: '2026-12-17'
     code: 437036
     url: /works/437036/
+  - title: Utsuru to Norinori de Nandemo Ukeirechau Video Camera | The Video Camera
+      that Makes You Happily Accept Anything
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441614.jpg
+    rating: 4.4
+    date: '2026-12-25'
+    code: 441614
+    url: /works/441614/
   - title: Settei Henkou Appli 2 | Settings Change App 2
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/476884.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-24'
     code: 476884
     url: /works/476884/
@@ -50,7 +58,7 @@ works:
   - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 607379
     url: /works/607379/

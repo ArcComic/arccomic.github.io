@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1879
+work_count: 1884
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -874,6 +874,15 @@ works:
     date: '2026-10-07'
     code: 409385
     url: /works/409385/
+  - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
+      Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
+      Brother In Their 30s
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 409699
+    url: /works/409699/
   - title: Kaisha no Iki Okure BBA Haramaseta | [Tragic News] I Knocked Up The Old Maid
       From My Office
     author: special-g
@@ -1144,7 +1153,7 @@ works:
       Might Be Legit, So Let’s Try It Out
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/436853.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-24'
     code: 436853
     url: /works/436853/
@@ -1209,6 +1218,14 @@ works:
     date: '2026-10-07'
     code: 441332
     url: /works/441332/
+  - title: Utsuru to Norinori de Nandemo Ukeirechau Video Camera | The Video Camera
+      that Makes You Happily Accept Anything
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441614.jpg
+    rating: 4.4
+    date: '2026-12-25'
+    code: 441614
+    url: /works/441614/
   - title: Yaoyorozu Sex – My Virginity Was Taken by Japanese Gods
     author: prhs
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/442084.jpg
@@ -2397,7 +2414,7 @@ works:
       is Extremely Erotic But Would be a Disaster if You Asked Her Out
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524005.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 524005
     url: /works/524005/
@@ -4631,7 +4648,7 @@ works:
   - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 607379
     url: /works/607379/
@@ -5040,7 +5057,7 @@ works:
       but Deep Down She Seems Sweet 3
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/619881.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-24'
     code: 619881
     url: /works/619881/
@@ -6919,6 +6936,15 @@ works:
     date: '2026-05-05'
     code: 648042
     url: /works/648042/
+  - title: Ninshiki Sogai wa Saikou desu! ~Kininaru Anoko wa Touzen no You ni Okasareru~
+      | Perception Interference Is the Best! ~The Girl I Like Gets Violated as If It's
+      Only Natural~
+    author: akisuko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648047.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 648047
+    url: /works/648047/
   - title: My Brother Stole My Mother
     author: momoziri-hustle-dou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648073.jpg
@@ -8139,6 +8165,14 @@ works:
     date: '2026-11-12'
     code: 660556
     url: /works/660556/
+  - title: Mama no H o Nozoita Hi kara Watashi wa Okashiku Narimashita - Peeping on
+      My Mom Turned Me into a Pervert
+    author: kumonos
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660702.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 660702
+    url: /works/660702/
   - title: Murasaki no Shoumei ~Kuroi Muchuu~ | Purple Illumination ~Dark Trance~
     author: '3104'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660867.jpg
@@ -9973,6 +10007,13 @@ works:
     date: '2026-09-08'
     code: 679358
     url: /works/679358/
+  - title: Fuji no Hana ga Saku made - Until the Wisteria Blooms
+    author: fangqiao-yepo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/679418.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 679418
+    url: /works/679418/
   - title: 'Futago Maid no Clara to Cola: Sei no Mezame! | Awakening of Sex: Twin Maids
       Clara and Cora'
     author: onizuka-frill

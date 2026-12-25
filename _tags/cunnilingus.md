@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 342
+work_count: 344
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -2526,22 +2526,38 @@ works:
   - title: Dare mo Danshi Houshi Iin Nanka ni Kyoumi Nai
     author: ryoma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708243.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 708243
     url: /works/708243/
   - title: A Naughty Relationship with that Next Door Girl
     author: hoshi-to-lucky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-24'
     code: 708252
     url: /works/708252/
   - title: Taishou Yotogi Roman - Kinyoubi no Hanayome CHAPTER 1-11
     author: sumino-yuuji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708583.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-24'
     code: 708583
     url: /works/708583/
+  - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
+      | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
+      Directing Their Porn!
+    author: hanasaka-houcha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708817.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708817
+    url: /works/708817/
+  - title: Cheating Wife - The Man Who Knows My Past
+    author: akiha-at
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708822
+    url: /works/708822/
 ---

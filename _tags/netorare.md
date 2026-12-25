@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 708
+work_count: 712
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -115,7 +115,7 @@ works:
   - title: Watashi-tachi wa Tsunagatteiru
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-24'
     code: 269749
     url: /works/269749/
@@ -477,6 +477,15 @@ works:
     date: '2026-09-23'
     code: 402019
     url: /works/402019/
+  - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
+      Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
+      Brother In Their 30s
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 409699
+    url: /works/409699/
   - title: Toshoshitsu no Kanojo 5 ~Onna Kyoushi ga Ochiru made (Zenpen)~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/410909.jpg
@@ -2751,6 +2760,15 @@ works:
     date: '2026-05-05'
     code: 647938
     url: /works/647938/
+  - title: Ninshiki Sogai wa Saikou desu! ~Kininaru Anoko wa Touzen no You ni Okasareru~
+      | Perception Interference Is the Best! ~The Girl I Like Gets Violated as If It's
+      Only Natural~
+    author: akisuko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648047.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 648047
+    url: /works/648047/
   - title: My Brother Stole My Mother
     author: momoziri-hustle-dou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648073.jpg
@@ -5221,10 +5239,24 @@ works:
       Rent-Free Fuckbuddy 3'
     author: kametaro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708560.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-24'
     code: 708560
     url: /works/708560/
+  - title: Parasite of Loneliness - CHAPTER 1-19
+    author: itoh-anyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708804.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708804
+    url: /works/708804/
+  - title: Cheating Wife - The Man Who Knows My Past
+    author: akiha-at
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708822
+    url: /works/708822/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

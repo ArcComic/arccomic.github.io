@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "very long hair"
-work_count: 117
+work_count: 118
 works:
   - title: Otakuhime to Ichaicha Furo | Otakuhime and the Lovey-Dovey Bath
     author: hijiri-tsukasa
@@ -210,7 +210,7 @@ works:
   - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 607379
     url: /works/607379/
@@ -551,6 +551,13 @@ works:
     date: '2026-09-07'
     code: 679230
     url: /works/679230/
+  - title: Fuji no Hana ga Saku made - Until the Wisteria Blooms
+    author: fangqiao-yepo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/679418.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 679418
+    url: /works/679418/
   - title: Namashio Tadareta Shuukan | A Week of Depraved Raw Creampies
     author: kawaraya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/679764.jpg

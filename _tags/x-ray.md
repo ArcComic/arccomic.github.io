@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 659
+work_count: 663
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -100,7 +100,7 @@ works:
   - title: Watashi-tachi wa Tsunagatteiru
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-24'
     code: 269749
     url: /works/269749/
@@ -1529,7 +1529,7 @@ works:
   - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 607379
     url: /works/607379/
@@ -4953,4 +4953,34 @@ works:
     date: '2026-12-17'
     code: 706467
     url: /works/706467/
+  - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
+    author: kurutarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708753
+    url: /works/708753/
+  - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
+      | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
+      Directing Their Porn!
+    author: hanasaka-houcha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708817.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708817
+    url: /works/708817/
+  - title: Cheating Wife - The Man Who Knows My Past
+    author: akiha-at
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708822
+    url: /works/708822/
+  - title: Horoyoi Kogochi-chan wa Nade Raretai | The Tipsy Kogochi wants to be petted
+    author: yukkier
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708828.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708828
+    url: /works/708828/
 ---

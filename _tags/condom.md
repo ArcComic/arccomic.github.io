@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "condom"
-work_count: 388
+work_count: 391
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -105,7 +105,7 @@ works:
   - title: Watashi-tachi wa Tsunagatteiru
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-24'
     code: 269749
     url: /works/269749/
@@ -536,7 +536,7 @@ works:
       Might Be Legit, So Let’s Try It Out
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/436853.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-24'
     code: 436853
     url: /works/436853/
@@ -837,7 +837,7 @@ works:
       is Extremely Erotic But Would be a Disaster if You Asked Her Out
     author: 7zu7
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524005.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 524005
     url: /works/524005/
@@ -1926,6 +1926,14 @@ works:
     date: '2026-11-12'
     code: 660556
     url: /works/660556/
+  - title: Mama no H o Nozoita Hi kara Watashi wa Okashiku Narimashita - Peeping on
+      My Mom Turned Me into a Pervert
+    author: kumonos
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660702.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 660702
+    url: /works/660702/
   - title: Murasaki no Shoumei ~Kuroi Muchuu~ | Purple Illumination ~Dark Trance~
     author: '3104'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660867.jpg
@@ -2879,10 +2887,26 @@ works:
   - title: Dare mo Danshi Houshi Iin Nanka ni Kyoumi Nai
     author: ryoma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708243.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 708243
     url: /works/708243/
+  - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
+      | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
+      Directing Their Porn!
+    author: hanasaka-houcha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708817.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708817
+    url: /works/708817/
+  - title: Cheating Wife - The Man Who Knows My Past
+    author: akiha-at
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708822
+    url: /works/708822/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

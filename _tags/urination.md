@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "urination"
-work_count: 79
+work_count: 80
 works:
   - title: Boku no Kazoku o Sarashimasu Ch. 3
     author: tanaka-aji
@@ -70,6 +70,14 @@ works:
     date: '2026-11-09'
     code: 438340
     url: /works/438340/
+  - title: Utsuru to Norinori de Nandemo Ukeirechau Video Camera | The Video Camera
+      that Makes You Happily Accept Anything
+    author: kakuninii
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/441614.jpg
+    rating: 4.4
+    date: '2026-12-25'
+    code: 441614
+    url: /works/441614/
   - title: Ladies Night
     author: mr-kurz
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/446018.jpg
@@ -585,7 +593,7 @@ works:
   - title: Taishou Yotogi Roman - Kinyoubi no Hanayome CHAPTER 1-11
     author: sumino-yuuji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708583.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-24'
     code: 708583
     url: /works/708583/

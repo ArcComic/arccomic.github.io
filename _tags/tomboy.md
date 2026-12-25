@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tomboy"
-work_count: 115
+work_count: 116
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -415,6 +415,15 @@ works:
     date: '2026-05-01'
     code: 647341
     url: /works/647341/
+  - title: Ninshiki Sogai wa Saikou desu! ~Kininaru Anoko wa Touzen no You ni Okasareru~
+      | Perception Interference Is the Best! ~The Girl I Like Gets Violated as If It's
+      Only Natural~
+    author: akisuko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648047.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 648047
+    url: /works/648047/
   - title: Good Teachers
     author: nodo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648310.jpg
@@ -852,14 +861,14 @@ works:
   - title: Dare mo Danshi Houshi Iin Nanka ni Kyoumi Nai
     author: ryoma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708243.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 708243
     url: /works/708243/
   - title: A Naughty Relationship with that Next Door Girl
     author: hoshi-to-lucky
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708252.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-24'
     code: 708252
     url: /works/708252/

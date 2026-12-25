@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big nipples"
-work_count: 28
+work_count: 29
 works:
   - title: Anmoku no Ryoukai de Oba-san to H Shita Hanashi | The Story of an Unspoken
       Sex Agreement With Oba-San
@@ -217,4 +217,11 @@ works:
     date: '2026-12-21'
     code: 706461
     url: /works/706461/
+  - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
+    author: kurutarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708753
+    url: /works/708753/
 ---

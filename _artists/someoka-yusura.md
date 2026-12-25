@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "someoka-yusura"
-work_count: 7
+work_count: 8
 works:
   - title: Watashi-tachi wa Tsunagatteiru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/269749.jpg
@@ -35,6 +35,12 @@ works:
     date: '2026-12-21'
     code: 418835
     url: /works/418835/
+  - title: Gal Camp!
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/460094.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 460094
+    url: /works/460094/
   - title: The Melancholy of Maruo Kazama
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
     rating: 4.9

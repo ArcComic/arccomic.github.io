@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "males only"
-work_count: 16
+work_count: 17
 works:
   - title: Hayato-sensei no Mesu-ka Karute Daigaku-hen | Dr. Hayato's Feminization Medical
       Record ~University Edition~
@@ -121,4 +121,11 @@ works:
     date: '2026-12-15'
     code: 705806
     url: /works/705806/
+  - title: Web Otoko no Ko-llection! S Vol. 120
+    author: snow
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708846.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708846
+    url: /works/708846/
 ---

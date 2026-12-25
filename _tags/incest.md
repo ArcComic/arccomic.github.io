@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incest"
-work_count: 480
+work_count: 481
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -329,6 +329,15 @@ works:
     date: '2026-07-10'
     code: 407959
     url: /works/407959/
+  - title: UreAne ~Sanjuudai kara no Tsugou ga Yosugiru Kyoudai Kankei~ | My Mature
+      Older Sister ~The Crazy Convenient Relationship of An Older Sister and Younger
+      Brother In Their 30s
+    author: someoka-yusura
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/409699.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 409699
+    url: /works/409699/
   - title: Kaachan wa Ore no... | Mom is My...  Chapter 1-3
     author: jirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/415046.jpg
@@ -1250,7 +1259,7 @@ works:
   - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-24'
     code: 607379
     url: /works/607379/
@@ -3512,7 +3521,7 @@ works:
   - title: I Want to Sniff Mom's Fart!
     author: kaze-no-koe
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708550.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-24'
     code: 708550
     url: /works/708550/

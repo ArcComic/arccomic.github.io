@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "voyeurism"
-work_count: 104
+work_count: 106
 works:
   - title: Tsutomesaki no Musume-san o Oishiku Itadaku Hon Minshuku Hen
     author: aya
@@ -495,6 +495,14 @@ works:
     date: '2026-09-07'
     code: 654638
     url: /works/654638/
+  - title: Mama no H o Nozoita Hi kara Watashi wa Okashiku Narimashita - Peeping on
+      My Mom Turned Me into a Pervert
+    author: kumonos
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660702.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 660702
+    url: /works/660702/
   - title: Boku Wa Tsuma Ga Netorare Nando Mo Ikasareru Sugata O Mitsuzuketa- I Kept
       Watching While a Man Made My Wife Cum Over and Over
     author: sanku
@@ -767,4 +775,11 @@ works:
     date: '2026-12-17'
     code: 706467
     url: /works/706467/
+  - title: Parasite of Loneliness - CHAPTER 1-19
+    author: itoh-anyo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708804.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708804
+    url: /works/708804/
 ---

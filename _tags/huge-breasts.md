@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 252
+work_count: 255
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -62,7 +62,7 @@ works:
   - title: Erufu no Babubabu Rifure | The Elven Cuddly Reflexology
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/368080.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-24'
     code: 368080
     url: /works/368080/
@@ -1895,8 +1895,31 @@ works:
       4 | Why an Experienced Slut Became Obsessed with Me: Fuck-Loving Slut 4'
     author: takashima
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708510.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-24'
     code: 708510
     url: /works/708510/
+  - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
+    author: kurutarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708753
+    url: /works/708753/
+  - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
+      | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
+      Directing Their Porn!
+    author: hanasaka-houcha
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708817.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708817
+    url: /works/708817/
+  - title: Cheating Wife - The Man Who Knows My Past
+    author: akiha-at
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708822.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708822
+    url: /works/708822/
 ---
