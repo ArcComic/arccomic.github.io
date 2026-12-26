@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "prostate massage"
-work_count: 31
+work_count: 32
 works:
   - title: Yuri no o saifu ni shite agemasu ne, Senpai | I'll turn you into Yuri's wallet,
       Senpai
@@ -223,6 +223,13 @@ works:
     date: '2026-12-08'
     code: 702418
     url: /works/702418/
+  - title: Mida Lecture | Lascivious Lecture
+    author: tadekawa-tadd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708984.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708984
+    url: /works/708984/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

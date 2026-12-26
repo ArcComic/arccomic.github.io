@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "crossdressing"
-work_count: 41
+work_count: 42
 works:
   - title: Joshi Kōsei Rich Thots
     author: sky
@@ -309,4 +309,11 @@ works:
     date: '2026-12-25'
     code: 708846
     url: /works/708846/
+  - title: Mida Lecture | Lascivious Lecture
+    author: tadekawa-tadd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708984.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708984
+    url: /works/708984/
 ---

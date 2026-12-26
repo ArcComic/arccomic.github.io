@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 608
+work_count: 610
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4328,6 +4328,13 @@ works:
     date: '2026-12-24'
     code: 708600
     url: /works/708600/
+  - title: Stellar blade
+    author: ridaoz
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708762.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708762
+    url: /works/708762/
   - title: Parasite of Loneliness - CHAPTER 1-19
     author: kuruto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708804.jpg
@@ -4349,6 +4356,14 @@ works:
     date: '2026-12-25'
     code: 708846
     url: /works/708846/
+  - title: Omae no Hahaoya to Aneki, mou Ore no Dakara. Yowami o Nigirare Dekasugi Chinpo
+      Buchi Komarete Mainichi Kairaku Zuke ni Sarete
+    author: big-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708971.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708971
+    url: /works/708971/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "inflation"
-work_count: 7
+work_count: 8
 works:
   - title: Musuko no Musei ga Egetsunai | His Wet Dream's Are Outrageous
     author: resoman-manga-koubou
@@ -53,4 +53,11 @@ works:
     date: '2026-11-21'
     code: 698937
     url: /works/698937/
+  - title: Stellar blade
+    author: ridaoz
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708762.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708762
+    url: /works/708762/
 ---

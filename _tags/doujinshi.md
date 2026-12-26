@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2360
+work_count: 2361
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -17482,6 +17482,13 @@ works:
     date: '2026-12-25'
     code: 708959
     url: /works/708959/
+  - title: Mida Lecture | Lascivious Lecture
+    author: tadekawa-tadd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708984.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708984
+    url: /works/708984/
   - title: Taiikukaike Kaa-chan wa Seiyoku ga Tsuyosugite Furin ga Yamerarenai | My
       friend's athletic mom's sex drive is so strong that she can't stop having affairs
     author: tsubaki-aruo
