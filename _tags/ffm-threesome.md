@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 259
+work_count: 260
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -216,6 +216,13 @@ works:
     date: '2026-12-17'
     code: 466221
     url: /works/466221/
+  - title: Senpai Konomi no Kouhai ni Naremasu ka?
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/469541.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 469541
+    url: /works/469541/
   - title: Kanojo wa Boku no Taieki de Ugoiteiru Phase. 05 [English] =NSS=
     author: nagareboshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/470025.jpg

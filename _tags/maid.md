@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "maid"
-work_count: 82
+work_count: 83
 works:
   - title: Maid no Oshigoto. II | Maid's Work II
     author: alexi-laiho
@@ -608,6 +608,14 @@ works:
     date: '2026-12-25'
     code: 708790
     url: /works/708790/
+  - title: A cheeky junior maid gets punished after the young master overhears her badmouthing
+      him EP 12
+    author: liyoosa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708912.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708912
+    url: /works/708912/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "drill hair"
-work_count: 8
+work_count: 9
 works:
   - title: Yayoi to Issho 4
     author: tsurui
@@ -61,4 +61,12 @@ works:
     date: '2026-10-28'
     code: 691651
     url: /works/691651/
+  - title: A cheeky junior maid gets punished after the young master overhears her badmouthing
+      him EP 12
+    author: liyoosa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708912.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708912
+    url: /works/708912/
 ---

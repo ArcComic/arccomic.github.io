@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 313
+work_count: 314
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -112,6 +112,13 @@ works:
     date: '2026-04-19'
     code: 465602
     url: /works/465602/
+  - title: Senpai Konomi no Kouhai ni Naremasu ka?
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/469541.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 469541
+    url: /works/469541/
   - title: Kakkou no Hi Takuran Sareta Tsuma Sono 2
     author: nanashi-novel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/473752.jpg

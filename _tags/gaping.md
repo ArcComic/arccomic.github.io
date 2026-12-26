@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gaping"
-work_count: 13
+work_count: 14
 works:
   - title: Kaisha no Madonna to Lucky de Yareta Hanashi 3 ~Gal 3p Hen~ | How I Got Lucky
       and Banged the Company's Madonna 3
@@ -103,4 +103,12 @@ works:
     date: '2026-12-10'
     code: 704179
     url: /works/704179/
+  - title: A cheeky junior maid gets punished after the young master overhears her badmouthing
+      him EP 12
+    author: liyoosa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708912.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708912
+    url: /works/708912/
 ---

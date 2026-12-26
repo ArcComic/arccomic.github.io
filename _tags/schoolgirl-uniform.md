@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 621
+work_count: 622
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4629,4 +4629,13 @@ works:
     date: '2026-12-25'
     code: 708753
     url: /works/708753/
+  - title: Kanojo ga Iru Kara Makecha Dame nanoni...! Waruu~i Onnanoko no Maso Yuuwaku
+      ni Katenai yo~!!!｜I Have a Girlfriend Now, So I Must Never Ever Lose to Them...!
+      But I Can't Resist These Wicked Girls and Their Sadistic Baits!
+    author: tebasaki-chikin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708924.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708924
+    url: /works/708924/
 ---

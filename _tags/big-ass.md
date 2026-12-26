@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big ass"
-work_count: 536
+work_count: 537
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -383,6 +383,13 @@ works:
     date: '2026-11-24'
     code: 465424
     url: /works/465424/
+  - title: Senpai Konomi no Kouhai ni Naremasu ka?
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/469541.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 469541
+    url: /works/469541/
   - title: Onegai, Sukoshi Yasumasete... ~Karada Torokeru Sex no Ato ni~
     author: shunjou-shuusuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471301.jpg

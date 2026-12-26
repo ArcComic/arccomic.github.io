@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "thigh high boots"
-work_count: 12
+work_count: 13
 works:
   - title: Shika wa Tottemo Sekkyokuteki desu!
     author: tsurui
@@ -25,6 +25,13 @@ works:
     date: '2026-12-25'
     code: 456377
     url: /works/456377/
+  - title: Senpai Konomi no Kouhai ni Naremasu ka?
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/469541.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 469541
+    url: /works/469541/
   - title: Genkai Drake-san DeliHeal Kaigyou Hen | Drake is at Her Limit. Starting Out
       As A Delivery Prostitute
     author: orita

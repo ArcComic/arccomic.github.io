@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 665
+work_count: 666
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -570,6 +570,13 @@ works:
     date: '2026-11-10'
     code: 467602
     url: /works/467602/
+  - title: Senpai Konomi no Kouhai ni Naremasu ka?
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/469541.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 469541
+    url: /works/469541/
   - title: Onegai, Sukoshi Yasumasete... ~Karada Torokeru Sex no Ato ni~
     author: shunjou-shuusuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/471301.jpg

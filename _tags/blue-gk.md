@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blue gk"
-work_count: 3
+work_count: 4
 works:
   - title: Mash to Issho ni
     author: blue-gk
@@ -18,6 +18,13 @@ works:
     date: '2026-12-25'
     code: 456377
     url: /works/456377/
+  - title: Senpai Konomi no Kouhai ni Naremasu ka?
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/469541.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 469541
+    url: /works/469541/
   - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg

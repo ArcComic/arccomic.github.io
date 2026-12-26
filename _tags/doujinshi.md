@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2352
+work_count: 2355
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2330,6 +2330,13 @@ works:
     date: '2026-07-10'
     code: 468655
     url: /works/468655/
+  - title: Senpai Konomi no Kouhai ni Naremasu ka?
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/469541.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 469541
+    url: /works/469541/
   - title: Uchi de wa Kazoku Sex wa Joushiki Rashii | In My House, Family Sex Is the
       Norm
     author: group
@@ -17412,6 +17419,23 @@ works:
     date: '2026-12-25'
     code: 708841
     url: /works/708841/
+  - title: A cheeky junior maid gets punished after the young master overhears her badmouthing
+      him EP 12
+    author: liyoosa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708912.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708912
+    url: /works/708912/
+  - title: Kanojo ga Iru Kara Makecha Dame nanoni...! Waruu~i Onnanoko no Maso Yuuwaku
+      ni Katenai yo~!!!｜I Have a Girlfriend Now, So I Must Never Ever Lose to Them...!
+      But I Can't Resist These Wicked Girls and Their Sadistic Baits!
+    author: tebasaki-chikin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708924.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708924
+    url: /works/708924/
   - title: SNS
     author: studio-arika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708959.jpg

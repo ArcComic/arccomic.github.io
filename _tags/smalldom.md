@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "smalldom"
-work_count: 55
+work_count: 56
 works:
   - title: Isekai no Onnatachi 2.0 [English] =LWB=
     author: butachang
@@ -406,4 +406,12 @@ works:
     date: '2026-12-15'
     code: 705757
     url: /works/705757/
+  - title: A cheeky junior maid gets punished after the young master overhears her badmouthing
+      him EP 12
+    author: liyoosa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708912.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708912
+    url: /works/708912/
 ---

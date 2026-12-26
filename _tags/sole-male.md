@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1621
+work_count: 1623
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -2133,6 +2133,13 @@ works:
     date: '2026-11-10'
     code: 467602
     url: /works/467602/
+  - title: Senpai Konomi no Kouhai ni Naremasu ka?
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/469541.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 469541
+    url: /works/469541/
   - title: Kanojo wa Boku no Taieki de Ugoiteiru Phase. 05 [English] =NSS=
     author: nagareboshi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/470025.jpg
@@ -12032,6 +12039,15 @@ works:
     date: '2026-12-25'
     code: 708828
     url: /works/708828/
+  - title: Kanojo ga Iru Kara Makecha Dame nanoni...! Waruu~i Onnanoko no Maso Yuuwaku
+      ni Katenai yo~!!!｜I Have a Girlfriend Now, So I Must Never Ever Lose to Them...!
+      But I Can't Resist These Wicked Girls and Their Sadistic Baits!
+    author: tebasaki-chikin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708924.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 708924
+    url: /works/708924/
   - title: Taiikukaike Kaa-chan wa Seiyoku ga Tsuyosugite Furin ga Yamerarenai | My
       friend's athletic mom's sex drive is so strong that she can't stop having affairs
     author: tsubaki-aruo
