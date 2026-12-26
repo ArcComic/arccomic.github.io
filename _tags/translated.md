@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2806
+work_count: 2809
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -6224,6 +6224,14 @@ works:
     date: '2026-04-17'
     code: 566835
     url: /works/566835/
+  - title: Boku no Shiranaikoto in Karaoke Box | The Stuff I Haven't tried yet - in
+      a Karaoke Box
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566906.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 566906
+    url: /works/566906/
   - title: Aru Ooyuki no Tsumetai Yoru Boku no Ie no Futon no Naka de Beit-saki no Onnanoko-tachi
       ga Naisho de Micchaku Atatame Ecchi Shite Kureta. | One Cold Snowy Night, My Colleague
       Secretly Had Intimate Warm-up Sex With Me Under The Bed Sheets.
@@ -20672,6 +20680,21 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
+      datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
+    author: shiwasu-no-okina
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709094.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709094
+    url: /works/709094/
+  - title: COMIC BAVEL 2027-02
+    author: alp
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709107.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709107
+    url: /works/709107/
   - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
     author: kojiraen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg

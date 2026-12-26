@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 627
+work_count: 630
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1264,6 +1264,14 @@ works:
     date: '2026-11-12'
     code: 565597
     url: /works/565597/
+  - title: Boku no Shiranaikoto in Karaoke Box | The Stuff I Haven't tried yet - in
+      a Karaoke Box
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566906.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 566906
+    url: /works/566906/
   - title: Kimi to Himitsu no Upload 1 | Our Secret Upload 1
     author: shinima
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567862.jpg
@@ -4676,4 +4684,19 @@ works:
     date: '2026-12-26'
     code: 708987
     url: /works/708987/
+  - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
+      datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
+    author: shiwasu-no-okina
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709094.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709094
+    url: /works/709094/
+  - title: COMIC BAVEL 2027-02
+    author: alp
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709107.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709107
+    url: /works/709107/
 ---

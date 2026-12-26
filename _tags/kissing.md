@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 752
+work_count: 753
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -5655,4 +5655,12 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
+      datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
+    author: shiwasu-no-okina
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709094.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709094
+    url: /works/709094/
 ---

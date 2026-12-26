@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 676
+work_count: 678
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -1162,6 +1162,14 @@ works:
     date: '2026-04-30'
     code: 566052
     url: /works/566052/
+  - title: Boku no Shiranaikoto in Karaoke Box | The Stuff I Haven't tried yet - in
+      a Karaoke Box
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566906.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 566906
+    url: /works/566906/
   - title: Massage-ten de Futanari Bijo ni Portio Acme Shikomareru Onnanoko
     author: ginger-lily
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567532.jpg
@@ -5082,4 +5090,12 @@ works:
     date: '2026-12-26'
     code: 708981
     url: /works/708981/
+  - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
+      datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
+    author: shiwasu-no-okina
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709094.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709094
+    url: /works/709094/
 ---

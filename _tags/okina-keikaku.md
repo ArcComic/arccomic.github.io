@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "okina keikaku"
-work_count: 2
+work_count: 3
 works:
   - title: Daasan no Tame ni Okita Kyouko 32sai B107 a.k.a Okusan wo Namadashi Nikuana
       Choukyou Shiteoite Ageyou
@@ -19,4 +19,12 @@ works:
     date: '2026-09-20'
     code: 682568
     url: /works/682568/
+  - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
+      datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
+    author: shiwasu-no-okina
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709094.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709094
+    url: /works/709094/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1539
+work_count: 1541
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -3241,6 +3241,14 @@ works:
     date: '2026-04-17'
     code: 566835
     url: /works/566835/
+  - title: Boku no Shiranaikoto in Karaoke Box | The Stuff I Haven't tried yet - in
+      a Karaoke Box
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566906.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 566906
+    url: /works/566906/
   - title: Okane Daisuki 1.5 | I Love Money 1.5
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/567076.jpg
@@ -11438,6 +11446,14 @@ works:
     date: '2026-12-26'
     code: 708981
     url: /works/708981/
+  - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
+      datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
+    author: shiwasu-no-okina
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709094.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709094
+    url: /works/709094/
   - title: Motto Mite
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709231.jpg

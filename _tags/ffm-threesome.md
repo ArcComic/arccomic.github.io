@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 264
+work_count: 265
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -381,6 +381,14 @@ works:
     date: '2026-04-30'
     code: 555849
     url: /works/555849/
+  - title: Boku no Shiranaikoto in Karaoke Box | The Stuff I Haven't tried yet - in
+      a Karaoke Box
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566906.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 566906
+    url: /works/566906/
   - title: NIKKE Icha Love Ero Goudou "NIKKE☆Lover" | NIKKE Lovey-Dovey Ero Compendium
       "NIKKE☆Lover"
     author: kumakiti
