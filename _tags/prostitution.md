@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "prostitution"
-work_count: 135
+work_count: 136
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -451,6 +451,14 @@ works:
     date: '2026-11-11'
     code: 616921
     url: /works/616921/
+  - title: Futakoyama-san wa Kashidashi-chuu Desu. 2 | Futakoyama-san is Out on Loan.
+      2
+    author: gomio
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/624091.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 624091
+    url: /works/624091/
   - title: SinMama Papakatsu ~Shokuba no Joshi to Appli de Deattara~
     author: special-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/624237.jpg

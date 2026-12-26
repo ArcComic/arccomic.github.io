@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1060
+work_count: 1061
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7763,6 +7763,14 @@ works:
     date: '2026-12-25'
     code: 708841
     url: /works/708841/
+  - title: Kachiki na Single Mother to Dosukebe Netsuai Seikou 4 | Dirty and Passionate
+      Sex with a Single Mother 4 ~ Sex Drenched in Lust, Affection and Jealousy
+    author: botamochi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708868.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708868
+    url: /works/708868/
   - title: A cheeky junior maid gets punished after the young master overhears her badmouthing
       him EP 12
     author: liyoosa

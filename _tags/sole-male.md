@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1624
+work_count: 1626
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -5121,6 +5121,14 @@ works:
     date: '2026-11-24'
     code: 623386
     url: /works/623386/
+  - title: Futakoyama-san wa Kashidashi-chuu Desu. 2 | Futakoyama-san is Out on Loan.
+      2
+    author: gomio
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/624091.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 624091
+    url: /works/624091/
   - title: Seishun o Yarinaosu nara Kondo koso Suki datta Doukyuusei to Tsukiatte Zettai
       Yarimakuritai. | If I'm Reliving My Life, This Time I Wanna Get With The Girl
       I Loved Back Then
@@ -12047,6 +12055,14 @@ works:
     date: '2026-12-25'
     code: 708828
     url: /works/708828/
+  - title: Kachiki na Single Mother to Dosukebe Netsuai Seikou 4 | Dirty and Passionate
+      Sex with a Single Mother 4 ~ Sex Drenched in Lust, Affection and Jealousy
+    author: botamochi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708868.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708868
+    url: /works/708868/
   - title: Kanojo ga Iru Kara Makecha Dame nanoni...! Waruu~i Onnanoko no Maso Yuuwaku
       ni Katenai yo~!!!｜I Have a Girlfriend Now, So I Must Never Ever Lose to Them...!
       But I Can't Resist These Wicked Girls and Their Sadistic Baits!

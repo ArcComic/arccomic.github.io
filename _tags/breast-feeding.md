@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 174
+work_count: 175
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -1319,4 +1319,12 @@ works:
     date: '2026-12-25'
     code: 708790
     url: /works/708790/
+  - title: Kachiki na Single Mother to Dosukebe Netsuai Seikou 4 | Dirty and Passionate
+      Sex with a Single Mother 4 ~ Sex Drenched in Lust, Affection and Jealousy
+    author: botamochi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708868.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708868
+    url: /works/708868/
 ---

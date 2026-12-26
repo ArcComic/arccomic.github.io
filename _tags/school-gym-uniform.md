@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "school gym uniform"
-work_count: 24
+work_count: 25
 works:
   - title: Namaiki TS Yankee ga Zetsurin Taiiku Kyoushi no Onaho ni natte Akume Shiofuki
       Mesu Ochi Ninshin! [TS Delinquent becomes a gym teacher's onahole and Cums ❤ Squirts
@@ -184,4 +184,11 @@ works:
     date: '2026-12-24'
     code: 708243
     url: /works/708243/
+  - title: Our Captain is the coach's cumdumpster
+    author: laterrenamed
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708913.jpg
+    rating: 4.8
+    date: '2026-12-26'
+    code: 708913
+    url: /works/708913/
 ---

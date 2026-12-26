@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 2007
+work_count: 2010
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -5740,6 +5740,14 @@ works:
     date: '2026-11-24'
     code: 623386
     url: /works/623386/
+  - title: Futakoyama-san wa Kashidashi-chuu Desu. 2 | Futakoyama-san is Out on Loan.
+      2
+    author: gomio
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/624091.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 624091
+    url: /works/624091/
   - title: SinMama Papakatsu ~Shokuba no Joshi to Appli de Deattara~
     author: special-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/624237.jpg
@@ -14840,6 +14848,21 @@ works:
     date: '2026-12-25'
     code: 708828
     url: /works/708828/
+  - title: Kachiki na Single Mother to Dosukebe Netsuai Seikou 4 | Dirty and Passionate
+      Sex with a Single Mother 4 ~ Sex Drenched in Lust, Affection and Jealousy
+    author: botamochi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708868.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708868
+    url: /works/708868/
+  - title: Our Captain is the coach's cumdumpster
+    author: laterrenamed
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708913.jpg
+    rating: 4.8
+    date: '2026-12-26'
+    code: 708913
+    url: /works/708913/
   - title: Kanojo ga Iru Kara Makecha Dame nanoni...! Waruu~i Onnanoko no Maso Yuuwaku
       ni Katenai yo~!!!｜I Have a Girlfriend Now, So I Must Never Ever Lose to Them...!
       But I Can't Resist These Wicked Girls and Their Sadistic Baits!

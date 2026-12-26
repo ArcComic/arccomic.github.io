@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "double penetration"
-work_count: 87
+work_count: 88
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -621,6 +621,13 @@ works:
     date: '2026-12-15'
     code: 705757
     url: /works/705757/
+  - title: Our Captain is the coach's cumdumpster
+    author: laterrenamed
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708913.jpg
+    rating: 4.8
+    date: '2026-12-26'
+    code: 708913
+    url: /works/708913/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

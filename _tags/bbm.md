@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbm"
-work_count: 206
+work_count: 208
 works:
   - title: Kindan no Hatemitsu
     author: ryuuta
@@ -676,6 +676,14 @@ works:
     date: '2026-09-19'
     code: 622161
     url: /works/622161/
+  - title: Futakoyama-san wa Kashidashi-chuu Desu. 2 | Futakoyama-san is Out on Loan.
+      2
+    author: gomio
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/624091.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 624091
+    url: /works/624091/
   - title: Kareshi Mochi no Mei wa Shinjiteta Oji-san ni Okasareru | My Niece, Who had
       a Boyfriend, Was Raped by Her Uncle, Whom She Trusted
     author: ichinomiya-yuu
@@ -1521,4 +1529,11 @@ works:
     date: '2026-12-15'
     code: 705757
     url: /works/705757/
+  - title: Our Captain is the coach's cumdumpster
+    author: laterrenamed
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708913.jpg
+    rating: 4.8
+    date: '2026-12-26'
+    code: 708913
+    url: /works/708913/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "smegma"
-work_count: 13
+work_count: 14
 works:
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
@@ -38,6 +38,14 @@ works:
     date: '2026-11-13'
     code: 598483
     url: /works/598483/
+  - title: Futakoyama-san wa Kashidashi-chuu Desu. 2 | Futakoyama-san is Out on Loan.
+      2
+    author: gomio
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/624091.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 624091
+    url: /works/624091/
   - title: A tsundere girl who loves dick cheese and speaks Kansai dialect
     author: yuuki-fuumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/630901.jpg

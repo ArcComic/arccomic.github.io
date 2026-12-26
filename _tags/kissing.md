@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 746
+work_count: 747
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -5596,6 +5596,13 @@ works:
     date: '2026-12-25'
     code: 708822
     url: /works/708822/
+  - title: Our Captain is the coach's cumdumpster
+    author: laterrenamed
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708913.jpg
+    rating: 4.8
+    date: '2026-12-26'
+    code: 708913
+    url: /works/708913/
   - title: Oshi ni yowai tsuma wo netorasete mita kekka | The outcome of getting my
       wife who struggles to say no to have an affair
     author: group

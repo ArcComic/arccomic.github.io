@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "clothed male nude female"
-work_count: 17
+work_count: 18
 works:
   - title: Watashi-tachi no Seikoui Tokubetsu Jisshuu -Zengi Hen-
     author: guglielmo
@@ -134,4 +134,11 @@ works:
     date: '2026-12-10'
     code: 704639
     url: /works/704639/
+  - title: Our Captain is the coach's cumdumpster
+    author: laterrenamed
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708913.jpg
+    rating: 4.8
+    date: '2026-12-26'
+    code: 708913
+    url: /works/708913/
 ---
