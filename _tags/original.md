@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1884
+work_count: 1886
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -3022,6 +3022,13 @@ works:
     date: '2026-09-28'
     code: 542197
     url: /works/542197/
+  - title: Hahaoya Shikkaku Elite Oyako no M Buta Netorare Tenraku Jinsei
+    author: hana-hook
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/542463.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 542463
+    url: /works/542463/
   - title: Seiyoku Tsuyo Tsuyo Elf wa Muriyari Okashite Hoshii | Lustful Elf Wants To
       Be Violated Against Her Will
     author: otemoto
@@ -14085,4 +14092,12 @@ works:
     date: '2026-12-21'
     code: 706481
     url: /works/706481/
+  - title: Taiikukaike Kaa-chan wa Seiyoku ga Tsuyosugite Furin ga Yamerarenai | My
+      friend's athletic mom's sex drive is so strong that she can't stop having affairs
+    author: tsubaki-aruo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709018.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 709018
+    url: /works/709018/
 ---

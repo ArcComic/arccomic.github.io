@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 465
+work_count: 466
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -837,6 +837,13 @@ works:
     date: '2026-12-05'
     code: 541658
     url: /works/541658/
+  - title: Hahaoya Shikkaku Elite Oyako no M Buta Netorare Tenraku Jinsei
+    author: hana-hook
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/542463.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 542463
+    url: /works/542463/
   - title: Pakokatsu Oji-san to Kaede-chan (1+2+3) | Kaede and The Sugar Daddy
     author: nizigensan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/543086.jpg

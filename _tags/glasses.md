@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 457
+work_count: 458
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1021,6 +1021,13 @@ works:
     date: '2026-09-28'
     code: 542197
     url: /works/542197/
+  - title: Hahaoya Shikkaku Elite Oyako no M Buta Netorare Tenraku Jinsei
+    author: hana-hook
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/542463.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 542463
+    url: /works/542463/
   - title: Minpaku ~Ojou-sama-tachi wa Minpaku Keieisha no Wana ni Ochiru~ | Sleeping
       in the Bed and Breakfast - Young ladies fall into the trap of a private lodging
       manager

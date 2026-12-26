@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rape"
-work_count: 377
+work_count: 378
 works:
   - title: Office Love Scramble Ch. 1
     author: tohzai
@@ -872,6 +872,13 @@ works:
     date: '2026-12-17'
     code: 541573
     url: /works/541573/
+  - title: Hahaoya Shikkaku Elite Oyako no M Buta Netorare Tenraku Jinsei
+    author: hana-hook
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/542463.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 542463
+    url: /works/542463/
   - title: Minpaku ~Ojou-sama-tachi wa Minpaku Keieisha no Wana ni Ochiru~ | Sleeping
       in the Bed and Breakfast - Young ladies fall into the trap of a private lodging
       manager

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 258
+work_count: 259
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -331,6 +331,13 @@ works:
     date: '2026-09-18'
     code: 539663
     url: /works/539663/
+  - title: Hahaoya Shikkaku Elite Oyako no M Buta Netorare Tenraku Jinsei
+    author: hana-hook
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/542463.jpg
+    rating: 0.0
+    date: '2026-12-25'
+    code: 542463
+    url: /works/542463/
   - title: Pakokatsu Oji-san to Kaede-chan (1+2+3) | Kaede and The Sugar Daddy
     author: nizigensan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/543086.jpg
