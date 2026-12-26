@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 2020
+work_count: 2022
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -14955,6 +14955,14 @@ works:
     date: '2026-12-26'
     code: 708984
     url: /works/708984/
+  - title: Osananajimi no Kanojo ga Bado-bu Komon no Nama Onaho ni Natteita | My childhood
+      girlfriend has become the badminton club advisor's live onahole
+    author: nog
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708987.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708987
+    url: /works/708987/
   - title: Taiikukaike Kaa-chan wa Seiyoku ga Tsuyosugite Furin ga Yamerarenai | My
       friend's athletic mom's sex drive is so strong that she can't stop having affairs
     author: tsubaki-aruo
@@ -14970,6 +14978,13 @@ works:
     date: '2026-12-26'
     code: 709024
     url: /works/709024/
+  - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
+    author: kojiraen
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709129
+    url: /works/709129/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

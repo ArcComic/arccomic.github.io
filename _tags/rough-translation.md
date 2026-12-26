@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1065
+work_count: 1067
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7826,6 +7826,14 @@ works:
     date: '2026-12-26'
     code: 708981
     url: /works/708981/
+  - title: Osananajimi no Kanojo ga Bado-bu Komon no Nama Onaho ni Natteita | My childhood
+      girlfriend has become the badminton club advisor's live onahole
+    author: nog
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708987.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708987
+    url: /works/708987/
   - title: Taiikukaike Kaa-chan wa Seiyoku ga Tsuyosugite Furin ga Yamerarenai | My
       friend's athletic mom's sex drive is so strong that she can't stop having affairs
     author: tsubaki-aruo
@@ -7834,4 +7842,11 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
+    author: kojiraen
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709129
+    url: /works/709129/
 ---

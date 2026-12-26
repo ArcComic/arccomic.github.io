@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fire emblem three houses"
-work_count: 3
+work_count: 4
 works:
   - title: Utahime-sama wa Ijimekko
     author: kh
@@ -24,4 +24,11 @@ works:
     date: '2026-08-20'
     code: 674268
     url: /works/674268/
+  - title: Lysithea to Inbi na Madousho
+    author: yuuki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708887.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708887
+    url: /works/708887/
 ---

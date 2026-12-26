@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tall girl"
-work_count: 88
+work_count: 89
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -656,4 +656,11 @@ works:
     date: '2026-12-21'
     code: 706435
     url: /works/706435/
+  - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
+    author: kojiraen
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709129
+    url: /works/709129/
 ---

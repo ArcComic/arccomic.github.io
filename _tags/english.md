@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2890
+work_count: 2893
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -21201,6 +21201,13 @@ works:
     date: '2026-12-26'
     code: 708868
     url: /works/708868/
+  - title: Lysithea to Inbi na Madousho
+    author: yuuki
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708887.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708887
+    url: /works/708887/
   - title: Junboku Joshikousei wa Oyaji Iro ni Somerarete Comic Ban
     author: miniru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708901.jpg
@@ -21270,6 +21277,14 @@ works:
     date: '2026-12-26'
     code: 708984
     url: /works/708984/
+  - title: Osananajimi no Kanojo ga Bado-bu Komon no Nama Onaho ni Natteita | My childhood
+      girlfriend has become the badminton club advisor's live onahole
+    author: nog
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708987.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708987
+    url: /works/708987/
   - title: Taiikukaike Kaa-chan wa Seiyoku ga Tsuyosugite Furin ga Yamerarenai | My
       friend's athletic mom's sex drive is so strong that she can't stop having affairs
     author: tsubaki-aruo
@@ -21285,6 +21300,13 @@ works:
     date: '2026-12-26'
     code: 709024
     url: /works/709024/
+  - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
+    author: kojiraen
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709129
+    url: /works/709129/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg
