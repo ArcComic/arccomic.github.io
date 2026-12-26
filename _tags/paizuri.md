@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 456
+work_count: 457
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -423,6 +423,14 @@ works:
     date: '2026-12-17'
     code: 461298
     url: /works/461298/
+  - title: Kyou no Chaldea mo Ecchi na Funiki ga Afureru | Love is in the Air at Chaldea
+      Once Again!
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464698.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 464698
+    url: /works/464698/
   - title: Hitozuma Kanrinin Kyoko 10 | The Perils of Married Manger Kyoko Part 10
     author: hoshino-ryuichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/465424.jpg

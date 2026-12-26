@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "group"
-work_count: 63
+work_count: 64
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -405,4 +405,11 @@ works:
     date: '2026-12-10'
     code: 704707
     url: /works/704707/
+  - title: Oshi ni yowai tsuma wo netorasete mita kekka | The outcome of getting my
+      wife who struggles to say no to have an affair
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708935.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708935
+    url: /works/708935/
 ---

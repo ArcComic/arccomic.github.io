@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "armpit licking"
-work_count: 39
+work_count: 40
 works:
   - title: Datenshi Corruption II
     author: napo
@@ -40,6 +40,14 @@ works:
     date: '2026-10-08'
     code: 457980
     url: /works/457980/
+  - title: Kyou no Chaldea mo Ecchi na Funiki ga Afureru | Love is in the Air at Chaldea
+      Once Again!
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464698.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 464698
+    url: /works/464698/
   - title: Onee-chan to Torokeru Kimochi SP 2 | The Melting Feeling with Onee-chan SP
       2
     author: sky

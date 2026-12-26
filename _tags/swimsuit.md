@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 159
+work_count: 160
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -165,6 +165,14 @@ works:
     date: '2026-04-27'
     code: 452482
     url: /works/452482/
+  - title: Kyou no Chaldea mo Ecchi na Funiki ga Afureru | Love is in the Air at Chaldea
+      Once Again!
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464698.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 464698
+    url: /works/464698/
   - title: Kakkou no Hi Takuran Sareta Tsuma Sono 2
     author: nanashi-novel
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/473752.jpg

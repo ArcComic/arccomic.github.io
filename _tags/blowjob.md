@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1219
+work_count: 1220
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1273,6 +1273,14 @@ works:
     date: '2026-09-15'
     code: 463749
     url: /works/463749/
+  - title: Kyou no Chaldea mo Ecchi na Funiki ga Afureru | Love is in the Air at Chaldea
+      Once Again!
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464698.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 464698
+    url: /works/464698/
   - title: Ayamachi Soshite Mata Ayamachi...
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464770.jpg

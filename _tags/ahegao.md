@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 663
+work_count: 665
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -404,6 +404,14 @@ works:
     date: '2026-12-02'
     code: 464696
     url: /works/464696/
+  - title: Kyou no Chaldea mo Ecchi na Funiki ga Afureru | Love is in the Air at Chaldea
+      Once Again!
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464698.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 464698
+    url: /works/464698/
   - title: Hitozuma Kanrinin Kyoko 10 | The Perils of Married Manger Kyoko Part 10
     author: hoshino-ryuichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/465424.jpg
@@ -4977,6 +4985,14 @@ works:
     date: '2026-12-25'
     code: 708828
     url: /works/708828/
+  - title: Oshi ni yowai tsuma wo netorasete mita kekka | The outcome of getting my
+      wife who struggles to say no to have an affair
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708935.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708935
+    url: /works/708935/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

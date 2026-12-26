@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gudao"
-work_count: 18
+work_count: 19
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -67,6 +67,14 @@ works:
     date: '2026-12-25'
     code: 456377
     url: /works/456377/
+  - title: Kyou no Chaldea mo Ecchi na Funiki ga Afureru | Love is in the Air at Chaldea
+      Once Again!
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464698.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 464698
+    url: /works/464698/
   - title: Senpai Konomi no Kouhai ni Naremasu ka?
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/469541.jpg
