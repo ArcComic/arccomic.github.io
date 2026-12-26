@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bondage"
-work_count: 166
+work_count: 167
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -1217,6 +1217,14 @@ works:
     date: '2026-12-25'
     code: 708912
     url: /works/708912/
+  - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
+      datte Shitteru no wa Ore dake?! Sono 3
+    author: shiwasu-no-okina
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708981.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708981
+    url: /works/708981/
   - title: Onee-chan no SM Kouza | Onee-chan's S&M Lecture
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/88750.jpg

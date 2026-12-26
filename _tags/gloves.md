@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gloves"
-work_count: 80
+work_count: 81
 works:
   - title: Yuri no o saifu ni shite agemasu ne, Senpai | I'll turn you into Yuri's wallet,
       Senpai
@@ -18,6 +18,13 @@ works:
     date: '2026-11-21'
     code: 306256
     url: /works/306256/
+  - title: Mash to Shitekita Kakushigoto | Secret Activities With Mash
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/312738.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 312738
+    url: /works/312738/
   - title: Yukiho to yoru no kekkonshiki | Evening Wedding with Yukiho
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/316122.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 800
+work_count: 801
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -4059,6 +4059,15 @@ works:
     date: '2026-09-13'
     code: 667204
     url: /works/667204/
+  - title: Koutei no Shinanyaku Ni -Yurufuwa Kyuujo no Amayakashi Kozukuri Sakusei-
+      | The Emperor's Guide II - The Soft and Cute Maid's Indulgent Baby-Making Sperm
+      Extraction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668031.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 668031
+    url: /works/668031/
   - title: Gohoubi wa Karada de. ~Ero-sugi Fukuri Kousei wa Seishori-ka no Oshigoto~
       (2) | The Reward is the Body ~The Overly Lewd Employee Benefits of the Service
       Department~

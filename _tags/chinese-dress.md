@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "chinese dress"
-work_count: 8
+work_count: 9
 works:
   - title: Boku no Chuugoku Bijin Slender Kyonyuu Tsuma ga Camera Model de Nugasarete
       Yarichin Tomo ni Netorareta Ken
@@ -40,6 +40,15 @@ works:
     date: '2026-07-16'
     code: 664626
     url: /works/664626/
+  - title: Koutei no Shinanyaku Ni -Yurufuwa Kyuujo no Amayakashi Kozukuri Sakusei-
+      | The Emperor's Guide II - The Soft and Cute Maid's Indulgent Baby-Making Sperm
+      Extraction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668031.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 668031
+    url: /works/668031/
   - title: Ryuuinkou | A Dragon's Lustful Scent
     author: aramaki-echizen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/682342.jpg

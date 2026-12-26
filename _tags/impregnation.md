@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "impregnation"
-work_count: 270
+work_count: 271
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1334,6 +1334,15 @@ works:
     date: '2026-10-20'
     code: 667150
     url: /works/667150/
+  - title: Koutei no Shinanyaku Ni -Yurufuwa Kyuujo no Amayakashi Kozukuri Sakusei-
+      | The Emperor's Guide II - The Soft and Cute Maid's Indulgent Baby-Making Sperm
+      Extraction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668031.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 668031
+    url: /works/668031/
   - title: Igyou Koubi Kairaku Jigoku 1 + 2
     author: allegro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668880.jpg

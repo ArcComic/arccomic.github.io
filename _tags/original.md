@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1891
+work_count: 1892
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -8952,6 +8952,15 @@ works:
     date: '2026-09-24'
     code: 667990
     url: /works/667990/
+  - title: Koutei no Shinanyaku Ni -Yurufuwa Kyuujo no Amayakashi Kozukuri Sakusei-
+      | The Emperor's Guide II - The Soft and Cute Maid's Indulgent Baby-Making Sperm
+      Extraction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668031.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 668031
+    url: /works/668031/
   - title: Nakadashi Oji-san ni Nerawareta Mesu wa Nigeru Koto ga Dekinai ~Fujitomo
       Megumi Hen 2~ | A Woman Can't Get Away After Being Targeted By This Horny Old
       Man - Fujitomo Megumi Edition Vol.2 [English] =White Symphony=

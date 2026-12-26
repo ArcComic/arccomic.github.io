@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tomboy"
-work_count: 118
+work_count: 119
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -880,6 +880,14 @@ works:
     date: '2026-12-24'
     code: 708252
     url: /works/708252/
+  - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
+      datte Shitteru no wa Ore dake?! Sono 3
+    author: shiwasu-no-okina
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708981.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708981
+    url: /works/708981/
   - title: Mida Lecture | Lascivious Lecture
     author: tadekawa-tadd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708984.jpg

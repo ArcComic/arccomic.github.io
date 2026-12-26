@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2365
+work_count: 2367
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -567,6 +567,13 @@ works:
     date: '2026-09-26'
     code: 312665
     url: /works/312665/
+  - title: Mash to Shitekita Kakushigoto | Secret Activities With Mash
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/312738.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 312738
+    url: /works/312738/
   - title: Mizugi no Shita no Yuuwaku | Temptation Beneath The Swimsuit
     author: gustav
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/314536.jpg
@@ -11141,6 +11148,15 @@ works:
     date: '2026-09-07'
     code: 667857
     url: /works/667857/
+  - title: Koutei no Shinanyaku Ni -Yurufuwa Kyuujo no Amayakashi Kozukuri Sakusei-
+      | The Emperor's Guide II - The Soft and Cute Maid's Indulgent Baby-Making Sperm
+      Extraction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668031.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 668031
+    url: /works/668031/
   - title: Nakadashi Oji-san ni Nerawareta Mesu wa Nigeru Koto ga Dekinai ~Fujitomo
       Megumi Hen 2~ | A Woman Can't Get Away After Being Targeted By This Horny Old
       Man - Fujitomo Megumi Edition Vol.2 [English] =White Symphony=

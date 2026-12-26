@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gudao"
-work_count: 19
+work_count: 20
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -31,6 +31,13 @@ works:
     date: '2026-11-24'
     code: 292294
     url: /works/292294/
+  - title: Mash to Shitekita Kakushigoto | Secret Activities With Mash
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/312738.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 312738
+    url: /works/312738/
   - title: Otakuhime to Ichaicha Furo | Otakuhime and the Lovey-Dovey Bath
     author: hijiri-tsukasa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/317091.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "leg lock"
-work_count: 181
+work_count: 183
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -60,6 +60,13 @@ works:
     date: '2026-09-26'
     code: 312665
     url: /works/312665/
+  - title: Mash to Shitekita Kakushigoto | Secret Activities With Mash
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/312738.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 312738
+    url: /works/312738/
   - title: Homestay-chu no Doitsu Musume ga Issho ni Furo ni Haitte Kuru Wake | The
       Reason Why a German Girl Takes a Bath Together With Me on Her Homestay
     author: gentsuki
@@ -1361,4 +1368,12 @@ works:
     date: '2026-12-25'
     code: 708753
     url: /works/708753/
+  - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
+      datte Shitteru no wa Ore dake?! Sono 3
+    author: shiwasu-no-okina
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708981.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708981
+    url: /works/708981/
 ---

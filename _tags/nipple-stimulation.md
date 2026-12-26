@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nipple stimulation"
-work_count: 311
+work_count: 312
 works:
   - title: bust top secret
     author: plum
@@ -2354,4 +2354,12 @@ works:
     date: '2026-12-26'
     code: 708868
     url: /works/708868/
+  - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
+      datte Shitteru no wa Ore dake?! Sono 3
+    author: shiwasu-no-okina
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708981.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708981
+    url: /works/708981/
 ---

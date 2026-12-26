@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 461
+work_count: 463
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -102,6 +102,13 @@ works:
     date: '2026-09-26'
     code: 312665
     url: /works/312665/
+  - title: Mash to Shitekita Kakushigoto | Secret Activities With Mash
+    author: blue-gk
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/312738.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 312738
+    url: /works/312738/
   - title: CHOCO x LOVE
     author: highlow
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/317673.jpg
@@ -2065,6 +2072,15 @@ works:
     date: '2026-12-04'
     code: 665919
     url: /works/665919/
+  - title: Koutei no Shinanyaku Ni -Yurufuwa Kyuujo no Amayakashi Kozukuri Sakusei-
+      | The Emperor's Guide II - The Soft and Cute Maid's Indulgent Baby-Making Sperm
+      Extraction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668031.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 668031
+    url: /works/668031/
   - title: I Became the Master of My Arrogant Busty Boss!? 07
     author: sazanami-wasabi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668506.jpg

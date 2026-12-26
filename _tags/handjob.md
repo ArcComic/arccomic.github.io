@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "handjob"
-work_count: 291
+work_count: 293
 works:
   - title: Rin to P
     author: simon
@@ -1305,6 +1305,15 @@ works:
     date: '2026-09-22'
     code: 666748
     url: /works/666748/
+  - title: Koutei no Shinanyaku Ni -Yurufuwa Kyuujo no Amayakashi Kozukuri Sakusei-
+      | The Emperor's Guide II - The Soft and Cute Maid's Indulgent Baby-Making Sperm
+      Extraction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668031.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 668031
+    url: /works/668031/
   - title: 'IF: A Story About a World Where You Can Plant Seeds with Your Neighbors
       — The Classmate’s Mother Edition'
     author: amatani-haruka
@@ -2181,6 +2190,14 @@ works:
     date: '2026-12-25'
     code: 708790
     url: /works/708790/
+  - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
+      datte Shitteru no wa Ore dake?! Sono 3
+    author: shiwasu-no-okina
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708981.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708981
+    url: /works/708981/
   - title: Onee-chan no SM Kouza | Onee-chan's S&M Lecture
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/88750.jpg
