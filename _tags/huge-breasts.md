@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 257
+work_count: 258
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -294,6 +294,14 @@ works:
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
+  - title: Gachikoi Fuuzoku -Shoufu-san ni Doutei Chinpo o Kitaete Morau Hanashi- |
+      Real Love Brothel ~Have A Hooker Train Your Virgin Dick~
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615167.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 615167
+    url: /works/615167/
   - title: Kyonyuu no Tomodachi to Tsukiau made no Hanashi Gojitsudan
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616896.jpg

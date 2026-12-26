@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2361
+work_count: 2363
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -5981,6 +5981,13 @@ works:
     date: '2026-07-16'
     code: 605410
     url: /works/605410/
+  - title: Oyasumi Kara Ohayou Made | From Good Night to Good Morning
+    author: gomio
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605561.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 605561
+    url: /works/605561/
   - title: TS Shita Ore no Shiawase na Mesu Ochi Kekkon | My Happy Marriage After Being
       TS'd and Falling to the Female Side
     author: joushi
@@ -6373,6 +6380,14 @@ works:
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
+  - title: Gachikoi Fuuzoku -Shoufu-san ni Doutei Chinpo o Kitaete Morau Hanashi- |
+      Real Love Brothel ~Have A Hooker Train Your Virgin Dick~
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615167.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 615167
+    url: /works/615167/
   - title: Tomodachi ga Tsuretekita Oba-san 1
     author: exit-up
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615538.jpg

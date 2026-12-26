@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 799
+work_count: 800
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -2702,6 +2702,14 @@ works:
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
+  - title: Gachikoi Fuuzoku -Shoufu-san ni Doutei Chinpo o Kitaete Morau Hanashi- |
+      Real Love Brothel ~Have A Hooker Train Your Virgin Dick~
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615167.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 615167
+    url: /works/615167/
   - title: Oku-sama Shachou wa Miraretai | Madam President Wants to Be Seen
     author: minamida-usuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615333.jpg

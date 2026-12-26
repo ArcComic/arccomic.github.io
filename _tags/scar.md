@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "scar"
-work_count: 12
+work_count: 13
 works:
   - title: Kimi to Itami wo Wakachi "AI" tai | I Want to Share Your Pain
     author: betty
@@ -56,6 +56,13 @@ works:
     date: '2026-09-04'
     code: 586417
     url: /works/586417/
+  - title: Oyasumi Kara Ohayou Made | From Good Night to Good Morning
+    author: gomio
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605561.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 605561
+    url: /works/605561/
   - title: Kasshoku Buaisou Yakyuu-bu Manager no Yowami Nigitta | I Found the Grumpy,
       Brown-Skinned Baseball Manager's Weakness
     author: kitano-onsen

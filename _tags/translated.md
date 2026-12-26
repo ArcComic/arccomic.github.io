@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2791
+work_count: 2794
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -7586,6 +7586,13 @@ works:
     date: '2026-07-16'
     code: 605410
     url: /works/605410/
+  - title: Oyasumi Kara Ohayou Made | From Good Night to Good Morning
+    author: gomio
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605561.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 605561
+    url: /works/605561/
   - title: Soukan Syndrome
     author: kuroiwa-menou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605633.jpg
@@ -8044,6 +8051,14 @@ works:
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
+  - title: Gachikoi Fuuzoku -Shoufu-san ni Doutei Chinpo o Kitaete Morau Hanashi- |
+      Real Love Brothel ~Have A Hooker Train Your Virgin Dick~
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615167.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 615167
+    url: /works/615167/
   - title: Oku-sama Shachou wa Miraretai | Madam President Wants to Be Seen
     author: minamida-usuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615333.jpg
@@ -20513,6 +20528,13 @@ works:
     date: '2026-12-26'
     code: 708868
     url: /works/708868/
+  - title: Junboku Joshikousei wa Oyaji Iro ni Somerarete Comic Ban
+    author: miniru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708901.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708901
+    url: /works/708901/
   - title: A cheeky junior maid gets punished after the young master overhears her badmouthing
       him EP 12
     author: liyoosa

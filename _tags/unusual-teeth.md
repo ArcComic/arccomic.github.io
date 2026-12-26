@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "unusual teeth"
-work_count: 8
+work_count: 9
 works:
   - title: Shiro Gal A-ko to Kuro Gal B-ko no Bitch Nyuumon
     author: blmanian
@@ -18,6 +18,13 @@ works:
     date: '2026-12-04'
     code: 596358
     url: /works/596358/
+  - title: Oyasumi Kara Ohayou Made | From Good Night to Good Morning
+    author: gomio
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605561.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 605561
+    url: /works/605561/
   - title: 'Chinmake Kouman Okugata-sama | Haughty Housewives: Defeated by Dick'
     author: minamida-usuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/657459.jpg

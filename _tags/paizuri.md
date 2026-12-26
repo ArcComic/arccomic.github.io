@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 458
+work_count: 460
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1143,6 +1143,13 @@ works:
     date: '2026-09-30'
     code: 604775
     url: /works/604775/
+  - title: Oyasumi Kara Ohayou Made | From Good Night to Good Morning
+    author: gomio
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605561.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 605561
+    url: /works/605561/
   - title: Zenin Mukuwarenai Harem | A Harem Where No One Is Reciprocated
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/610041.jpg
@@ -1193,6 +1200,14 @@ works:
     date: '2026-11-27'
     code: 614968
     url: /works/614968/
+  - title: Gachikoi Fuuzoku -Shoufu-san ni Doutei Chinpo o Kitaete Morau Hanashi- |
+      Real Love Brothel ~Have A Hooker Train Your Virgin Dick~
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615167.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 615167
+    url: /works/615167/
   - title: Kyonyuu no Tomodachi to Tsukiau made no Hanashi Gojitsudan
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616896.jpg

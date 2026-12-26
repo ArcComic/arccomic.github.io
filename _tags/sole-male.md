@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole male"
-work_count: 1627
+work_count: 1628
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4677,6 +4677,13 @@ works:
     date: '2026-10-29'
     code: 605269
     url: /works/605269/
+  - title: Oyasumi Kara Ohayou Made | From Good Night to Good Morning
+    author: gomio
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605561.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 605561
+    url: /works/605561/
   - title: DeliHeal Yondara Kinjo no Oku-san datta Ken Nitsuite | When I Called For
       Delivery Heath My Neighbor's Wife Showed Up
     author: unagimaru

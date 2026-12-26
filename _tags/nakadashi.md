@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1530
+work_count: 1532
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -4116,6 +4116,13 @@ works:
     date: '2026-07-16'
     code: 605410
     url: /works/605410/
+  - title: Oyasumi Kara Ohayou Made | From Good Night to Good Morning
+    author: gomio
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/605561.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 605561
+    url: /works/605561/
   - title: DeliHeal Yondara Kinjo no Oku-san datta Ken Nitsuite | When I Called For
       Delivery Heath My Neighbor's Wife Showed Up
     author: unagimaru
@@ -4385,6 +4392,14 @@ works:
     date: '2026-12-02'
     code: 614941
     url: /works/614941/
+  - title: Gachikoi Fuuzoku -Shoufu-san ni Doutei Chinpo o Kitaete Morau Hanashi- |
+      Real Love Brothel ~Have A Hooker Train Your Virgin Dick~
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615167.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 615167
+    url: /works/615167/
   - title: Oku-sama Shachou wa Miraretai | Madam President Wants to Be Seen
     author: minamida-usuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615333.jpg
