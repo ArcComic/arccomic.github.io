@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "high heels"
-work_count: 43
+work_count: 44
 works:
   - title: Onna Keishi Iwagami Shima | Chief Inspector Shima Iwagami
     author: motchie
@@ -326,4 +326,11 @@ works:
     date: '2026-12-25'
     code: 708568
     url: /works/708568/
+  - title: 3-nen H-gumi Pichiteka Sensei
+    author: kuroishi-ringo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709076.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709076
+    url: /works/709076/
 ---

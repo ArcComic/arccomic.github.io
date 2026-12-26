@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 630
+work_count: 632
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -24,6 +24,13 @@ works:
     date: '2026-10-09'
     code: 106821
     url: /works/106821/
+  - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/107828.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 107828
+    url: /works/107828/
   - title: Dekoboko Complex
     author: saemon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/125637.jpg
@@ -4684,6 +4691,13 @@ works:
     date: '2026-12-26'
     code: 708987
     url: /works/708987/
+  - title: 3-nen H-gumi Pichiteka Sensei
+    author: kuroishi-ringo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709076.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709076
+    url: /works/709076/
   - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
       datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
     author: shiwasu-no-okina

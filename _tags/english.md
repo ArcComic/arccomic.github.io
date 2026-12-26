@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2902
+work_count: 2904
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -38,6 +38,13 @@ works:
     date: '2026-10-09'
     code: 106821
     url: /works/106821/
+  - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/107828.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 107828
+    url: /works/107828/
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/110835.jpg
@@ -21344,6 +21351,13 @@ works:
     date: '2026-12-26'
     code: 709024
     url: /works/709024/
+  - title: 3-nen H-gumi Pichiteka Sensei
+    author: kuroishi-ringo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709076.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709076
+    url: /works/709076/
   - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
       datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
     author: shiwasu-no-okina

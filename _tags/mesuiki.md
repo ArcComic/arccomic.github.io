@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mesuiki"
-work_count: 19
+work_count: 20
 works:
   - title: 'GNO: Girl''s Night Out - Issue 02'
     author: uselessbegging
@@ -148,4 +148,11 @@ works:
     date: '2026-12-15'
     code: 705806
     url: /works/705806/
+  - title: 3-nen H-gumi Pichiteka Sensei
+    author: kuroishi-ringo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709076.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709076
+    url: /works/709076/
 ---

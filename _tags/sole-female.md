@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1717
+work_count: 1718
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -12727,6 +12727,13 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: 3-nen H-gumi Pichiteka Sensei
+    author: kuroishi-ringo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709076.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709076
+    url: /works/709076/
   - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
       datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
     author: shiwasu-no-okina
