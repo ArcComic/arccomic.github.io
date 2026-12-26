@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multiple pairings"
-work_count: 17
+work_count: 18
 works:
   - title: Soshite Kyou mo Moteasobareru 3 ~Minshuku Hen~ | And Today, Toyed With Again
       3 ~Inn Edition~
@@ -69,6 +69,13 @@ works:
     date: '2026-09-24'
     code: 683693
     url: /works/683693/
+  - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 686208
+    url: /works/686208/
   - title: Tomodachi no Mama / My Friend's Mother
     author: nakadera-akira
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/688570.jpg

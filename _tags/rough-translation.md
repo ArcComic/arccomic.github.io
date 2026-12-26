@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1068
+work_count: 1070
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -5934,6 +5934,13 @@ works:
     date: '2026-10-09'
     code: 686113
     url: /works/686113/
+  - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 686208
+    url: /works/686208/
   - title: The Crazy Thing About Combining Birthrate-Decline Measures with Dating Apps
     author: armadillo-daiji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686230.jpg
@@ -7856,4 +7863,11 @@ works:
     date: '2026-12-26'
     code: 709129
     url: /works/709129/
+  - title: Motto Mite
+    author: tsurui
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709231.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709231
+    url: /works/709231/
 ---

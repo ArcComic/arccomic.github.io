@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 459
+work_count: 460
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1252,6 +1252,13 @@ works:
     date: '2026-09-19'
     code: 578403
     url: /works/578403/
+  - title: She's My Oneechan, but She's Just Pampering Me a Bit, so It's Okay 2
+    author: maruta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580465.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 580465
+    url: /works/580465/
   - title: Himitsu Koueki + Kake
     author: tsukumo-nikyu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/586316.jpg

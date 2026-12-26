@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "inverted nipples"
-work_count: 78
+work_count: 79
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -396,6 +396,13 @@ works:
     date: '2026-09-30'
     code: 684758
     url: /works/684758/
+  - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 686208
+    url: /works/686208/
   - title: Beit-saki no Itsumo Kigen Warusou na Tsurime no Senpai Shufu (35-sai) o Nomikai
       de Kaihou Shitara, Jitsu wa Otto to Gobusata na Choutsuyo Seiyoku de, Binkan na
       Kyonyuu to Kyojiri o Hamemakutta Hanashi

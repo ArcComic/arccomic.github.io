@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 335
+work_count: 336
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -2484,4 +2484,11 @@ works:
     date: '2026-12-26'
     code: 709129
     url: /works/709129/
+  - title: Motto Mite
+    author: tsurui
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709231.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709231
+    url: /works/709231/
 ---

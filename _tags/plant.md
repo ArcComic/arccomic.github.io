@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "plant"
-work_count: 38
+work_count: 39
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -270,4 +270,11 @@ works:
     date: '2026-09-22'
     code: 682934
     url: /works/682934/
+  - title: Motto Mite
+    author: tsurui
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709231.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709231
+    url: /works/709231/
 ---

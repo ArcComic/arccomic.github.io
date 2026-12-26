@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 315
+work_count: 316
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1432,6 +1432,13 @@ works:
     date: '2026-10-07'
     code: 686107
     url: /works/686107/
+  - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 686208
+    url: /works/686208/
   - title: The Crazy Thing About Combining Birthrate-Decline Measures with Dating Apps
     author: armadillo-daiji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686230.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 2023
+work_count: 2024
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -12141,6 +12141,13 @@ works:
     date: '2026-11-04'
     code: 686176
     url: /works/686176/
+  - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 686208
+    url: /works/686208/
   - title: The Crazy Thing About Combining Birthrate-Decline Measures with Dating Apps
     author: armadillo-daiji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686230.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bukkake"
-work_count: 74
+work_count: 75
 works:
   - title: Chibo Soukan Ch.1-3
     author: natsu-no-oyatsu
@@ -336,6 +336,13 @@ works:
     date: '2026-10-05'
     code: 686029
     url: /works/686029/
+  - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 686208
+    url: /works/686208/
   - title: C&C no Buin to... Ii Koto Shichau | Doing Something Lewd... With C&C Members
     author: yosomono
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/688561.jpg

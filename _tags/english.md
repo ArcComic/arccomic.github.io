@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2896
+work_count: 2899
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -6843,6 +6843,13 @@ works:
     date: '2026-04-19'
     code: 580427
     url: /works/580427/
+  - title: She's My Oneechan, but She's Just Pampering Me a Bit, so It's Okay 2
+    author: maruta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580465.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 580465
+    url: /works/580465/
   - title: Ya-me rarenai futari - Two People Who Can't Stop
     author: akys-honpo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580833.jpg
@@ -17681,6 +17688,13 @@ works:
     date: '2026-11-04'
     code: 686176
     url: /works/686176/
+  - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 686208
+    url: /works/686208/
   - title: The Crazy Thing About Combining Birthrate-Decline Measures with Dating Apps
     author: armadillo-daiji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686230.jpg
@@ -21329,6 +21343,13 @@ works:
     date: '2026-12-26'
     code: 709129
     url: /works/709129/
+  - title: Motto Mite
+    author: tsurui
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709231.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709231
+    url: /works/709231/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

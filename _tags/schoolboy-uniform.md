@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 208
+work_count: 209
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1189,6 +1189,13 @@ works:
     date: '2026-10-03'
     code: 685785
     url: /works/685785/
+  - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 686208
+    url: /works/686208/
   - title: Mukishitsu Gal to Ama Ama na Renai + Omake|  My Sweet Romance with an Emotionless
       Gal + Bonus
     author: takano-tomohiro

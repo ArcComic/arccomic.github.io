@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fuguta-ke"
-work_count: 10
+work_count: 11
 works:
   - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | The Story About
       Masturbating Together With the Friend Who Sits Next to Me
@@ -69,6 +69,13 @@ works:
     date: '2026-09-08'
     code: 679504
     url: /works/679504/
+  - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 686208
+    url: /works/686208/
   - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | A Story About
       Masturbating Together With the Friend Who Sits Next to Me
     author: fuguta-ke
