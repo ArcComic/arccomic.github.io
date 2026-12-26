@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 668
+work_count: 669
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -1006,6 +1006,14 @@ works:
     date: '2026-09-23'
     code: 581396
     url: /works/581396/
+  - title: Moto Mahou Shoujo no Shigoto Hanashi Ao | The Former Magical Girl Blue's
+      Work
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584388.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 584388
+    url: /works/584388/
   - title: 'Moto Mahou Shoujo no Shigoto Hanashi Ao Zenjitsutan | Former Magical Girl
       Blue''s Work: The Prequel'
     author: zhen-lu

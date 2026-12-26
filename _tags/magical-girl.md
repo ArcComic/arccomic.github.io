@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "magical girl"
-work_count: 6
+work_count: 7
 works:
   - title: Oba no Uwa Kitsu Cosplay Onanie o Mokugeki Shita Ken | That Time I Saw My
       Aunt Masturbating in a Cosplay She’s Too Old For
@@ -11,6 +11,14 @@ works:
     date: '2026-11-17'
     code: 461751
     url: /works/461751/
+  - title: Moto Mahou Shoujo no Shigoto Hanashi Ao | The Former Magical Girl Blue's
+      Work
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584388.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 584388
+    url: /works/584388/
   - title: Mahou Shoujo Saint Lily Valkyrie ~Teki Soshiki ni Sennou Choukyou Sareta
       Mahou Shoujo ga Seishori Sentouin ni Ochiru made~
     author: carpsukidayo

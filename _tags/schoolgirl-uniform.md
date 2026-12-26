@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 625
+work_count: 626
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1389,6 +1389,14 @@ works:
     date: '2026-04-21'
     code: 584260
     url: /works/584260/
+  - title: Moto Mahou Shoujo no Shigoto Hanashi Ao | The Former Magical Girl Blue's
+      Work
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584388.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 584388
+    url: /works/584388/
   - title: 'Moto Mahou Shoujo no Shigoto Hanashi Ao Zenjitsutan | Former Magical Girl
       Blue''s Work: The Prequel'
     author: zhen-lu

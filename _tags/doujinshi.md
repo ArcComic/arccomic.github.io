@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2370
+work_count: 2372
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -5291,6 +5291,14 @@ works:
     date: '2026-09-26'
     code: 584135
     url: /works/584135/
+  - title: Moto Mahou Shoujo no Shigoto Hanashi Ao | The Former Magical Girl Blue's
+      Work
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584388.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 584388
+    url: /works/584388/
   - title: Friend's Mom's Boobs is Mine Part One
     author: exit-up
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584529.jpg
@@ -17527,6 +17535,13 @@ works:
     date: '2026-12-25'
     code: 708959
     url: /works/708959/
+  - title: Stoic Gekkan! | The Abstinence Month!
+    author: tadekawa-tadd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708982.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708982
+    url: /works/708982/
   - title: Mida Lecture | Lascivious Lecture
     author: tadekawa-tadd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708984.jpg

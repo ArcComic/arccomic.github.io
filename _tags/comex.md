@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "comex"
-work_count: 5
+work_count: 6
 works:
   - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
     author: zhen-lu
@@ -26,6 +26,14 @@ works:
     date: '2026-04-23'
     code: 506303
     url: /works/506303/
+  - title: Moto Mahou Shoujo no Shigoto Hanashi Ao | The Former Magical Girl Blue's
+      Work
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584388.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 584388
+    url: /works/584388/
   - title: 'Moto Mahou Shoujo no Shigoto Hanashi Ao Zenjitsutan | Former Magical Girl
       Blue''s Work: The Prequel'
     author: zhen-lu

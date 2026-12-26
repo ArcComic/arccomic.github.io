@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 646
+work_count: 647
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4757,6 +4757,13 @@ works:
     date: '2026-12-25'
     code: 708959
     url: /works/708959/
+  - title: Hitozuma Sokuochi! Hitozuma Senyou DeliHeal App 2
+    author: big-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708963.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708963
+    url: /works/708963/
   - title: Taiikukaike Kaa-chan wa Seiyoku ga Tsuyosugite Furin ga Yamerarenai | My
       friend's athletic mom's sex drive is so strong that she can't stop having affairs
     author: tsubaki-aruo

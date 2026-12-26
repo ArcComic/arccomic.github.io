@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 463
+work_count: 464
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -969,6 +969,14 @@ works:
     date: '2026-09-26'
     code: 584135
     url: /works/584135/
+  - title: Moto Mahou Shoujo no Shigoto Hanashi Ao | The Former Magical Girl Blue's
+      Work
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584388.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 584388
+    url: /works/584388/
   - title: Kaisha no Madonna to Lucky de Yareta Hanashi 3 ~Gal 3p Hen~ | How I Got Lucky
       and Banged the Company's Madonna 3
     author: amatani-haruka

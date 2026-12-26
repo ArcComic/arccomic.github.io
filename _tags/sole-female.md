@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1712
+work_count: 1714
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4467,6 +4467,14 @@ works:
     date: '2026-04-21'
     code: 584260
     url: /works/584260/
+  - title: Moto Mahou Shoujo no Shigoto Hanashi Ao | The Former Magical Girl Blue's
+      Work
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584388.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 584388
+    url: /works/584388/
   - title: Friend's Mom's Boobs is Mine Part One
     author: exit-up
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584529.jpg
@@ -12689,6 +12697,13 @@ works:
     date: '2026-12-26'
     code: 708887
     url: /works/708887/
+  - title: Stoic Gekkan! | The Abstinence Month!
+    author: tadekawa-tadd
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708982.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 708982
+    url: /works/708982/
   - title: Osananajimi no Kanojo ga Bado-bu Komon no Nama Onaho ni Natteita | My childhood
       girlfriend has become the badminton club advisor's live onahole
     author: nog
