@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob face"
-work_count: 149
+work_count: 150
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -372,6 +372,13 @@ works:
     date: '2026-05-21'
     code: 651499
     url: /works/651499/
+  - title: Akuma demo Otomodachi
+    author: neko-no-youchuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/654772.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 654772
+    url: /works/654772/
   - title: A story about a shy childhood friend who can’t say no and ends up being put
       in charge of handling sexual needs.
     author: sakurayu-hal

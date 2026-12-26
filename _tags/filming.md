@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "filming"
-work_count: 200
+work_count: 201
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -1445,6 +1445,13 @@ works:
     date: '2026-12-15'
     code: 705757
     url: /works/705757/
+  - title: Asaka no Kyuujitsu | Asaka's Day Off
+    author: sinokuma-suketarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708622.jpg
+    rating: 4.9
+    date: '2026-12-25'
+    code: 708622
+    url: /works/708622/
   - title: Mama to Osananajimi ga Ecchi shiteta kara, Ore ga AV Kantoku ni naru hanashi!
       | The Story of How My Mom and My Childhood Friend Were Having Sex, So Now I'm
       Directing Their Porn!

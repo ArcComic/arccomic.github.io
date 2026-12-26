@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 2015
+work_count: 2017
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -14811,6 +14811,13 @@ works:
     date: '2026-12-24'
     code: 708600
     url: /works/708600/
+  - title: Asaka no Kyuujitsu | Asaka's Day Off
+    author: sinokuma-suketarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708622.jpg
+    rating: 4.9
+    date: '2026-12-25'
+    code: 708622
+    url: /works/708622/
   - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg
@@ -14826,9 +14833,9 @@ works:
     code: 708762
     url: /works/708762/
   - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
-    author: kurutarou
+    author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
-    rating: 5.0
+    rating: 4.1
     date: '2026-12-25'
     code: 708790
     url: /works/708790/
@@ -14932,6 +14939,13 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: Butai no Uragawa 3 BEHIND THE STAGE
+    author: gsus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709024.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709024
+    url: /works/709024/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

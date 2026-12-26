@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1890
+work_count: 1891
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -14115,6 +14115,13 @@ works:
     date: '2026-12-21'
     code: 706481
     url: /works/706481/
+  - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
+    author: alp
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
+    rating: 4.1
+    date: '2026-12-25'
+    code: 708790
+    url: /works/708790/
   - title: Mida Lecture | Lascivious Lecture
     author: tadekawa-tadd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708984.jpg

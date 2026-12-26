@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 418
+work_count: 419
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -3072,4 +3072,11 @@ works:
     date: '2026-12-26'
     code: 708971
     url: /works/708971/
+  - title: Butai no Uragawa 3 BEHIND THE STAGE
+    author: gsus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709024.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709024
+    url: /works/709024/
 ---

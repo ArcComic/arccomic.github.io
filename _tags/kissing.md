@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 747
+work_count: 749
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -2914,6 +2914,13 @@ works:
     date: '2026-09-25'
     code: 654681
     url: /works/654681/
+  - title: Akuma demo Otomodachi
+    author: neko-no-youchuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/654772.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 654772
+    url: /works/654772/
   - title: I, was sold to my mother's ex-fiancé
     author: romomata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655077.jpg
@@ -5565,6 +5572,13 @@ works:
     date: '2026-12-24'
     code: 708252
     url: /works/708252/
+  - title: Asaka no Kyuujitsu | Asaka's Day Off
+    author: sinokuma-suketarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708622.jpg
+    rating: 4.9
+    date: '2026-12-25'
+    code: 708622
+    url: /works/708622/
   - title: Bitch Gal no Fuuki Iin ni Ecchi na Torishirabe o Ukemashita
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708753.jpg

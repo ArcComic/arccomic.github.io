@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exhibitionism"
-work_count: 169
+work_count: 170
 works:
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
@@ -1250,4 +1250,11 @@ works:
     date: '2026-12-24'
     code: 708252
     url: /works/708252/
+  - title: Asaka no Kyuujitsu | Asaka's Day Off
+    author: sinokuma-suketarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708622.jpg
+    rating: 4.9
+    date: '2026-12-25'
+    code: 708622
+    url: /works/708622/
 ---

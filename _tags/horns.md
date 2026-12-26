@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "horns"
-work_count: 43
+work_count: 44
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -121,6 +121,13 @@ works:
     date: '2026-12-06'
     code: 647812
     url: /works/647812/
+  - title: Akuma demo Otomodachi
+    author: neko-no-youchuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/654772.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 654772
+    url: /works/654772/
   - title: Cinderella Fit
     author: shirosuzu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661596.jpg

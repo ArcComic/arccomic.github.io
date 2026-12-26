@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "machine translation"
-work_count: 56
+work_count: 57
 works:
   - title: My part-time coworker ran away from home and came to work here, but she was
       too sexy...
@@ -192,6 +192,13 @@ works:
     date: '2026-10-29'
     code: 654506
     url: /works/654506/
+  - title: Akuma demo Otomodachi
+    author: neko-no-youchuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/654772.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 654772
+    url: /works/654772/
   - title: A story about a shy childhood friend who can’t say no and ends up being put
       in charge of handling sexual needs.
     author: sakurayu-hal

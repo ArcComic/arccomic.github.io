@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bathing room"
-work_count: 58
+work_count: 60
 works:
   - title: Homestay-chu no Doitsu Musume ga Issho ni Furo ni Haitte Kuru Wake | The
       Reason Why a German Girl Takes a Bath Together With Me on Her Homestay
@@ -127,6 +127,13 @@ works:
     date: '2026-11-17'
     code: 653684
     url: /works/653684/
+  - title: Akuma demo Otomodachi
+    author: neko-no-youchuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/654772.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 654772
+    url: /works/654772/
   - title: Natsuyasumi wa Inaka de Ayano-san ni Amaetai. |  Want To Spend My Summer
       Vacation In The Countryside And Be Spoiled By Ayano-San
     author: nora-higuma
@@ -443,4 +450,11 @@ works:
     date: '2026-12-17'
     code: 706467
     url: /works/706467/
+  - title: Asaka no Kyuujitsu | Asaka's Day Off
+    author: sinokuma-suketarou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708622.jpg
+    rating: 4.9
+    date: '2026-12-25'
+    code: 708622
+    url: /works/708622/
 ---

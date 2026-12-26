@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2363
+work_count: 2365
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -9649,6 +9649,13 @@ works:
     date: '2026-10-29'
     code: 654701
     url: /works/654701/
+  - title: Akuma demo Otomodachi
+    author: neko-no-youchuu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/654772.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 654772
+    url: /works/654772/
   - title: Ore no kanojo wa kosupureiya
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/654812.jpg
@@ -17412,9 +17419,9 @@ works:
     code: 708753
     url: /works/708753/
   - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
-    author: kurutarou
+    author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
-    rating: 5.0
+    rating: 4.1
     date: '2026-12-25'
     code: 708790
     url: /works/708790/
@@ -17512,6 +17519,13 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: Butai no Uragawa 3 BEHIND THE STAGE
+    author: gsus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709024.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709024
+    url: /works/709024/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incest"
-work_count: 483
+work_count: 484
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -3526,9 +3526,9 @@ works:
     code: 708550
     url: /works/708550/
   - title: How about you give me a boobjob, Mom? *Biological Mother Edition*
-    author: kurutarou
+    author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708790.jpg
-    rating: 5.0
+    rating: 4.1
     date: '2026-12-25'
     code: 708790
     url: /works/708790/
@@ -3539,6 +3539,13 @@ works:
     date: '2026-12-26'
     code: 708984
     url: /works/708984/
+  - title: Butai no Uragawa 3 BEHIND THE STAGE
+    author: gsus
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709024.jpg
+    rating: 0.0
+    date: '2026-12-26'
+    code: 709024
+    url: /works/709024/
   - title: Onee-chan no SM Kouza | Onee-chan's S&M Lecture
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/88750.jpg
