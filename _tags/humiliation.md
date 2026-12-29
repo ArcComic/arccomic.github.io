@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "humiliation"
-work_count: 84
+work_count: 85
 works:
   - title: Ningen Sandbag | Human Punching Bag
     author: yamahata-rian
@@ -200,6 +200,14 @@ works:
     date: '2026-12-21'
     code: 565580
     url: /works/565580/
+  - title: Gachikoi Fuuzoku 2.5 -Papa-katsu Joshi ni Jakusha Dansei Chinpo o Ijimerareru
+      Hanashi- | Falling in Love at the Brothel 2.5
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574610.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 574610
+    url: /works/574610/
   - title: The Prison Idol And Assistant
     author: halo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/579290.jpg

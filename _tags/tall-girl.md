@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tall girl"
-work_count: 90
+work_count: 91
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -656,6 +656,14 @@ works:
     date: '2026-12-21'
     code: 706435
     url: /works/706435/
+  - title: Otsukare Hitozuma no Tame no Futonari ni Yoru Biyaku Oil Massage | Aphrodisiac
+      Oil Massage by a Futanari for Tired Married Women
+    author: shrimp-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709113
+    url: /works/709113/
   - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
     author: kojiraen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg
@@ -667,7 +675,7 @@ works:
       Girl
     author: skylader
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709181.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-29'
     code: 709181
     url: /works/709181/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 463
+work_count: 464
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -225,7 +225,7 @@ works:
   - title: Gucchan Senpai Gaman Dekimasen! | Gucchan-Senpai, I Can't Hold it Anymore!!
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/308545.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 308545
     url: /works/308545/
@@ -1263,7 +1263,7 @@ works:
       in Her 30s
     author: sakai-hamachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 580199
     url: /works/580199/
@@ -3397,6 +3397,14 @@ works:
     date: '2026-12-26'
     code: 709107
     url: /works/709107/
+  - title: Otsukare Hitozuma no Tame no Futonari ni Yoru Biyaku Oil Massage | Aphrodisiac
+      Oil Massage by a Futanari for Tired Married Women
+    author: shrimp-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709113
+    url: /works/709113/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 648
+work_count: 649
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4779,6 +4779,14 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: Otsukare Hitozuma no Tame no Futonari ni Yoru Biyaku Oil Massage | Aphrodisiac
+      Oil Massage by a Futanari for Tired Married Women
+    author: shrimp-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709113
+    url: /works/709113/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

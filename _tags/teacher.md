@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "teacher"
-work_count: 163
+work_count: 164
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1193,6 +1193,13 @@ works:
     date: '2026-12-26'
     code: 709076
     url: /works/709076/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

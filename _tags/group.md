@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 479
+work_count: 480
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3509,6 +3509,13 @@ works:
     date: '2026-12-26'
     code: 709024
     url: /works/709024/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
   - title: COMIC BAVEL 2027-02
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709107.jpg
@@ -3519,7 +3526,7 @@ works:
   - title: Chieri-san wa Makerarenai! Soushuuhen Shinki Kakioroshi
     author: jigoku-no-nyanko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709114.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 709114
     url: /works/709114/

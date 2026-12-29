@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "shrimp-cake"
-work_count: 2
+work_count: 3
 works:
   - title: Otsukare Hitozuma no Tame no Futonari ni Yoru Biyaku Oil Massage
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/698681.jpg
@@ -15,4 +15,11 @@ works:
     date: '2026-11-21'
     code: 698893
     url: /works/698893/
+  - title: Otsukare Hitozuma no Tame no Futonari ni Yoru Biyaku Oil Massage | Aphrodisiac
+      Oil Massage by a Futanari for Tired Married Women
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709113
+    url: /works/709113/
 ---

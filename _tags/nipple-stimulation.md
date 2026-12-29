@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nipple stimulation"
-work_count: 314
+work_count: 316
 works:
   - title: bust top secret
     author: plum
@@ -321,7 +321,7 @@ works:
       in Her 30s
     author: sakai-hamachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 580199
     url: /works/580199/
@@ -2370,6 +2370,13 @@ works:
     date: '2026-12-26'
     code: 708981
     url: /works/708981/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
   - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
       datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
     author: shiwasu-no-okina
@@ -2378,4 +2385,12 @@ works:
     date: '2026-12-26'
     code: 709094
     url: /works/709094/
+  - title: Otsukare Hitozuma no Tame no Futonari ni Yoru Biyaku Oil Massage | Aphrodisiac
+      Oil Massage by a Futanari for Tired Married Women
+    author: shrimp-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709113
+    url: /works/709113/
 ---

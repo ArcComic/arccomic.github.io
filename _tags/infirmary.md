@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "infirmary"
-work_count: 14
+work_count: 15
 works:
   - title: Hokenshitsu no Futon no Naka de Satori Sedai JK to Naisho H!
     author: niji-teru
@@ -107,4 +107,11 @@ works:
     date: '2026-12-25'
     code: 708568
     url: /works/708568/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
 ---

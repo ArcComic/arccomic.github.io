@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 757
+work_count: 759
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -401,7 +401,7 @@ works:
   - title: Shotakun ga Gyaru wo Shitta hi | The Day Shotakun Knew the Gal
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428764.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-29'
     code: 428764
     url: /works/428764/
@@ -3266,7 +3266,7 @@ works:
   - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-29'
     code: 668035
     url: /works/668035/
@@ -5676,6 +5676,13 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
   - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
       datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
     author: shiwasu-no-okina
@@ -5684,6 +5691,14 @@ works:
     date: '2026-12-26'
     code: 709094
     url: /works/709094/
+  - title: Otsukare Hitozuma no Tame no Futonari ni Yoru Biyaku Oil Massage | Aphrodisiac
+      Oil Massage by a Futanari for Tired Married Women
+    author: shrimp-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709113
+    url: /works/709113/
   - title: Haze Moon Extra Size
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709230.jpg

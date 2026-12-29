@@ -505,7 +505,7 @@ works:
       and I
     author: nihito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414005.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-29'
     code: 414005
     url: /works/414005/
@@ -4253,7 +4253,7 @@ works:
       Girl
     author: skylader
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709181.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-29'
     code: 709181
     url: /works/709181/
@@ -4263,7 +4263,7 @@ works:
       Kiss, Found Her Panties Were Soaking Wet, So I Had Sex with Her and Got Her Pregnant
     author: mitsurugi-aoi-noto-kurumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709238.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-29'
     code: 709238
     url: /works/709238/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "public use"
-work_count: 27
+work_count: 28
 works:
   - title: Watashi no Haizoku Saki wa Seishori-ka ~Kenshuu Hen~ | My Assignment is in
       the Sexual Relief Department ~Training Chapter~
@@ -198,10 +198,17 @@ works:
     date: '2026-12-08'
     code: 702418
     url: /works/702418/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
   - title: Chieri-san wa Makerarenai! Soushuuhen Shinki Kakioroshi
     author: jigoku-no-nyanko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709114.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 709114
     url: /works/709114/

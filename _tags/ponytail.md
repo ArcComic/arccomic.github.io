@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 339
+work_count: 340
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -69,7 +69,7 @@ works:
   - title: Gucchan Senpai Gaman Dekimasen! | Gucchan-Senpai, I Can't Hold it Anymore!!
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/308545.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 308545
     url: /works/308545/
@@ -2491,10 +2491,18 @@ works:
     date: '2026-12-26'
     code: 709076
     url: /works/709076/
+  - title: Otsukare Hitozuma no Tame no Futonari ni Yoru Biyaku Oil Massage | Aphrodisiac
+      Oil Massage by a Futanari for Tired Married Women
+    author: shrimp-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709113
+    url: /works/709113/
   - title: Chieri-san wa Makerarenai! Soushuuhen Shinki Kakioroshi
     author: jigoku-no-nyanko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709114.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 709114
     url: /works/709114/

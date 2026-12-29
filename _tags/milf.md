@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 810
+work_count: 811
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -741,7 +741,7 @@ works:
       and I
     author: nihito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414005.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-29'
     code: 414005
     url: /works/414005/
@@ -2174,7 +2174,7 @@ works:
       in Her 30s
     author: sakai-hamachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 580199
     url: /works/580199/
@@ -2730,7 +2730,7 @@ works:
       Hanashi- | Real Love Brothel ~Have A Hooker Comfort Your Dick~ 2
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615168.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 615168
     url: /works/615168/
@@ -4095,7 +4095,7 @@ works:
   - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-29'
     code: 668035
     url: /works/668035/
@@ -5942,10 +5942,18 @@ works:
     date: '2026-12-26'
     code: 709107
     url: /works/709107/
+  - title: Otsukare Hitozuma no Tame no Futonari ni Yoru Biyaku Oil Massage | Aphrodisiac
+      Oil Massage by a Futanari for Tired Married Women
+    author: shrimp-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709113
+    url: /works/709113/
   - title: Chieri-san wa Makerarenai! Soushuuhen Shinki Kakioroshi
     author: jigoku-no-nyanko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709114.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 709114
     url: /works/709114/

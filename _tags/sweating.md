@@ -137,7 +137,7 @@ works:
   - title: Gucchan Senpai Gaman Dekimasen! | Gucchan-Senpai, I Can't Hold it Anymore!!
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/308545.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 308545
     url: /works/308545/
@@ -737,7 +737,7 @@ works:
       in Her 30s
     author: sakai-hamachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 580199
     url: /works/580199/
@@ -2355,7 +2355,7 @@ works:
       Girl
     author: skylader
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709181.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-29'
     code: 709181
     url: /works/709181/

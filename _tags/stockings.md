@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 424
+work_count: 425
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -168,7 +168,7 @@ works:
   - title: Gucchan Senpai Gaman Dekimasen! | Gucchan-Senpai, I Can't Hold it Anymore!!
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/308545.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 308545
     url: /works/308545/
@@ -3102,6 +3102,13 @@ works:
     date: '2026-12-29'
     code: 708937
     url: /works/708937/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
   - title: COMIC BAVEL 2027-02
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709107.jpg
@@ -3112,7 +3119,7 @@ works:
   - title: Chieri-san wa Makerarenai! Soushuuhen Shinki Kakioroshi
     author: jigoku-no-nyanko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709114.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 709114
     url: /works/709114/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "prostitution"
-work_count: 139
+work_count: 140
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -333,6 +333,14 @@ works:
     date: '2026-09-24'
     code: 574409
     url: /works/574409/
+  - title: Gachikoi Fuuzoku 2.5 -Papa-katsu Joshi ni Jakusha Dansei Chinpo o Ijimerareru
+      Hanashi- | Falling in Love at the Brothel 2.5
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574610.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 574610
+    url: /works/574610/
   - title: Boku no Kaa-chan 2 | My Mom 2
     author: cammy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/579339.jpg
@@ -449,7 +457,7 @@ works:
       Hanashi- | Real Love Brothel ~Have A Hooker Comfort Your Dick~ 2
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615168.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 615168
     url: /works/615168/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 717
+work_count: 719
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -1599,6 +1599,14 @@ works:
     date: '2026-09-24'
     code: 574409
     url: /works/574409/
+  - title: Gachikoi Fuuzoku 2.5 -Papa-katsu Joshi ni Jakusha Dansei Chinpo o Ijimerareru
+      Hanashi- | Falling in Love at the Brothel 2.5
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574610.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 574610
+    url: /works/574610/
   - title: Married Couple Swap ~He's Better Than My Husband~ Vol. 1-3
     author: peter-mitsuru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/575103.jpg
@@ -1659,7 +1667,7 @@ works:
       in Her 30s
     author: sakai-hamachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 580199
     url: /works/580199/
@@ -2082,7 +2090,7 @@ works:
       Hanashi- | Real Love Brothel ~Have A Hooker Comfort Your Dick~ 2
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615168.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 615168
     url: /works/615168/
@@ -2522,7 +2530,7 @@ works:
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 642403
     url: /works/642403/
@@ -3411,7 +3419,7 @@ works:
   - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-29'
     code: 668035
     url: /works/668035/
@@ -5356,6 +5364,13 @@ works:
     date: '2026-12-26'
     code: 709024
     url: /works/709024/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
   - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
       datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
     author: shiwasu-no-okina
@@ -5368,7 +5383,7 @@ works:
       Girl
     author: skylader
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709181.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-29'
     code: 709181
     url: /works/709181/

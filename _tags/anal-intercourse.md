@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal intercourse"
-work_count: 164
+work_count: 165
 works:
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
@@ -320,7 +320,7 @@ works:
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 642403
     url: /works/642403/
@@ -1213,4 +1213,11 @@ works:
     date: '2026-12-26'
     code: 708981
     url: /works/708981/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 330
+work_count: 331
 works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
@@ -728,6 +728,14 @@ works:
     date: '2026-09-12'
     code: 573973
     url: /works/573973/
+  - title: Gachikoi Fuuzoku 2.5 -Papa-katsu Joshi ni Jakusha Dansei Chinpo o Ijimerareru
+      Hanashi- | Falling in Love at the Brothel 2.5
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574610.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 574610
+    url: /works/574610/
   - title: Koi no Gunfight | Love's Gunfight Ch.1-3
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574633.jpg
@@ -1532,7 +1540,7 @@ works:
   - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-29'
     code: 668035
     url: /works/668035/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge penis"
-work_count: 9
+work_count: 10
 works:
   - title: 30cm Chou Tsuyotsuyo Futanari Chinpo o Semen ga Karerukurai Manzoku Saserareru
       kana?
@@ -74,4 +74,12 @@ works:
     date: '2026-11-28'
     code: 700898
     url: /works/700898/
+  - title: Otsukare Hitozuma no Tame no Futonari ni Yoru Biyaku Oil Massage | Aphrodisiac
+      Oil Massage by a Futanari for Tired Married Women
+    author: shrimp-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709113
+    url: /works/709113/
 ---

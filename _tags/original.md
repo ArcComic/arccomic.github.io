@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1906
+work_count: 1909
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -919,7 +919,7 @@ works:
       and I
     author: nihito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414005.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-29'
     code: 414005
     url: /works/414005/
@@ -3768,6 +3768,14 @@ works:
     date: '2026-09-24'
     code: 574409
     url: /works/574409/
+  - title: Gachikoi Fuuzoku 2.5 -Papa-katsu Joshi ni Jakusha Dansei Chinpo o Ijimerareru
+      Hanashi- | Falling in Love at the Brothel 2.5
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574610.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 574610
+    url: /works/574610/
   - title: Kimottama Kaa-chan to Kenka Bakari no Neet no Ore ga Kaa-san ni Nakadashi
       shite kara Nakayoku natta Hanashi - A story about How I, A NEET Who Always Fought
       with My Gutsy Mother,
@@ -3891,7 +3899,7 @@ works:
       in Her 30s
     author: sakai-hamachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 580199
     url: /works/580199/
@@ -4965,7 +4973,7 @@ works:
       Hanashi- | Real Love Brothel ~Have A Hooker Comfort Your Dick~ 2
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615168.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 615168
     url: /works/615168/
@@ -6311,7 +6319,7 @@ works:
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 642403
     url: /works/642403/
@@ -9010,7 +9018,7 @@ works:
   - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-29'
     code: 668035
     url: /works/668035/
@@ -14221,18 +14229,33 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
   - title: Tsuyo Tsuyo Mahou Shoujo ga Rettou Zamen Kaijin ni Uchigawa kara Shinshoku
       sarete Buzama Kuso Zako Sentouin ni Saserareru Hanashi
     author: kyouan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709093.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-29'
     code: 709093
     url: /works/709093/
+  - title: Otsukare Hitozuma no Tame no Futonari ni Yoru Biyaku Oil Massage | Aphrodisiac
+      Oil Massage by a Futanari for Tired Married Women
+    author: shrimp-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709113
+    url: /works/709113/
   - title: Chieri-san wa Makerarenai! Soushuuhen Shinki Kakioroshi
     author: jigoku-no-nyanko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709114.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 709114
     url: /works/709114/
@@ -14240,7 +14263,7 @@ works:
       Girl
     author: skylader
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709181.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-29'
     code: 709181
     url: /works/709181/
@@ -14250,7 +14273,7 @@ works:
       Kiss, Found Her Panties Were Soaking Wet, So I Had Sex with Her and Got Her Pregnant
     author: mitsurugi-aoi-noto-kurumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709238.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-29'
     code: 709238
     url: /works/709238/

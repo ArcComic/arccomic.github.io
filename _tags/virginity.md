@@ -352,7 +352,7 @@ works:
       and I
     author: nihito
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414005.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-29'
     code: 414005
     url: /works/414005/
@@ -418,7 +418,7 @@ works:
   - title: Shotakun ga Gyaru wo Shitta hi | The Day Shotakun Knew the Gal
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428764.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-29'
     code: 428764
     url: /works/428764/
@@ -1514,7 +1514,7 @@ works:
   - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-29'
     code: 668035
     url: /works/668035/

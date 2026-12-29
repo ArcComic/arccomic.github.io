@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shemale"
-work_count: 15
+work_count: 16
 works:
   - title: Pirin The Prostitute
     author: arukaniko
@@ -113,4 +113,12 @@ works:
     date: '2026-12-26'
     code: 709076
     url: /works/709076/
+  - title: Otsukare Hitozuma no Tame no Futonari ni Yoru Biyaku Oil Massage | Aphrodisiac
+      Oil Massage by a Futanari for Tired Married Women
+    author: shrimp-cake
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709113
+    url: /works/709113/
 ---

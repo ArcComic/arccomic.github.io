@@ -5,13 +5,13 @@ work_count: 3
 works:
   - title: Gucchan Senpai Gaman Dekimasen! | Gucchan-Senpai, I Can't Hold it Anymore!!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/308545.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 308545
     url: /works/308545/
   - title: Shotakun ga Gyaru wo Shitta hi | The Day Shotakun Knew the Gal
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428764.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-29'
     code: 428764
     url: /works/428764/

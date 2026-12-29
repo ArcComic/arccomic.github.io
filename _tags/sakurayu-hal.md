@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sakurayu hal"
-work_count: 4
+work_count: 5
 works:
   - title: Hahaoya de Irarenaku Natta Watashi. | Why I Could No Longer Be A Mother
     author: sakurayu-hal
@@ -33,4 +33,11 @@ works:
     date: '2026-10-26'
     code: 690244
     url: /works/690244/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
 ---

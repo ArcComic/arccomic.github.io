@@ -1,8 +1,15 @@
 ---
 layout: artist
 artist_name: "kondo-yume"
-work_count: 5
+work_count: 6
 works:
+  - title: Gachikoi Fuuzoku 2.5 -Papa-katsu Joshi ni Jakusha Dansei Chinpo o Ijimerareru
+      Hanashi- | Falling in Love at the Brothel 2.5
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574610.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 574610
+    url: /works/574610/
   - title: Gachikoi Fuuzoku -Shoufu-san ni Doutei Chinpo o Kitaete Morau Hanashi- |
       Real Love Brothel ~Have A Hooker Train Your Virgin Dick~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615167.jpg
@@ -13,7 +20,7 @@ works:
   - title: Gashi-koi Fuuzoku 2 -Shoufu-san ni Shirouto Doutei Chinpo wo Nagametemorau
       Hanashi- | Real Love Brothel ~Have A Hooker Comfort Your Dick~ 2
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615168.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 615168
     url: /works/615168/
@@ -27,7 +34,7 @@ works:
     url: /works/668031/
   - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-29'
     code: 668035
     url: /works/668035/

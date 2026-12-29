@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 635
+work_count: 636
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -634,7 +634,7 @@ works:
   - title: Shotakun ga Gyaru wo Shitta hi | The Day Shotakun Knew the Gal
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428764.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-29'
     code: 428764
     url: /works/428764/
@@ -2158,7 +2158,7 @@ works:
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-29'
     code: 642403
     url: /works/642403/
@@ -4712,6 +4712,13 @@ works:
     date: '2026-12-26'
     code: 709076
     url: /works/709076/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
   - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
       datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
     author: shiwasu-no-okina
@@ -4731,7 +4738,7 @@ works:
       Girl
     author: skylader
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709181.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-29'
     code: 709181
     url: /works/709181/

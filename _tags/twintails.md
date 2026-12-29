@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "twintails"
-work_count: 226
+work_count: 227
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -1660,6 +1660,13 @@ works:
     date: '2026-12-25'
     code: 708817
     url: /works/708817/
+  - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
+    author: sakurayu-hal
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709090
+    url: /works/709090/
   - title: COMIC BAVEL 2027-02
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709107.jpg
@@ -1673,7 +1680,7 @@ works:
       Kiss, Found Her Panties Were Soaking Wet, So I Had Sex with Her and Got Her Pregnant
     author: mitsurugi-aoi-noto-kurumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709238.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-29'
     code: 709238
     url: /works/709238/
