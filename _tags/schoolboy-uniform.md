@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolboy uniform"
-work_count: 211
+work_count: 212
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1560,6 +1560,14 @@ works:
     date: '2026-12-26'
     code: 709107
     url: /works/709107/
+  - title: Jimi na Ano Ko ni Tada Osowaretai | I Just Want to Be Attacked by That Plain
+      Girl
+    author: skylader
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709181.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709181
+    url: /works/709181/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

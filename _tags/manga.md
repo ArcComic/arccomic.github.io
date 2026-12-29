@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 616
+work_count: 617
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1014,6 +1014,13 @@ works:
     date: '2026-12-05'
     code: 428027
     url: /works/428027/
+  - title: Shotakun ga Gyaru wo Shitta hi | The Day Shotakun Knew the Gal
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428764.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 428764
+    url: /works/428764/
   - title: GalCli! GALS Clinic Ch. 3 -Super Doctor Kei-
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429236.jpg

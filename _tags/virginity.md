@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 257
+work_count: 259
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -407,6 +407,13 @@ works:
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
+  - title: Shotakun ga Gyaru wo Shitta hi | The Day Shotakun Knew the Gal
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428764.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 428764
+    url: /works/428764/
   - title: Joukou Philosophy | The Philosophy of Intimacy
     author: tamabi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429514.jpg
@@ -1496,6 +1503,13 @@ works:
     date: '2026-12-04'
     code: 665919
     url: /works/665919/
+  - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 668035
+    url: /works/668035/
   - title: Drip Coffee→From♡You |
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/670438.jpg

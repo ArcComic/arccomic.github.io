@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "beauty mark"
-work_count: 341
+work_count: 343
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1764,6 +1764,13 @@ works:
     date: '2026-09-24'
     code: 667990
     url: /works/667990/
+  - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 668035
+    url: /works/668035/
   - title: Black Kigyou No Kamin Shitsu Ga Yari Beya Ni Natteta Hanashi
     author: oshima-aki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668297.jpg
@@ -2533,4 +2540,12 @@ works:
     date: '2026-12-29'
     code: 709114
     url: /works/709114/
+  - title: Jimi na Ano Ko ni Tada Osowaretai | I Just Want to Be Attacked by That Plain
+      Girl
+    author: skylader
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709181.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709181
+    url: /works/709181/
 ---

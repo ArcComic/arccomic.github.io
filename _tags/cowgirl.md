@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cowgirl"
-work_count: 37
+work_count: 38
 works:
   - title: Homestay-chu no Doitsu Musume ga Issho ni Furo ni Haitte Kuru Wake | The
       Reason Why a German Girl Takes a Bath Together With Me on Her Homestay
@@ -137,6 +137,13 @@ works:
     date: '2026-12-26'
     code: 668031
     url: /works/668031/
+  - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 668035
+    url: /works/668035/
   - title: The Secret Activity of My Boyish Childhood Friend from the Track Team
     author: harufumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669867.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bondage"
-work_count: 169
+work_count: 170
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -734,6 +734,13 @@ works:
     date: '2026-07-17'
     code: 664937
     url: /works/664937/
+  - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 668035
+    url: /works/668035/
   - title: Namaiki na Kizoku Reijou ni Chijoku no Biyaku Tsurizeme o
     author: mochiji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671813.jpg

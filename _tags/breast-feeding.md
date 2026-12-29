@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 178
+work_count: 179
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -93,6 +93,13 @@ works:
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
+  - title: Shotakun ga Gyaru wo Shitta hi | The Day Shotakun Knew the Gal
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428764.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 428764
+    url: /works/428764/
   - title: Tonari no Ayane-san Desaki Battari Hen
     author: herio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432356.jpg

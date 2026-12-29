@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "painted nails"
-work_count: 83
+work_count: 84
 works:
   - title: Rakki Taishyaku
     author: fushoku
@@ -337,6 +337,13 @@ works:
     date: '2026-10-29'
     code: 662715
     url: /works/662715/
+  - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 668035
+    url: /works/668035/
   - title: My GF (ghost friend) caught me jerking off and now she's bouncing on it CRAZY
       STYLE
     author: ricegnat

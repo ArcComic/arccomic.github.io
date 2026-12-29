@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kondo yume"
-work_count: 4
+work_count: 5
 works:
   - title: Gachikoi Fuuzoku -Shoufu-san ni Doutei Chinpo o Kitaete Morau Hanashi- |
       Real Love Brothel ~Have A Hooker Train Your Virgin Dick~
@@ -28,6 +28,13 @@ works:
     date: '2026-12-26'
     code: 668031
     url: /works/668031/
+  - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 668035
+    url: /works/668035/
   - title: Gachi Koi Fuuzoku 3 -Shoufu-san ni Mazo-chinpo o Shitsukete Morau Hanashi-
       | The Story of My Prostitute-chan Being Trained as a Masochistic Cockrider 3
     author: kondo-yume

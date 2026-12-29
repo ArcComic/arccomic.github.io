@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 350
+work_count: 351
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -270,6 +270,13 @@ works:
     date: '2026-04-27'
     code: 416883
     url: /works/416883/
+  - title: Shotakun ga Gyaru wo Shitta hi | The Day Shotakun Knew the Gal
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428764.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 428764
+    url: /works/428764/
   - title: Mama ni Seishi Ippai Choudai, Zenpen-Chuuhen
     author: yamamoto-yoshifumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429195.jpg

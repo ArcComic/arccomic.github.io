@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1074
+work_count: 1076
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -3735,6 +3735,13 @@ works:
     date: '2026-12-26'
     code: 668031
     url: /works/668031/
+  - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 668035
+    url: /works/668035/
   - title: Rockydou (Akane), Pride no Takai Onna Joushi ga Kouhai Otoko ni Wakara sareru
       Hanashi
     author: akane
@@ -7892,6 +7899,14 @@ works:
     date: '2026-12-26'
     code: 709129
     url: /works/709129/
+  - title: Jimi na Ano Ko ni Tada Osowaretai | I Just Want to Be Attacked by That Plain
+      Girl
+    author: skylader
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709181.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709181
+    url: /works/709181/
   - title: Motto Mite
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709231.jpg

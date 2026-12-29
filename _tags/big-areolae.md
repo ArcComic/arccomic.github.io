@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big areolae"
-work_count: 225
+work_count: 226
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1729,4 +1729,12 @@ works:
     date: '2026-12-25'
     code: 708818
     url: /works/708818/
+  - title: Jimi na Ano Ko ni Tada Osowaretai | I Just Want to Be Attacked by That Plain
+      Girl
+    author: skylader
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709181.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709181
+    url: /works/709181/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "leg lock"
-work_count: 185
+work_count: 186
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -168,6 +168,13 @@ works:
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
+  - title: Shotakun ga Gyaru wo Shitta hi | The Day Shotakun Knew the Gal
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428764.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 428764
+    url: /works/428764/
   - title: Mama ni Seishi Ippai Choudai, Zenpen-Chuuhen
     author: yamamoto-yoshifumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429195.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 261
+work_count: 263
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -742,6 +742,13 @@ works:
     date: '2026-09-07'
     code: 667857
     url: /works/667857/
+  - title: The Emperor's Guide - The Cool Court Lady's First Time and Childmaking Instruction
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668035.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 668035
+    url: /works/668035/
   - title: Netorare Pandemic Part 1
     author: edo-shigezu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/669846.jpg
@@ -1968,4 +1975,12 @@ works:
     date: '2026-12-29'
     code: 709114
     url: /works/709114/
+  - title: Jimi na Ano Ko ni Tada Osowaretai | I Just Want to Be Attacked by That Plain
+      Girl
+    author: skylader
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709181.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709181
+    url: /works/709181/
 ---
