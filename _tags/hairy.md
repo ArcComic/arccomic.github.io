@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 601
+work_count: 602
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -4437,6 +4437,13 @@ works:
     date: '2026-12-29'
     code: 709181
     url: /works/709181/
+  - title: Haze Moon Extra Size
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709230.jpg
+    rating: 4.7
+    date: '2026-12-29'
+    code: 709230
+    url: /works/709230/
   - title: Motto Mite
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709231.jpg

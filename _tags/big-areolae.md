@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big areolae"
-work_count: 226
+work_count: 227
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1737,4 +1737,11 @@ works:
     date: '2026-12-29'
     code: 709181
     url: /works/709181/
+  - title: Haze Moon Extra Size
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709230.jpg
+    rating: 4.7
+    date: '2026-12-29'
+    code: 709230
+    url: /works/709230/
 ---

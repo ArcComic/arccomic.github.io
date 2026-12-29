@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "machine translation"
-work_count: 59
+work_count: 60
 works:
   - title: My part-time coworker ran away from home and came to work here, but she was
       too sexy...
@@ -25,6 +25,13 @@ works:
     date: '2026-11-11'
     code: 640053
     url: /works/640053/
+  - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 642403
+    url: /works/642403/
   - title: Mujikaku na Osananajimi to Kyoumi Honi de Yatte Mitara | What Happens When
       You Sleep With Your Oblivious Childhood Friend Just Out of Curiosity Part 1
     author: gen

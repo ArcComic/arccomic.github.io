@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 572
+work_count: 573
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -501,6 +501,14 @@ works:
     date: '2026-11-23'
     code: 414004
     url: /works/414004/
+  - title: Boku to Tonari no Shojo Onee-san (29) | The Virgin Onee-San (29) From Next-Door
+      and I
+    author: nihito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414005.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 414005
+    url: /works/414005/
   - title: Hito o Dame ni Suru Choi Busu ~Kao 40-ten, Karada 120-ten no Kanojo~
     author: special-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414892.jpg

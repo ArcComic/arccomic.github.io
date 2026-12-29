@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "leg lock"
-work_count: 186
+work_count: 187
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -144,6 +144,14 @@ works:
     date: '2026-11-08'
     code: 397141
     url: /works/397141/
+  - title: Boku to Tonari no Shojo Onee-san (29) | The Virgin Onee-San (29) From Next-Door
+      and I
+    author: nihito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414005.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 414005
+    url: /works/414005/
   - title: Kanojo to no Kekkon Houkoku ni Kiseishita noni Gimai to Yarimakuri no Suujitsukan
       ga Hajimatteshimatta | I visited my in-laws to announce my marriage and ended
       up fucking my girlfriend's little sister silly!

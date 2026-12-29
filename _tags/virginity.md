@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "virginity"
-work_count: 259
+work_count: 260
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -348,6 +348,14 @@ works:
     date: '2026-11-23'
     code: 414004
     url: /works/414004/
+  - title: Boku to Tonari no Shojo Onee-san (29) | The Virgin Onee-San (29) From Next-Door
+      and I
+    author: nihito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414005.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 414005
+    url: /works/414005/
   - title: Natsu Asobi | Summer Play
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/416852.jpg

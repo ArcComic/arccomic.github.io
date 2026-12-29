@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal intercourse"
-work_count: 163
+work_count: 164
 works:
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
@@ -317,6 +317,13 @@ works:
     date: '2026-10-02'
     code: 641858
     url: /works/641858/
+  - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 642403
+    url: /works/642403/
   - title: Akogare no Hito wa Mou Owari! 3
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642586.jpg

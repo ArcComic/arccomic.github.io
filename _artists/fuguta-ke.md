@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "fuguta-ke"
-work_count: 11
+work_count: 12
 works:
   - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | The Story About
       Masturbating Together With the Friend Who Sits Next to Me
@@ -22,6 +22,12 @@ works:
     date: '2026-09-08'
     code: 616896
     url: /works/616896/
+  - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 642403
+    url: /works/642403/
   - title: We'll Start Dating Someday Chapter 1
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649197.jpg
     rating: 4.9

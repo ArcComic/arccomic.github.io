@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 469
+work_count: 471
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1510,6 +1510,13 @@ works:
     date: '2026-11-12'
     code: 641484
     url: /works/641484/
+  - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 642403
+    url: /works/642403/
   - title: Akogare no Hito wa Mou Owari! 3
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642586.jpg
@@ -3512,4 +3519,11 @@ works:
     date: '2026-12-26'
     code: 708984
     url: /works/708984/
+  - title: Haze Moon Extra Size
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709230.jpg
+    rating: 4.7
+    date: '2026-12-29'
+    code: 709230
+    url: /works/709230/
 ---

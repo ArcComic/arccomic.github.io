@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big ass"
-work_count: 543
+work_count: 544
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -4054,6 +4054,13 @@ works:
     date: '2026-12-29'
     code: 709181
     url: /works/709181/
+  - title: Haze Moon Extra Size
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709230.jpg
+    rating: 4.7
+    date: '2026-12-29'
+    code: 709230
+    url: /works/709230/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

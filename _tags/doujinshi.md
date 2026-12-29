@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2386
+work_count: 2389
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1577,6 +1577,14 @@ works:
     date: '2026-11-23'
     code: 414004
     url: /works/414004/
+  - title: Boku to Tonari no Shojo Onee-san (29) | The Virgin Onee-San (29) From Next-Door
+      and I
+    author: nihito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414005.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 414005
+    url: /works/414005/
   - title: sequence irekaeru futari no karada
     author: iwashita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414040.jpg
@@ -7984,6 +7992,13 @@ works:
     date: '2026-10-07'
     code: 642394
     url: /works/642394/
+  - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 642403
+    url: /works/642403/
   - title: Phaethon no Kinsaku AV Satsuei | Phaethons' Cash Grab AV Shoot
     author: sukoyakagumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642563.jpg
@@ -17668,6 +17683,13 @@ works:
     date: '2026-12-29'
     code: 709181
     url: /works/709181/
+  - title: Haze Moon Extra Size
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709230.jpg
+    rating: 4.7
+    date: '2026-12-29'
+    code: 709230
+    url: /works/709230/
   - title: Motto Mite
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709231.jpg

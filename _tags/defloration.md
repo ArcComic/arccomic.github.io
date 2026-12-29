@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defloration"
-work_count: 387
+work_count: 388
 works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
@@ -398,6 +398,14 @@ works:
     date: '2026-03-05'
     code: 409929
     url: /works/409929/
+  - title: Boku to Tonari no Shojo Onee-san (29) | The Virgin Onee-San (29) From Next-Door
+      and I
+    author: nihito
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414005.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 414005
+    url: /works/414005/
   - title: sequence irekaeru futari no karada
     author: iwashita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/414040.jpg

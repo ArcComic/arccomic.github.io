@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multiple orgasms"
-work_count: 211
+work_count: 212
 works:
   - title: Rako Slip!
     author: bujidearu
@@ -1587,4 +1587,11 @@ works:
     date: '2026-12-26'
     code: 708868
     url: /works/708868/
+  - title: Haze Moon Extra Size
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709230.jpg
+    rating: 4.7
+    date: '2026-12-29'
+    code: 709230
+    url: /works/709230/
 ---
