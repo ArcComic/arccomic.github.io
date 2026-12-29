@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1899
+work_count: 1901
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -3879,6 +3879,14 @@ works:
     date: '2026-11-25'
     code: 579609
     url: /works/579609/
+  - title: Tonari no Wakaba-san | Wakaba-san Next Door — The Ridiculously Stacked OL
+      in Her 30s
+    author: sakai-hamachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 580199
+    url: /works/580199/
   - title: Jibun ni dake Atari ga Tsuyoi Seito ni Saiminjutsu o Kaketa Hanashi | A story
       of how I hypnotized a student who was only mean to me.
     author: akahito
@@ -14191,6 +14199,14 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: Tsuyo Tsuyo Mahou Shoujo ga Rettou Zamen Kaijin ni Uchigawa kara Shinshoku
+      sarete Buzama Kuso Zako Sentouin ni Saserareru Hanashi
+    author: kyouan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709093.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709093
+    url: /works/709093/
   - title: Senpai no Musume ni Kokuhaku Sarete Kiss de Torotoro ni Shitara Pants ga
       Shikkari Nureteta node Nama Hame Shitara Haramasechatta Ohanashi | The Story of
       How My Senpai's Daughter Confessed Her Feelings to Me, I Made Her Melt with a

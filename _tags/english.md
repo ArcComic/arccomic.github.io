@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2907
+work_count: 2909
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -6836,6 +6836,14 @@ works:
     date: '2026-09-25'
     code: 580081
     url: /works/580081/
+  - title: Tonari no Wakaba-san | Wakaba-san Next Door — The Ridiculously Stacked OL
+      in Her 30s
+    author: sakai-hamachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 580199
+    url: /works/580199/
   - title: Jibun ni dake Atari ga Tsuyoi Seito ni Saiminjutsu o Kaketa Hanashi | A story
       of how I hypnotized a student who was only mean to me.
     author: akahito
@@ -21373,6 +21381,14 @@ works:
     date: '2026-12-26'
     code: 709076
     url: /works/709076/
+  - title: Tsuyo Tsuyo Mahou Shoujo ga Rettou Zamen Kaijin ni Uchigawa kara Shinshoku
+      sarete Buzama Kuso Zako Sentouin ni Saserareru Hanashi
+    author: kyouan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709093.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709093
+    url: /works/709093/
   - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
       datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
     author: shiwasu-no-okina

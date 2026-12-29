@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nipple stimulation"
-work_count: 313
+work_count: 314
 works:
   - title: bust top secret
     author: plum
@@ -317,6 +317,14 @@ works:
     date: '2026-04-21'
     code: 579493
     url: /works/579493/
+  - title: Tonari no Wakaba-san | Wakaba-san Next Door — The Ridiculously Stacked OL
+      in Her 30s
+    author: sakai-hamachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 580199
+    url: /works/580199/
   - title: Chorozako Kanojo no Aina-chan -Mucchiri Gal to Ichalove H suru Hanashi-
     author: tokyo-gunjo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580427.jpg

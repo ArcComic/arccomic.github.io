@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1072
+work_count: 1073
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7863,6 +7863,14 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: Tsuyo Tsuyo Mahou Shoujo ga Rettou Zamen Kaijin ni Uchigawa kara Shinshoku
+      sarete Buzama Kuso Zako Sentouin ni Saserareru Hanashi
+    author: kyouan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709093.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709093
+    url: /works/709093/
   - title: COMIC BAVEL 2027-02
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709107.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 713
+work_count: 714
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -1655,6 +1655,14 @@ works:
     date: '2026-09-25'
     code: 580081
     url: /works/580081/
+  - title: Tonari no Wakaba-san | Wakaba-san Next Door — The Ridiculously Stacked OL
+      in Her 30s
+    author: sakai-hamachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 580199
+    url: /works/580199/
   - title: She's My Oneechan, but She's Just Pampering Me a Bit, so It's Okay 2
     author: maruta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580465.jpg

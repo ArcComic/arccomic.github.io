@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 596
+work_count: 598
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -1502,6 +1502,14 @@ works:
     date: '2026-09-11'
     code: 577454
     url: /works/577454/
+  - title: Tonari no Wakaba-san | Wakaba-san Next Door — The Ridiculously Stacked OL
+      in Her 30s
+    author: sakai-hamachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 580199
+    url: /works/580199/
   - title: Namima no Pōtorēto | Portrait of a Wave
     author: torii-yoshitsuna
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580379.jpg
@@ -4392,6 +4400,14 @@ works:
     date: '2026-12-26'
     code: 708981
     url: /works/708981/
+  - title: Tsuyo Tsuyo Mahou Shoujo ga Rettou Zamen Kaijin ni Uchigawa kara Shinshoku
+      sarete Buzama Kuso Zako Sentouin ni Saserareru Hanashi
+    author: kyouan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709093.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709093
+    url: /works/709093/
   - title: COMIC BAVEL 2027-02
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709107.jpg

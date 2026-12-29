@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "closed eyes"
-work_count: 15
+work_count: 16
 works:
   - title: Sokukan Delivery
     author: ice
@@ -45,6 +45,14 @@ works:
     date: '2026-11-25'
     code: 558742
     url: /works/558742/
+  - title: Tonari no Wakaba-san | Wakaba-san Next Door — The Ridiculously Stacked OL
+      in Her 30s
+    author: sakai-hamachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 580199
+    url: /works/580199/
   - title: DeliHeal Yondara Kinjo no Oku-san datta Ken Nitsuite | When I Called For
       Delivery Heath My Neighbor's Wife Showed Up
     author: unagimaru

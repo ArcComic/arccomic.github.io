@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "thick eyebrows"
-work_count: 22
+work_count: 23
 works:
   - title: Osananajimi wa Owari｜End of a Childhood Friendship
     author: henkuma
@@ -17,6 +17,14 @@ works:
     date: '2026-04-23'
     code: 576398
     url: /works/576398/
+  - title: Tonari no Wakaba-san | Wakaba-san Next Door — The Ridiculously Stacked OL
+      in Her 30s
+    author: sakai-hamachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 580199
+    url: /works/580199/
   - title: Sensei ga Sotsugyou Sasete Ageru | Sensei Will Help You Graduate Virginity
     author: himegoto-jukujo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/595955.jpg

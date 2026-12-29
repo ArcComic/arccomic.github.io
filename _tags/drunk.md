@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "drunk"
-work_count: 86
+work_count: 87
 works:
   - title: Birthday
     author: hashiba-yachi
@@ -265,6 +265,14 @@ works:
     date: '2026-09-06'
     code: 567355
     url: /works/567355/
+  - title: Tonari no Wakaba-san | Wakaba-san Next Door — The Ridiculously Stacked OL
+      in Her 30s
+    author: sakai-hamachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580199.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 580199
+    url: /works/580199/
   - title: Kaisha no Madonna to Lucky de Yareta Hanashi | How I Got Lucky and Banged
       the Company's Madonna
     author: amatani-haruka
