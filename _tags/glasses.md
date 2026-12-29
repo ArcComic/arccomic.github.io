@@ -1255,7 +1255,7 @@ works:
   - title: She's My Oneechan, but She's Just Pampering Me a Bit, so It's Okay 2
     author: maruta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580465.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-26'
     code: 580465
     url: /works/580465/
@@ -3378,7 +3378,7 @@ works:
   - title: COMIC BAVEL 2027-02
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709107.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 709107
     url: /works/709107/

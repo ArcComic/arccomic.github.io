@@ -632,7 +632,7 @@ works:
   - title: Mash to Shitekita Kakushigoto | Secret Activities With Mash
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/312738.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-26'
     code: 312738
     url: /works/312738/
@@ -3767,7 +3767,7 @@ works:
       a Karaoke Box
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566906.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 566906
     url: /works/566906/
@@ -4033,7 +4033,7 @@ works:
   - title: She's My Oneechan, but She's Just Pampering Me a Bit, so It's Okay 2
     author: maruta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580465.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-26'
     code: 580465
     url: /works/580465/
@@ -4116,7 +4116,7 @@ works:
       Work
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584388.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 584388
     url: /works/584388/
@@ -7111,7 +7111,7 @@ works:
   - title: Akuma demo Otomodachi
     author: neko-no-youchuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/654772.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-26'
     code: 654772
     url: /works/654772/
@@ -8049,7 +8049,7 @@ works:
       Extraction
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668031.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 668031
     url: /works/668031/
@@ -12119,7 +12119,7 @@ works:
   - title: Lysithea to Inbi na Madousho
     author: yuuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708887.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-26'
     code: 708887
     url: /works/708887/
@@ -12135,7 +12135,7 @@ works:
   - title: Hitozuma Sokuochi! Hitozuma Senyou DeliHeal App 2
     author: big-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708963.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-26'
     code: 708963
     url: /works/708963/
@@ -12151,14 +12151,14 @@ works:
       datte Shitteru no wa Ore dake?! Sono 3
     author: shiwasu-no-okina
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708981.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-26'
     code: 708981
     url: /works/708981/
   - title: Stoic Gekkan! | The Abstinence Month!
     author: tadekawa-tadd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708982.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-26'
     code: 708982
     url: /works/708982/
@@ -12173,7 +12173,7 @@ works:
   - title: Butai no Uragawa 3 BEHIND THE STAGE
     author: gsus
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709024.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 709024
     url: /works/709024/
@@ -12181,14 +12181,14 @@ works:
       datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
     author: shiwasu-no-okina
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709094.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-26'
     code: 709094
     url: /works/709094/
   - title: Motto Mite
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709231.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-26'
     code: 709231
     url: /works/709231/

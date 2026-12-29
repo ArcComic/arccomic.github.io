@@ -2653,7 +2653,7 @@ works:
   - title: Akuma demo Otomodachi
     author: neko-no-youchuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/654772.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-26'
     code: 654772
     url: /works/654772/
@@ -3731,7 +3731,7 @@ works:
       Extraction
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668031.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 668031
     url: /works/668031/
@@ -5937,7 +5937,7 @@ works:
   - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-26'
     code: 686208
     url: /works/686208/
@@ -7820,7 +7820,7 @@ works:
   - title: Hitozuma Sokuochi! Hitozuma Senyou DeliHeal App 2
     author: big-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708963.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-26'
     code: 708963
     url: /works/708963/
@@ -7836,7 +7836,7 @@ works:
       datte Shitteru no wa Ore dake?! Sono 3
     author: shiwasu-no-okina
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708981.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-26'
     code: 708981
     url: /works/708981/
@@ -7844,7 +7844,7 @@ works:
       girlfriend has become the badminton club advisor's live onahole
     author: nog
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708987.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-26'
     code: 708987
     url: /works/708987/
@@ -7859,21 +7859,21 @@ works:
   - title: COMIC BAVEL 2027-02
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709107.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 709107
     url: /works/709107/
   - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
     author: kojiraen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-26'
     code: 709129
     url: /works/709129/
   - title: Motto Mite
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709231.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-26'
     code: 709231
     url: /works/709231/

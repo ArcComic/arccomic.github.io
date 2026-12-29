@@ -4403,7 +4403,7 @@ works:
   - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-26'
     code: 686208
     url: /works/686208/
@@ -5307,7 +5307,7 @@ works:
       girlfriend has become the badminton club advisor's live onahole
     author: nog
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708987.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-26'
     code: 708987
     url: /works/708987/
@@ -5322,14 +5322,14 @@ works:
   - title: Butai no Uragawa 3 BEHIND THE STAGE
     author: gsus
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709024.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 709024
     url: /works/709024/
   - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
     author: kojiraen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-26'
     code: 709129
     url: /works/709129/

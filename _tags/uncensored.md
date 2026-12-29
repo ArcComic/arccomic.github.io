@@ -494,7 +494,7 @@ works:
   - title: She's My Oneechan, but She's Just Pampering Me a Bit, so It's Okay 2
     author: maruta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580465.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-26'
     code: 580465
     url: /works/580465/
@@ -509,7 +509,7 @@ works:
       Work
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584388.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 584388
     url: /works/584388/
@@ -1581,7 +1581,7 @@ works:
   - title: Hitozuma Sokuochi! Hitozuma Senyou DeliHeal App 2
     author: big-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708963.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-26'
     code: 708963
     url: /works/708963/
@@ -1589,7 +1589,7 @@ works:
       datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
     author: shiwasu-no-okina
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709094.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-26'
     code: 709094
     url: /works/709094/

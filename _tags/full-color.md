@@ -3067,7 +3067,7 @@ works:
   - title: Hitozuma Sokuochi! Hitozuma Senyou DeliHeal App 2
     author: big-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708963.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-26'
     code: 708963
     url: /works/708963/
@@ -3082,14 +3082,14 @@ works:
   - title: Butai no Uragawa 3 BEHIND THE STAGE
     author: gsus
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709024.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 709024
     url: /works/709024/
   - title: 3-nen H-gumi Pichiteka Sensei
     author: kuroishi-ringo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709076.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-26'
     code: 709076
     url: /works/709076/

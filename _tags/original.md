@@ -3904,7 +3904,7 @@ works:
   - title: She's My Oneechan, but She's Just Pampering Me a Bit, so It's Okay 2
     author: maruta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/580465.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-26'
     code: 580465
     url: /works/580465/
@@ -4001,7 +4001,7 @@ works:
       Work
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584388.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 584388
     url: /works/584388/
@@ -8972,7 +8972,7 @@ works:
       Extraction
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668031.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 668031
     url: /works/668031/
@@ -11815,7 +11815,7 @@ works:
   - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-26'
     code: 686208
     url: /works/686208/
@@ -14156,7 +14156,7 @@ works:
   - title: Stoic Gekkan! | The Abstinence Month!
     author: tadekawa-tadd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708982.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-26'
     code: 708982
     url: /works/708982/
@@ -14171,7 +14171,7 @@ works:
       girlfriend has become the badminton club advisor's live onahole
     author: nog
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708987.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-26'
     code: 708987
     url: /works/708987/

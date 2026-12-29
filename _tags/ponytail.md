@@ -2480,21 +2480,21 @@ works:
   - title: 3-nen H-gumi Pichiteka Sensei
     author: kuroishi-ringo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709076.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-26'
     code: 709076
     url: /works/709076/
   - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
     author: kojiraen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-26'
     code: 709129
     url: /works/709129/
   - title: Motto Mite
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709231.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-26'
     code: 709231
     url: /works/709231/

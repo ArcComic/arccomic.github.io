@@ -6,7 +6,7 @@ works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/107828.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-26'
     code: 107828
     url: /works/107828/
@@ -157,7 +157,7 @@ works:
   - title: Mash to Shitekita Kakushigoto | Secret Activities With Mash
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/312738.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-26'
     code: 312738
     url: /works/312738/
@@ -1173,7 +1173,7 @@ works:
       a Karaoke Box
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566906.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 566906
     url: /works/566906/
@@ -3022,7 +3022,7 @@ works:
       Extraction
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668031.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 668031
     url: /works/668031/
@@ -3729,7 +3729,7 @@ works:
   - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-26'
     code: 686208
     url: /works/686208/
@@ -5093,7 +5093,7 @@ works:
       datte Shitteru no wa Ore dake?! Sono 3
     author: shiwasu-no-okina
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708981.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-26'
     code: 708981
     url: /works/708981/
@@ -5101,7 +5101,7 @@ works:
       datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
     author: shiwasu-no-okina
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709094.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-26'
     code: 709094
     url: /works/709094/

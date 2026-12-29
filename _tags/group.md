@@ -951,7 +951,7 @@ works:
       a Karaoke Box
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566906.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 566906
     url: /works/566906/
@@ -2749,7 +2749,7 @@ works:
   - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-26'
     code: 686208
     url: /works/686208/
@@ -3468,7 +3468,7 @@ works:
   - title: Hitozuma Sokuochi! Hitozuma Senyou DeliHeal App 2
     author: big-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708963.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-26'
     code: 708963
     url: /works/708963/
@@ -3484,7 +3484,7 @@ works:
       datte Shitteru no wa Ore dake?! Sono 3
     author: shiwasu-no-okina
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708981.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-26'
     code: 708981
     url: /works/708981/
@@ -3498,14 +3498,14 @@ works:
   - title: Butai no Uragawa 3 BEHIND THE STAGE
     author: gsus
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709024.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 709024
     url: /works/709024/
   - title: COMIC BAVEL 2027-02
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709107.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 709107
     url: /works/709107/

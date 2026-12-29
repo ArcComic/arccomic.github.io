@@ -13,7 +13,7 @@ works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/107828.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-26'
     code: 107828
     url: /works/107828/
@@ -838,7 +838,7 @@ works:
       a Karaoke Box
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566906.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 566906
     url: /works/566906/
@@ -911,7 +911,7 @@ works:
       Work
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584388.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 584388
     url: /works/584388/
@@ -3091,7 +3091,7 @@ works:
   - title: COMIC BAVEL 2027-02
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709107.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 709107
     url: /works/709107/

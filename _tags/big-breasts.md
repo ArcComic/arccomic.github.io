@@ -27,7 +27,7 @@ works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/107828.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-26'
     code: 107828
     url: /works/107828/
@@ -587,7 +587,7 @@ works:
   - title: Mash to Shitekita Kakushigoto | Secret Activities With Mash
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/312738.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-26'
     code: 312738
     url: /works/312738/
@@ -4057,7 +4057,7 @@ works:
       a Karaoke Box
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/566906.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 566906
     url: /works/566906/
@@ -4462,7 +4462,7 @@ works:
       Work
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584388.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 584388
     url: /works/584388/
@@ -9449,7 +9449,7 @@ works:
       Extraction
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/668031.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 668031
     url: /works/668031/
@@ -12159,7 +12159,7 @@ works:
   - title: Minna ga Dare kato Tsukiaeru Made no Hanashi
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/686208.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-26'
     code: 686208
     url: /works/686208/
@@ -14974,7 +14974,7 @@ works:
       datte Shitteru no wa Ore dake?! Sono 3
     author: shiwasu-no-okina
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708981.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2026-12-26'
     code: 708981
     url: /works/708981/
@@ -14989,7 +14989,7 @@ works:
       girlfriend has become the badminton club advisor's live onahole
     author: nog
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708987.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-26'
     code: 708987
     url: /works/708987/
@@ -15004,14 +15004,14 @@ works:
   - title: Butai no Uragawa 3 BEHIND THE STAGE
     author: gsus
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709024.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 709024
     url: /works/709024/
   - title: 3-nen H-gumi Pichiteka Sensei
     author: kuroishi-ringo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709076.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-26'
     code: 709076
     url: /works/709076/
@@ -15019,21 +15019,21 @@ works:
       datte Shitteru no wa Ore dake?! | One Dick to Rule Them All
     author: shiwasu-no-okina
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709094.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-26'
     code: 709094
     url: /works/709094/
   - title: COMIC BAVEL 2027-02
     author: alp
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709107.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-26'
     code: 709107
     url: /works/709107/
   - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
     author: kojiraen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-26'
     code: 709129
     url: /works/709129/
