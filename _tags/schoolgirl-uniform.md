@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 636
+work_count: 637
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2155,6 +2155,13 @@ works:
     date: '2026-10-02'
     code: 641858
     url: /works/641858/
+  - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642402.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 642402
+    url: /works/642402/
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "crying"
-work_count: 53
+work_count: 54
 works:
   - title: Inbi na Doukutsu no Sono Oku de 1 | Inside the Cave of Obscenity 2022-06
       Vol.1
@@ -397,4 +397,12 @@ works:
     date: '2026-12-17'
     code: 706043
     url: /works/706043/
+  - title: Tsundere-chan - What happens when you go all-out on the H scenes usually
+      skipped in wholesome rom-com manga
+    author: yakitomato
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709131.jpg
+    rating: 4.7
+    date: '2026-12-29'
+    code: 709131
+    url: /works/709131/
 ---

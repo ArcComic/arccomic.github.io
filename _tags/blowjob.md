@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1243
+work_count: 1245
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -4295,6 +4295,13 @@ works:
     date: '2026-09-05'
     code: 642023
     url: /works/642023/
+  - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642402.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 642402
+    url: /works/642402/
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
@@ -5983,6 +5990,14 @@ works:
     date: '2026-08-19'
     code: 671657
     url: /works/671657/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 5 | My Nextdoor Neighbor
+      Let Me Fuck Her 5
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671830.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 671830
+    url: /works/671830/
   - title: Kinjo no Onee-chan ni Otoshidama Watashite Hamedori Misete Morau Hanashi
     author: muripoyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672151.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 340
+work_count: 341
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -2513,6 +2513,14 @@ works:
     date: '2026-12-26'
     code: 709129
     url: /works/709129/
+  - title: Tsundere-chan - What happens when you go all-out on the H scenes usually
+      skipped in wholesome rom-com manga
+    author: yakitomato
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709131.jpg
+    rating: 4.7
+    date: '2026-12-29'
+    code: 709131
+    url: /works/709131/
   - title: Motto Mite
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709231.jpg

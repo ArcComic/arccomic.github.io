@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 678
+work_count: 679
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -5076,6 +5076,14 @@ works:
     date: '2026-12-29'
     code: 709114
     url: /works/709114/
+  - title: Tsundere-chan - What happens when you go all-out on the H scenes usually
+      skipped in wholesome rom-com manga
+    author: yakitomato
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709131.jpg
+    rating: 4.7
+    date: '2026-12-29'
+    code: 709131
+    url: /works/709131/
   - title: Jimi na Ano Ko ni Tada Osowaretai | I Just Want to Be Attacked by That Plain
       Girl
     author: skylader

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1909
+work_count: 1912
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -6316,6 +6316,13 @@ works:
     date: '2026-10-07'
     code: 642394
     url: /works/642394/
+  - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642402.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 642402
+    url: /works/642402/
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
@@ -9229,6 +9236,14 @@ works:
     date: '2026-09-25'
     code: 671813
     url: /works/671813/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 5 | My Nextdoor Neighbor
+      Let Me Fuck Her 5
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671830.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 671830
+    url: /works/671830/
   - title: Unsweet Kazumi Wakui + (Plus) SIDE Kazumi
     author: tanaka-aji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671907.jpg
@@ -14259,6 +14274,14 @@ works:
     date: '2026-12-29'
     code: 709114
     url: /works/709114/
+  - title: Tsundere-chan - What happens when you go all-out on the H scenes usually
+      skipped in wholesome rom-com manga
+    author: yakitomato
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709131.jpg
+    rating: 4.7
+    date: '2026-12-29'
+    code: 709131
+    url: /works/709131/
   - title: Jimi na Ano Ko ni Tada Osowaretai | I Just Want to Be Attacked by That Plain
       Girl
     author: skylader

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbw"
-work_count: 102
+work_count: 103
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -398,6 +398,14 @@ works:
     date: '2026-09-20'
     code: 671460
     url: /works/671460/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 5 | My Nextdoor Neighbor
+      Let Me Fuck Her 5
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671830.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 671830
+    url: /works/671830/
   - title: ENG AI Translated [Hanpatsu Zokusei] Mayu-chan EP 1 - 4
     author: hanpatsu-zokusei-mejikara-scene
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/673485.jpg

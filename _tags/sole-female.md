@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1728
+work_count: 1731
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -6361,6 +6361,13 @@ works:
     date: '2026-09-05'
     code: 642023
     url: /works/642023/
+  - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642402.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 642402
+    url: /works/642402/
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
@@ -8626,6 +8633,14 @@ works:
     date: '2026-09-25'
     code: 671813
     url: /works/671813/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 5 | My Nextdoor Neighbor
+      Let Me Fuck Her 5
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671830.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 671830
+    url: /works/671830/
   - title: Kinjo no Onee-chan ni Otoshidama Watashite Hamedori Misete Morau Hanashi
     author: muripoyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672151.jpg
@@ -12802,6 +12817,14 @@ works:
     date: '2026-12-29'
     code: 709113
     url: /works/709113/
+  - title: Tsundere-chan - What happens when you go all-out on the H scenes usually
+      skipped in wholesome rom-com manga
+    author: yakitomato
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709131.jpg
+    rating: 4.7
+    date: '2026-12-29'
+    code: 709131
+    url: /works/709131/
   - title: Jimi na Ano Ko ni Tada Osowaretai | I Just Want to Be Attacked by That Plain
       Girl
     author: skylader

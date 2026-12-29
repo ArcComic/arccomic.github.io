@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 719
+work_count: 721
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -2527,6 +2527,13 @@ works:
     date: '2026-10-07'
     code: 642394
     url: /works/642394/
+  - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642402.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 642402
+    url: /works/642402/
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642403.jpg
@@ -3537,6 +3544,14 @@ works:
     date: '2026-11-20'
     code: 671609
     url: /works/671609/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 5 | My Nextdoor Neighbor
+      Let Me Fuck Her 5
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671830.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 671830
+    url: /works/671830/
   - title: Unsweet Kazumi Wakui + (Plus) SIDE Kazumi
     author: tanaka-aji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671907.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "leg lock"
-work_count: 187
+work_count: 188
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -1406,4 +1406,12 @@ works:
     date: '2026-12-26'
     code: 709094
     url: /works/709094/
+  - title: Tsundere-chan - What happens when you go all-out on the H scenes usually
+      skipped in wholesome rom-com manga
+    author: yakitomato
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709131.jpg
+    rating: 4.7
+    date: '2026-12-29'
+    code: 709131
+    url: /works/709131/
 ---
