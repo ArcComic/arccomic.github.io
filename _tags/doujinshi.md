@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2382
+work_count: 2384
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -522,6 +522,13 @@ works:
     date: '2026-10-13'
     code: 307418
     url: /works/307418/
+  - title: Gucchan Senpai Gaman Dekimasen! | Gucchan-Senpai, I Can't Hold it Anymore!!
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/308545.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 308545
+    url: /works/308545/
   - title: Migawari no Patchouli | Patchouli as a Substitute
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/309180.jpg
@@ -17632,6 +17639,13 @@ works:
     date: '2026-12-26'
     code: 709094
     url: /works/709094/
+  - title: Chieri-san wa Makerarenai! Soushuuhen Shinki Kakioroshi
+    author: jigoku-no-nyanko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709114.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709114
+    url: /works/709114/
   - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
     author: kojiraen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg

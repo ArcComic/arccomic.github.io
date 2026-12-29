@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sweating"
-work_count: 313
+work_count: 314
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -134,6 +134,13 @@ works:
     date: '2026-04-16'
     code: 304548
     url: /works/304548/
+  - title: Gucchan Senpai Gaman Dekimasen! | Gucchan-Senpai, I Can't Hold it Anymore!!
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/308545.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 308545
+    url: /works/308545/
   - title: Ore no Hajimete wa Senpai ni Ubawaretai!! | I Want Senpai to Take My First
       Time!!
     author: saemon

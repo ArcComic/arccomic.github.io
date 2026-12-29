@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "harness"
-work_count: 16
+work_count: 17
 works:
   - title: Toshoshitsu no Kanojo 2 ~Seiso na Kimi ga Ochiru made~
     author: ame-arare
@@ -119,4 +119,11 @@ works:
     date: '2026-12-10'
     code: 704179
     url: /works/704179/
+  - title: Chieri-san wa Makerarenai! Soushuuhen Shinki Kakioroshi
+    author: jigoku-no-nyanko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709114.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709114
+    url: /works/709114/
 ---

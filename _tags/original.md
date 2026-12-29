@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1901
+work_count: 1902
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -14207,6 +14207,13 @@ works:
     date: '2026-12-29'
     code: 709093
     url: /works/709093/
+  - title: Chieri-san wa Makerarenai! Soushuuhen Shinki Kakioroshi
+    author: jigoku-no-nyanko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709114.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709114
+    url: /works/709114/
   - title: Senpai no Musume ni Kokuhaku Sarete Kiss de Torotoro ni Shitara Pants ga
       Shikkari Nureteta node Nama Hame Shitara Haramasechatta Ohanashi | The Story of
       How My Senpai's Daughter Confessed Her Feelings to Me, I Made Her Melt with a

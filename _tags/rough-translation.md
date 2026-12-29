@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1073
+work_count: 1074
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -7878,6 +7878,13 @@ works:
     date: '2026-12-26'
     code: 709107
     url: /works/709107/
+  - title: Chieri-san wa Makerarenai! Soushuuhen Shinki Kakioroshi
+    author: jigoku-no-nyanko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709114.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709114
+    url: /works/709114/
   - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
     author: kojiraen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg

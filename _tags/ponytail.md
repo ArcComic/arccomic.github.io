@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 337
+work_count: 339
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -66,6 +66,13 @@ works:
     date: '2026-09-12'
     code: 306725
     url: /works/306725/
+  - title: Gucchan Senpai Gaman Dekimasen! | Gucchan-Senpai, I Can't Hold it Anymore!!
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/308545.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 308545
+    url: /works/308545/
   - title: Ojou-sama Gakkou ni Kayou Binbou Shoujo wa Touzen no You ni Papakatsu ni
       Kiketsu Suru
     author: gomu
@@ -2484,6 +2491,13 @@ works:
     date: '2026-12-26'
     code: 709076
     url: /works/709076/
+  - title: Chieri-san wa Makerarenai! Soushuuhen Shinki Kakioroshi
+    author: jigoku-no-nyanko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709114.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709114
+    url: /works/709114/
   - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
     author: kojiraen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg

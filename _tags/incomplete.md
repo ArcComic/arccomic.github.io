@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incomplete"
-work_count: 21
+work_count: 22
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -154,4 +154,11 @@ works:
     date: '2026-12-02'
     code: 701889
     url: /works/701889/
+  - title: Chieri-san wa Makerarenai! Soushuuhen Shinki Kakioroshi
+    author: jigoku-no-nyanko
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709114.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709114
+    url: /works/709114/
 ---
