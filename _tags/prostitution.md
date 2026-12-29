@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "prostitution"
-work_count: 138
+work_count: 139
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -445,6 +445,14 @@ works:
     date: '2026-12-26'
     code: 615167
     url: /works/615167/
+  - title: Gashi-koi Fuuzoku 2 -Shoufu-san ni Shirouto Doutei Chinpo wo Nagametemorau
+      Hanashi- | Real Love Brothel ~Have A Hooker Comfort Your Dick~ 2
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615168.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 615168
+    url: /works/615168/
   - title: Metamorphosis
     author: shindol
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616358.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "chloroform"
-work_count: 28
+work_count: 29
 works:
   - title: Kurashiki-sensei wa Hatsujouki (Fujiyama-san wa Shishunki) | Kurashiki-sensei
       is in heat
@@ -211,4 +211,11 @@ works:
     date: '2026-10-21'
     code: 688473
     url: /works/688473/
+  - title: Hitozumatachi no Rakuen
+    author: big-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708937.jpg
+    rating: 5.0
+    date: '2026-12-29'
+    code: 708937
+    url: /works/708937/
 ---

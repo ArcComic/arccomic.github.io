@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hidden sex"
-work_count: 168
+work_count: 169
 works:
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi
@@ -1255,4 +1255,11 @@ works:
     date: '2026-12-24'
     code: 708560
     url: /works/708560/
+  - title: Hitozumatachi no Rakuen
+    author: big-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708937.jpg
+    rating: 5.0
+    date: '2026-12-29'
+    code: 708937
+    url: /works/708937/
 ---

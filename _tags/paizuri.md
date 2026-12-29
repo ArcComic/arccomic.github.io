@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 465
+work_count: 466
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -3476,6 +3476,13 @@ works:
     date: '2026-12-25'
     code: 708818
     url: /works/708818/
+  - title: Hitozumatachi no Rakuen
+    author: big-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708937.jpg
+    rating: 5.0
+    date: '2026-12-29'
+    code: 708937
+    url: /works/708937/
   - title: Mida Lecture | Lascivious Lecture
     author: tadekawa-tadd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708984.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "impregnation"
-work_count: 271
+work_count: 273
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -2009,6 +2009,23 @@ works:
     date: '2026-12-25'
     code: 708818
     url: /works/708818/
+  - title: Hitozumatachi no Rakuen
+    author: big-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708937.jpg
+    rating: 5.0
+    date: '2026-12-29'
+    code: 708937
+    url: /works/708937/
+  - title: Senpai no Musume ni Kokuhaku Sarete Kiss de Torotoro ni Shitara Pants ga
+      Shikkari Nureteta node Nama Hame Shitara Haramasechatta Ohanashi | The Story of
+      How My Senpai's Daughter Confessed Her Feelings to Me, I Made Her Melt with a
+      Kiss, Found Her Panties Were Soaking Wet, So I Had Sex with Her and Got Her Pregnant
+    author: mitsurugi-aoi-noto-kurumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709238.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709238
+    url: /works/709238/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

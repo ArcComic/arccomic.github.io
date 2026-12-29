@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1542
+work_count: 1545
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -4423,6 +4423,14 @@ works:
     date: '2026-12-26'
     code: 615167
     url: /works/615167/
+  - title: Gashi-koi Fuuzoku 2 -Shoufu-san ni Shirouto Doutei Chinpo wo Nagametemorau
+      Hanashi- | Real Love Brothel ~Have A Hooker Comfort Your Dick~ 2
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615168.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 615168
+    url: /works/615168/
   - title: Oku-sama Shachou wa Miraretai | Madam President Wants to Be Seen
     author: minamida-usuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615333.jpg
@@ -11430,6 +11438,13 @@ works:
     date: '2026-12-26'
     code: 708935
     url: /works/708935/
+  - title: Hitozumatachi no Rakuen
+    author: big-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708937.jpg
+    rating: 5.0
+    date: '2026-12-29'
+    code: 708937
+    url: /works/708937/
   - title: Omae no Hahaoya to Aneki, mou Ore no Dakara. Yowami o Nigirare Dekasugi Chinpo
       Buchi Komarete Mainichi Kairaku Zuke ni Sarete
     author: big-g
@@ -11469,6 +11484,16 @@ works:
     date: '2026-12-26'
     code: 709231
     url: /works/709231/
+  - title: Senpai no Musume ni Kokuhaku Sarete Kiss de Torotoro ni Shitara Pants ga
+      Shikkari Nureteta node Nama Hame Shitara Haramasechatta Ohanashi | The Story of
+      How My Senpai's Daughter Confessed Her Feelings to Me, I Made Her Melt with a
+      Kiss, Found Her Panties Were Soaking Wet, So I Had Sex with Her and Got Her Pregnant
+    author: mitsurugi-aoi-noto-kurumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709238.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709238
+    url: /works/709238/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

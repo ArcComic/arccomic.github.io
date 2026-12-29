@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 804
+work_count: 806
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -2710,6 +2710,14 @@ works:
     date: '2026-12-26'
     code: 615167
     url: /works/615167/
+  - title: Gashi-koi Fuuzoku 2 -Shoufu-san ni Shirouto Doutei Chinpo wo Nagametemorau
+      Hanashi- | Real Love Brothel ~Have A Hooker Comfort Your Dick~ 2
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615168.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 615168
+    url: /works/615168/
   - title: Oku-sama Shachou wa Miraretai | Madam President Wants to Be Seen
     author: minamida-usuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615333.jpg
@@ -5874,6 +5882,13 @@ works:
     date: '2026-12-26'
     code: 708935
     url: /works/708935/
+  - title: Hitozumatachi no Rakuen
+    author: big-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708937.jpg
+    rating: 5.0
+    date: '2026-12-29'
+    code: 708937
+    url: /works/708937/
   - title: Hitozuma Sokuochi! Hitozuma Senyou DeliHeal App 2
     author: big-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708963.jpg

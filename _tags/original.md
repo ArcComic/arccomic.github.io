@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1897
+work_count: 1899
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -4945,6 +4945,14 @@ works:
     date: '2026-12-26'
     code: 615167
     url: /works/615167/
+  - title: Gashi-koi Fuuzoku 2 -Shoufu-san ni Shirouto Doutei Chinpo wo Nagametemorau
+      Hanashi- | Real Love Brothel ~Have A Hooker Comfort Your Dick~ 2
+    author: kondo-yume
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615168.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 615168
+    url: /works/615168/
   - title: Tomodachi ga Tsuretekita Oba-san 1
     author: exit-up
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/615538.jpg
@@ -14183,4 +14191,14 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: Senpai no Musume ni Kokuhaku Sarete Kiss de Torotoro ni Shitara Pants ga
+      Shikkari Nureteta node Nama Hame Shitara Haramasechatta Ohanashi | The Story of
+      How My Senpai's Daughter Confessed Her Feelings to Me, I Made Her Melt with a
+      Kiss, Found Her Panties Were Soaking Wet, So I Had Sex with Her and Got Her Pregnant
+    author: mitsurugi-aoi-noto-kurumi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709238.jpg
+    rating: 0.0
+    date: '2026-12-29'
+    code: 709238
+    url: /works/709238/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 753
+work_count: 754
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -5639,6 +5639,13 @@ works:
     date: '2026-12-26'
     code: 708935
     url: /works/708935/
+  - title: Hitozumatachi no Rakuen
+    author: big-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708937.jpg
+    rating: 5.0
+    date: '2026-12-29'
+    code: 708937
+    url: /works/708937/
   - title: Honkou no Zen Joshi Seito no Ue no Kuchi to Shita no Kuchi wa Nakayoshi Houdai
       datte Shitteru no wa Ore dake?! Sono 3
     author: shiwasu-no-okina

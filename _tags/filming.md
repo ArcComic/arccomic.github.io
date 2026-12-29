@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "filming"
-work_count: 201
+work_count: 202
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -1483,6 +1483,13 @@ works:
     date: '2026-12-26'
     code: 708913
     url: /works/708913/
+  - title: Hitozumatachi no Rakuen
+    author: big-g
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/708937.jpg
+    rating: 5.0
+    date: '2026-12-29'
+    code: 708937
+    url: /works/708937/
   - title: Omae no Hahaoya to Aneki, mou Ore no Dakara. Yowami o Nigirare Dekasugi Chinpo
       Buchi Komarete Mainichi Kairaku Zuke ni Sarete
     author: big-g
