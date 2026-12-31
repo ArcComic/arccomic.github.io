@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 2063
+work_count: 2066
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -454,6 +454,13 @@ works:
     date: '2026-04-12'
     code: 293478
     url: /works/293478/
+  - title: Junai NTR ~Login Sabottara Yome ga Mesuinu Kaihatsu Sareteta~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293707.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 293707
+    url: /works/293707/
   - title: Makai Kishi Ingrid ni Nakadashi Dekiru Soapland | A Soapland Where You Can
       Creampie Dark Knight Ingrid
     author: maguro-teikoku
@@ -8236,6 +8243,13 @@ works:
     date: '2026-08-24'
     code: 655291
     url: /works/655291/
+  - title: Kokkuri-san o Yondara Sex Shinai to Derarenai Heya ni Natta
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655314.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 655314
+    url: /works/655314/
   - title: Watashi wa Tsuma de Haha de, Tada no Mesu 2
     author: kakyuu-bushi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655416.jpg
@@ -13265,6 +13279,16 @@ works:
     date: '2026-11-04'
     code: 694049
     url: /works/694049/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Followers Hyakuman-nin Goe no Bakunyuu
+      Gravure Idol dazo? w" 2 —Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku
+      shite kite Gyaku NTR— | That Gloomy Gіrl You Rejected? She’s Now a Busty Gravure
+      Idol with Over a Million Followers, lol. 2'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694371.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 694371
+    url: /works/694371/
   - title: LeveChi na Swapping 1 ~Seiheki ni Mezameru Otto Hen~
     author: hikitogu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694479.jpg

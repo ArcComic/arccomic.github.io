@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 485
+work_count: 486
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -124,6 +124,13 @@ works:
     date: '2026-11-30'
     code: 292136
     url: /works/292136/
+  - title: Junai NTR ~Login Sabottara Yome ga Mesuinu Kaihatsu Sareteta~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293707.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 293707
+    url: /works/293707/
   - title: Akarui Kazoku Seikatsu
     author: pistonring-nishizawa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/304307.jpg

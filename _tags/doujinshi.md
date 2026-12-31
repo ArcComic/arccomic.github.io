@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2411
+work_count: 2415
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -444,6 +444,13 @@ works:
     date: '2026-04-12'
     code: 293478
     url: /works/293478/
+  - title: Junai NTR ~Login Sabottara Yome ga Mesuinu Kaihatsu Sareteta~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293707.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 293707
+    url: /works/293707/
   - title: Makai Kishi Ingrid ni Nakadashi Dekiru Soapland | A Soapland Where You Can
       Creampie Dark Knight Ingrid
     author: maguro-teikoku
@@ -9877,6 +9884,13 @@ works:
     date: '2026-08-24'
     code: 655291
     url: /works/655291/
+  - title: Kokkuri-san o Yondara Sex Shinai to Derarenai Heya ni Natta
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655314.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 655314
+    url: /works/655314/
   - title: I cannot believe a Longtime Fan such as myself is getting my Clit Teased
       by my Fave...
     author: toyama-tonari
@@ -15895,6 +15909,16 @@ works:
     date: '2026-11-06'
     code: 693925
     url: /works/693925/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Followers Hyakuman-nin Goe no Bakunyuu
+      Gravure Idol dazo? w" 2 —Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku
+      shite kite Gyaku NTR— | That Gloomy Gіrl You Rejected? She’s Now a Busty Gravure
+      Idol with Over a Million Followers, lol. 2'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694371.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 694371
+    url: /works/694371/
   - title: Solo Play Guidance Lesbian Salon ~First-Time Trial Session~
     author: sansan-solar
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694376.jpg
@@ -17855,6 +17879,13 @@ works:
     date: '2026-12-29'
     code: 709238
     url: /works/709238/
+  - title: Gaming Harem 1-5
+    author: sasamori-tomoe
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710692.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710692
+    url: /works/710692/
   - title: Doukyuusei no Makenki Mama to Sex Shita Hanashi
     author: tomozero
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710694.jpg

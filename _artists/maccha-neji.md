@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "maccha-neji"
-work_count: 5
+work_count: 6
 works:
   - title: Toshishita Chin Kui Obasan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387637.jpg
@@ -15,6 +15,12 @@ works:
     date: '2026-04-12'
     code: 415906
     url: /works/415906/
+  - title: Sexless de Yokkyu Fuman na Watashi wa, Musuko no Tomodachi to...
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/500948.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 500948
+    url: /works/500948/
   - title: Haha ni Muketa Seiyoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/632534.jpg
     rating: 4.3
