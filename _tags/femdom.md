@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 335
+work_count: 336
 works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
@@ -1291,6 +1291,14 @@ works:
     date: '2026-05-07'
     code: 648310
     url: /works/648310/
+  - title: Ja, Kyou kara Otaku-kun wa Watashi-tachi no Karepitte Koto de! | Sorry, Nerd,
+      but You're Our BF Now!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 648811
+    url: /works/648811/
   - title: I Want To Take Hikaru Narumi's First Time
     author: concontochu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649039.jpg

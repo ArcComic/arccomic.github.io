@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru"
-work_count: 259
+work_count: 260
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -814,6 +814,14 @@ works:
     date: '2026-05-07'
     code: 648522
     url: /works/648522/
+  - title: Ja, Kyou kara Otaku-kun wa Watashi-tachi no Karepitte Koto de! | Sorry, Nerd,
+      but You're Our BF Now!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 648811
+    url: /works/648811/
   - title: Imouto no Shojo, Moratte Agete yo | Please, take my sister's virginity.
     author: nezumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649721.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1575
+work_count: 1578
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -4130,6 +4130,13 @@ works:
     date: '2026-09-18'
     code: 601357
     url: /works/601357/
+  - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 601863
+    url: /works/601863/
   - title: Zutto Issho ni Ite Ageru kara
     author: borusiti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602074.jpg
@@ -6216,6 +6223,14 @@ works:
     date: '2026-11-13'
     code: 648743
     url: /works/648743/
+  - title: Ja, Kyou kara Otaku-kun wa Watashi-tachi no Karepitte Koto de! | Sorry, Nerd,
+      but You're Our BF Now!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 648811
+    url: /works/648811/
   - title: You're My Doggy... Right? ~Pamper Loving Boyfriend Becomes A Wild Sadist
       Hound~
     author: the-waidan
@@ -11703,6 +11718,13 @@ works:
     date: '2026-12-31'
     code: 710694
     url: /works/710694/
+  - title: original 31p
+    author: penti
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710779
+    url: /works/710779/
   - title: Eigyou Saki no Yuuko-san
     author: shiono-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710808.jpg

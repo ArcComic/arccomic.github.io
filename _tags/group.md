@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 490
+work_count: 491
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1715,6 +1715,14 @@ works:
     date: '2026-07-13'
     code: 648800
     url: /works/648800/
+  - title: Ja, Kyou kara Otaku-kun wa Watashi-tachi no Karepitte Koto de! | Sorry, Nerd,
+      but You're Our BF Now!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 648811
+    url: /works/648811/
   - title: Haijoku Underground
     author: dpc-deinoji
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649068.jpg

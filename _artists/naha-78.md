@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "naha-78"
-work_count: 6
+work_count: 7
 works:
   - title: Gucchan Senpai Gaman Dekimasen! | Gucchan-Senpai, I Can't Hold it Anymore!!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/308545.jpg
@@ -15,6 +15,12 @@ works:
     date: '2026-12-31'
     code: 332579
     url: /works/332579/
+  - title: Kashima Shinkai ni Otsu | Kashima Sinks To The Ocean Depths
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/384304.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 384304
+    url: /works/384304/
   - title: Shotakun ga Gyaru wo Shitta hi | The Day Shotakun Knew the Gal
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428764.jpg
     rating: 4.8

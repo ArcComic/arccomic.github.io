@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "translated"
-work_count: 2860
+work_count: 2862
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -7611,6 +7611,13 @@ works:
     date: '2026-09-29'
     code: 601711
     url: /works/601711/
+  - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 601863
+    url: /works/601863/
   - title: Zoku・Onna Tomodachi to Sugosu Mattari Icha Love H na Kyuujitsu Machida-san-hen
       | My Naughty Lovey-Dovey Day Off With My Female Friends Continued ~Machida~
     author: hiyashi-makura
@@ -10853,6 +10860,14 @@ works:
     date: '2026-07-13'
     code: 648800
     url: /works/648800/
+  - title: Ja, Kyou kara Otaku-kun wa Watashi-tachi no Karepitte Koto de! | Sorry, Nerd,
+      but You're Our BF Now!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 648811
+    url: /works/648811/
   - title: Trop 1 ~ Onabare Hitozuma no Sango Shojo o Itadakimasu~ | Trop 1 ~ I'll Take
       the Post-Birth Virginity of a Married Woman Whose Masturbation Was Exposed~
     author: higashide-irodori
