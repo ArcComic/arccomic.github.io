@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bunny girl"
-work_count: 67
+work_count: 68
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -503,6 +503,13 @@ works:
     date: '2026-12-29'
     code: 709090
     url: /works/709090/
+  - title: Fushigi na Kusuri o Nonjatta? | Did You Drink Some Weird Drug?
+    author: agachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710815.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710815
+    url: /works/710815/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

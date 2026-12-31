@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1748
+work_count: 1751
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -12953,6 +12953,14 @@ works:
     date: '2026-12-29'
     code: 709238
     url: /works/709238/
+  - title: Kaa-san ga Nuite Ageyou ka Onsen Ryokou Hen | Shall Mom Pull It Out for You
+      – Hot Spring Trip Edition
+    author: ero-no-teishokuya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710401.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710401
+    url: /works/710401/
   - title: original 31p
     author: penti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
@@ -12975,6 +12983,20 @@ works:
     date: '2026-12-31'
     code: 710811
     url: /works/710811/
+  - title: Fushigi na Kusuri o Nonjatta? | Did You Drink Some Weird Drug?
+    author: agachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710815.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710815
+    url: /works/710815/
+  - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
+    author: muku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710835
+    url: /works/710835/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

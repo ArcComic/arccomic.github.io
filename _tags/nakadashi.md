@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1578
+work_count: 1581
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -11711,6 +11711,14 @@ works:
     date: '2026-12-29'
     code: 709238
     url: /works/709238/
+  - title: Kaa-san ga Nuite Ageyou ka Onsen Ryokou Hen | Shall Mom Pull It Out for You
+      – Hot Spring Trip Edition
+    author: ero-no-teishokuya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710401.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710401
+    url: /works/710401/
   - title: Doukyuusei no Makenki Mama to Sex Shita Hanashi
     author: tomozero
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710694.jpg
@@ -11740,6 +11748,20 @@ works:
     date: '2026-12-31'
     code: 710811
     url: /works/710811/
+  - title: Fushigi na Kusuri o Nonjatta? | Did You Drink Some Weird Drug?
+    author: agachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710815.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710815
+    url: /works/710815/
+  - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
+    author: muku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710835
+    url: /works/710835/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

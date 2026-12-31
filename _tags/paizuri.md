@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 481
+work_count: 484
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -3598,6 +3598,14 @@ works:
     date: '2026-12-29'
     code: 709230
     url: /works/709230/
+  - title: Kaa-san ga Nuite Ageyou ka Onsen Ryokou Hen | Shall Mom Pull It Out for You
+      – Hot Spring Trip Edition
+    author: ero-no-teishokuya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710401.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710401
+    url: /works/710401/
   - title: Ha? Paizuri…? Suru wake nai desho! Sonna koto!
     author: kaizaa
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710698.jpg
@@ -3605,4 +3613,18 @@ works:
     date: '2026-12-31'
     code: 710698
     url: /works/710698/
+  - title: Fushigi na Kusuri o Nonjatta? | Did You Drink Some Weird Drug?
+    author: agachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710815.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710815
+    url: /works/710815/
+  - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
+    author: muku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710835
+    url: /works/710835/
 ---
