@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1091
+work_count: 1092
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -8015,6 +8015,13 @@ works:
     date: '2026-12-31'
     code: 710811
     url: /works/710811/
+  - title: Show
+    author: hll-alsg99
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710830.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710830
+    url: /works/710830/
   - title: Sister and Goblin ~Nest of Corruption~ + In the Case of Sister Gore
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710837.jpg

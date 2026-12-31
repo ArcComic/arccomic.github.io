@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "horns"
-work_count: 45
+work_count: 46
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -31,6 +31,14 @@ works:
     date: '2026-12-17'
     code: 357612
     url: /works/357612/
+  - title: Tekketsu Onee-chan no Shota Kanyuu Inroku - Iron-Blooded Sister's Shota Solicitation
+      Indecent Record
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/397112.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 397112
+    url: /works/397112/
   - title: Listen! You Are Going To Sleep With Me!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/483867.jpg
