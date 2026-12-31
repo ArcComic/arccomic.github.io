@@ -1373,7 +1373,7 @@ works:
       Idol with Over a Million Followers, lol. 2'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694371.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-31'
     code: 694371
     url: /works/694371/
@@ -1734,7 +1734,7 @@ works:
   - title: GOOD WIFE
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 710810
     url: /works/710810/

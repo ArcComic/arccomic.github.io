@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wings"
-work_count: 14
+work_count: 15
 works:
   - title: Kono Smapho Appli de Sex wa Risouka Sareru! ~Kozakura Kumaneko Full Color
       Sakuhinshuu~
@@ -108,4 +108,11 @@ works:
     date: '2026-12-26'
     code: 709107
     url: /works/709107/
+  - title: Fushigi na Kusuri o Nonjatta? | Did You Drink Some Weird Drug?
+    author: agachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710815.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710815
+    url: /works/710815/
 ---

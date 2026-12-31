@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "maid"
-work_count: 87
+work_count: 88
 works:
   - title: Maid no Oshigoto. II | Maid's Work II
     author: alexi-laiho
@@ -20,7 +20,7 @@ works:
   - title: Shinshi Tsuki Maid no Sophie-san 4 | Gentleman’s Maid Sophie 4
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338100.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 338100
     url: /works/338100/
@@ -60,6 +60,13 @@ works:
     date: '2026-10-07'
     code: 497994
     url: /works/497994/
+  - title: Gentleman’s Maid Sophie 9
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499559.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 499559
+    url: /works/499559/
   - title: Obedience Part 1
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/501709.jpg

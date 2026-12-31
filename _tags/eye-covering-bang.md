@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "eye-covering bang"
-work_count: 164
+work_count: 165
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -523,6 +523,14 @@ works:
     date: '2026-05-03'
     code: 647620
     url: /works/647620/
+  - title: Ja, Kyou kara Otaku-kun wa Watashi-tachi no Karepitte Koto de! | Sorry, Nerd,
+      but You're Our BF Now!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 648811
+    url: /works/648811/
   - title: Aru Toshokan Shisho no Kanri Kiroku
     author: liya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649357.jpg
@@ -1243,7 +1251,7 @@ works:
       My Class: Barging Into Her House For Some Reason and Banging'
     author: kurukuru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710811.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 710811
     url: /works/710811/

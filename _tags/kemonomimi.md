@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kemonomimi"
-work_count: 82
+work_count: 83
 works:
   - title: Datenshi Corruption II
     author: napo
@@ -613,4 +613,11 @@ works:
     date: '2026-12-25'
     code: 708828
     url: /works/708828/
+  - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
+    author: muku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710835
+    url: /works/710835/
 ---

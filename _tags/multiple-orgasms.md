@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multiple orgasms"
-work_count: 216
+work_count: 218
 works:
   - title: Rako Slip!
     author: bujidearu
@@ -175,7 +175,7 @@ works:
   - title: Swapping Story Final Part
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 527341
     url: /works/527341/
@@ -672,6 +672,14 @@ works:
     date: '2026-05-07'
     code: 648414
     url: /works/648414/
+  - title: Ja, Kyou kara Otaku-kun wa Watashi-tachi no Karepitte Koto de! | Sorry, Nerd,
+      but You're Our BF Now!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 648811
+    url: /works/648811/
   - title: You're My Doggy... Right? ~Pamper Loving Boyfriend Becomes A Wild Sadist
       Hound~
     author: the-waidan
@@ -1616,10 +1624,17 @@ works:
     date: '2026-12-29'
     code: 709230
     url: /works/709230/
+  - title: original 31p
+    author: penti
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710779
+    url: /works/710779/
   - title: GOOD WIFE
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 710810
     url: /works/710810/

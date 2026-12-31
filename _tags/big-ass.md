@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big ass"
-work_count: 560
+work_count: 562
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -571,7 +571,7 @@ works:
   - title: Swapping Story Final Part
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 527341
     url: /works/527341/
@@ -1079,7 +1079,7 @@ works:
   - title: Suzuki to Satou | Suzuki and Sato
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 625267
     url: /works/625267/
@@ -1597,6 +1597,14 @@ works:
     date: '2026-11-13'
     code: 648743
     url: /works/648743/
+  - title: Ja, Kyou kara Otaku-kun wa Watashi-tachi no Karepitte Koto de! | Sorry, Nerd,
+      but You're Our BF Now!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 648811
+    url: /works/648811/
   - title: Aru Toshokan Shisho no Kanri Kiroku
     author: liya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/649357.jpg
@@ -1809,6 +1817,14 @@ works:
     date: '2026-09-28'
     code: 660465
     url: /works/660465/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi My Nextdoor Neighbor Let
+      Me Fuck Her
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660479.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 660479
+    url: /works/660479/
   - title: Boku no Koto ga Suki Sugiru InCha Stalker Joshi ni Nara Nani wo Yatte mo
       Ii yo ne? | If I Had A Gloomy Stalker That Loved Me Way, Way Too Much, I Could
       Do Whatever I Wanted To Her, Right?
@@ -3057,7 +3073,7 @@ works:
       Idol with Over a Million Followers, lol.'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694370.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 694370
     url: /works/694370/
@@ -3067,7 +3083,7 @@ works:
       Idol with Over a Million Followers, lol. 2'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694371.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-31'
     code: 694371
     url: /works/694371/
@@ -3761,7 +3777,7 @@ works:
   - title: Himetaru Mesu no Midara na Yuuwaku
     author: ice
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703334.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 703334
     url: /works/703334/
@@ -4180,7 +4196,7 @@ works:
       My Class: Barging Into Her House For Some Reason and Banging'
     author: kurukuru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710811.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 710811
     url: /works/710811/

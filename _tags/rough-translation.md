@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1089
+work_count: 1091
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -824,6 +824,13 @@ works:
     date: '2026-10-17'
     code: 598715
     url: /works/598715/
+  - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 601863
+    url: /works/601863/
   - title: Okaasan Ha Soap No Nioi | Mommy Smells Like Soap
     author: sakai-hamachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602651.jpg
@@ -1255,7 +1262,7 @@ works:
   - title: Suzuki to Satou | Suzuki and Sato
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 625267
     url: /works/625267/
@@ -2723,7 +2730,7 @@ works:
   - title: Kokkuri-san o Yondara Sex Shinai to Derarenai Heya ni Natta
     author: ki-51
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655314.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-31'
     code: 655314
     url: /works/655314/
@@ -7407,7 +7414,7 @@ works:
   - title: Himetaru Mesu no Midara na Yuuwaku
     author: ice
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703334.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 703334
     url: /works/703334/
@@ -7964,10 +7971,18 @@ works:
     date: '2026-12-26'
     code: 709231
     url: /works/709231/
+  - title: Kaa-san ga Nuite Ageyou ka Onsen Ryokou Hen | Shall Mom Pull It Out for You
+      – Hot Spring Trip Edition
+    author: ero-no-teishokuya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710401.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710401
+    url: /works/710401/
   - title: Gaming Harem 1-5
     author: sasamori-tomoe
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710692.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 710692
     url: /works/710692/
@@ -7996,7 +8011,7 @@ works:
       My Class: Barging Into Her House For Some Reason and Banging'
     author: kurukuru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710811.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 710811
     url: /works/710811/

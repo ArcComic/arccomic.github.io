@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fate grand order"
-work_count: 28
+work_count: 29
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -132,6 +132,13 @@ works:
     date: '2026-11-28'
     code: 499937
     url: /works/499937/
+  - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 601863
+    url: /works/601863/
   - title: Feb 14th
     author: ohkohaku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/638623.jpg

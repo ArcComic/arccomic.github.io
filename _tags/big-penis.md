@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 556
+work_count: 558
 works:
   - title: Somerare - Mizu Yari 1-3
     author: etuzan-jakusui
@@ -437,7 +437,7 @@ works:
   - title: Swapping Story Final Part
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 527341
     url: /works/527341/
@@ -945,7 +945,7 @@ works:
   - title: Suzuki to Satou | Suzuki and Sato
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 625267
     url: /works/625267/
@@ -1372,6 +1372,14 @@ works:
     date: '2026-05-07'
     code: 648551
     url: /works/648551/
+  - title: Ja, Kyou kara Otaku-kun wa Watashi-tachi no Karepitte Koto de! | Sorry, Nerd,
+      but You're Our BF Now!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 648811
+    url: /works/648811/
   - title: You're My Doggy... Right? ~Pamper Loving Boyfriend Becomes A Wild Sadist
       Hound~
     author: the-waidan
@@ -3660,7 +3668,7 @@ works:
   - title: Himetaru Mesu no Midara na Yuuwaku
     author: ice
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703334.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 703334
     url: /works/703334/
@@ -4135,6 +4143,13 @@ works:
     date: '2026-12-31'
     code: 710694
     url: /works/710694/
+  - title: original 31p
+    author: penti
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710779
+    url: /works/710779/
   - title: Eigyou Saki no Yuuko-san
     author: shiono-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710808.jpg
@@ -4145,7 +4160,7 @@ works:
   - title: GOOD WIFE
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 710810
     url: /works/710810/

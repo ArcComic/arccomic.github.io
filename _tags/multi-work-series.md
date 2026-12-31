@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 734
+work_count: 739
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -191,7 +191,7 @@ works:
   - title: Shinshi Tsuki Maid no Sophie-san 4 | Gentleman’s Maid Sophie 4
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338100.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 338100
     url: /works/338100/
@@ -321,6 +321,13 @@ works:
     date: '2026-11-25'
     code: 384017
     url: /works/384017/
+  - title: Kashima Shinkai ni Otsu | Kashima Sinks To The Ocean Depths
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/384304.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 384304
+    url: /works/384304/
   - title: Hikoukai Sub Plan | Private Sub Plan =The Lost Light + RedLantern=
     author: tomohiro-kai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/387790.jpg
@@ -765,6 +772,13 @@ works:
     date: '2026-07-11'
     code: 499536
     url: /works/499536/
+  - title: Gentleman’s Maid Sophie 9
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499559.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 499559
+    url: /works/499559/
   - title: Kishiou no Kimochi Ii Ana -Alter- | The King of Knights' Sweet Hole -Alter-
     author: yozo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499937.jpg
@@ -1113,7 +1127,7 @@ works:
   - title: Swapping Story Final Part
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 527341
     url: /works/527341/
@@ -2261,7 +2275,7 @@ works:
   - title: Suzuki to Satou | Suzuki and Sato
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 625267
     url: /works/625267/
@@ -3256,6 +3270,14 @@ works:
     date: '2026-12-08'
     code: 659716
     url: /works/659716/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi My Nextdoor Neighbor Let
+      Me Fuck Her
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660479.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 660479
+    url: /works/660479/
   - title: Watashi wa tsuma de haha de, tada no mesu 1
     author: kakyuu-bushi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660489.jpg
@@ -4779,7 +4801,7 @@ works:
       Idol with Over a Million Followers, lol.'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694370.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 694370
     url: /works/694370/
@@ -4789,7 +4811,7 @@ works:
       Idol with Over a Million Followers, lol. 2'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694371.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-31'
     code: 694371
     url: /works/694371/
@@ -5494,6 +5516,14 @@ works:
     date: '2026-12-29'
     code: 709181
     url: /works/709181/
+  - title: Kaa-san ga Nuite Ageyou ka Onsen Ryokou Hen | Shall Mom Pull It Out for You
+      – Hot Spring Trip Edition
+    author: ero-no-teishokuya
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710401.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710401
+    url: /works/710401/
   - title: Doukyuusei no Makenki Mama to Sex Shita Hanashi
     author: tomozero
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710694.jpg
@@ -5501,4 +5531,11 @@ works:
     date: '2026-12-31'
     code: 710694
     url: /works/710694/
+  - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
+    author: muku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710835
+    url: /works/710835/
 ---

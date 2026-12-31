@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "urethra insertion"
-work_count: 2
+work_count: 3
 works:
+  - title: Gentleman’s Maid Sophie 9
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499559.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 499559
+    url: /works/499559/
   - title: Jinsei Hametsu JC ~Watashi no Jinsei, Doushite Kounacchattan daro?~ | Middle
       Schooler's Life Ruined - How Did My Life Turn Out Like This [English] =TB=
     author: circle-hitori

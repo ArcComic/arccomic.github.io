@@ -14,7 +14,7 @@ works:
   - title: Suzuki to Satou | Suzuki and Sato
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 625267
     url: /works/625267/
@@ -223,7 +223,7 @@ works:
   - title: Kokkuri-san o Yondara Sex Shinai to Derarenai Heya ni Natta
     author: ki-51
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655314.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-31'
     code: 655314
     url: /works/655314/

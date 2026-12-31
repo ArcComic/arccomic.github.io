@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 734
+work_count: 737
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -410,6 +410,13 @@ works:
     date: '2026-11-11'
     code: 379168
     url: /works/379168/
+  - title: Kashima Shinkai ni Otsu | Kashima Sinks To The Ocean Depths
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/384304.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 384304
+    url: /works/384304/
   - title: Netoriai -Watashi no Hou ga, Kimi ga Suki- | NTR Love -I'm The One Who Loves
       You-
     author: kuguri-oimo
@@ -977,6 +984,13 @@ works:
     date: '2026-11-23'
     code: 496774
     url: /works/496774/
+  - title: Gentleman’s Maid Sophie 9
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499559.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 499559
+    url: /works/499559/
   - title: Kishiou no Kimochi Ii Ana -Alter- | The King of Knights' Sweet Hole -Alter-
     author: yozo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499937.jpg
@@ -1219,7 +1233,7 @@ works:
   - title: Swapping Story Final Part
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 527341
     url: /works/527341/
@@ -3041,7 +3055,7 @@ works:
   - title: Kokkuri-san o Yondara Sex Shinai to Derarenai Heya ni Natta
     author: ki-51
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655314.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-31'
     code: 655314
     url: /works/655314/
@@ -4760,7 +4774,7 @@ works:
       Idol with Over a Million Followers, lol.'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694370.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 694370
     url: /works/694370/
@@ -4770,7 +4784,7 @@ works:
       Idol with Over a Million Followers, lol. 2'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694371.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-31'
     code: 694371
     url: /works/694371/
@@ -5419,10 +5433,17 @@ works:
     date: '2026-12-26'
     code: 709129
     url: /works/709129/
+  - title: original 31p
+    author: penti
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710779
+    url: /works/710779/
   - title: GOOD WIFE
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 710810
     url: /works/710810/

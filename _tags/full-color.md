@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 423
+work_count: 425
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -1982,6 +1982,14 @@ works:
     date: '2026-09-30'
     code: 660241
     url: /works/660241/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi My Nextdoor Neighbor Let
+      Me Fuck Her
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660479.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 660479
+    url: /works/660479/
   - title: 'Girlfriend Revenge Special: The Heel'
     author: meowwithme
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/661540.jpg
@@ -3108,4 +3116,11 @@ works:
     date: '2026-12-29'
     code: 709093
     url: /works/709093/
+  - title: original 31p
+    author: penti
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710779
+    url: /works/710779/
 ---

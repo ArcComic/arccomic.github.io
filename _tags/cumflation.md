@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cumflation"
-work_count: 11
+work_count: 12
 works:
   - title: Musuko no Musei ga Egetsunai | His Wet Dream's Are Outrageous
     author: resoman-manga-koubou
@@ -85,4 +85,11 @@ works:
     date: '2026-12-04'
     code: 702756
     url: /works/702756/
+  - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
+    author: muku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710835
+    url: /works/710835/
 ---

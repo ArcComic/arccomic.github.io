@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 343
+work_count: 345
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -753,6 +753,13 @@ works:
     date: '2026-11-10'
     code: 597906
     url: /works/597906/
+  - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 601863
+    url: /works/601863/
   - title: Otoko no Ko otodokeshimasu! ~Itsumo kuru Haitatsuin-san ga masaka no Otoko
       no Ko dattakedo mayowazu hameta~
     author: mitsujirou
@@ -2058,7 +2065,7 @@ works:
       Idol with Over a Million Followers, lol. 2'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694371.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-31'
     code: 694371
     url: /works/694371/
@@ -2546,4 +2553,11 @@ works:
     date: '2026-12-26'
     code: 709231
     url: /works/709231/
+  - title: Fushigi na Kusuri o Nonjatta? | Did You Drink Some Weird Drug?
+    author: agachi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710815.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710815
+    url: /works/710815/
 ---

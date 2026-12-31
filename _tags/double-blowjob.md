@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "double blowjob"
-work_count: 16
+work_count: 17
 works:
   - title: Hamerarete Wakarukoto. | What I Came to Understand After Getting Fucked
     author: someoka-yusura
@@ -46,6 +46,14 @@ works:
     date: '2026-09-24'
     code: 640106
     url: /works/640106/
+  - title: Ja, Kyou kara Otaku-kun wa Watashi-tachi no Karepitte Koto de! | Sorry, Nerd,
+      but You're Our BF Now!
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 648811
+    url: /works/648811/
   - title: Onee-san to Ecchi na Koto o Ippai suru Hanashi 2 | The Story of How I End
       up Having Lots of Sex with an Older Girl 2
     author: sanshoku-nerune

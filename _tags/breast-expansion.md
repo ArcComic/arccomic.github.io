@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast expansion"
-work_count: 10
+work_count: 11
 works:
   - title: Kono Smapho Appli de Sex wa Risouka Sareru! ~Kozakura Kumaneko Full Color
       Sakuhinshuu~
@@ -80,4 +80,11 @@ works:
     date: '2026-12-05'
     code: 703033
     url: /works/703033/
+  - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
+    author: muku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710835
+    url: /works/710835/
 ---

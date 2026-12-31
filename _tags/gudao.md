@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gudao"
-work_count: 22
+work_count: 23
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -118,6 +118,13 @@ works:
     date: '2026-11-28'
     code: 499937
     url: /works/499937/
+  - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 601863
+    url: /works/601863/
   - title: Uchi no Kiyohime wa Mama 2 | My Kiyohime is a Mommy 2
     author: mameko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/664666.jpg

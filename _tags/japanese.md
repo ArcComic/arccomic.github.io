@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "japanese"
-work_count: 41
+work_count: 42
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -294,4 +294,11 @@ works:
     date: '2026-12-26'
     code: 709094
     url: /works/709094/
+  - title: original 31p
+    author: penti
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710779
+    url: /works/710779/
 ---

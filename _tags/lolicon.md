@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lolicon"
-work_count: 124
+work_count: 125
 works:
   - title: Gakincho Tamashii | Preteen Spirit
     author: redlight
@@ -906,4 +906,11 @@ works:
     date: '2026-12-29'
     code: 709238
     url: /works/709238/
+  - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
+    author: muku
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710835
+    url: /works/710835/
 ---

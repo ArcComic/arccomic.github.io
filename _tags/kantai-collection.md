@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kantai collection"
-work_count: 13
+work_count: 14
 works:
   - title: Hamakaze Biyori 2
     author: aoi-tiduru
@@ -52,6 +52,13 @@ works:
     date: '2026-11-25'
     code: 384017
     url: /works/384017/
+  - title: Kashima Shinkai ni Otsu | Kashima Sinks To The Ocean Depths
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/384304.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 384304
+    url: /works/384304/
   - title: Onsen Yukata na Kashima-san to Hamakaze-san to. | Hamakaze and Kashima in
       Hot Springs and Yukata
     author: sarfata
