@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mother"
-work_count: 280
+work_count: 281
 works:
   - title: Imitation Family + Bigibo Hen
     author: tohzai
@@ -842,6 +842,14 @@ works:
     date: '2026-11-08'
     code: 606648
     url: /works/606648/
+  - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki | Former Magical Girl''s Family
+      Story: Tsuki'
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606743.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 606743
+    url: /works/606743/
   - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg

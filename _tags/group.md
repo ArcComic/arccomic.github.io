@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 486
+work_count: 488
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -3572,4 +3572,18 @@ works:
     date: '2026-12-31'
     code: 709116
     url: /works/709116/
+  - title: GOOD WIFE
+    author: laliberte
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710810
+    url: /works/710810/
+  - title: Sister and Goblin ~Nest of Corruption~ + In the Case of Sister Gore
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710837.jpg
+    rating: 4.8
+    date: '2026-12-31'
+    code: 710837
+    url: /works/710837/
 ---

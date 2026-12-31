@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "deepthroat"
-work_count: 203
+work_count: 208
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -77,6 +77,13 @@ works:
     date: '2026-04-13'
     code: 432301
     url: /works/432301/
+  - title: Kouhai no Amai Ryouhou | My Kouhai's Lovey-Dovey Treatment
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464695.jpg
+    rating: 4.0
+    date: '2026-12-31'
+    code: 464695
+    url: /works/464695/
   - title: Uchi de wa Kazoku Sex wa Joushiki Rashii | In My House, Family Sex Is the
       Norm
     author: group
@@ -108,6 +115,13 @@ works:
     date: '2026-10-18'
     code: 495845
     url: /works/495845/
+  - title: Sexless de Yokkyu Fuman na Watashi wa, Musuko no Tomodachi to...
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/500948.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 500948
+    url: /works/500948/
   - title: My part-time coworker ran away from home and came to work here, but she was
       too sexy...
     author: yamakonbu
@@ -508,6 +522,13 @@ works:
     date: '2026-05-21'
     code: 651442
     url: /works/651442/
+  - title: Gentleman’s Maid Sophie
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651755.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 651755
+    url: /works/651755/
   - title: Kyonyuu no Tomodachi to Tsukiau made no Hanashi | Maybe We'll Start Dating
       Someday
     author: fuguta-ke
@@ -1020,6 +1041,13 @@ works:
     date: '2026-10-28'
     code: 691661
     url: /works/691661/
+  - title: Hono Mieru Mirai - Dimly Lit Depravity | Visions of a Dim Future
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691813.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 691813
+    url: /works/691813/
   - title: Chilukuni (Onaka Emi)] Seiki Gyakuten 3
     author: onaka-emi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692844.jpg
@@ -1526,7 +1554,7 @@ works:
   - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
     author: sakurayu-hal
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-29'
     code: 709090
     url: /works/709090/
@@ -1538,4 +1566,11 @@ works:
     date: '2026-12-26'
     code: 709094
     url: /works/709094/
+  - title: GOOD WIFE
+    author: laliberte
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710810
+    url: /works/710810/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "corruption"
-work_count: 35
+work_count: 36
 works:
   - title: 'Jujutsu Kaisen: Mahito Mayhem'
     author: mayitgu
@@ -255,4 +255,11 @@ works:
     date: '2026-12-29'
     code: 709093
     url: /works/709093/
+  - title: Sister and Goblin ~Nest of Corruption~ + In the Case of Sister Gore
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710837.jpg
+    rating: 4.8
+    date: '2026-12-31'
+    code: 710837
+    url: /works/710837/
 ---

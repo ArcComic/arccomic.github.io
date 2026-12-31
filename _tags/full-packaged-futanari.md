@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full-packaged futanari"
-work_count: 17
+work_count: 18
 works:
   - title: Shojo Gal, Futanari Ojou-sama no Onaho ni Naru | Virgin Gal who Becomes a
       Pocket Pussy for a Futanari Young Lady
@@ -126,8 +126,15 @@ works:
       Oil Massage by a Futanari for Tired Married Women
     author: shrimp-cake
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-29'
     code: 709113
     url: /works/709113/
+  - title: Libido Warrior Futapink vol02
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709120.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 709120
+    url: /works/709120/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "double penetration"
-work_count: 88
+work_count: 91
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -31,6 +31,13 @@ works:
     date: '2026-11-11'
     code: 289930
     url: /works/289930/
+  - title: Junai NTR ~Login Sabottara Yome ga Mesuinu Kaihatsu Sareteta~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293707.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 293707
+    url: /works/293707/
   - title: Mashou no Honnou | The Evil’s Instinct
     author: azukiko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/322268.jpg
@@ -628,6 +635,20 @@ works:
     date: '2026-12-26'
     code: 708913
     url: /works/708913/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
+  - title: GOOD WIFE
+    author: laliberte
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710810
+    url: /works/710810/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

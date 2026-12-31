@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 545
+work_count: 553
 works:
   - title: Somerare - Mizu Yari 1-3
     author: etuzan-jakusui
@@ -1459,6 +1459,13 @@ works:
     date: '2026-05-21'
     code: 651499
     url: /works/651499/
+  - title: Gentleman’s Maid Sophie
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651755.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 651755
+    url: /works/651755/
   - title: Muchi Muchi Tennen Joshidaisei no Dosukebe Jorei Taikenroku | The Chunky,
       Defenseless, Airheaded University Girl Get's A Crash Course In Perverted Exorcisms!
     author: inamimi
@@ -2746,6 +2753,13 @@ works:
     date: '2026-10-28'
     code: 691662
     url: /works/691662/
+  - title: Hono Mieru Mirai - Dimly Lit Depravity | Visions of a Dim Future
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691813.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 691813
+    url: /works/691813/
   - title: Oshiego no Downer Gal ni Shitsudo Takame ni Semeotosarechau Hanashi
     author: ayujiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/693054.jpg
@@ -4029,7 +4043,7 @@ works:
   - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
     author: sakurayu-hal
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-29'
     code: 709090
     url: /works/709090/
@@ -4053,7 +4067,7 @@ works:
       Oil Massage by a Futanari for Tired Married Women
     author: shrimp-cake
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-29'
     code: 709113
     url: /works/709113/
@@ -4064,6 +4078,20 @@ works:
     date: '2026-12-29'
     code: 709114
     url: /works/709114/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
+  - title: Libido Warrior Futapink vol02
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709120.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 709120
+    url: /works/709120/
   - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
     author: kojiraen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg
@@ -4079,4 +4107,32 @@ works:
     date: '2026-12-29'
     code: 709131
     url: /works/709131/
+  - title: Doukyuusei no Makenki Mama to Sex Shita Hanashi
+    author: tomozero
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710694.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 710694
+    url: /works/710694/
+  - title: Eigyou Saki no Yuuko-san
+    author: shiono-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710808.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 710808
+    url: /works/710808/
+  - title: GOOD WIFE
+    author: laliberte
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710810
+    url: /works/710810/
+  - title: Sister and Goblin ~Nest of Corruption~ + In the Case of Sister Gore
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710837.jpg
+    rating: 4.8
+    date: '2026-12-31'
+    code: 710837
+    url: /works/710837/
 ---

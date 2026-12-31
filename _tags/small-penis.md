@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "small penis"
-work_count: 54
+work_count: 55
 works:
   - title: Toshoshitsu no Kanojo 3~Seiso na Kimi ga Ochiru made~
     author: ame-arare
@@ -10,6 +10,13 @@ works:
     date: '2026-10-15'
     code: 327421
     url: /works/327421/
+  - title: Friedrich no Shota Ama Haha Indeki | Friedrich's Motherly Spoiling of a Shouta
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/332579.jpg
+    rating: 4.4
+    date: '2026-12-31'
+    code: 332579
+    url: /works/332579/
   - title: DL Doujin ga Urenasasugite Kusogaki ni Natte Shimatta Otoko | [True Account!]
       The Man Whose DL Doujins Sold So Poorly He Turned Into A Brat
     author: bloiler-yachou
@@ -93,7 +100,7 @@ works:
       Hanashi- | Falling in Love at the Brothel 2.5
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574610.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-29'
     code: 574610
     url: /works/574610/

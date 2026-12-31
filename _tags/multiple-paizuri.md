@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "multiple paizuri"
-work_count: 21
+work_count: 22
 works:
+  - title: Friedrich no Shota Ama Haha Indeki | Friedrich's Motherly Spoiling of a Shouta
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/332579.jpg
+    rating: 4.4
+    date: '2026-12-31'
+    code: 332579
+    url: /works/332579/
   - title: Itabasami na Wakachi Ai 5 | Love Divided Between a Rock and a Hard Place
       5
     author: cabin

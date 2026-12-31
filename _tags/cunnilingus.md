@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 353
+work_count: 356
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -444,6 +444,13 @@ works:
     date: '2026-11-17'
     code: 500221
     url: /works/500221/
+  - title: Sexless de Yokkyu Fuman na Watashi wa, Musuko no Tomodachi to...
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/500948.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 500948
+    url: /works/500948/
   - title: Obedience Part 1
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/501709.jpg
@@ -1103,7 +1110,7 @@ works:
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642402.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 642402
     url: /works/642402/
@@ -2081,6 +2088,13 @@ works:
     date: '2026-10-28'
     code: 691671
     url: /works/691671/
+  - title: Hono Mieru Mirai - Dimly Lit Depravity | Visions of a Dim Future
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691813.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 691813
+    url: /works/691813/
   - title: The Scent of Enchantment
     author: shiono-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692673.jpg
@@ -2628,4 +2642,11 @@ works:
     date: '2026-12-29'
     code: 709131
     url: /works/709131/
+  - title: Eigyou Saki no Yuuko-san
+    author: shiono-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710808.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 710808
+    url: /works/710808/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sensei"
-work_count: 38
+work_count: 39
 works:
   - title: Mutsugaki Icha Love Book ~Sensei to Kakurenbo~ | MUTSUGAKI Lovey-Dovey Book
       ~Hide-and-seek with Sensei~
@@ -92,6 +92,14 @@ works:
     date: '2026-05-10'
     code: 598156
     url: /works/598156/
+  - title: Reijo Onee-chan to Micchaku Massage | A Very Touchy Massage with Big Sis
+      Reijo!
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625856.jpg
+    rating: 4.9
+    date: '2026-12-31'
+    code: 625856
+    url: /works/625856/
   - title: Noa-chan to Ichaicha suru Hon
     author: remora
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/635512.jpg

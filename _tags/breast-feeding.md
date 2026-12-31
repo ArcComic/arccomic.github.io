@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "breast feeding"
-work_count: 182
+work_count: 185
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -617,6 +617,13 @@ works:
     date: '2026-05-20'
     code: 651343
     url: /works/651343/
+  - title: Gentleman’s Maid Sophie
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651755.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 651755
+    url: /works/651755/
   - title: Kyonyuu Kanojo ni Hitasura Shibori Toraremakuru Hanashi | Squeeze Until Empty
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652218.jpg
@@ -1021,6 +1028,13 @@ works:
     date: '2026-10-28'
     code: 691671
     url: /works/691671/
+  - title: Hono Mieru Mirai - Dimly Lit Depravity | Visions of a Dim Future
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691813.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 691813
+    url: /works/691813/
   - title: Darashina Neko no Okiyome xxx | Sloppy Cat’s XXX Purification
     author: gurida-soumu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692083.jpg
@@ -1050,6 +1064,16 @@ works:
     date: '2026-11-04'
     code: 694049
     url: /works/694049/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Followers Hyakuman-nin Goe no Bakunyuu
+      Gravure Idol dazo? w" 2 —Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku
+      shite kite Gyaku NTR— | That Gloomy Gіrl You Rejected? She’s Now a Busty Gravure
+      Idol with Over a Million Followers, lol. 2'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694371.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 694371
+    url: /works/694371/
   - title: Making a Harem of the Three Bitchy Gal Sisters - All Chapters + Bonus
     author: zonda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694670.jpg

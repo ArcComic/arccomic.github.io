@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "beauty mark"
-work_count: 343
+work_count: 348
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -81,6 +81,13 @@ works:
     date: '2026-03-04'
     code: 292454
     url: /works/292454/
+  - title: Junai NTR ~Login Sabottara Yome ga Mesuinu Kaihatsu Sareteta~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293707.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 293707
+    url: /works/293707/
   - title: Makai Kishi Ingrid ni Nakadashi Dekiru Soapland | A Soapland Where You Can
       Creampie Dark Knight Ingrid
     author: maguro-teikoku
@@ -1076,6 +1083,14 @@ works:
     date: '2026-09-12'
     code: 606563
     url: /works/606563/
+  - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki | Former Magical Girl''s Family
+      Story: Tsuki'
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606743.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 606743
+    url: /works/606743/
   - title: Kimi no E wo Egaku | The Portrait of You
     author: higeta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/609674.jpg
@@ -1209,6 +1224,14 @@ works:
     date: '2026-11-29'
     code: 625027
     url: /works/625027/
+  - title: Reijo Onee-chan to Micchaku Massage | A Very Touchy Massage with Big Sis
+      Reijo!
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625856.jpg
+    rating: 4.9
+    date: '2026-12-31'
+    code: 625856
+    url: /works/625856/
   - title: Rabuho de Dēto Kabe-Goshi ni Oyako to Sorezore Rei Rei Suru Hon [zenpen]
       - A Book About Dating In a Love Hotel With Mother And Daughter Through The Wall
     author: matsuka
@@ -2540,6 +2563,13 @@ works:
     date: '2026-12-29'
     code: 709114
     url: /works/709114/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
   - title: Jimi na Ano Ko ni Tada Osowaretai | I Just Want to Be Attacked by That Plain
       Girl
     author: skylader
@@ -2548,4 +2578,11 @@ works:
     date: '2026-12-29'
     code: 709181
     url: /works/709181/
+  - title: GOOD WIFE
+    author: laliberte
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710810
+    url: /works/710810/
 ---

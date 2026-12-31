@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "short-haired female"
-work_count: 92
+work_count: 94
 works:
   - title: Virgin Chauwa! | I'm No Virgin!
     author: herio
@@ -229,6 +229,14 @@ works:
     date: '2026-12-29'
     code: 580199
     url: /works/580199/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 2 | My Nextdoor Neighbor
+      Let Me Fuck Her 2
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585559.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 585559
+    url: /works/585559/
   - title: Himitsu Koueki + Kake
     author: tsukumo-nikyu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/586316.jpg
@@ -600,6 +608,14 @@ works:
     date: '2026-12-04'
     code: 672171
     url: /works/672171/
+  - title: Ikoku no Onna Heishi to Mujintou Seikatsu - Living on a deserted island with
+      a foreign female soldier
+    author: contllenge
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672555.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 672555
+    url: /works/672555/
   - title: My Girlfriend Was Stolen by a Cool Girl Who Dresses Like a Guy, So I Taught
       Her a Lesson 3
     author: kurukuru

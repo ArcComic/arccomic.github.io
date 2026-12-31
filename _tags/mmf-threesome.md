@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mmf threesome"
-work_count: 133
+work_count: 135
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -953,7 +953,7 @@ works:
   - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
     author: sakurayu-hal
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-29'
     code: 709090
     url: /works/709090/
@@ -971,4 +971,18 @@ works:
     date: '2026-12-29'
     code: 709114
     url: /works/709114/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
+  - title: GOOD WIFE
+    author: laliberte
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710810
+    url: /works/710810/
 ---

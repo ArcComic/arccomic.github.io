@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kimono"
-work_count: 90
+work_count: 94
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -612,6 +612,16 @@ works:
     date: '2026-11-06'
     code: 693802
     url: /works/693802/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Followers Hyakuman-nin Goe no Bakunyuu
+      Gravure Idol dazo? w" 2 —Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku
+      shite kite Gyaku NTR— | That Gloomy Gіrl You Rejected? She’s Now a Busty Gravure
+      Idol with Over a Million Followers, lol. 2'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694371.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 694371
+    url: /works/694371/
   - title: TS Onii-chan ~Ecchi na Jisshou Jiken de Kanzen Mesu Ochi o Jinin suru Hanashi~
     author: kuroshiba-suko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694781.jpg
@@ -677,4 +687,25 @@ works:
     date: '2026-12-29'
     code: 708937
     url: /works/708937/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
+  - title: Eigyou Saki no Yuuko-san
+    author: shiono-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710808.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 710808
+    url: /works/710808/
+  - title: GOOD WIFE
+    author: laliberte
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710810
+    url: /works/710810/
 ---

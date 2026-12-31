@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbw"
-work_count: 103
+work_count: 107
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -31,6 +31,13 @@ works:
     date: '2026-12-01'
     code: 181949
     url: /works/181949/
+  - title: Itsumademo Anata to. | Forever Together
+    author: yokkora
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/200622.jpg
+    rating: 4.8
+    date: '2026-12-31'
+    code: 200622
+    url: /works/200622/
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/209822.jpg
@@ -117,6 +124,13 @@ works:
     date: '2026-09-30'
     code: 451846
     url: /works/451846/
+  - title: Sexless de Yokkyu Fuman na Watashi wa, Musuko no Tomodachi to...
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/500948.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 500948
+    url: /works/500948/
   - title: Aoba's Weight Gain
     author: habutton
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/529335.jpg
@@ -152,6 +166,14 @@ works:
     date: '2026-05-05'
     code: 558039
     url: /works/558039/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 2 | My Nextdoor Neighbor
+      Let Me Fuck Her 2
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585559.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 585559
+    url: /works/585559/
   - title: Chijo Monogatari Henshitsusha (Onna) Shutsubotsu Chuu
     author: enma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588713.jpg
@@ -402,7 +424,7 @@ works:
       Let Me Fuck Her 5
     author: ki-51
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671830.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-29'
     code: 671830
     url: /works/671830/
@@ -757,8 +779,15 @@ works:
       Oil Massage by a Futanari for Tired Married Women
     author: shrimp-cake
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-29'
     code: 709113
     url: /works/709113/
+  - title: Eigyou Saki no Yuuko-san
+    author: shiono-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710808.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 710808
+    url: /works/710808/
 ---

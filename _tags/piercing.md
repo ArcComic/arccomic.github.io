@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "piercing"
-work_count: 62
+work_count: 63
 works:
   - title: Makai Kishi Ingrid ni Nakadashi Dekiru Soapland | A Soapland Where You Can
       Creampie Dark Knight Ingrid
@@ -154,7 +154,7 @@ works:
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642402.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 642402
     url: /works/642402/
@@ -455,4 +455,11 @@ works:
     date: '2026-12-15'
     code: 705757
     url: /works/705757/
+  - title: GOOD WIFE
+    author: laliberte
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710810
+    url: /works/710810/
 ---

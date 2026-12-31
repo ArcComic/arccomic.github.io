@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1255
+work_count: 1256
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -7919,6 +7919,16 @@ works:
     date: '2026-11-04'
     code: 693803
     url: /works/693803/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Followers Hyakuman-nin Goe no Bakunyuu
+      Gravure Idol dazo? w" —Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku
+      shite kite Gyaku NTR— | That Gloomy Gіrl You Rejected? She’s Now a Busty Gravure
+      Idol with Over a Million Followers, lol.'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694370.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 694370
+    url: /works/694370/
   - title: LeveChi na Swapping 1 ~Seiheki ni Mezameru Otto Hen~
     author: hikitogu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694479.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full color"
-work_count: 422
+work_count: 423
 works:
   - title: Pai☆Panic ~Hasamareta Dekapai~
     author: inkey
@@ -39,6 +39,13 @@ works:
     date: '2026-04-12'
     code: 293478
     url: /works/293478/
+  - title: Junai NTR ~Login Sabottara Yome ga Mesuinu Kaihatsu Sareteta~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293707.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 293707
+    url: /works/293707/
   - title: Okorinbo Mama no Amayakashi Sex de Furyou Musuko ga Kousei Shita Hanashi
     author: spices
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/298945.jpg

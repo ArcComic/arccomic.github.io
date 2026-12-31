@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bikini"
-work_count: 158
+work_count: 161
 works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
@@ -970,6 +970,26 @@ works:
     date: '2026-10-28'
     code: 691662
     url: /works/691662/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Followers Hyakuman-nin Goe no Bakunyuu
+      Gravure Idol dazo? w" —Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku
+      shite kite Gyaku NTR— | That Gloomy Gіrl You Rejected? She’s Now a Busty Gravure
+      Idol with Over a Million Followers, lol.'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694370.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 694370
+    url: /works/694370/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Followers Hyakuman-nin Goe no Bakunyuu
+      Gravure Idol dazo? w" 2 —Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku
+      shite kite Gyaku NTR— | That Gloomy Gіrl You Rejected? She’s Now a Busty Gravure
+      Idol with Over a Million Followers, lol. 2'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694371.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 694371
+    url: /works/694371/
   - title: TS Onii-chan ~Ecchi na Jisshou Jiken de Kanzen Mesu Ochi o Jinin suru Hanashi~
     author: kuroshiba-suko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694781.jpg
@@ -1198,4 +1218,11 @@ works:
     date: '2026-12-25'
     code: 709018
     url: /works/709018/
+  - title: Ha? Paizuri…? Suru wake nai desho! Sonna koto!
+    author: kaizaa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710698.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 710698
+    url: /works/710698/
 ---

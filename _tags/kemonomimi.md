@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kemonomimi"
-work_count: 80
+work_count: 82
 works:
   - title: Datenshi Corruption II
     author: napo
@@ -10,6 +10,13 @@ works:
     date: '2026-11-10'
     code: 275471
     url: /works/275471/
+  - title: Junai NTR ~Login Sabottara Yome ga Mesuinu Kaihatsu Sareteta~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293707.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 293707
+    url: /works/293707/
   - title: CHOCO x LOVE
     author: highlow
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/317673.jpg
@@ -49,6 +56,13 @@ works:
     date: '2026-12-25'
     code: 456377
     url: /works/456377/
+  - title: Kouhai no Amai Ryouhou | My Kouhai's Lovey-Dovey Treatment
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464695.jpg
+    rating: 4.0
+    date: '2026-12-31'
+    code: 464695
+    url: /works/464695/
   - title: Genkai Drake-san DeliHeal Kaigyou Hen | Drake is at Her Limit. Starting Out
       As A Delivery Prostitute
     author: orita

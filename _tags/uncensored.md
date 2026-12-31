@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "uncensored"
-work_count: 218
+work_count: 222
 works:
   - title: I'll be your cat
     author: napata
@@ -31,6 +31,20 @@ works:
     date: '2026-11-29'
     code: 273817
     url: /works/273817/
+  - title: Junai NTR ~Login Sabottara Yome ga Mesuinu Kaihatsu Sareteta~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293707.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 293707
+    url: /works/293707/
+  - title: Shinshi Tsuki Maid no Sophie-san 6 | Gentleman’s Maid Sophie 6
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338102.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 338102
+    url: /works/338102/
   - title: Boku wa Tsuma ga Netorare Nando mo Ikasareru Sugata o Mitsuzuketa. | I Kept
       Watching While a Man Made My Wife Cum Over and Over
     author: sanku
@@ -618,6 +632,14 @@ works:
     date: '2026-09-30'
     code: 604775
     url: /works/604775/
+  - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki | Former Magical Girl''s Family
+      Story: Tsuki'
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606743.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 606743
+    url: /works/606743/
   - title: TS Onii-chan ~Futanari Imouto to no Ecchi Kinshi o Chikatta noni Gaman Dekizu
       ni Osoi ni Kuru Hanashi~
     author: kuroshiba-suko
@@ -806,7 +828,7 @@ works:
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642402.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 642402
     url: /works/642402/
@@ -942,6 +964,13 @@ works:
     date: '2026-05-20'
     code: 651346
     url: /works/651346/
+  - title: Gentleman’s Maid Sophie
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651755.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 651755
+    url: /works/651755/
   - title: Kyonyuu Kanojo ni Hitasura Shibori Toraremakuru Hanashi | Squeeze Until Empty
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/652218.jpg

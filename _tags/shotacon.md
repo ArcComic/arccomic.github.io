@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shotacon"
-work_count: 231
+work_count: 234
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -123,6 +123,13 @@ works:
     date: '2026-07-09'
     code: 317673
     url: /works/317673/
+  - title: Friedrich no Shota Ama Haha Indeki | Friedrich's Motherly Spoiling of a Shouta
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/332579.jpg
+    rating: 4.4
+    date: '2026-12-31'
+    code: 332579
+    url: /works/332579/
   - title: Onee-chan ga Ecchi na Koto bakka Suru kara... | My older sister only does
       obscene things...
     author: danimaru
@@ -651,6 +658,14 @@ works:
     date: '2026-11-08'
     code: 606648
     url: /works/606648/
+  - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki | Former Magical Girl''s Family
+      Story: Tsuki'
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606743.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 606743
+    url: /works/606743/
   - title: Sono Gal Mama wa Koubi Suru | This Gyaru Mom is Having Sex.
     author: ameto-yuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/608648.jpg
@@ -716,6 +731,14 @@ works:
     date: '2026-09-29'
     code: 622211
     url: /works/622211/
+  - title: Reijo Onee-chan to Micchaku Massage | A Very Touchy Massage with Big Sis
+      Reijo!
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625856.jpg
+    rating: 4.9
+    date: '2026-12-31'
+    code: 625856
+    url: /works/625856/
   - title: The Story of How My Brain Was Destroyed After Dating Someone Who Would Grant
       Any Request
     author: jakky

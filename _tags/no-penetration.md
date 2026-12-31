@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "no penetration"
-work_count: 66
+work_count: 68
 works:
   - title: Watashi-tachi no Seikoui Tokubetsu Jisshuu -Zengi Hen-
     author: guglielmo
@@ -133,6 +133,13 @@ works:
     date: '2026-09-26'
     code: 583437
     url: /works/583437/
+  - title: Nibai! 3 Chuuhen | Nibai! 3 Part 2
+    author: hachimitsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/586760.jpg
+    rating: 4.9
+    date: '2026-12-31'
+    code: 586760
+    url: /works/586760/
   - title: Asuna family 1-42
     author: zhi-yitiaomiao
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588660.jpg
@@ -481,4 +488,11 @@ works:
     date: '2026-12-25'
     code: 708924
     url: /works/708924/
+  - title: Ha? Paizuri…? Suru wake nai desho! Sonna koto!
+    author: kaizaa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710698.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 710698
+    url: /works/710698/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multipanel sequence"
-work_count: 47
+work_count: 48
 works:
   - title: Nibun no Yuudou | Half Seduction
     author: chicke-iii
@@ -176,7 +176,7 @@ works:
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642402.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 642402
     url: /works/642402/
@@ -360,4 +360,11 @@ works:
     date: '2026-11-14'
     code: 696502
     url: /works/696502/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "scanmark"
-work_count: 344
+work_count: 345
 works:
   - title: NTR Anniversary + ) [Syukurin] Mitsuha ~Netorare~ (Kimi no Na wa.) [English]
       [Colorized] by Mikaku
@@ -534,7 +534,7 @@ works:
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642402.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 642402
     url: /works/642402/
@@ -825,6 +825,13 @@ works:
     date: '2026-08-24'
     code: 655291
     url: /works/655291/
+  - title: Kokkuri-san o Yondara Sex Shinai to Derarenai Heya ni Natta
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655314.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 655314
+    url: /works/655314/
   - title: Karada ga Binkan Sugiru Watashi wa Itoko ni Itazura sarete mo Teikoudekinai!
     author: romomata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655421.jpg

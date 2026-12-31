@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "spanking"
-work_count: 30
+work_count: 31
 works:
   - title: LesFes Co -Candid Reporting- Vol. 001
     author: meriko
@@ -226,4 +226,11 @@ works:
     date: '2026-12-10'
     code: 704297
     url: /works/704297/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "machine translation"
-work_count: 61
+work_count: 63
 works:
   - title: My part-time coworker ran away from home and came to work here, but she was
       too sexy...
@@ -28,7 +28,7 @@ works:
   - title: Otaku no Boku ga Ichigun Gal to Tsukiaerumade no Hanashi
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/642402.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-29'
     code: 642402
     url: /works/642402/
@@ -213,6 +213,13 @@ works:
     date: '2026-12-26'
     code: 654772
     url: /works/654772/
+  - title: Kokkuri-san o Yondara Sex Shinai to Derarenai Heya ni Natta
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655314.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 655314
+    url: /works/655314/
   - title: A story about a shy childhood friend who can’t say no and ends up being put
       in charge of handling sexual needs.
     author: sakurayu-hal
@@ -334,6 +341,14 @@ works:
     date: '2026-10-29'
     code: 669135
     url: /works/669135/
+  - title: Ikoku no Onna Heishi to Mujintou Seikatsu - Living on a deserted island with
+      a foreign female soldier
+    author: contllenge
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672555.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 672555
+    url: /works/672555/
   - title: Saimin Mahou de Sokuochi Namaiki Majo Koko-chan ~Tensai Elite nanonii Mamono
       Chinpo ni Kusozako Make Acme Kimechaimashitaa~ | Instant Fall via Hypnosis Magic❤
       Cheeky Witch Koko-chan ~A Genius Elite, Yet...❤ Monster

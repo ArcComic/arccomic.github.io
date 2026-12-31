@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 265
+work_count: 268
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -66,6 +66,13 @@ works:
     date: '2026-07-09'
     code: 317673
     url: /works/317673/
+  - title: Friedrich no Shota Ama Haha Indeki | Friedrich's Motherly Spoiling of a Shouta
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/332579.jpg
+    rating: 4.4
+    date: '2026-12-31'
+    code: 332579
+    url: /works/332579/
   - title: Karami Zakari vol. 3 | Entanglement vol. 3
     author: katsura-airi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/336370.jpg
@@ -209,6 +216,13 @@ works:
     date: '2026-11-25'
     code: 462102
     url: /works/462102/
+  - title: Kouhai no Amai Ryouhou | My Kouhai's Lovey-Dovey Treatment
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464695.jpg
+    rating: 4.0
+    date: '2026-12-31'
+    code: 464695
+    url: /works/464695/
   - title: The Melancholy of Maruo Kazama
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg
@@ -453,6 +467,13 @@ works:
     date: '2026-11-04'
     code: 584745
     url: /works/584745/
+  - title: Nibai! 3 Chuuhen | Nibai! 3 Part 2
+    author: hachimitsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/586760.jpg
+    rating: 4.9
+    date: '2026-12-31'
+    code: 586760
+    url: /works/586760/
   - title: '"Yasashii Dake no Otoko" to Tsuma ni Sute Raretanode... | My Wife Left Me
       Because I was "Too Gentle"...'
     author: special-g

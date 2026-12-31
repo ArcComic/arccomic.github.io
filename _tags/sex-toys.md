@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sex toys"
-work_count: 220
+work_count: 222
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -17,6 +17,13 @@ works:
     date: '2026-11-29'
     code: 273817
     url: /works/273817/
+  - title: Junai NTR ~Login Sabottara Yome ga Mesuinu Kaihatsu Sareteta~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293707.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 293707
+    url: /works/293707/
   - title: Ayami Hypno
     author: yasuhiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/306363.jpg
@@ -1633,4 +1640,11 @@ works:
     date: '2026-12-26'
     code: 708984
     url: /works/708984/
+  - title: Libido Warrior Futapink vol02
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709120.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 709120
+    url: /works/709120/
 ---

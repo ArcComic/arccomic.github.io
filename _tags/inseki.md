@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "inseki"
-work_count: 131
+work_count: 132
 works:
   - title: Imitation Family + Bigibo Hen
     author: tohzai
@@ -324,6 +324,14 @@ works:
     date: '2026-03-09'
     code: 598144
     url: /works/598144/
+  - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki | Former Magical Girl''s Family
+      Story: Tsuki'
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606743.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 606743
+    url: /works/606743/
   - title: TS Onii-chan ~Futanari Imouto to no Ecchi Kinshi o Chikatta noni Gaman Dekizu
       ni Osoi ni Kuru Hanashi~
     author: kuroshiba-suko

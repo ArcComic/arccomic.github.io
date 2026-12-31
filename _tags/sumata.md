@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sumata"
-work_count: 57
+work_count: 58
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -428,4 +428,11 @@ works:
     date: '2026-12-15'
     code: 704632
     url: /works/704632/
+  - title: Libido Warrior Futapink vol02
+    author: unknown
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709120.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 709120
+    url: /works/709120/
 ---

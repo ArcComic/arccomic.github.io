@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shiono kou"
-work_count: 12
+work_count: 13
 works:
   - title: Micchaku Kojin Shidou | Intimate Personal Guidance
     author: shiono-kou
@@ -89,4 +89,11 @@ works:
     date: '2026-11-20'
     code: 692673
     url: /works/692673/
+  - title: Eigyou Saki no Yuuko-san
+    author: shiono-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710808.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 710808
+    url: /works/710808/
 ---

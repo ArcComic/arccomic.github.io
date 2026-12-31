@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pregnant"
-work_count: 107
+work_count: 110
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -24,6 +24,13 @@ works:
     date: '2026-04-19'
     code: 244812
     url: /works/244812/
+  - title: Junai NTR ~Login Sabottara Yome ga Mesuinu Kaihatsu Sareteta~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293707.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 293707
+    url: /works/293707/
   - title: Okorinbo Mama no Amayakashi Sex de Furyou Musuko ga Kousei Shita Hanashi
     author: spices
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/298945.jpg
@@ -795,4 +802,18 @@ works:
     date: '2026-12-29'
     code: 709093
     url: /works/709093/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
+  - title: Sister and Goblin ~Nest of Corruption~ + In the Case of Sister Gore
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710837.jpg
+    rating: 4.8
+    date: '2026-12-31'
+    code: 710837
+    url: /works/710837/
 ---

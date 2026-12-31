@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "corset"
-work_count: 4
+work_count: 5
 works:
   - title: Michikake - Waxing and Waning
     author: momono-yuuca
@@ -10,6 +10,13 @@ works:
     date: '2026-03-03'
     code: 574060
     url: /works/574060/
+  - title: Gentleman’s Maid Sophie
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651755.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 651755
+    url: /works/651755/
   - title: Days of slave sister rape
     author: ichi2no35
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659476.jpg

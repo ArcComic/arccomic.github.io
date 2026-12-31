@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "chinese dress"
-work_count: 10
+work_count: 11
 works:
   - title: Boku no Chuugoku Bijin Slender Kyonyuu Tsuma ga Camera Model de Nugasarete
       Yarichin Tomo ni Netorareta Ken
@@ -19,6 +19,14 @@ works:
     date: '2026-11-10'
     code: 608450
     url: /works/608450/
+  - title: Reijo Onee-chan to Micchaku Massage | A Very Touchy Massage with Big Sis
+      Reijo!
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625856.jpg
+    rating: 4.9
+    date: '2026-12-31'
+    code: 625856
+    url: /works/625856/
   - title: Make Love Rank match!!②
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653113.jpg
