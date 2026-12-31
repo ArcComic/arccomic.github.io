@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1570
+work_count: 1572
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -11108,6 +11108,13 @@ works:
     date: '2026-12-08'
     code: 703304
     url: /works/703304/
+  - title: Himetaru Mesu no Midara na Yuuwaku
+    author: ice
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703334.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 703334
+    url: /works/703334/
   - title: Joushiki Kaihen Katsudou Kiroku
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703498.jpg
@@ -11682,6 +11689,14 @@ works:
     date: '2026-12-31'
     code: 710808
     url: /works/710808/
+  - title: 'Class no InCha-chan Wake Atte Ie Totsu Hamehame | The Introverted Girl in
+      My Class: Barging Into Her House For Some Reason and Banging'
+    author: kurukuru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710811
+    url: /works/710811/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

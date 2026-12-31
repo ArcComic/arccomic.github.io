@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "english"
-work_count: 2947
+work_count: 2949
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -20721,6 +20721,13 @@ works:
     date: '2026-12-08'
     code: 703304
     url: /works/703304/
+  - title: Himetaru Mesu no Midara na Yuuwaku
+    author: ice
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703334.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 703334
+    url: /works/703334/
   - title: Boku no Kangaeta Saikyou no Shuugakuryokou
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703410.jpg
@@ -21703,6 +21710,14 @@ works:
     date: '2026-12-31'
     code: 710810
     url: /works/710810/
+  - title: 'Class no InCha-chan Wake Atte Ie Totsu Hamehame | The Introverted Girl in
+      My Class: Barging Into Her House For Some Reason and Banging'
+    author: kurukuru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710811
+    url: /works/710811/
   - title: Sister and Goblin ~Nest of Corruption~ + In the Case of Sister Gore
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710837.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 639
+work_count: 640
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4766,4 +4766,12 @@ works:
     date: '2026-12-29'
     code: 709181
     url: /works/709181/
+  - title: 'Class no InCha-chan Wake Atte Ie Totsu Hamehame | The Introverted Girl in
+      My Class: Barging Into Her House For Some Reason and Banging'
+    author: kurukuru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710811
+    url: /works/710811/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 2068
+work_count: 2070
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -14533,6 +14533,13 @@ works:
     date: '2026-12-08'
     code: 703304
     url: /works/703304/
+  - title: Himetaru Mesu no Midara na Yuuwaku
+    author: ice
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703334.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 703334
+    url: /works/703334/
   - title: Tsuma ga Ossan ni Netorareta Hanashi || The Story of How My Wife Was Stolen
       by an old man
     author: tatsuwaipu
@@ -15332,6 +15339,14 @@ works:
     date: '2026-12-31'
     code: 710810
     url: /works/710810/
+  - title: 'Class no InCha-chan Wake Atte Ie Totsu Hamehame | The Introverted Girl in
+      My Class: Barging Into Her House For Some Reason and Banging'
+    author: kurukuru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710811
+    url: /works/710811/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

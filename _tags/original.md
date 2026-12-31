@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1928
+work_count: 1929
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -14414,6 +14414,14 @@ works:
     date: '2026-12-31'
     code: 710810
     url: /works/710810/
+  - title: 'Class no InCha-chan Wake Atte Ie Totsu Hamehame | The Introverted Girl in
+      My Class: Barging Into Her House For Some Reason and Banging'
+    author: kurukuru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710811
+    url: /works/710811/
   - title: Sister and Goblin ~Nest of Corruption~ + In the Case of Sister Gore
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710837.jpg

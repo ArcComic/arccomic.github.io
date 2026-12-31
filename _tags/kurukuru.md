@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kurukuru"
-work_count: 5
+work_count: 7
 works:
   - &id001
     title: Jimiko no Occult-bu Miyu-chan wa Bakunyuu de Yuumei | Miyu-chan is Famous
@@ -36,4 +36,14 @@ works:
     date: '2026-11-27'
     code: 700019
     url: /works/700019/
+  - &id002
+    title: 'Class no InCha-chan Wake Atte Ie Totsu Hamehame | The Introverted Girl in
+      My Class: Barging Into Her House For Some Reason and Banging'
+    author: kurukuru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710811.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 710811
+    url: /works/710811/
+  - *id002
 ---

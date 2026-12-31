@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 553
+work_count: 554
 works:
   - title: Somerare - Mizu Yari 1-3
     author: etuzan-jakusui
@@ -3643,6 +3643,13 @@ works:
     date: '2026-12-05'
     code: 702992
     url: /works/702992/
+  - title: Himetaru Mesu no Midara na Yuuwaku
+    author: ice
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703334.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 703334
+    url: /works/703334/
   - title: Tsuma ga Ossan ni Netorareta Hanashi || The Story of How My Wife Was Stolen
       by an old man
     author: tatsuwaipu
