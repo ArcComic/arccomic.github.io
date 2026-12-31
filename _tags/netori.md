@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netori"
-work_count: 50
+work_count: 51
 works:
   - title: Musuko ni Nando mo Kudokarete Konmake Shita Haha
     author: spices
@@ -146,6 +146,13 @@ works:
     date: '2026-04-23'
     code: 610041
     url: /works/610041/
+  - title: Suzuki to Satou | Suzuki and Sato
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 625267
+    url: /works/625267/
   - title: 'Taihai Tsuma: Taihaikei Hitotsuma o Yachin Kawari ni Koki Tsukaeru Hanashi
       | Slutty Wife!'
     author: kametaro

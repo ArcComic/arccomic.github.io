@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1258
+work_count: 1261
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -465,6 +465,13 @@ works:
     date: '2026-12-08'
     code: 337008
     url: /works/337008/
+  - title: Shinshi Tsuki Maid no Sophie-san 4 | Gentleman’s Maid Sophie 4
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338100.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 338100
+    url: /works/338100/
   - title: Shiro Gal A-ko to Kuro Gal B-ko no Bitch Nyuumon
     author: blmanian
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/339457.jpg
@@ -1983,6 +1990,13 @@ works:
     date: '2026-11-25'
     code: 524054
     url: /works/524054/
+  - title: Swapping Story Final Part
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 527341
+    url: /works/527341/
   - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
     author: kiyama-haru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg
@@ -3657,6 +3671,13 @@ works:
     date: '2026-05-26'
     code: 624573
     url: /works/624573/
+  - title: Suzuki to Satou | Suzuki and Sato
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 625267
+    url: /works/625267/
   - title: Mijika na Ano Ko ga Nuite Kureru Pink Salon EX ~Shiriaigai ga Fella Shite
       Kureru Cheat Fuuzokuten~
     author: nyuu-koubou

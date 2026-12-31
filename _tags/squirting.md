@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 323
+work_count: 324
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -628,6 +628,13 @@ works:
     date: '2026-11-25'
     code: 620002
     url: /works/620002/
+  - title: Suzuki to Satou | Suzuki and Sato
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 625267
+    url: /works/625267/
   - title: The Story of How My Brain Was Destroyed After Dating Someone Who Would Grant
       Any Request
     author: jakky

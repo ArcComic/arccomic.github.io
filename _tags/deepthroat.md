@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "deepthroat"
-work_count: 209
+work_count: 210
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -321,6 +321,13 @@ works:
     date: '2026-05-26'
     code: 624573
     url: /works/624573/
+  - title: Suzuki to Satou | Suzuki and Sato
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 625267
+    url: /works/625267/
   - title: Okane Daisuki | I Love Money
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob face"
-work_count: 154
+work_count: 155
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -217,6 +217,13 @@ works:
     date: '2026-10-20'
     code: 620544
     url: /works/620544/
+  - title: Suzuki to Satou | Suzuki and Sato
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 625267
+    url: /works/625267/
   - title: Okane Daisuki | I Love Money
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626927.jpg

@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "group"
-work_count: 65
+work_count: 66
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -55,6 +55,12 @@ works:
     date: '2026-11-13'
     code: 515185
     url: /works/515185/
+  - title: Swapping Story Final Part
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 527341
+    url: /works/527341/
   - title: Jimi Kyonyuu No Stalker Onna Ni Gokuhaku Saretanode Yarimakutte Mita Hanashi
       2 | I Was Confessed To By A Plain Busty Stalker Girl, So I Fucked Her Like Crazy
       2

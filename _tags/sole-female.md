@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1743
+work_count: 1744
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -851,6 +851,13 @@ works:
     date: '2026-10-26'
     code: 338006
     url: /works/338006/
+  - title: Shinshi Tsuki Maid no Sophie-san 4 | Gentleman’s Maid Sophie 4
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338100.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 338100
+    url: /works/338100/
   - title: Shinshi Tsuki Maid no Sophie-san 6 | Gentleman’s Maid Sophie 6
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338102.jpg

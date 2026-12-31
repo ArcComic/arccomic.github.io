@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 469
+work_count: 471
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -264,6 +264,13 @@ works:
     date: '2026-04-17'
     code: 332375
     url: /works/332375/
+  - title: Shinshi Tsuki Maid no Sophie-san 4 | Gentleman’s Maid Sophie 4
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338100.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 338100
+    url: /works/338100/
   - title: Shinshi Tsuki Maid no Sophie-san 6 | Gentleman’s Maid Sophie 6
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338102.jpg
@@ -1471,6 +1478,13 @@ works:
     date: '2026-11-24'
     code: 623386
     url: /works/623386/
+  - title: Suzuki to Satou | Suzuki and Sato
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 625267
+    url: /works/625267/
   - title: Mijika na Ano Ko ga Nuite Kureru Pink Salon EX ~Shiriaigai ga Fella Shite
       Kureru Cheat Fuuzokuten~
     author: nyuu-koubou

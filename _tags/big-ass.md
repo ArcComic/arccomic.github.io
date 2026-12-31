@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big ass"
-work_count: 558
+work_count: 560
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -568,6 +568,13 @@ works:
     date: '2026-11-10'
     code: 524896
     url: /works/524896/
+  - title: Swapping Story Final Part
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 527341
+    url: /works/527341/
   - title: Yojouhan Bio Seikatsu Soushuuhen
     author: sgk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527851.jpg
@@ -1069,6 +1076,13 @@ works:
     date: '2026-11-29'
     code: 625027
     url: /works/625027/
+  - title: Suzuki to Satou | Suzuki and Sato
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 625267
+    url: /works/625267/
   - title: The Story of How My Brain Was Destroyed After Dating Someone Who Would Grant
       Any Request
     author: jakky

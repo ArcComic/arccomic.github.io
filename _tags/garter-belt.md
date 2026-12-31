@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "garter belt"
-work_count: 63
+work_count: 64
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -38,6 +38,13 @@ works:
     date: '2026-11-21'
     code: 306256
     url: /works/306256/
+  - title: Shinshi Tsuki Maid no Sophie-san 4 | Gentleman’s Maid Sophie 4
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338100.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 338100
+    url: /works/338100/
   - title: Miboujin Naoko | Naoko the Widow
     author: gunsryu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/340433.jpg

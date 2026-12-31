@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "exhibitionism"
-work_count: 174
+work_count: 175
 works:
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
@@ -216,6 +216,13 @@ works:
     date: '2026-08-28'
     code: 520363
     url: /works/520363/
+  - title: Swapping Story Final Part
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 527341
+    url: /works/527341/
   - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
     author: kiyama-haru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg

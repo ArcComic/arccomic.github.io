@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "story arc"
-work_count: 340
+work_count: 341
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -470,6 +470,13 @@ works:
     date: '2026-11-29'
     code: 523280
     url: /works/523280/
+  - title: Swapping Story Final Part
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 527341
+    url: /works/527341/
   - title: BariCare Kaa-san ga DQN ni Netorareta Vol.3
     author: kiyama-haru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527418.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 699
+work_count: 701
 works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
@@ -217,6 +217,13 @@ works:
     date: '2026-10-26'
     code: 338006
     url: /works/338006/
+  - title: Shinshi Tsuki Maid no Sophie-san 4 | Gentleman’s Maid Sophie 4
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338100.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 338100
+    url: /works/338100/
   - title: Kyodou Fushin Joshi
     author: uds
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/339953.jpg
@@ -935,6 +942,13 @@ works:
     date: '2026-10-15'
     code: 525317
     url: /works/525317/
+  - title: Swapping Story Final Part
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 527341
+    url: /works/527341/
   - title: Zutto Hanasanaide ne. -Onaho na Mukanjou Osananajimi to Junai ni Ochiru made-
       | Please Don’t Let Go Of Me ~Until I Fall in Love With My Onahole Childhood Friend~
     author: kurumaya-koudou

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1572
+work_count: 1574
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -543,6 +543,13 @@ works:
     date: '2026-10-26'
     code: 338006
     url: /works/338006/
+  - title: Shinshi Tsuki Maid no Sophie-san 4 | Gentleman’s Maid Sophie 4
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338100.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 338100
+    url: /works/338100/
   - title: Shiro Gal A-ko to Kuro Gal B-ko no Bitch Nyuumon
     author: blmanian
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/339457.jpg
@@ -4732,6 +4739,13 @@ works:
     date: '2026-09-30'
     code: 624848
     url: /works/624848/
+  - title: Suzuki to Satou | Suzuki and Sato
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 625267
+    url: /works/625267/
   - title: Reijo Onee-chan to Micchaku Massage | A Very Touchy Massage with Big Sis
       Reijo!
     author: naha-78

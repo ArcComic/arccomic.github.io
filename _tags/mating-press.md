@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mating press"
-work_count: 20
+work_count: 21
 works:
   - title: Otaku Tomodachi to no Sex wa Saikou ni Kimochi Ii | Sex with Your Otaku Friend
       is Mindblowing
@@ -33,6 +33,13 @@ works:
     date: '2026-10-17'
     code: 593158
     url: /works/593158/
+  - title: Suzuki to Satou | Suzuki and Sato
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 625267
+    url: /works/625267/
   - title: Saikyou Shuzoku no Ryuu no Musume ga Shitsukoku Kozukuri o Nedatte Kuru node
       Futanari Chinchin de Wakaraseru Hanashi | The Daughter of the Strongest Dragon
       Race Won't Stop Begging for a Baby, So I'll Teach Her a Lesson with My Futanari

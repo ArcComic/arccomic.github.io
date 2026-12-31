@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 488
+work_count: 490
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -734,6 +734,13 @@ works:
     date: '2026-12-07'
     code: 526028
     url: /works/526028/
+  - title: Swapping Story Final Part
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 527341
+    url: /works/527341/
   - title: A Married Woman Tricked Into Filming ~ Former Gravure Idol Wife Gets NTR'd
       By The President's Son For Her Husbands Sake ~
     author: izuminoaru
@@ -1281,6 +1288,13 @@ works:
     date: '2026-09-29'
     code: 622211
     url: /works/622211/
+  - title: Suzuki to Satou | Suzuki and Sato
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 625267
+    url: /works/625267/
   - title: Osananajimi no Himitsu 3 | My childhood friend's secret 3
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/626684.jpg
