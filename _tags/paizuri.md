@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 472
+work_count: 474
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -137,6 +137,13 @@ works:
     date: '2026-11-21'
     code: 329864
     url: /works/329864/
+  - title: Friedrich no Shota Ama Haha Indeki | Friedrich's Motherly Spoiling of a Shouta
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/332579.jpg
+    rating: 4.4
+    date: '2026-12-31'
+    code: 332579
+    url: /works/332579/
   - title: Uyokyokusetsu Arimashita | We've Been Through a Lot
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/341360.jpg
@@ -1763,6 +1770,13 @@ works:
     date: '2026-05-20'
     code: 651346
     url: /works/651346/
+  - title: Gentleman’s Maid Sophie
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651755.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 651755
+    url: /works/651755/
   - title: TS Kaihen Note de Yaritai Houdai!? | Do Whatever You Want with the TS Transformation
       Notebook!?
     author: joushi

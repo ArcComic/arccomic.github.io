@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "garter belt"
-work_count: 60
+work_count: 61
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -216,6 +216,13 @@ works:
     date: '2026-04-23'
     code: 645521
     url: /works/645521/
+  - title: Gentleman’s Maid Sophie
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651755.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 651755
+    url: /works/651755/
   - title: Kasshoku Oneesan no Fudeoroshi Ver. 6 | Brown Lady Takes His First Time Ver.
       6
     author: ahugan-sugita

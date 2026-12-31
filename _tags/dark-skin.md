@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 304
+work_count: 305
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -2251,4 +2251,11 @@ works:
     date: '2026-12-26'
     code: 708987
     url: /works/708987/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
 ---

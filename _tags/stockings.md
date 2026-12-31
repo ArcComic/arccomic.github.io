@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 425
+work_count: 429
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -236,6 +236,13 @@ works:
     date: '2026-04-17'
     code: 332375
     url: /works/332375/
+  - title: Friedrich no Shota Ama Haha Indeki | Friedrich's Motherly Spoiling of a Shouta
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/332579.jpg
+    rating: 4.4
+    date: '2026-12-31'
+    code: 332579
+    url: /works/332579/
   - title: Sokukan Delivery
     author: ice
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/332781.jpg
@@ -243,6 +250,13 @@ works:
     date: '2026-08-20'
     code: 332781
     url: /works/332781/
+  - title: Shinshi Tsuki Maid no Sophie-san 6 | Gentleman’s Maid Sophie 6
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338102.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 338102
+    url: /works/338102/
   - title: Miboujin Naoko | Naoko the Widow
     author: gunsryu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/340433.jpg
@@ -528,6 +542,13 @@ works:
     date: '2026-11-25'
     code: 462102
     url: /works/462102/
+  - title: Kouhai no Amai Ryouhou | My Kouhai's Lovey-Dovey Treatment
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464695.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 464695
+    url: /works/464695/
   - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
@@ -1464,6 +1485,13 @@ works:
     date: '2026-05-20'
     code: 651338
     url: /works/651338/
+  - title: Gentleman’s Maid Sophie
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651755.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 651755
+    url: /works/651755/
   - title: TS Kaihen Note de Yaritai Houdai!? | Do Whatever You Want with the TS Transformation
       Notebook!?
     author: joushi
@@ -3105,7 +3133,7 @@ works:
   - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
     author: sakurayu-hal
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-29'
     code: 709090
     url: /works/709090/

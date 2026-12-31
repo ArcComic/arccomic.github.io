@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "zhen lu"
-work_count: 7
+work_count: 9
 works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
@@ -10,6 +10,13 @@ works:
     date: '2026-12-26'
     code: 107828
     url: /works/107828/
+  - title: Kouhai no Amai Ryouhou | My Kouhai's Lovey-Dovey Treatment
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464695.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 464695
+    url: /works/464695/
   - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
@@ -49,6 +56,14 @@ works:
     date: '2026-04-23'
     code: 584579
     url: /works/584579/
+  - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki | Former Magical Girl''s Family
+      Story: Tsuki'
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606743.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 606743
+    url: /works/606743/
   - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki 2 | Former Magical Girl''s Family
       Story: Tsuki 2'
     author: zhen-lu

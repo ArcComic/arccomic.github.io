@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "milf"
-work_count: 811
+work_count: 813
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -2536,6 +2536,14 @@ works:
     date: '2026-11-08'
     code: 606648
     url: /works/606648/
+  - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki | Former Magical Girl''s Family
+      Story: Tsuki'
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606743.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 606743
+    url: /works/606743/
   - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg
@@ -5946,7 +5954,7 @@ works:
       Oil Massage by a Futanari for Tired Married Women
     author: shrimp-cake
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-29'
     code: 709113
     url: /works/709113/
@@ -5957,6 +5965,13 @@ works:
     date: '2026-12-29'
     code: 709114
     url: /works/709114/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
   - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
     author: kojiraen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg

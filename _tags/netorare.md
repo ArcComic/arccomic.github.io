@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 726
+work_count: 728
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -1672,7 +1672,7 @@ works:
       Hanashi- | Falling in Love at the Brothel 2.5
     author: kondo-yume
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574610.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-29'
     code: 574610
     url: /works/574610/
@@ -1942,6 +1942,14 @@ works:
     date: '2026-11-30'
     code: 605765
     url: /works/605765/
+  - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki | Former Magical Girl''s Family
+      Story: Tsuki'
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606743.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 606743
+    url: /works/606743/
   - title: 'Haha Swapping 1 Zenpen | Mother Swapping 1: Part 1'
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607973.jpg
@@ -5344,7 +5352,7 @@ works:
   - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
     author: sakurayu-hal
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-29'
     code: 709090
     url: /works/709090/
@@ -5352,10 +5360,17 @@ works:
       Oil Massage by a Futanari for Tired Married Women
     author: shrimp-cake
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-29'
     code: 709113
     url: /works/709113/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
   - title: Your mother is my onahole! | Omae no Kaa-chan Onaho!
     author: kojiraen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709129.jpg

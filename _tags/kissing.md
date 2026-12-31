@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 760
+work_count: 764
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -536,6 +536,13 @@ works:
     date: '2026-04-25'
     code: 463298
     url: /works/463298/
+  - title: Kouhai no Amai Ryouhou | My Kouhai's Lovey-Dovey Treatment
+    author: zhen-lu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464695.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 464695
+    url: /works/464695/
   - title: Mash no Himitsu Tokkun | Mash's Secret Training Regimen
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464696.jpg
@@ -1905,6 +1912,14 @@ works:
     date: '2026-05-26'
     code: 624573
     url: /works/624573/
+  - title: Reijo Onee-chan to Micchaku Massage | A Very Touchy Massage with Big Sis
+      Reijo!
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625856.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 625856
+    url: /works/625856/
   - title: Seishun o Yarinaosu nara Kondo koso Suki datta Doukyuusei to Tsukiatte Zettai
       Yarimakuritai. | If I'm Reliving My Life, This Time I Wanna Get With The Girl
       I Loved Back Then
@@ -2765,6 +2780,13 @@ works:
     date: '2026-05-21'
     code: 651499
     url: /works/651499/
+  - title: Gentleman’s Maid Sophie
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651755.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 651755
+    url: /works/651755/
   - title: Kawaii Hito | Cute People
     author: shibasaki-syouzi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651854.jpg
@@ -5679,7 +5701,7 @@ works:
   - title: Kotowarenai Jimi na Osananajimi ga, Seishori Iin o Makasareru Hanashi.
     author: sakurayu-hal
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709090.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-29'
     code: 709090
     url: /works/709090/
@@ -5695,10 +5717,17 @@ works:
       Oil Massage by a Futanari for Tired Married Women
     author: shrimp-cake
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709113.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-29'
     code: 709113
     url: /works/709113/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
   - title: Tsundere-chan - What happens when you go all-out on the H scenes usually
       skipped in wholesome rom-com manga
     author: yakitomato

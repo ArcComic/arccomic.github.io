@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 299
+work_count: 300
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -2229,4 +2229,11 @@ works:
     date: '2026-12-26'
     code: 709107
     url: /works/709107/
+  - title: The Newlywed Falls 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/709116.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 709116
+    url: /works/709116/
 ---

@@ -3090,7 +3090,7 @@ works:
       Let Me Fuck Her 5
     author: ki-51
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/671830.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-29'
     code: 671830
     url: /works/671830/

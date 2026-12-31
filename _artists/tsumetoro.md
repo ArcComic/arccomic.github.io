@@ -1,8 +1,20 @@
 ---
 layout: artist
 artist_name: "tsumetoro"
-work_count: 1
+work_count: 3
 works:
+  - title: Shinshi Tsuki Maid no Sophie-san 6 | Gentleman’s Maid Sophie 6
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338102.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 338102
+    url: /works/338102/
+  - title: Gentleman’s Maid Sophie
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/651755.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 651755
+    url: /works/651755/
   - title: Ore no Itoshi no Otonashii Yome-chan o An An Iwaseteenda! | Make My Beloved
       Gentle Wife-chan Moan "An An"!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/702756.jpg

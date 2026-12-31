@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "naha-78"
-work_count: 3
+work_count: 5
 works:
   - title: Gucchan Senpai Gaman Dekimasen! | Gucchan-Senpai, I Can't Hold it Anymore!!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/308545.jpg
@@ -9,6 +9,12 @@ works:
     date: '2026-12-29'
     code: 308545
     url: /works/308545/
+  - title: Friedrich no Shota Ama Haha Indeki | Friedrich's Motherly Spoiling of a Shouta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/332579.jpg
+    rating: 4.4
+    date: '2026-12-31'
+    code: 332579
+    url: /works/332579/
   - title: Shotakun ga Gyaru wo Shitta hi | The Day Shotakun Knew the Gal
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/428764.jpg
     rating: 4.8
@@ -22,4 +28,11 @@ works:
     date: '2026-12-26'
     code: 566906
     url: /works/566906/
+  - title: Reijo Onee-chan to Micchaku Massage | A Very Touchy Massage with Big Sis
+      Reijo!
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625856.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 625856
+    url: /works/625856/
 ---
