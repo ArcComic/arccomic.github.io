@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2422
+work_count: 2425
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -825,7 +825,7 @@ works:
   - title: Shinshi Tsuki Maid no Sophie-san 4 | Gentleman’s Maid Sophie 4
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338100.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 338100
     url: /works/338100/
@@ -1301,6 +1301,13 @@ works:
     date: '2026-11-25'
     code: 384017
     url: /works/384017/
+  - title: Kashima Shinkai ni Otsu | Kashima Sinks To The Ocean Depths
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/384304.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 384304
+    url: /works/384304/
   - title: Seigi no Mikata o Otosu Houhou | How To Subvert an Ally of Justice
     author: fuka
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/384737.jpg
@@ -2975,6 +2982,13 @@ works:
     date: '2026-07-11'
     code: 499536
     url: /works/499536/
+  - title: Gentleman’s Maid Sophie 9
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499559.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 499559
+    url: /works/499559/
   - title: Kishiou no Kimochi Ii Ana -Alter- | The King of Knights' Sweet Hole -Alter-
     author: yozo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499937.jpg
@@ -3734,7 +3748,7 @@ works:
   - title: Swapping Story Final Part
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 527341
     url: /works/527341/
@@ -6901,7 +6915,7 @@ works:
   - title: Suzuki to Satou | Suzuki and Sato
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 625267
     url: /works/625267/
@@ -9908,7 +9922,7 @@ works:
   - title: Kokkuri-san o Yondara Sex Shinai to Derarenai Heya ni Natta
     author: ki-51
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/655314.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2026-12-31'
     code: 655314
     url: /works/655314/
@@ -10367,6 +10381,14 @@ works:
     date: '2026-09-05'
     code: 660471
     url: /works/660471/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi My Nextdoor Neighbor Let
+      Me Fuck Her
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660479.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 660479
+    url: /works/660479/
   - title: Watashi wa tsuma de haha de, tada no mesu 1
     author: kakyuu-bushi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660489.jpg
@@ -15936,7 +15958,7 @@ works:
       Idol with Over a Million Followers, lol.'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694370.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 694370
     url: /works/694370/
@@ -15946,7 +15968,7 @@ works:
       Idol with Over a Million Followers, lol. 2'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694371.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-31'
     code: 694371
     url: /works/694371/
@@ -17913,7 +17935,7 @@ works:
   - title: Gaming Harem 1-5
     author: sasamori-tomoe
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710692.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 710692
     url: /works/710692/
@@ -17934,7 +17956,7 @@ works:
   - title: GOOD WIFE
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 710810
     url: /works/710810/
@@ -17942,7 +17964,7 @@ works:
       My Class: Barging Into Her House For Some Reason and Banging'
     author: kurukuru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710811.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 710811
     url: /works/710811/

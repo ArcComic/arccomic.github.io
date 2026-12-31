@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1744
+work_count: 1746
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -854,7 +854,7 @@ works:
   - title: Shinshi Tsuki Maid no Sophie-san 4 | Gentleman’s Maid Sophie 4
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338100.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 338100
     url: /works/338100/
@@ -1370,6 +1370,13 @@ works:
     date: '2026-09-18'
     code: 384255
     url: /works/384255/
+  - title: Kashima Shinkai ni Otsu | Kashima Sinks To The Ocean Depths
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/384304.jpg
+    rating: 4.2
+    date: '2026-12-31'
+    code: 384304
+    url: /works/384304/
   - title: FANTASY DIARY
     author: yd
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/386119.jpg
@@ -7919,6 +7926,14 @@ works:
     date: '2026-09-05'
     code: 660471
     url: /works/660471/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi My Nextdoor Neighbor Let
+      Me Fuck Her
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660479.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 660479
+    url: /works/660479/
   - title: Watashi wa tsuma de haha de, tada no mesu 1
     author: kakyuu-bushi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660489.jpg
@@ -12934,7 +12949,7 @@ works:
   - title: GOOD WIFE
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 710810
     url: /works/710810/
@@ -12942,7 +12957,7 @@ works:
       My Class: Barging Into Her House For Some Reason and Banging'
     author: kurukuru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710811.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 710811
     url: /works/710811/

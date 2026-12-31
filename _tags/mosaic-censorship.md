@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 579
+work_count: 580
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -2831,6 +2831,14 @@ works:
     date: '2026-09-30'
     code: 660241
     url: /works/660241/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi My Nextdoor Neighbor Let
+      Me Fuck Her
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/660479.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 660479
+    url: /works/660479/
   - title: Karui Kimochi de, Shokushu o Tsuuhan de Kattara Tomodachi to Issho ni Potehara
       Shussan Onanie suru made Dohamari Shichatta Ken
     author: ruri-rarako
@@ -4308,7 +4316,7 @@ works:
   - title: GOOD WIFE
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 710810
     url: /works/710810/

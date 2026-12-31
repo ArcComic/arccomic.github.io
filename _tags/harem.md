@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "harem"
-work_count: 97
+work_count: 98
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -69,6 +69,13 @@ works:
     date: '2026-12-24'
     code: 436853
     url: /works/436853/
+  - title: Gentleman’s Maid Sophie 9
+    author: tsumetoro
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/499559.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 499559
+    url: /works/499559/
   - title: About the New President of the Disciplinary Committee's Huge Tits 2
     author: try
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/516219.jpg
@@ -694,14 +701,14 @@ works:
   - title: Gaming Harem 1-5
     author: sasamori-tomoe
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710692.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 710692
     url: /works/710692/
   - title: GOOD WIFE
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 710810
     url: /works/710810/

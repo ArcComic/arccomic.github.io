@@ -150,7 +150,7 @@ works:
   - title: Shinshi Tsuki Maid no Sophie-san 4 | Gentleman’s Maid Sophie 4
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338100.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 338100
     url: /works/338100/
@@ -949,7 +949,7 @@ works:
   - title: Swapping Story Final Part
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 527341
     url: /works/527341/
@@ -1937,7 +1937,7 @@ works:
   - title: Suzuki to Satou | Suzuki and Sato
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625267.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 625267
     url: /works/625267/
@@ -4645,7 +4645,7 @@ works:
       Idol with Over a Million Followers, lol. 2'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/694371.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2026-12-31'
     code: 694371
     url: /works/694371/

@@ -1623,7 +1623,7 @@ works:
   - title: Swapping Story Final Part
     author: group
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/527341.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 527341
     url: /works/527341/
@@ -5741,7 +5741,7 @@ works:
   - title: Himetaru Mesu no Midara na Yuuwaku
     author: ice
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/703334.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 703334
     url: /works/703334/
@@ -6010,7 +6010,7 @@ works:
   - title: Gaming Harem 1-5
     author: sasamori-tomoe
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710692.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 710692
     url: /works/710692/
@@ -6031,7 +6031,7 @@ works:
   - title: GOOD WIFE
     author: laliberte
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710810.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 710810
     url: /works/710810/
