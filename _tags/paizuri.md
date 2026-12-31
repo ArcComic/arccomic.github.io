@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 474
+work_count: 477
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1023,6 +1023,14 @@ works:
     date: '2026-08-24'
     code: 584934
     url: /works/584934/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 2 | My Nextdoor Neighbor
+      Let Me Fuck Her 2
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585559.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 585559
+    url: /works/585559/
   - title: Kaa-san ga Shikoi nante - My Mom is So Hot
     author: oroboy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585709.jpg
@@ -2946,6 +2954,13 @@ works:
     date: '2026-10-28'
     code: 691671
     url: /works/691671/
+  - title: Hono Mieru Mirai - Dimly Lit Depravity | Visions of a Dim Future
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691813.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 691813
+    url: /works/691813/
   - title: Chilukuni (Onaka Emi)] Seiki Gyakuten 3
     author: onaka-emi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692844.jpg
@@ -3548,4 +3563,11 @@ works:
     date: '2026-12-29'
     code: 709230
     url: /works/709230/
+  - title: Ha? Paizuri…? Suru wake nai desho! Sonna koto!
+    author: kaizaa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710698.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 710698
+    url: /works/710698/
 ---

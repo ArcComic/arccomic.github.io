@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 651
+work_count: 652
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1077,6 +1077,13 @@ works:
     date: '2026-11-23'
     code: 498311
     url: /works/498311/
+  - title: Sexless de Yokkyu Fuman na Watashi wa, Musuko no Tomodachi to...
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/500948.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 500948
+    url: /works/500948/
   - title: Ousama Game no Meirei de Haha to Sex Shita Hanashi | I Ordered My Mom to
       Have Sex with Me in King's Game
     author: spices

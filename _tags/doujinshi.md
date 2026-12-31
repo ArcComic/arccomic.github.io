@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2408
+work_count: 2411
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -104,7 +104,7 @@ works:
   - title: Itsumademo Anata to. | Forever Together
     author: yokkora
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/200622.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 200622
     url: /works/200622/
@@ -818,7 +818,7 @@ works:
   - title: Shinshi Tsuki Maid no Sophie-san 6 | Gentleman’s Maid Sophie 6
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338102.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 338102
     url: /works/338102/
@@ -2325,7 +2325,7 @@ works:
   - title: Kouhai no Amai Ryouhou | My Kouhai's Lovey-Dovey Treatment
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464695.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-31'
     code: 464695
     url: /works/464695/
@@ -2991,6 +2991,13 @@ works:
     date: '2026-10-20'
     code: 500511
     url: /works/500511/
+  - title: Sexless de Yokkyu Fuman na Watashi wa, Musuko no Tomodachi to...
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/500948.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 500948
+    url: /works/500948/
   - title: Mama to Musuko ga Mujintou de Love Love Sex suru Hanashi |  A Story of a
       Mom and Her Son's Lovemaking on a Uninhabited Island
     author: katano-chika
@@ -5422,7 +5429,7 @@ works:
       Let Me Fuck Her 2
     author: ki-51
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585559.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 585559
     url: /works/585559/
@@ -5454,6 +5461,13 @@ works:
     date: '2026-05-10'
     code: 586634
     url: /works/586634/
+  - title: Nibai! 3 Chuuhen | Nibai! 3 Part 2
+    author: hachimitsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/586760.jpg
+    rating: 4.9
+    date: '2026-12-31'
+    code: 586760
+    url: /works/586760/
   - title: Miwaku-teki na Omae ga Warui
     author: yonayona
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/587417.jpg
@@ -6875,7 +6889,7 @@ works:
       Reijo!
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625856.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-31'
     code: 625856
     url: /works/625856/
@@ -11584,7 +11598,7 @@ works:
       a foreign female soldier
     author: contllenge
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672555.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 672555
     url: /works/672555/
@@ -15679,7 +15693,7 @@ works:
   - title: Hono Mieru Mirai - Dimly Lit Depravity | Visions of a Dim Future
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691813.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-31'
     code: 691813
     url: /works/691813/
@@ -17844,10 +17858,17 @@ works:
   - title: Doukyuusei no Makenki Mama to Sex Shita Hanashi
     author: tomozero
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710694.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 710694
     url: /works/710694/
+  - title: Ha? Paizuri…? Suru wake nai desho! Sonna koto!
+    author: kaizaa
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710698.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 710698
+    url: /works/710698/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

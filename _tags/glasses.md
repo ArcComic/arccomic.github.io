@@ -267,7 +267,7 @@ works:
   - title: Shinshi Tsuki Maid no Sophie-san 6 | Gentleman’s Maid Sophie 6
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338102.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 338102
     url: /works/338102/
@@ -651,7 +651,7 @@ works:
   - title: Kouhai no Amai Ryouhou | My Kouhai's Lovey-Dovey Treatment
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464695.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-31'
     code: 464695
     url: /works/464695/
@@ -3429,7 +3429,7 @@ works:
   - title: Eigyou Saki no Yuuko-san
     author: shiono-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710808.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 710808
     url: /works/710808/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 574
+work_count: 578
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -937,6 +937,13 @@ works:
     date: '2026-11-23'
     code: 498311
     url: /works/498311/
+  - title: Sexless de Yokkyu Fuman na Watashi wa, Musuko no Tomodachi to...
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/500948.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 500948
+    url: /works/500948/
   - title: Mama to Musuko ga Mujintou de Love Love Sex suru Hanashi |  A Story of a
       Mom and Her Son's Lovemaking on a Uninhabited Island
     author: katano-chika
@@ -1707,6 +1714,14 @@ works:
     date: '2026-11-04'
     code: 584745
     url: /works/584745/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 2 | My Nextdoor Neighbor
+      Let Me Fuck Her 2
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585559.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 585559
+    url: /works/585559/
   - title: Kaa-san ga Shikoi nante - My Mom is So Hot
     author: oroboy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585709.jpg
@@ -3108,6 +3123,14 @@ works:
     date: '2026-08-25'
     code: 672450
     url: /works/672450/
+  - title: Ikoku no Onna Heishi to Mujintou Seikatsu - Living on a deserted island with
+      a foreign female soldier
+    author: contllenge
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672555.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 672555
+    url: /works/672555/
   - title: Hanamizuki Vol.4
     author: rocinante
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672835.jpg
@@ -4275,4 +4298,11 @@ works:
     date: '2026-12-29'
     code: 709238
     url: /works/709238/
+  - title: Eigyou Saki no Yuuko-san
+    author: shiono-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710808.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 710808
+    url: /works/710808/
 ---

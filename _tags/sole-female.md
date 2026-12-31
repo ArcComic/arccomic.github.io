@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1740
+work_count: 1741
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -153,7 +153,7 @@ works:
   - title: Itsumademo Anata to. | Forever Together
     author: yokkora
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/200622.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2026-12-31'
     code: 200622
     url: /works/200622/
@@ -854,7 +854,7 @@ works:
   - title: Shinshi Tsuki Maid no Sophie-san 6 | Gentleman’s Maid Sophie 6
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/338102.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 338102
     url: /works/338102/
@@ -2760,6 +2760,13 @@ works:
     date: '2026-11-24'
     code: 500717
     url: /works/500717/
+  - title: Sexless de Yokkyu Fuman na Watashi wa, Musuko no Tomodachi to...
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/500948.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 500948
+    url: /works/500948/
   - title: Mama to Musuko ga Mujintou de Love Love Sex suru Hanashi |  A Story of a
       Mom and Her Son's Lovemaking on a Uninhabited Island
     author: katano-chika
@@ -4569,7 +4576,7 @@ works:
       Let Me Fuck Her 2
     author: ki-51
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585559.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 585559
     url: /works/585559/
@@ -5633,7 +5640,7 @@ works:
       Reijo!
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625856.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-31'
     code: 625856
     url: /works/625856/
@@ -8734,7 +8741,7 @@ works:
       a foreign female soldier
     author: contllenge
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672555.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2026-12-31'
     code: 672555
     url: /works/672555/
@@ -11451,7 +11458,7 @@ works:
   - title: Hono Mieru Mirai - Dimly Lit Depravity | Visions of a Dim Future
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691813.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-31'
     code: 691813
     url: /works/691813/

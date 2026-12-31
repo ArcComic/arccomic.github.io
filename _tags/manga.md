@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 617
+work_count: 618
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4415,6 +4415,13 @@ works:
     date: '2026-12-26'
     code: 709107
     url: /works/709107/
+  - title: Eigyou Saki no Yuuko-san
+    author: shiono-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710808.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 710808
+    url: /works/710808/
   - title: Hottokenaino
     author: hara-shigeyuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/77864.jpg

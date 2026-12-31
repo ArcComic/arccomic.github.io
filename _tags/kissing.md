@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 764
+work_count: 768
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -539,7 +539,7 @@ works:
   - title: Kouhai no Amai Ryouhou | My Kouhai's Lovey-Dovey Treatment
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464695.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-31'
     code: 464695
     url: /works/464695/
@@ -1400,6 +1400,14 @@ works:
     date: '2026-11-04'
     code: 584739
     url: /works/584739/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 2 | My Nextdoor Neighbor
+      Let Me Fuck Her 2
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585559.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 585559
+    url: /works/585559/
   - title: Madamada, Shitemitai. - I still want to try.
     author: danimaru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/586028.jpg
@@ -1916,7 +1924,7 @@ works:
       Reijo!
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/625856.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2026-12-31'
     code: 625856
     url: /works/625856/
@@ -3412,6 +3420,14 @@ works:
     date: '2026-09-27'
     code: 672405
     url: /works/672405/
+  - title: Ikoku no Onna Heishi to Mujintou Seikatsu - Living on a deserted island with
+      a foreign female soldier
+    author: contllenge
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672555.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 672555
+    url: /works/672555/
   - title: Nuite Moraimakuri Nyuuin Seikatsu ~Tasuketa Cool-Gyaru wa Jitsu wa Sukebe
       deshita~
     author: gujira
@@ -4548,6 +4564,13 @@ works:
     date: '2026-10-28'
     code: 691662
     url: /works/691662/
+  - title: Hono Mieru Mirai - Dimly Lit Depravity | Visions of a Dim Future
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691813.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 691813
+    url: /works/691813/
   - title: Ketsuana Katsuage ni Muchuu na Gal-san wa Iramura Ananii ga Tomaranai! |
       The Gyaru Who Is Obsessed with Butt-Hole Rimjobs Just Can’t Stop Her Cumming Moans!
     author: kutsukake
@@ -5743,4 +5766,11 @@ works:
     date: '2026-12-29'
     code: 709230
     url: /works/709230/
+  - title: Eigyou Saki no Yuuko-san
+    author: shiono-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710808.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 710808
+    url: /works/710808/
 ---

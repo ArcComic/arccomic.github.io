@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 637
+work_count: 638
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1435,6 +1435,13 @@ works:
     date: '2026-08-24'
     code: 584934
     url: /works/584934/
+  - title: Nibai! 3 Chuuhen | Nibai! 3 Part 2
+    author: hachimitsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/586760.jpg
+    rating: 4.9
+    date: '2026-12-31'
+    code: 586760
+    url: /works/586760/
   - title: TABOO -Kanzenhan-｜TABOO -Complete Version-
     author: nanahoshi-tento
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/589628.jpg

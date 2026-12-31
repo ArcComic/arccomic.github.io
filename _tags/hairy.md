@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 605
+work_count: 611
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -59,6 +59,13 @@ works:
     date: '2026-04-19'
     code: 190410
     url: /works/190410/
+  - title: Itsumademo Anata to. | Forever Together
+    author: yokkora
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/200622.jpg
+    rating: 4.8
+    date: '2026-12-31'
+    code: 200622
+    url: /works/200622/
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/209822.jpg
@@ -949,6 +956,13 @@ works:
     date: '2026-11-24'
     code: 500717
     url: /works/500717/
+  - title: Sexless de Yokkyu Fuman na Watashi wa, Musuko no Tomodachi to...
+    author: maccha-neji
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/500948.jpg
+    rating: 4.3
+    date: '2026-12-31'
+    code: 500948
+    url: /works/500948/
   - title: Ousama Game no Meirei de Haha to Sex Shita Hanashi | I Ordered My Mom to
       Have Sex with Me in King's Game
     author: spices
@@ -1560,6 +1574,13 @@ works:
     date: '2026-09-04'
     code: 586417
     url: /works/586417/
+  - title: Nibai! 3 Chuuhen | Nibai! 3 Part 2
+    author: hachimitsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/586760.jpg
+    rating: 4.9
+    date: '2026-12-31'
+    code: 586760
+    url: /works/586760/
   - title: Chijo Monogatari Henshitsusha (Onna) Shutsubotsu Chuu
     author: enma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588713.jpg
@@ -3629,6 +3650,13 @@ works:
     date: '2026-10-28'
     code: 691661
     url: /works/691661/
+  - title: Hono Mieru Mirai - Dimly Lit Depravity | Visions of a Dim Future
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691813.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 691813
+    url: /works/691813/
   - title: The Scent of Enchantment
     author: shiono-kou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692673.jpg
@@ -4473,4 +4501,18 @@ works:
     date: '2026-12-26'
     code: 709231
     url: /works/709231/
+  - title: Doukyuusei no Makenki Mama to Sex Shita Hanashi
+    author: tomozero
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710694.jpg
+    rating: 4.5
+    date: '2026-12-31'
+    code: 710694
+    url: /works/710694/
+  - title: Eigyou Saki no Yuuko-san
+    author: shiono-kou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710808.jpg
+    rating: 4.7
+    date: '2026-12-31'
+    code: 710808
+    url: /works/710808/
 ---

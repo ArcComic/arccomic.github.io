@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dark skin"
-work_count: 305
+work_count: 306
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1909,6 +1909,13 @@ works:
     date: '2026-10-28'
     code: 691662
     url: /works/691662/
+  - title: Hono Mieru Mirai - Dimly Lit Depravity | Visions of a Dim Future
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691813.jpg
+    rating: 4.6
+    date: '2026-12-31'
+    code: 691813
+    url: /works/691813/
   - title: Joshi Kou no Sei Shori Gakari ni Ninmei Sareru Hanashi | The Story Where
       I Was Assigned to Sexual Relief Duty at a Girls' School
     author: pirukusu

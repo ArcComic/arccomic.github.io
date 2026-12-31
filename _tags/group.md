@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 484
+work_count: 485
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -511,7 +511,7 @@ works:
   - title: Kouhai no Amai Ryouhou | My Kouhai's Lovey-Dovey Treatment
     author: zhen-lu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/464695.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-31'
     code: 464695
     url: /works/464695/
@@ -1049,6 +1049,13 @@ works:
     date: '2026-11-04'
     code: 584745
     url: /works/584745/
+  - title: Nibai! 3 Chuuhen | Nibai! 3 Part 2
+    author: hachimitsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/586760.jpg
+    rating: 4.9
+    date: '2026-12-31'
+    code: 586760
+    url: /works/586760/
   - title: '"Yasashii Dake no Otoko" to Tsuma ni Sute Raretanode... | My Wife Left Me
       Because I was "Too Gentle"...'
     author: special-g
