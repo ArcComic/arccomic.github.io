@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "the idolmaster"
-work_count: 87
+work_count: 88
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -73,6 +73,13 @@ works:
     date: '2026-10-09'
     code: 179622
     url: /works/179622/
+  - title: Itsumademo Anata to. | Forever Together
+    author: yokkora
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/200622.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 200622
+    url: /works/200622/
   - title: One Night Show Time
     author: shinooka-homare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/228426.jpg

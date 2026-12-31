@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1736
+work_count: 1740
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -150,6 +150,13 @@ works:
     date: '2026-09-06'
     code: 196238
     url: /works/196238/
+  - title: Itsumademo Anata to. | Forever Together
+    author: yokkora
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/200622.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 200622
+    url: /works/200622/
   - title: PERSONAL TRAINING
     author: mitsuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/208284.jpg
@@ -4558,6 +4565,14 @@ works:
     date: '2026-08-24'
     code: 584934
     url: /works/584934/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 2 | My Nextdoor Neighbor
+      Let Me Fuck Her 2
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585559.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 585559
+    url: /works/585559/
   - title: Giant Boobs Widow and Her Son's Very. Very Bad Friend
     author: meme50
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585679.jpg
@@ -8715,6 +8730,14 @@ works:
     date: '2026-09-27'
     code: 672405
     url: /works/672405/
+  - title: Ikoku no Onna Heishi to Mujintou Seikatsu - Living on a deserted island with
+      a foreign female soldier
+    author: contllenge
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672555.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 672555
+    url: /works/672555/
   - title: Mamayu VR
     author: ponpon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/672577.jpg
@@ -11425,6 +11448,13 @@ works:
     date: '2026-10-28'
     code: 691660
     url: /works/691660/
+  - title: Hono Mieru Mirai - Dimly Lit Depravity | Visions of a Dim Future
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691813.jpg
+    rating: 0.0
+    date: '2026-12-31'
+    code: 691813
+    url: /works/691813/
   - title: Darashina Neko no Okiyome xxx | Sloppy Cat’s XXX Purification
     author: gurida-soumu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692083.jpg
