@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blue archive"
-work_count: 45
+work_count: 46
 works:
   - title: Roshutsu Shoujo to Zange Ana | The Exhibitionist and the Confessional
     author: gomu
@@ -18,6 +18,13 @@ works:
     date: '2026-09-19'
     code: 477646
     url: /works/477646/
+  - title: Rio no Gouri wa Ikioi de Ose | Push Rio's Rationale With Your Enthusiam
+    author: ijou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504087.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 504087
+    url: /works/504087/
   - title: Bousou shita Sensei ni Oshitao Sarete SEX Suru Hon | Cooling Off Sensei's
       Unbridled Lust with Sex!
     author: abi

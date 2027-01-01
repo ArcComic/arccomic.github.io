@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru"
-work_count: 261
+work_count: 262
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1958,4 +1958,12 @@ works:
     date: '2026-12-31'
     code: 710694
     url: /works/710694/
+  - title: Sex Campus Life ~Joukyou Shitara SeFri ga Dekimashita~ | Sex Campus Life
+      ~I Got a Fuck Buddy After Moving to the Big City~
+    author: syunichi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711065.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 711065
+    url: /works/711065/
 ---

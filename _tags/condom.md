@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "condom"
-work_count: 406
+work_count: 407
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -3016,6 +3016,14 @@ works:
     date: '2026-12-31'
     code: 710810
     url: /works/710810/
+  - title: Sex Campus Life ~Joukyou Shitara SeFri ga Dekimashita~ | Sex Campus Life
+      ~I Got a Fuck Buddy After Moving to the Big City~
+    author: syunichi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711065.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 711065
+    url: /works/711065/
   - title: Ranko-ppoi no! | Ranko-Ish!
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/87393.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stirrup legwear"
-work_count: 6
+work_count: 7
 works:
   - title: Corrupted Innocence - A story about a long-distance, pure and innocent girlfriend
       being defiled by a playboy.
@@ -25,6 +25,13 @@ works:
     date: '2026-08-21'
     code: 674639
     url: /works/674639/
+  - title: Gensai-chan ni Nerawareteru!! | I'm being targeted by Gensai!!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678114.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 678114
+    url: /works/678114/
   - title: Taisetsu ni Ningen Toshite Sodate te Itadaita no ni Onaho de Gomennasai |
       I'm Sorry for the Onaho, Even Though You Raised Me Carefully as a Human
     author: santa

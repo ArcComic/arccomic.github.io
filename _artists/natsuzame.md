@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "natsuzame"
-work_count: 5
+work_count: 6
 works:
   - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
@@ -15,6 +15,12 @@ works:
     date: '2027-01-01'
     code: 640196
     url: /works/640196/
+  - title: Gensai-chan ni Nerawareteru!! | I'm being targeted by Gensai!!
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678114.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 678114
+    url: /works/678114/
   - title: Gensai-chan to Love Love Kissaten Keiei | Running a Sweet, Lovey-Dovey Coffee
       Shop Side-by-Side with Gensai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691814.jpg

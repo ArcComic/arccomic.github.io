@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1267
+work_count: 1269
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1761,6 +1761,13 @@ works:
     date: '2026-10-17'
     code: 502563
     url: /works/502563/
+  - title: Rio no Gouri wa Ikioi de Ose | Push Rio's Rationale With Your Enthusiam
+    author: ijou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504087.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 504087
+    url: /works/504087/
   - title: 'Married Couple Swap: He’s Better Than My Husband'
     author: peter-mitsuru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504645.jpg
@@ -9412,6 +9419,14 @@ works:
     date: '2026-12-31'
     code: 710811
     url: /works/710811/
+  - title: Sex Campus Life ~Joukyou Shitara SeFri ga Dekimashita~ | Sex Campus Life
+      ~I Got a Fuck Buddy After Moving to the Big City~
+    author: syunichi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711065.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 711065
+    url: /works/711065/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

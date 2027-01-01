@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multipanel sequence"
-work_count: 48
+work_count: 49
 works:
   - title: Nibun no Yuudou | Half Seduction
     author: chicke-iii
@@ -367,4 +367,12 @@ works:
     date: '2026-12-31'
     code: 709116
     url: /works/709116/
+  - title: Sex Campus Life ~Joukyou Shitara SeFri ga Dekimashita~ | Sex Campus Life
+      ~I Got a Fuck Buddy After Moving to the Big City~
+    author: syunichi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711065.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 711065
+    url: /works/711065/
 ---

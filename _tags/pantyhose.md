@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pantyhose"
-work_count: 140
+work_count: 141
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -323,6 +323,13 @@ works:
     date: '2026-11-17'
     code: 500221
     url: /works/500221/
+  - title: Rio no Gouri wa Ikioi de Ose | Push Rio's Rationale With Your Enthusiam
+    author: ijou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504087.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 504087
+    url: /works/504087/
   - title: Tomodachi no Mama ga Boku no Dekachin de Ikimakutta Sotsugyoushiki
     author: rk-2
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/513981.jpg

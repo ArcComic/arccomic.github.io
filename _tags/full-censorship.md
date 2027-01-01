@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full censorship"
-work_count: 207
+work_count: 208
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -1053,6 +1053,13 @@ works:
     date: '2026-10-09'
     code: 677170
     url: /works/677170/
+  - title: Gensai-chan ni Nerawareteru!! | I'm being targeted by Gensai!!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678114.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 678114
+    url: /works/678114/
   - title: Gamers!
     author: ramanda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678354.jpg

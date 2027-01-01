@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gudao"
-work_count: 25
+work_count: 26
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -146,6 +146,13 @@ works:
     date: '2026-08-19'
     code: 673920
     url: /works/673920/
+  - title: Gensai-chan ni Nerawareteru!! | I'm being targeted by Gensai!!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678114.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 678114
+    url: /works/678114/
   - title: Chaldea Eirei Kengou Ichiban Shoubu | Chaldea Heroic Spirit Swordmaster Duel
     author: sky-freedom
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/679489.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 277
+work_count: 278
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -115,6 +115,13 @@ works:
     date: '2026-11-17'
     code: 500221
     url: /works/500221/
+  - title: Rio no Gouri wa Ikioi de Ose | Push Rio's Rationale With Your Enthusiam
+    author: ijou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504087.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 504087
+    url: /works/504087/
   - title: Futanari Joshi wa Yuka Ona Yametai | Futa Girl Wants To Quit Dry Humping
       Her Bed
     author: fence-14

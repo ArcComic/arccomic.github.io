@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 347
+work_count: 348
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -1569,6 +1569,13 @@ works:
     date: '2026-08-22'
     code: 674927
     url: /works/674927/
+  - title: Gensai-chan ni Nerawareteru!! | I'm being targeted by Gensai!!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678114.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 678114
+    url: /works/678114/
   - title: Oishii Milk no Tame no Sukkara
     author: herio
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678408.jpg

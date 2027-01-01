@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1588
+work_count: 1590
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -8193,6 +8193,13 @@ works:
     date: '2026-10-15'
     code: 678001
     url: /works/678001/
+  - title: Gensai-chan ni Nerawareteru!! | I'm being targeted by Gensai!!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678114.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 678114
+    url: /works/678114/
   - title: Gamers!
     author: ramanda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678354.jpg
@@ -11819,6 +11826,14 @@ works:
     date: '2026-12-31'
     code: 710835
     url: /works/710835/
+  - title: Sex Campus Life ~Joukyou Shitara SeFri ga Dekimashita~ | Sex Campus Life
+      ~I Got a Fuck Buddy After Moving to the Big City~
+    author: syunichi
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711065.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 711065
+    url: /works/711065/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

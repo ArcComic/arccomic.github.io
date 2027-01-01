@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "nukunuku nijouhan"
-work_count: 1
+work_count: 2
 works:
+  - title: Rio no Gouri wa Ikioi de Ose | Push Rio's Rationale With Your Enthusiam
+    author: ijou
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504087.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 504087
+    url: /works/504087/
   - title: Rio no Gouri wa Ikioi de Ose | 順勢推倒莉央的理性
     author: ijou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/592744.jpg
