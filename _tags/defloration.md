@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defloration"
-work_count: 392
+work_count: 393
 works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
@@ -1803,6 +1803,14 @@ works:
     date: '2026-05-26'
     code: 652471
     url: /works/652471/
+  - title: Otokonoko ni Nareru ni wa ~OL no Nayamigoto~ | What It Takes to Get Used
+      to Boys ~An Office Lady's Trouble~
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653686.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 653686
+    url: /works/653686/
   - title: Seishidouin no Oshigoto Soushuuhen1 | Sex Instructor Compilation Vol. 1
     author: malcorond
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653978.jpg

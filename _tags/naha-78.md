@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "naha 78"
-work_count: 8
+work_count: 9
 works:
   - title: Gucchan Senpai Gaman Dekimasen! | Gucchan-Senpai, I Can't Hold it Anymore!!
     author: naha-78
@@ -55,6 +55,14 @@ works:
     date: '2026-12-31'
     code: 625856
     url: /works/625856/
+  - title: Otokonoko ni Nareru ni wa ~OL no Nayamigoto~ | What It Takes to Get Used
+      to Boys ~An Office Lady's Trouble~
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653686.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 653686
+    url: /works/653686/
   - title: Hono Mieru Mirai - Dimly Lit Depravity | Visions of a Dim Future
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691813.jpg

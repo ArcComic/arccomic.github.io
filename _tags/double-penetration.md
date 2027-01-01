@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "double penetration"
-work_count: 91
+work_count: 92
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -328,6 +328,14 @@ works:
     date: '2026-09-09'
     code: 651967
     url: /works/651967/
+  - title: Otokonoko ni Nareru ni wa ~OL no Nayamigoto~ | What It Takes to Get Used
+      to Boys ~An Office Lady's Trouble~
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653686.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 653686
+    url: /works/653686/
   - title: Yabai oji | Dangerous Uncle
     author: chinpan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/654645.jpg

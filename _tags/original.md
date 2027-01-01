@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1943
+work_count: 1945
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -4899,6 +4899,16 @@ works:
     date: '2026-09-26'
     code: 610903
     url: /works/610903/
+  - title: Doukyo shiteru Bakunyuu Meikko JK wa Bunkasai Maid Amayaka Sex de Shachiku
+      Ryman o Mei Ippai Iyashite Kureru | My busty niece, a high school girl who lives
+      with me, is a maid at the school festival and gives me sweet sex to soothe me,
+      an office worker.
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611268.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 611268
+    url: /works/611268/
   - title: Tannin no Meido ni Nacchatta KURO GAL 2 | The Black Gal Who Became The Homeroom
       Teacher's Maid 2
     author: ootsuka-kotora
@@ -7730,6 +7740,14 @@ works:
     date: '2026-11-17'
     code: 653684
     url: /works/653684/
+  - title: Otokonoko ni Nareru ni wa ~OL no Nayamigoto~ | What It Takes to Get Used
+      to Boys ~An Office Lady's Trouble~
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653686.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 653686
+    url: /works/653686/
   - title: Seishidouin no Oshigoto Soushuuhen1 | Sex Instructor Compilation Vol. 1
     author: malcorond
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653978.jpg

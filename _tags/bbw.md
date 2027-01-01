@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbw"
-work_count: 109
+work_count: 110
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -239,6 +239,16 @@ works:
     date: '2026-05-07'
     code: 610017
     url: /works/610017/
+  - title: Doukyo shiteru Bakunyuu Meikko JK wa Bunkasai Maid Amayaka Sex de Shachiku
+      Ryman o Mei Ippai Iyashite Kureru | My busty niece, a high school girl who lives
+      with me, is a maid at the school festival and gives me sweet sex to soothe me,
+      an office worker.
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611268.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 611268
+    url: /works/611268/
   - title: Maso Mesu Rinjin Onahozuma ~Saikai Shita Moto SeFri o Dekachin de Saikyouiku
       suru Hanashi~
     author: onamae

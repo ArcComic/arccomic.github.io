@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "niece"
-work_count: 18
+work_count: 19
 works:
   - title: Kokuhaku -Muteikou na Osananajimi- | Confession - A Childhood Friend Who
       Has No Resistance -
@@ -46,6 +46,16 @@ works:
     date: '2026-10-17'
     code: 593158
     url: /works/593158/
+  - title: Doukyo shiteru Bakunyuu Meikko JK wa Bunkasai Maid Amayaka Sex de Shachiku
+      Ryman o Mei Ippai Iyashite Kureru | My busty niece, a high school girl who lives
+      with me, is a maid at the school festival and gives me sweet sex to soothe me,
+      an office worker.
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611268.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 611268
+    url: /works/611268/
   - title: Kareshi Mochi no Mei wa Shinjiteta Oji-san ni Okasareru | My Niece, Who had
       a Boyfriend, Was Raped by Her Uncle, Whom She Trusted
     author: ichinomiya-yuu

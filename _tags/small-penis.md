@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "small penis"
-work_count: 55
+work_count: 56
 works:
   - title: Toshoshitsu no Kanojo 3~Seiso na Kimi ga Ochiru made~
     author: ame-arare
@@ -213,6 +213,14 @@ works:
     date: '2026-11-17'
     code: 653684
     url: /works/653684/
+  - title: Otokonoko ni Nareru ni wa ~OL no Nayamigoto~ | What It Takes to Get Used
+      to Boys ~An Office Lady's Trouble~
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653686.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 653686
+    url: /works/653686/
   - title: 'Tall, Tanned, Tomboyish! Nagisa-chan 3 — Since Pregnant Nagisa-chan Can''t
       Do It, Nagisa''s Hairy Mama Takes Care of the Sexual Relief: Sex Edition'
     author: ishikarian

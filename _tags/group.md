@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 492
+work_count: 493
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1819,6 +1819,14 @@ works:
     date: '2026-11-17'
     code: 653684
     url: /works/653684/
+  - title: Otokonoko ni Nareru ni wa ~OL no Nayamigoto~ | What It Takes to Get Used
+      to Boys ~An Office Lady's Trouble~
+    author: naha-78
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653686.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 653686
+    url: /works/653686/
   - title: Seishidouin no Oshigoto Soushuuhen1 | Sex Instructor Compilation Vol. 1
     author: malcorond
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653978.jpg
