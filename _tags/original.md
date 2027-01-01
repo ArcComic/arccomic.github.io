@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1950
+work_count: 1952
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -1523,6 +1523,13 @@ works:
     date: '2026-04-19'
     code: 465602
     url: /works/465602/
+  - title: Swapping Story ~Day 2~ | Koukan Monogatari ~Day 2~
+    author: babangida-yanagida
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466210.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 466210
+    url: /works/466210/
   - title: Ikiiki Dasshutsu Game with Chou Chirou Oji-san | Lively Escape Game with
       Super Late Ejaculation Ojisan
     author: minegami-aya
@@ -4078,6 +4085,15 @@ works:
     date: '2026-12-26'
     code: 584388
     url: /works/584388/
+  - title: Doukyo Shiteru Bakunyuu Meikko JK wa Amayaka Sex de Shachiku Ryman o Mei
+      Ippai Iyashite Kureru | My busty niece, a high school girl living with me, gives
+      me a lot of comfort through sweet sex.
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584394.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 584394
+    url: /works/584394/
   - title: Friend's Mom's Boobs is Mine Part One
     author: exit-up
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584529.jpg

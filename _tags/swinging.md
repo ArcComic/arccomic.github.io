@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swinging"
-work_count: 60
+work_count: 61
 works:
   - title: Uragiri no Ai wa Mitsu no Aji | Treacherous Love Tastes Like Honey
     author: cuzukago
@@ -106,6 +106,13 @@ works:
     date: '2026-10-08'
     code: 457980
     url: /works/457980/
+  - title: Swapping Story ~Day 2~ | Koukan Monogatari ~Day 2~
+    author: babangida-yanagida
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466210.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 466210
+    url: /works/466210/
   - title: Tsuma ga, Tanin no Mesu ni naru made -Short Cut Kyonyuu Tsuma Sasaki Misaki
       Hen-
     author: haruhisky

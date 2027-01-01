@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blindfold"
-work_count: 65
+work_count: 66
 works:
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi 2
@@ -60,6 +60,13 @@ works:
     date: '2026-04-19'
     code: 465602
     url: /works/465602/
+  - title: Swapping Story ~Day 2~ | Koukan Monogatari ~Day 2~
+    author: babangida-yanagida
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466210.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 466210
+    url: /works/466210/
   - title: Mama Moe ~Haha o Bikou shite mita Ken~ | Mama Moe ~That Time When I Followed
       My Mom~
     author: hara-shigeyuki

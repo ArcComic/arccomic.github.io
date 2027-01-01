@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "niece"
-work_count: 19
+work_count: 20
 works:
   - title: Kokuhaku -Muteikou na Osananajimi- | Confession - A Childhood Friend Who
       Has No Resistance -
@@ -25,6 +25,15 @@ works:
     date: '2026-09-25'
     code: 552335
     url: /works/552335/
+  - title: Doukyo Shiteru Bakunyuu Meikko JK wa Amayaka Sex de Shachiku Ryman o Mei
+      Ippai Iyashite Kureru | My busty niece, a high school girl living with me, gives
+      me a lot of comfort through sweet sex.
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584394.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 584394
+    url: /works/584394/
   - title: Mesu no Ie II ~Tsuma wa Midare Ubareru~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/591112.jpg

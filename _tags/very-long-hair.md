@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "very long hair"
-work_count: 126
+work_count: 127
 works:
   - title: Otakuhime to Ichaicha Furo | Otakuhime and the Lovey-Dovey Bath
     author: hijiri-tsukasa
@@ -550,6 +550,14 @@ works:
     date: '2026-08-23'
     code: 674984
     url: /works/674984/
+  - title: Morgan Heika to Shinkon Shoya | Wedding Night with Her Majesty the Queen
+      Morgan
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676114.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 676114
+    url: /works/676114/
   - title: Romantic ga Tomerarenai | Can't Stop the Romance
     author: kitaku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676948.jpg

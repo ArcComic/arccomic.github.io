@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 742
+work_count: 743
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -800,6 +800,13 @@ works:
     date: '2026-11-20'
     code: 465718
     url: /works/465718/
+  - title: Swapping Story ~Day 2~ | Koukan Monogatari ~Day 2~
+    author: babangida-yanagida
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466210.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 466210
+    url: /works/466210/
   - title: Kinou Kantoku to Sex Shita | Yesterday, I Had Sex with the Supervisor
     author: hatch
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466685.jpg

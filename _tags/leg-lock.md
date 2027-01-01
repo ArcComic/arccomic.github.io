@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "leg lock"
-work_count: 192
+work_count: 193
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -243,6 +243,13 @@ works:
     date: '2026-09-18'
     code: 450112
     url: /works/450112/
+  - title: Swapping Story ~Day 2~ | Koukan Monogatari ~Day 2~
+    author: babangida-yanagida
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466210.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 466210
+    url: /works/466210/
   - title: The Melancholy of Maruo Kazama
     author: someoka-yusura
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466221.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 313
+work_count: 314
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -1966,6 +1966,14 @@ works:
     date: '2026-12-05'
     code: 675691
     url: /works/675691/
+  - title: Morgan Heika to Shinkon Shoya | Wedding Night with Her Majesty the Queen
+      Morgan
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676114.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 676114
+    url: /works/676114/
   - title: 'Sister Contrast 2: Muttsuri Onee-chan to Henai Koubi | Sister contrast 2:
       My Sultry Sister Want To Be Breeded.'
     author: 92m

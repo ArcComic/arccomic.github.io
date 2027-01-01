@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incomplete"
-work_count: 23
+work_count: 24
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -131,6 +131,14 @@ works:
     date: '2026-09-30'
     code: 655660
     url: /works/655660/
+  - title: Morgan Heika to Shinkon Shoya | Wedding Night with Her Majesty the Queen
+      Morgan
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676114.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 676114
+    url: /works/676114/
   - title: Tachibana-san-chi no Dansei Jijou Matome Ban | The Tachibana Household's
       Male Affairs
     author: jin

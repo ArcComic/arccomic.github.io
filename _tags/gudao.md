@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gudao"
-work_count: 26
+work_count: 27
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -146,6 +146,14 @@ works:
     date: '2026-08-19'
     code: 673920
     url: /works/673920/
+  - title: Morgan Heika to Shinkon Shoya | Wedding Night with Her Majesty the Queen
+      Morgan
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676114.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 676114
+    url: /works/676114/
   - title: Gensai-chan ni Nerawareteru!! | I'm being targeted by Gensai!!
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678114.jpg

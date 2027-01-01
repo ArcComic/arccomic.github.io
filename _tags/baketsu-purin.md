@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "baketsu purin"
-work_count: 7
+work_count: 8
 works:
   - title: Netorase no Koukai tte Osoi Mitai yo?
     author: baketsu-purin
@@ -10,6 +10,15 @@ works:
     date: '2027-01-01'
     code: 429013
     url: /works/429013/
+  - title: Doukyo Shiteru Bakunyuu Meikko JK wa Amayaka Sex de Shachiku Ryman o Mei
+      Ippai Iyashite Kureru | My busty niece, a high school girl living with me, gives
+      me a lot of comfort through sweet sex.
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584394.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 584394
+    url: /works/584394/
   - title: Doukyo shiteru Bakunyuu Meikko JK wa Bunkasai Maid Amayaka Sex de Shachiku
       Ryman o Mei Ippai Iyashite Kureru | My busty niece, a high school girl who lives
       with me, is a maid at the school festival and gives me sweet sex to soothe me,

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "incest"
-work_count: 489
+work_count: 490
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -1091,6 +1091,15 @@ works:
     date: '2026-09-29'
     code: 580833
     url: /works/580833/
+  - title: Doukyo Shiteru Bakunyuu Meikko JK wa Amayaka Sex de Shachiku Ryman o Mei
+      Ippai Iyashite Kureru | My busty niece, a high school girl living with me, gives
+      me a lot of comfort through sweet sex.
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584394.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 584394
+    url: /works/584394/
   - title: Kaa-san ga Shikoi nante - My Mom is So Hot
     author: oroboy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/585709.jpg

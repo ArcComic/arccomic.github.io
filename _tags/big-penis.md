@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 560
+work_count: 561
 works:
   - title: Somerare - Mizu Yari 1-3
     author: etuzan-jakusui
@@ -230,6 +230,13 @@ works:
     date: '2026-07-16'
     code: 464371
     url: /works/464371/
+  - title: Swapping Story ~Day 2~ | Koukan Monogatari ~Day 2~
+    author: babangida-yanagida
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466210.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 466210
+    url: /works/466210/
   - title: Ikiiki Dasshutsu Game with Chou Chirou Oji-san | Lively Escape Game with
       Super Late Ejaculation Ojisan
     author: minegami-aya
