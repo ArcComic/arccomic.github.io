@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mother"
-work_count: 282
+work_count: 283
 works:
   - title: Imitation Family + Bigibo Hen
     author: tohzai
@@ -1478,6 +1478,14 @@ works:
     date: '2026-07-16'
     code: 664831
     url: /works/664831/
+  - title: The Hostess of This Esteemed Hot Spring is a Shameless Sex Addict - Final
+      Chapter
+    author: aoyama-akira
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 665371
+    url: /works/665371/
   - title: Super de Genki ni Hataraku Hahaoya ga Hikikomori Musuko ni Tanetsuke Saremakutteita
       Hanashi
     author: daidai-shikibu

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "crotch tattoo"
-work_count: 19
+work_count: 20
 works:
   - title: Seiyoku Tsuyo Tsuyo Elf wa Muriyari Okashite Hoshii | Lustful Elf Wants To
       Be Violated Against Her Will
@@ -64,6 +64,14 @@ works:
     date: '2026-10-02'
     code: 663482
     url: /works/663482/
+  - title: The Hostess of This Esteemed Hot Spring is a Shameless Sex Addict - Final
+      Chapter
+    author: aoyama-akira
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 665371
+    url: /works/665371/
   - title: Saimin Mahou de Sokuochi Namaiki Majo Koko-chan ~Tensai Elite nanonii Mamono
       Chinpo ni Kusozako Make Acme Kimechaimashitaa~ | Instant Fall via Hypnosis Magic❤
       Cheeky Witch Koko-chan ~A Genius Elite, Yet...❤ Monster

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru"
-work_count: 260
+work_count: 261
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -1937,6 +1937,13 @@ works:
     date: '2026-12-26'
     code: 708987
     url: /works/708987/
+  - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 710204
+    url: /works/710204/
   - title: Gaming Harem 1-5
     author: sasamori-tomoe
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710692.jpg

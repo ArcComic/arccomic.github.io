@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "filming"
-work_count: 206
+work_count: 207
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -1527,4 +1527,11 @@ works:
     date: '2026-12-31'
     code: 709116
     url: /works/709116/
+  - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 710204
+    url: /works/710204/
 ---

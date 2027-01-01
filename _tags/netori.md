@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netori"
-work_count: 51
+work_count: 52
 works:
   - title: Musuko ni Nando mo Kudokarete Konmake Shita Haha
     author: spices
@@ -288,6 +288,14 @@ works:
     date: '2026-07-11'
     code: 663287
     url: /works/663287/
+  - title: The Hostess of This Esteemed Hot Spring is a Shameless Sex Addict - Final
+      Chapter
+    author: aoyama-akira
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 665371
+    url: /works/665371/
   - title: 'Ore No MatchApp Taikenki ~Kareshi-Mochi JD O Bachiboko Ni Hamete Mita~ |
       My Dating App Experience: Banging A College Girl Who Has A Boyfriend Like Crazy'
     author: alps1mando

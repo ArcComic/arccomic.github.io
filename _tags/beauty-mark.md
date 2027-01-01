@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "beauty mark"
-work_count: 349
+work_count: 351
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -1774,6 +1774,14 @@ works:
     date: '2026-07-17'
     code: 664798
     url: /works/664798/
+  - title: The Hostess of This Esteemed Hot Spring is a Shameless Sex Addict - Final
+      Chapter
+    author: aoyama-akira
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 665371
+    url: /works/665371/
   - title: Shin Zuma, Ochiru
     author: t-landolt
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/667150.jpg
@@ -2593,4 +2601,11 @@ works:
     date: '2026-12-31'
     code: 710810
     url: /works/710810/
+  - title: Niizuma, Ochiru 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 711265
+    url: /works/711265/
 ---

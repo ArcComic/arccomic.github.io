@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1586
+work_count: 1588
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -7512,6 +7512,14 @@ works:
     date: '2026-07-17'
     code: 664943
     url: /works/664943/
+  - title: The Hostess of This Esteemed Hot Spring is a Shameless Sex Addict - Final
+      Chapter
+    author: aoyama-akira
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 665371
+    url: /works/665371/
   - title: 'Hoshuu Senryaku ~Nishi Ayako-sensei no Baai~ | Operation: Remedial Classes
       ~The Case of Ayako Nishi-sensei~'
     author: edo-shigezu
@@ -11753,6 +11761,13 @@ works:
     date: '2026-12-29'
     code: 709238
     url: /works/709238/
+  - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 710204
+    url: /works/710204/
   - title: Kaa-san ga Nuite Ageyou ka Onsen Ryokou Hen | Shall Mom Pull It Out for You
       – Hot Spring Trip Edition
     author: ero-no-teishokuya

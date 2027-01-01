@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hairy"
-work_count: 613
+work_count: 616
 works:
   - title: MAGIC SEVEN
     author: asuhiro
@@ -2750,6 +2750,14 @@ works:
     date: '2026-07-17'
     code: 664937
     url: /works/664937/
+  - title: The Hostess of This Esteemed Hot Spring is a Shameless Sex Addict - Final
+      Chapter
+    author: aoyama-akira
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 665371
+    url: /works/665371/
   - title: Love Maid -Yasashikute Amaama na Kyonyuu Ero Maid San to SEX Shimakuru Ohanashi-
     author: blue-gk
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665919.jpg
@@ -4508,6 +4516,13 @@ works:
     date: '2026-12-26'
     code: 709231
     url: /works/709231/
+  - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 710204
+    url: /works/710204/
   - title: Kaa-san ga Nuite Ageyou ka Onsen Ryokou Hen | Shall Mom Pull It Out for You
       – Hot Spring Trip Edition
     author: ero-no-teishokuya
@@ -4530,4 +4545,11 @@ works:
     date: '2026-12-31'
     code: 710808
     url: /works/710808/
+  - title: Niizuma, Ochiru 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 711265
+    url: /works/711265/
 ---

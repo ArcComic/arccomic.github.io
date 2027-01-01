@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "layer cake"
-work_count: 19
+work_count: 20
 works:
   - title: Dochira o Onozomi desu ka? ~Ryouhou Hen~ | Which Do You Desire? ~Both Edition~
     author: tsurui
@@ -144,4 +144,11 @@ works:
     date: '2026-12-17'
     code: 706467
     url: /works/706467/
+  - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 710204
+    url: /works/710204/
 ---

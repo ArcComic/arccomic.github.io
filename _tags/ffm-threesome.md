@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 271
+work_count: 272
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -2005,4 +2005,11 @@ works:
     date: '2026-12-26'
     code: 708984
     url: /works/708984/
+  - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 710204
+    url: /works/710204/
 ---

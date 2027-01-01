@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1946
+work_count: 1949
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -9054,6 +9054,14 @@ works:
     date: '2026-09-19'
     code: 665207
     url: /works/665207/
+  - title: The Hostess of This Esteemed Hot Spring is a Shameless Sex Addict - Final
+      Chapter
+    author: aoyama-akira
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 665371
+    url: /works/665371/
   - title: Jinkou Rakuen 2
     author: ruri-rarako
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665481.jpg
@@ -14494,6 +14502,13 @@ works:
     date: '2026-12-29'
     code: 709238
     url: /works/709238/
+  - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 710204
+    url: /works/710204/
   - title: Kaa-san ga Nuite Ageyou ka Onsen Ryokou Hen | Shall Mom Pull It Out for You
       – Hot Spring Trip Edition
     author: ero-no-teishokuya
@@ -14559,4 +14574,11 @@ works:
     date: '2026-12-31'
     code: 710837
     url: /works/710837/
+  - title: Niizuma, Ochiru 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 711265
+    url: /works/711265/
 ---

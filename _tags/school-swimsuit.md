@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "school swimsuit"
-work_count: 12
+work_count: 13
 works:
   - title: Suieibu Shushou no Boyish Osananajimi wa Boku no Chinpo ni Dohamari Chuu
       | My Boyish Longtime Friend Who Is The Swimming Club Captain Is Addicted To My
@@ -99,4 +99,11 @@ works:
     date: '2026-11-29'
     code: 701241
     url: /works/701241/
+  - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 710204
+    url: /works/710204/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal intercourse"
-work_count: 167
+work_count: 168
 works:
   - title: Otona no Ehon Akazukin-chan | Little Red Riding Hood’s Adult Picture Book
     author: redlight
@@ -1234,4 +1234,11 @@ works:
     date: '2026-12-31'
     code: 709116
     url: /works/709116/
+  - title: Niizuma, Ochiru 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 711265
+    url: /works/711265/
 ---

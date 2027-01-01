@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "anal"
-work_count: 287
+work_count: 288
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -2107,6 +2107,13 @@ works:
     date: '2026-12-31'
     code: 709116
     url: /works/709116/
+  - title: Niizuma, Ochiru 2
+    author: t-landolt
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 711265
+    url: /works/711265/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

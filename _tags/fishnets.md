@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fishnets"
-work_count: 20
+work_count: 21
 works:
   - title: Ochaco｜09/2024 5$ reward
     author: ratatatat74-mr-skull
@@ -149,4 +149,11 @@ works:
     date: '2026-12-02'
     code: 702100
     url: /works/702100/
+  - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
+    author: eda
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 710204
+    url: /works/710204/
 ---
