@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1941
+work_count: 1943
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -4175,6 +4175,14 @@ works:
     date: '2026-04-15'
     code: 588066
     url: /works/588066/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 3 | My Nextdoor Neighbor
+      Let Me Fuck Her 3
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588639.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 588639
+    url: /works/588639/
   - title: Chijo Monogatari Henshitsusha (Onna) Shutsubotsu Chuu
     author: enma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588713.jpg
@@ -12612,6 +12620,15 @@ works:
     date: '2026-12-01'
     code: 689668
     url: /works/689668/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Followers Hyakuman-nin Goe no Bakunyuu
+      Gravure Idol dazo? w" 3 —Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku
+      shite kite Gyaku NTR—'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689788.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 689788
+    url: /works/689788/
   - title: A story about how I ended up being in charge of satisfying the sexual desires
       of the female students at my new school.
     author: sakurayu-hal

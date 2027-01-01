@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "reverse netorare"
-work_count: 30
+work_count: 31
 works:
   - title: Hajimete Kanojo Ga Dekita No Ni
     author: unknown
@@ -227,6 +227,15 @@ works:
     date: '2026-08-29'
     code: 676320
     url: /works/676320/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Followers Hyakuman-nin Goe no Bakunyuu
+      Gravure Idol dazo? w" 3 —Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku
+      shite kite Gyaku NTR—'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689788.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 689788
+    url: /works/689788/
   - title: Kanojo no Mama wa Mamakatsu no Mama datta.
     author: taniguchi-daisuke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/690945.jpg

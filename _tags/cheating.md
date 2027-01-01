@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cheating"
-work_count: 657
+work_count: 658
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -4208,6 +4208,15 @@ works:
     date: '2026-12-01'
     code: 689668
     url: /works/689668/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Followers Hyakuman-nin Goe no Bakunyuu
+      Gravure Idol dazo? w" 3 —Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku
+      shite kite Gyaku NTR—'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689788.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 689788
+    url: /works/689788/
   - title: 'Fuufu Seikatsu no Tame ni Dakareru Tsuma | Bedsheet Duty: A Wife Taken for
       the Sake of Marriage'
     author: mitty

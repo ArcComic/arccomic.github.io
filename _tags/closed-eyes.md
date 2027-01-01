@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "closed eyes"
-work_count: 19
+work_count: 20
 works:
   - title: Sokukan Delivery
     author: ice
@@ -61,6 +61,14 @@ works:
     date: '2026-12-31'
     code: 585559
     url: /works/585559/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 3 | My Nextdoor Neighbor
+      Let Me Fuck Her 3
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588639.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 588639
+    url: /works/588639/
   - title: DeliHeal Yondara Kinjo no Oku-san datta Ken Nitsuite | When I Called For
       Delivery Heath My Neighbor's Wife Showed Up
     author: unagimaru

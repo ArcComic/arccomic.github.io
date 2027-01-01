@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bbw"
-work_count: 108
+work_count: 109
 works:
   - title: My Care Lady Ch. 1
     author: sugi-g
@@ -174,6 +174,14 @@ works:
     date: '2026-12-31'
     code: 585559
     url: /works/585559/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 3 | My Nextdoor Neighbor
+      Let Me Fuck Her 3
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588639.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 588639
+    url: /works/588639/
   - title: Chijo Monogatari Henshitsusha (Onna) Shutsubotsu Chuu
     author: enma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588713.jpg

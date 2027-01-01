@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 740
+work_count: 742
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -1846,6 +1846,14 @@ works:
     date: '2026-10-15'
     code: 588075
     url: /works/588075/
+  - title: Apart no Otonari-san ga Yarasete Kureru Hanashi 3 | My Nextdoor Neighbor
+      Let Me Fuck Her 3
+    author: ki-51
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588639.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 588639
+    url: /works/588639/
   - title: Ally-san wa Doko Demo Ikitai!! Bangai-hen - Ally's Super Trip!! Extra Black
       or White
     author: inukami-inoji
@@ -4704,6 +4712,15 @@ works:
     date: '2026-12-01'
     code: 689668
     url: /works/689668/
+  - title: '"Omae ga Futta InCha Onna, Ima ja Followers Hyakuman-nin Goe no Bakunyuu
+      Gravure Idol dazo? w" 3 —Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku
+      shite kite Gyaku NTR—'
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689788.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 689788
+    url: /works/689788/
   - title: A story about how I ended up being in charge of satisfying the sexual desires
       of the female students at my new school.
     author: sakurayu-hal
