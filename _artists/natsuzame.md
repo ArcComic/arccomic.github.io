@@ -1,14 +1,21 @@
 ---
 layout: artist
 artist_name: "natsuzame"
-work_count: 3
+work_count: 4
 works:
   - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-31'
     code: 601863
     url: /works/601863/
+  - title: Gensai-chan to Love Love Kissaten Keiei | Running a Sweet, Lovey-Dovey Coffee
+      Shop Side-by-Side with Gensai
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691814.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 691814
+    url: /works/691814/
   - title: Real no Watashi ni SuperCha Shite! | Superchat the Real Me!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/704297.jpg
     rating: 0.0

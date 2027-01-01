@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1751
+work_count: 1754
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1808,6 +1808,13 @@ works:
     date: '2026-12-29'
     code: 428764
     url: /works/428764/
+  - title: Netorase no Koukai tte Osoi Mitai yo?
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429013.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 429013
+    url: /works/429013/
   - title: GalCli! GALS Clinic Ch. 3 -Super Doctor Kei-
     author: sakagami-umi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429236.jpg
@@ -5046,7 +5053,7 @@ works:
   - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-31'
     code: 601863
     url: /works/601863/
@@ -5397,6 +5404,14 @@ works:
     date: '2026-11-20'
     code: 613265
     url: /works/613265/
+  - title: Kyonyuu no Tomodachi to Tsukiau made no Hanashi Chuuhen | The Story of How
+      I Started Dating My Large Breasted Friend Part 2
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613865.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 613865
+    url: /works/613865/
   - title: Nanako-san
     author: napata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/614032.jpg
@@ -11491,6 +11506,14 @@ works:
     date: '2026-12-31'
     code: 691813
     url: /works/691813/
+  - title: Gensai-chan to Love Love Kissaten Keiei | Running a Sweet, Lovey-Dovey Coffee
+      Shop Side-by-Side with Gensai
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691814.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 691814
+    url: /works/691814/
   - title: Darashina Neko no Okiyome xxx | Sloppy Cat’s XXX Purification
     author: gurida-soumu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692083.jpg
@@ -12957,14 +12980,14 @@ works:
       – Hot Spring Trip Edition
     author: ero-no-teishokuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710401.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 710401
     url: /works/710401/
   - title: original 31p
     author: penti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-31'
     code: 710779
     url: /works/710779/
@@ -12986,14 +13009,14 @@ works:
   - title: Fushigi na Kusuri o Nonjatta? | Did You Drink Some Weird Drug?
     author: agachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710815.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-31'
     code: 710815
     url: /works/710815/
   - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
     author: muku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 710835
     url: /works/710835/

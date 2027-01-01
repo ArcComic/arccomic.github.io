@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2433
+work_count: 2436
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1430,7 +1430,7 @@ works:
       Indecent Record
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/397112.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-31'
     code: 397112
     url: /works/397112/
@@ -1829,6 +1829,13 @@ works:
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
+  - title: Netorase no Koukai tte Osoi Mitai yo?
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429013.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 429013
+    url: /works/429013/
   - title: Mama ni Seishi Ippai Choudai, Zenpen-Chuuhen
     author: yamamoto-yoshifumi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429195.jpg
@@ -6039,7 +6046,7 @@ works:
   - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-31'
     code: 601863
     url: /works/601863/
@@ -6467,6 +6474,14 @@ works:
     date: '2026-08-25'
     code: 613739
     url: /works/613739/
+  - title: Kyonyuu no Tomodachi to Tsukiau made no Hanashi Chuuhen | The Story of How
+      I Started Dating My Large Breasted Friend Part 2
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613865.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 613865
+    url: /works/613865/
   - title: Ingyaku Appli - In-gyaku Application
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613911.jpg
@@ -9124,7 +9139,7 @@ works:
       but You're Our BF Now!
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 648811
     url: /works/648811/
@@ -15777,6 +15792,14 @@ works:
     date: '2026-12-31'
     code: 691813
     url: /works/691813/
+  - title: Gensai-chan to Love Love Kissaten Keiei | Running a Sweet, Lovey-Dovey Coffee
+      Shop Side-by-Side with Gensai
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691814.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 691814
+    url: /works/691814/
   - title: Itteki demo Osake o Nomu to H ni Nacchau Otonari no Minami-san | Even One
       Drop of Alcohol Makes My Neighbor Minami-san Get Lewd
     author: tkspower
@@ -17959,7 +17982,7 @@ works:
       – Hot Spring Trip Edition
     author: ero-no-teishokuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710401.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 710401
     url: /works/710401/
@@ -17987,7 +18010,7 @@ works:
   - title: original 31p
     author: penti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-31'
     code: 710779
     url: /works/710779/
@@ -18009,21 +18032,21 @@ works:
   - title: Fushigi na Kusuri o Nonjatta? | Did You Drink Some Weird Drug?
     author: agachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710815.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-31'
     code: 710815
     url: /works/710815/
   - title: Show
     author: hll-alsg99
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710830.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 710830
     url: /works/710830/
   - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
     author: muku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 710835
     url: /works/710835/

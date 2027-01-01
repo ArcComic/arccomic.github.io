@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "cunnilingus"
-work_count: 358
+work_count: 359
 works:
   - title: Love Approach
     author: hanafuda-sakurano
@@ -920,6 +920,14 @@ works:
     date: '2026-11-20'
     code: 613265
     url: /works/613265/
+  - title: Kyonyuu no Tomodachi to Tsukiau made no Hanashi Chuuhen | The Story of How
+      I Started Dating My Large Breasted Friend Part 2
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613865.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 613865
+    url: /works/613865/
   - title: Ota Gal Kanojo ga Dekita Riyuu -You no Shou- | The Reason Why I Was Able
       to Get an Otaku Gyaru Girlfriend ~Cheerful~
     author: mgmee
@@ -2653,7 +2661,7 @@ works:
       – Hot Spring Trip Edition
     author: ero-no-teishokuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710401.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 710401
     url: /works/710401/

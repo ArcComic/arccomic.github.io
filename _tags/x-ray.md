@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 705
+work_count: 706
 works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
@@ -1713,6 +1713,14 @@ works:
     date: '2026-12-04'
     code: 613337
     url: /works/613337/
+  - title: Kyonyuu no Tomodachi to Tsukiau made no Hanashi Chuuhen | The Story of How
+      I Started Dating My Large Breasted Friend Part 2
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613865.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 613865
+    url: /works/613865/
   - title: Ingyaku Appli - In-gyaku Application
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613911.jpg
@@ -2427,7 +2435,7 @@ works:
       but You're Our BF Now!
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 648811
     url: /works/648811/
@@ -5276,7 +5284,7 @@ works:
   - title: original 31p
     author: penti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-31'
     code: 710779
     url: /works/710779/
@@ -5297,7 +5305,7 @@ works:
   - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
     author: muku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 710835
     url: /works/710835/

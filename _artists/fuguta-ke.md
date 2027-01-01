@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "fuguta-ke"
-work_count: 13
+work_count: 14
 works:
   - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | The Story About
       Masturbating Together With the Friend Who Sits Next to Me
@@ -10,6 +10,13 @@ works:
     date: '2026-09-12'
     code: 606563
     url: /works/606563/
+  - title: Kyonyuu no Tomodachi to Tsukiau made no Hanashi Chuuhen | The Story of How
+      I Started Dating My Large Breasted Friend Part 2
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613865.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 613865
+    url: /works/613865/
   - title: Kyonyuu no Tomodachi to Tsukiau made no Hanashi Kouhen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/616893.jpg
     rating: 4.4

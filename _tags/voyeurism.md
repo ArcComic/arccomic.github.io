@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "voyeurism"
-work_count: 110
+work_count: 111
 works:
   - title: Tsutomesaki no Musume-san o Oishiku Itadaku Hon Minshuku Hen
     author: aya
@@ -104,6 +104,13 @@ works:
     date: '2026-11-09'
     code: 426060
     url: /works/426060/
+  - title: Netorase no Koukai tte Osoi Mitai yo?
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429013.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 429013
+    url: /works/429013/
   - title: netoraretekite, ii desu yo.
     author: nt-robo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432513.jpg

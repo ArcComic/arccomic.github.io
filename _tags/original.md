@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1939
+work_count: 1941
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -1080,6 +1080,13 @@ works:
     date: '2026-11-29'
     code: 428596
     url: /works/428596/
+  - title: Netorase no Koukai tte Osoi Mitai yo?
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429013.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 429013
+    url: /works/429013/
   - title: Ashizeme Kanojo _0 | girlfriend who likes to torture with her feet _0
     author: kaoinshou-zero
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/430672.jpg
@@ -4973,6 +4980,14 @@ works:
     date: '2026-08-25'
     code: 613739
     url: /works/613739/
+  - title: Kyonyuu no Tomodachi to Tsukiau made no Hanashi Chuuhen | The Story of How
+      I Started Dating My Large Breasted Friend Part 2
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613865.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 613865
+    url: /works/613865/
   - title: Ota Gal Kanojo ga Dekita Riyuu -You no Shou- | The Reason Why I Was Able
       to Get an Otaku Gyaru Girlfriend ~Cheerful~
     author: mgmee
@@ -7232,7 +7247,7 @@ works:
       but You're Our BF Now!
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 648811
     url: /works/648811/
@@ -14441,7 +14456,7 @@ works:
       – Hot Spring Trip Edition
     author: ero-no-teishokuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710401.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 710401
     url: /works/710401/
@@ -14462,7 +14477,7 @@ works:
   - title: original 31p
     author: penti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-31'
     code: 710779
     url: /works/710779/
@@ -14484,14 +14499,14 @@ works:
   - title: Show
     author: hll-alsg99
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710830.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 710830
     url: /works/710830/
   - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
     author: muku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 710835
     url: /works/710835/

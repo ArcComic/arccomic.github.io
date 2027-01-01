@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1581
+work_count: 1582
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -4133,7 +4133,7 @@ works:
   - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-31'
     code: 601863
     url: /works/601863/
@@ -4444,6 +4444,14 @@ works:
     date: '2026-12-04'
     code: 613337
     url: /works/613337/
+  - title: Kyonyuu no Tomodachi to Tsukiau made no Hanashi Chuuhen | The Story of How
+      I Started Dating My Large Breasted Friend Part 2
+    author: fuguta-ke
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613865.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 613865
+    url: /works/613865/
   - title: Ingyaku Appli - In-gyaku Application
     author: kakitsubata-kanae
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613911.jpg
@@ -6227,7 +6235,7 @@ works:
       but You're Our BF Now!
     author: tsumetoro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/648811.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 648811
     url: /works/648811/
@@ -11715,7 +11723,7 @@ works:
       – Hot Spring Trip Edition
     author: ero-no-teishokuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710401.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 710401
     url: /works/710401/
@@ -11729,7 +11737,7 @@ works:
   - title: original 31p
     author: penti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-31'
     code: 710779
     url: /works/710779/
@@ -11751,14 +11759,14 @@ works:
   - title: Fushigi na Kusuri o Nonjatta? | Did You Drink Some Weird Drug?
     author: agachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710815.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2026-12-31'
     code: 710815
     url: /works/710815/
   - title: Chinmai Dekapai Nekomimi-chan to no Ecchi Ecchi Life Hon
     author: muku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710835.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2026-12-31'
     code: 710835
     url: /works/710835/

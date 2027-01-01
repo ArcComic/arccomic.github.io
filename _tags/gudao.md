@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gudao"
-work_count: 23
+work_count: 24
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -121,7 +121,7 @@ works:
   - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-31'
     code: 601863
     url: /works/601863/
@@ -167,4 +167,12 @@ works:
     date: '2026-11-25'
     code: 689934
     url: /works/689934/
+  - title: Gensai-chan to Love Love Kissaten Keiei | Running a Sweet, Lovey-Dovey Coffee
+      Shop Side-by-Side with Gensai
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691814.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 691814
+    url: /works/691814/
 ---

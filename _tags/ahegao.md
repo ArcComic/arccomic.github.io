@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 693
+work_count: 694
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -3688,6 +3688,14 @@ works:
     date: '2026-12-31'
     code: 691813
     url: /works/691813/
+  - title: Gensai-chan to Love Love Kissaten Keiei | Running a Sweet, Lovey-Dovey Coffee
+      Shop Side-by-Side with Gensai
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691814.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 691814
+    url: /works/691814/
   - title: Hitozuma Najimi -Dakareru Tsuma o Mite-
     author: kemusi-no-bansan-kai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/692927.jpg
@@ -5179,7 +5187,7 @@ works:
   - title: original 31p
     author: penti
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710779.jpg
-    rating: 0.0
+    rating: 4.0
     date: '2026-12-31'
     code: 710779
     url: /works/710779/

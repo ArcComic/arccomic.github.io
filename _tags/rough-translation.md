@@ -827,7 +827,7 @@ works:
   - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2026-12-31'
     code: 601863
     url: /works/601863/
@@ -7975,7 +7975,7 @@ works:
       – Hot Spring Trip Edition
     author: ero-no-teishokuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710401.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 710401
     url: /works/710401/
@@ -8018,7 +8018,7 @@ works:
   - title: Show
     author: hll-alsg99
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710830.jpg
-    rating: 0.0
+    rating: 4.3
     date: '2026-12-31'
     code: 710830
     url: /works/710830/
