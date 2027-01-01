@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "natsuzame"
-work_count: 4
+work_count: 5
 works:
   - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg
@@ -9,6 +9,12 @@ works:
     date: '2026-12-31'
     code: 601863
     url: /works/601863/
+  - title: Shaku o Mechakucha ni Shite!! | Please, Make a Mess of Zhuo!!
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640196.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 640196
+    url: /works/640196/
   - title: Gensai-chan to Love Love Kissaten Keiei | Running a Sweet, Lovey-Dovey Coffee
       Shop Side-by-Side with Gensai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691814.jpg

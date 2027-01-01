@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bunny girl"
-work_count: 68
+work_count: 70
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -25,6 +25,13 @@ works:
     date: '2026-04-13'
     code: 432301
     url: /works/432301/
+  - title: Ryousai-chan Jou
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432855.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 432855
+    url: /works/432855/
   - title: Musume no Kareshi ni Ochiru Okaa-san. 2 | A Mother Who Falls For Her Daughter's
       Boyfriend 2
     author: sinori
@@ -160,6 +167,13 @@ works:
     date: '2026-12-05'
     code: 626927
     url: /works/626927/
+  - title: Shaku o Mechakucha ni Shite!! | Please, Make a Mess of Zhuo!!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640196.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 640196
+    url: /works/640196/
   - title: Yamazaki Makie (3● years old), Buying Clothes
     author: ryuuta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/645550.jpg

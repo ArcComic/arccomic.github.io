@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 163
+work_count: 164
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -496,6 +496,13 @@ works:
     date: '2026-03-09'
     code: 635794
     url: /works/635794/
+  - title: Shaku o Mechakucha ni Shite!! | Please, Make a Mess of Zhuo!!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640196.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 640196
+    url: /works/640196/
   - title: Sougo Onanii de Osananajimi wa Itsumo Iku! ~Kore Ijou Iku to Tomaranai yo?~
       | My Childhood Friend Loves It When We Jerk Off Together! But What Will Happen
       If We Keep Going!?

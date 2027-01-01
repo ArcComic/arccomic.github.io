@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "condom"
-work_count: 405
+work_count: 406
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -530,6 +530,13 @@ works:
     date: '2026-09-13'
     code: 429514
     url: /works/429514/
+  - title: Ryousai-chan Jou
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432855.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 432855
+    url: /works/432855/
   - title: Musume no Kareshi ni Ochiru Okaa-san. 2 | A Mother Who Falls For Her Daughter's
       Boyfriend 2
     author: sinori

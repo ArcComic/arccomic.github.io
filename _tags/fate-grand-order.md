@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fate grand order"
-work_count: 30
+work_count: 31
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -146,6 +146,13 @@ works:
     date: '2026-12-04'
     code: 638623
     url: /works/638623/
+  - title: Shaku o Mechakucha ni Shite!! | Please, Make a Mess of Zhuo!!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640196.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 640196
+    url: /works/640196/
   - title: Uchi no Kiyohime wa Mama 2 | My Kiyohime is a Mommy 2
     author: mameko
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/664666.jpg

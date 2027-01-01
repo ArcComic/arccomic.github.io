@@ -1,8 +1,15 @@
 ---
 layout: tag
 tag_name: "pasties"
-work_count: 14
+work_count: 15
 works:
+  - title: Ryousai-chan Jou
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432855.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 432855
+    url: /works/432855/
   - title: Suki datta Onnanoko ga Hentai Kusuguri Choukyou de Maso ni Sareteita Hanashi
       | The girl who was trying to get him to come to her house was a hentai heroine
     author: avis

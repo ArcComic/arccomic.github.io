@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2440
+work_count: 2442
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1887,6 +1887,13 @@ works:
     date: '2026-04-12'
     code: 432513
     url: /works/432513/
+  - title: Ryousai-chan Jou
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432855.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 432855
+    url: /works/432855/
   - title: Jimiko Diary Four
     author: saigado
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/434577.jpg
@@ -7999,6 +8006,13 @@ works:
     date: '2026-09-24'
     code: 640106
     url: /works/640106/
+  - title: Shaku o Mechakucha ni Shite!! | Please, Make a Mess of Zhuo!!
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640196.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 640196
+    url: /works/640196/
   - title: If You Get To Jerk Off To My Socks, I Get To Play With Your Dick, Right?
       | Watashi no Kutsushita de Shikotteru nara Sono Ochinpo de Asonde mo Ii yo ne?
     author: honshiro-nikori

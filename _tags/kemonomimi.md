@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kemonomimi"
-work_count: 83
+work_count: 84
 works:
   - title: Datenshi Corruption II
     author: napo
@@ -48,6 +48,13 @@ works:
     date: '2026-04-13'
     code: 432301
     url: /works/432301/
+  - title: Ryousai-chan Jou
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432855.jpg
+    rating: 0.0
+    date: '2027-01-01'
+    code: 432855
+    url: /works/432855/
   - title: Jibun ni dake Eroi Kao o Misete Kureru Kawaii Kouhai | The Naughty Side That
       My Adorable Kouhai Only Shows To Me!
     author: blue-gk
