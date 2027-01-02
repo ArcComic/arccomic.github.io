@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 620
+work_count: 621
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2101,6 +2101,14 @@ works:
     date: '2026-10-12'
     code: 596622
     url: /works/596622/
+  - title: Shoushika Taisaku Partnership ni Erabarete Shimatta Haha to Osu | A Mother
+      And A Stranger Male Chosen As Partners To Counter The Declining Birthrate
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597131.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 597131
+    url: /works/597131/
   - title: Kaya-nee and the Old Man Memories
     author: kon-kit
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/598144.jpg

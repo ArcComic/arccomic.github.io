@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "gyaru-oh"
-work_count: 94
+work_count: 95
 works:
   - title: Shisaienbu | My Dear Master's Charming Martial Arts
     author: etuzan-jakusui
@@ -319,6 +319,14 @@ works:
     date: '2026-11-25'
     code: 596496
     url: /works/596496/
+  - title: Shoushika Taisaku Partnership ni Erabarete Shimatta Haha to Osu | A Mother
+      And A Stranger Male Chosen As Partners To Counter The Declining Birthrate
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597131.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 597131
+    url: /works/597131/
   - title: 'Haha Swapping 1 Zenpen | Mother Swapping 1: Part 1'
     author: hoshiduki-melon
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607973.jpg

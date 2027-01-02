@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femsub"
-work_count: 43
+work_count: 44
 works:
   - title: Kanojo no Amai Jiraishuu
     author: jirou
@@ -17,6 +17,14 @@ works:
     date: '2026-05-04'
     code: 484860
     url: /works/484860/
+  - title: Dakara Boku wa Katei Kyoushi o Yameta If 2.5 | Why I Quit Being a Private
+      Tutor - What If Story 2.5
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572360.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 572360
+    url: /works/572360/
   - title: Miwaku-teki na Omae ga Warui
     author: yonayona
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/587417.jpg

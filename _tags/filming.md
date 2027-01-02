@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "filming"
-work_count: 208
+work_count: 209
 works:
   - title: Ikanishite Haha wa Onna o Kaihou Shitaka Ch. 1-14
     author: mitarai-yuuki
@@ -471,6 +471,14 @@ works:
     date: '2026-05-07'
     code: 596598
     url: /works/596598/
+  - title: Shoushika Taisaku Partnership ni Erabarete Shimatta Haha to Osu | A Mother
+      And A Stranger Male Chosen As Partners To Counter The Declining Birthrate
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597131.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 597131
+    url: /works/597131/
   - title: Select Works from Hyoui Catalog ~Onna no Karada ga Nottorare Makuru Godou
       Hon~
     author: date

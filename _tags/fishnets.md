@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fishnets"
-work_count: 21
+work_count: 22
 works:
   - title: Ochaco｜09/2024 5$ reward
     author: ratatatat74-mr-skull
@@ -32,6 +32,14 @@ works:
     date: '2026-09-18'
     code: 590068
     url: /works/590068/
+  - title: Shoushika Taisaku Partnership ni Erabarete Shimatta Haha to Osu | A Mother
+      And A Stranger Male Chosen As Partners To Counter The Declining Birthrate
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597131.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 597131
+    url: /works/597131/
   - title: Sono Gal Mama wa Koubi Suru | This Gyaru Mom is Having Sex.
     author: ameto-yuki
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/608648.jpg

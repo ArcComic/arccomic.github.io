@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tickling"
-work_count: 6
+work_count: 7
 works:
   - title: Suki datta Onnanoko ga Hentai Kusuguri Choukyou de Maso ni Sareteita Hanashi
       | The girl who was trying to get him to come to her house was a hentai heroine
@@ -18,6 +18,14 @@ works:
     date: '2026-04-30'
     code: 566052
     url: /works/566052/
+  - title: Dakara Boku wa Katei Kyoushi o Yameta If 2.5 | Why I Quit Being a Private
+      Tutor - What If Story 2.5
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572360.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 572360
+    url: /works/572360/
   - title: Ippai Kocho Kocho Shite Ageru kara Oshio Ippai Pyu Pyu Shite! | I'll tickle
       you a lot, so you'll squirt lots of cum!
     author: garyo

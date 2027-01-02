@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ahegao"
-work_count: 703
+work_count: 704
 works:
   - title: Hanamizuki
     author: orikuchi
@@ -5257,6 +5257,16 @@ works:
     date: '2026-12-31'
     code: 710811
     url: /works/710811/
+  - title: Seigikan Tsuyome Gal no Nagasare Hatsu Taiken ~Saimin o Kaketa Gawa no Atashi
+      ga Nande Hatsujou Shite Wakaraserareten no!?~ | A Do-Gooder Gyaru Gets Carried
+      Away on Her First Time ~I’m the One Who Hypnotized Him, So Why Am I the One Getting
+      Horny and Put in My Place!?~
+    author: maruco
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711131.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711131
+    url: /works/711131/
   - title: 'A Domestic Wife Who Turns Out to Be a Total Slut: A Life of Cuckolding and
       Constant Sex'
     author: chanbara-kishidan

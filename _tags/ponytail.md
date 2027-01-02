@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 350
+work_count: 351
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -761,6 +761,14 @@ works:
     date: '2026-04-25'
     code: 593677
     url: /works/593677/
+  - title: Shoushika Taisaku Partnership ni Erabarete Shimatta Haha to Osu | A Mother
+      And A Stranger Male Chosen As Partners To Counter The Declining Birthrate
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597131.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 597131
+    url: /works/597131/
   - title: Shinchou 211 cm no Jirai-kei Joshi ni Nerawarete mou Nigerarenai 2
     author: kinntarou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597906.jpg

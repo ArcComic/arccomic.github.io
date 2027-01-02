@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blindfold"
-work_count: 67
+work_count: 68
 works:
   - title: Kokuru no o Tamerattetara Itsunomanika Charao ni Hameraremakutteta Boku no
       Osananajimi 2
@@ -147,6 +147,14 @@ works:
     date: '2026-11-28'
     code: 569678
     url: /works/569678/
+  - title: Dakara Boku wa Katei Kyoushi o Yameta If 2.5 | Why I Quit Being a Private
+      Tutor - What If Story 2.5
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572360.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 572360
+    url: /works/572360/
   - title: Osananajimi no Himitsu 2 | My childhood friend's secret 2
     author: muripoyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/577519.jpg

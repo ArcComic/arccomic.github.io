@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "orgasm denial"
-work_count: 36
+work_count: 37
 works:
   - title: Hajimete no Mitsugi Maso-ka Choukyou 3 - My First Training Session as a Tribute-Masochist-
     author: himino
@@ -104,6 +104,14 @@ works:
     date: '2026-11-28'
     code: 570400
     url: /works/570400/
+  - title: Dakara Boku wa Katei Kyoushi o Yameta If 2.5 | Why I Quit Being a Private
+      Tutor - What If Story 2.5
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572360.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 572360
+    url: /works/572360/
   - title: Shasei Gamanshinai to Derarenai Burakku Kigyou | A Black Company Where You
       Have To Hold Your Ejaculation To Get Out
     author: keikouon

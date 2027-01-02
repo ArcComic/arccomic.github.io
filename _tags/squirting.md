@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "squirting"
-work_count: 327
+work_count: 328
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -400,6 +400,14 @@ works:
     date: '2026-12-05'
     code: 569841
     url: /works/569841/
+  - title: Dakara Boku wa Katei Kyoushi o Yameta If 2.5 | Why I Quit Being a Private
+      Tutor - What If Story 2.5
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572360.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 572360
+    url: /works/572360/
   - title: Koi no Gunfight | Love's Gunfight Ch.1-3
     author: napo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/574633.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mind break"
-work_count: 127
+work_count: 128
 works:
   - title: Birthday
     author: hashiba-yachi
@@ -932,6 +932,16 @@ works:
     date: '2026-12-31'
     code: 710810
     url: /works/710810/
+  - title: Seigikan Tsuyome Gal no Nagasare Hatsu Taiken ~Saimin o Kaketa Gawa no Atashi
+      ga Nande Hatsujou Shite Wakaraserareten no!?~ | A Do-Gooder Gyaru Gets Carried
+      Away on Her First Time ~I’m the One Who Hypnotized Him, So Why Am I the One Getting
+      Horny and Put in My Place!?~
+    author: maruco
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711131.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711131
+    url: /works/711131/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

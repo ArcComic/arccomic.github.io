@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "pasties"
-work_count: 15
+work_count: 16
 works:
   - title: Ryousai-chan Jou
     author: mappa-ninatta
@@ -18,6 +18,14 @@ works:
     date: '2026-09-28'
     code: 560392
     url: /works/560392/
+  - title: Shoushika Taisaku Partnership ni Erabarete Shimatta Haha to Osu | A Mother
+      And A Stranger Male Chosen As Partners To Counter The Declining Birthrate
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/597131.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 597131
+    url: /works/597131/
   - title: 2-nen C-gumi Gakuen Oppabu no Cast ni Imouto ga Ita | My Little Sister Was
       a Hostess at Class 2-C's School Festival Boobs Bar
     author: bunapi-397-yen

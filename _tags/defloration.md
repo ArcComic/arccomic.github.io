@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "defloration"
-work_count: 394
+work_count: 395
 works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
@@ -2926,4 +2926,14 @@ works:
     date: '2026-12-29'
     code: 709090
     url: /works/709090/
+  - title: Seigikan Tsuyome Gal no Nagasare Hatsu Taiken ~Saimin o Kaketa Gawa no Atashi
+      ga Nande Hatsujou Shite Wakaraserareten no!?~ | A Do-Gooder Gyaru Gets Carried
+      Away on Her First Time ~I’m the One Who Hypnotized Him, So Why Am I the One Getting
+      Horny and Put in My Place!?~
+    author: maruco
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711131.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711131
+    url: /works/711131/
 ---

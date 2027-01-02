@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "twintails"
-work_count: 233
+work_count: 235
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -393,6 +393,14 @@ works:
     date: '2026-12-21'
     code: 569274
     url: /works/569274/
+  - title: Dakara Boku wa Katei Kyoushi o Yameta If 2.5 | Why I Quit Being a Private
+      Tutor - What If Story 2.5
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/572360.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 572360
+    url: /works/572360/
   - title: Adult Game mo Ganbaru zoi | I'll Do My Best, Even if I'm Working on an Adult
       Game
     author: ootsuka-kotora
@@ -1727,4 +1735,14 @@ works:
     date: '2026-12-29'
     code: 709238
     url: /works/709238/
+  - title: Seigikan Tsuyome Gal no Nagasare Hatsu Taiken ~Saimin o Kaketa Gawa no Atashi
+      ga Nande Hatsujou Shite Wakaraserareten no!?~ | A Do-Gooder Gyaru Gets Carried
+      Away on Her First Time ~I’m the One Who Hypnotized Him, So Why Am I the One Getting
+      Horny and Put in My Place!?~
+    author: maruco
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711131.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711131
+    url: /works/711131/
 ---
