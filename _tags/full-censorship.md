@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full censorship"
-work_count: 212
+work_count: 213
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -717,6 +717,13 @@ works:
     date: '2026-11-13'
     code: 598483
     url: /works/598483/
+  - title: Morgan Heika to Shinkon Seikatsu | Newlywed Life with Her Majesty Morgan
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/600642.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 600642
+    url: /works/600642/
   - title: Okaasan Ha Soap No Nioi | Mommy Smells Like Soap
     author: sakai-hamachi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602651.jpg

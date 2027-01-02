@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 274
+work_count: 275
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -2026,4 +2026,11 @@ works:
     date: '2027-01-01'
     code: 710204
     url: /works/710204/
+  - title: 'STARLESS 1: Mansion of Depravity – Complete Edition'
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711176.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711176
+    url: /works/711176/
 ---

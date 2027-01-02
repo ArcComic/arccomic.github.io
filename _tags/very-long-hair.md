@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "very long hair"
-work_count: 129
+work_count: 130
 works:
   - title: Otakuhime to Ichaicha Furo | Otakuhime and the Lovey-Dovey Bath
     author: hijiri-tsukasa
@@ -221,6 +221,13 @@ works:
     date: '2026-10-20'
     code: 599270
     url: /works/599270/
+  - title: Morgan Heika to Shinkon Seikatsu | Newlywed Life with Her Majesty Morgan
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/600642.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 600642
+    url: /works/600642/
   - title: Morgan Heika to Onsen Ryokan | Her majesty Morgan and the hot spring inn
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601863.jpg

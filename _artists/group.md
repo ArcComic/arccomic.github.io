@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "group"
-work_count: 67
+work_count: 68
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -430,4 +430,10 @@ works:
     date: '2026-12-31'
     code: 710837
     url: /works/710837/
+  - title: 'STARLESS 1: Mansion of Depravity – Complete Edition'
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711176.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711176
+    url: /works/711176/
 ---

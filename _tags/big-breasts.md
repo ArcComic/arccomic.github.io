@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 2108
+work_count: 2109
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -15626,6 +15626,13 @@ works:
     date: '2027-01-02'
     code: 711170
     url: /works/711170/
+  - title: 'STARLESS 1: Mansion of Depravity – Complete Edition'
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711176.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711176
+    url: /works/711176/
   - title: 'White Clover: The First Night'
     author: tirotata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg

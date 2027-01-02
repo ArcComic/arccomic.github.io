@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2463
+work_count: 2465
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -6124,6 +6124,13 @@ works:
     date: '2026-05-20'
     code: 600237
     url: /works/600237/
+  - title: Morgan Heika to Shinkon Seikatsu | Newlywed Life with Her Majesty Morgan
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/600642.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 600642
+    url: /works/600642/
   - title: Makezu Girai na Osananajimi to H Shoubu suru Hanashi | A story where a Childhood
       Friend that hates Losing has a Sex Battle!
     author: molta
@@ -10445,6 +10452,14 @@ works:
     date: '2026-11-12'
     code: 658838
     url: /works/658838/
+  - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito ni Seiheki o Guchagucha
+      ni Yugama sareta Hanashi 2 ~Dakara Boku wa Katei Kyoushi o Yameta 2~ Part 1
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659057.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 659057
+    url: /works/659057/
   - title: 'Doll Muchi na Jinzou Otome-tachi -Eve Hen 2- | Dolls: Oblivious Man-made
       Maidens -Eve Pt.2-'
     author: ushinomiya

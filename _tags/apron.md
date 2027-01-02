@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "apron"
-work_count: 59
+work_count: 60
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -211,6 +211,13 @@ works:
     date: '2026-08-21'
     code: 593575
     url: /works/593575/
+  - title: Morgan Heika to Shinkon Seikatsu | Newlywed Life with Her Majesty Morgan
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/600642.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 600642
+    url: /works/600642/
   - title: 'Sono Bisque Doll wa H o Suru Soushuuhen II ＋ 9 ー  My Sexy Dress-Up Darling
       Anthology #2'
     author: yahiro-pochi

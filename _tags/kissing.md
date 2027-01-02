@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "kissing"
-work_count: 784
+work_count: 785
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1642,6 +1642,13 @@ works:
     date: '2026-04-16'
     code: 599514
     url: /works/599514/
+  - title: Morgan Heika to Shinkon Seikatsu | Newlywed Life with Her Majesty Morgan
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/600642.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 600642
+    url: /works/600642/
   - title: Kirishima's Mother
     author: kojima-miu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/601711.jpg

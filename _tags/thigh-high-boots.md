@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "thigh high boots"
-work_count: 14
+work_count: 15
 works:
   - title: Shika wa Tottemo Sekkyokuteki desu!
     author: tsurui
@@ -54,6 +54,13 @@ works:
     date: '2026-09-30'
     code: 491622
     url: /works/491622/
+  - title: Morgan Heika to Shinkon Seikatsu | Newlywed Life with Her Majesty Morgan
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/600642.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 600642
+    url: /works/600642/
   - title: That Time When a Demon Bunny-Girl Used Christmas Eve as a Pretense to Milk
       Me Dry
     author: unknown

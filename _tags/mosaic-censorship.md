@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "mosaic censorship"
-work_count: 583
+work_count: 584
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -4342,4 +4342,11 @@ works:
     date: '2026-12-31'
     code: 710810
     url: /works/710810/
+  - title: 'STARLESS 1: Mansion of Depravity – Complete Edition'
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711176.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711176
+    url: /works/711176/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 302
+work_count: 303
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -771,6 +771,13 @@ works:
     date: '2026-12-15'
     code: 598044
     url: /works/598044/
+  - title: Morgan Heika to Shinkon Seikatsu | Newlywed Life with Her Majesty Morgan
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/600642.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 600642
+    url: /works/600642/
   - title: Kaisha no Madonna to Lucky de Yareta Hanashi 4 ~Hamedori Ecchi Hen~ | How
       I Got Lucky and Banged the Company's Madonna 4
     author: amatani-haruka

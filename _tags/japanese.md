@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "japanese"
-work_count: 42
+work_count: 43
 works:
   - title: Hitozuma Hyakka
     author: hase-tsubura
@@ -301,4 +301,11 @@ works:
     date: '2026-12-31'
     code: 710779
     url: /works/710779/
+  - title: 'STARLESS 1: Mansion of Depravity – Complete Edition'
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711176.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711176
+    url: /works/711176/
 ---

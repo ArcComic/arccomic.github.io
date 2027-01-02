@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 442
+work_count: 445
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1091,6 +1091,13 @@ works:
     date: '2026-11-10'
     code: 597906
     url: /works/597906/
+  - title: Morgan Heika to Shinkon Seikatsu | Newlywed Life with Her Majesty Morgan
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/600642.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 600642
+    url: /works/600642/
   - title: Kimi wa Kore Kara Boku no Kachiku | From Now on, You Are My Livestock
     author: abi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/602262.jpg
@@ -1655,6 +1662,14 @@ works:
     date: '2026-07-09'
     code: 656753
     url: /works/656753/
+  - title: Majime na dake ga Torie no Boku ga Hametsu Ganbou no Seito ni Seiheki o Guchagucha
+      ni Yugama sareta Hanashi 2 ~Dakara Boku wa Katei Kyoushi o Yameta 2~ Part 1
+    author: kindatsu
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/659057.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 659057
+    url: /works/659057/
   - title: 'Doll Muchi na Jinzou Otome-tachi -Eve Hen 2- | Dolls: Oblivious Man-made
       Maidens -Eve Pt.2-'
     author: ushinomiya
@@ -3245,6 +3260,13 @@ works:
     date: '2027-01-02'
     code: 711170
     url: /works/711170/
+  - title: 'STARLESS 1: Mansion of Depravity – Complete Edition'
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711176.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711176
+    url: /works/711176/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

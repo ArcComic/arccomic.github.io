@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1099
+work_count: 1100
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -8070,6 +8070,13 @@ works:
     date: '2027-01-02'
     code: 711170
     url: /works/711170/
+  - title: 'STARLESS 1: Mansion of Depravity – Complete Edition'
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711176.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711176
+    url: /works/711176/
   - title: 'White Clover: The First Night'
     author: tirotata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
