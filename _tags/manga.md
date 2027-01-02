@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "manga"
-work_count: 619
+work_count: 620
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -1738,6 +1738,13 @@ works:
     date: '2026-11-14'
     code: 545885
     url: /works/545885/
+  - title: Aietsu de Mitasu Seidou | A Sacred Sanctuary Overflowing with Affection
+    author: maruco
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/546723.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 546723
+    url: /works/546723/
   - title: Ero Cos OL to Jiraikei Joshi ~Iki Nuresaseru Moto Kare no Amai Koshi Zukai~
     author: unknown
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/548852.jpg

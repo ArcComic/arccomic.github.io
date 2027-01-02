@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nun"
-work_count: 19
+work_count: 20
 works:
   - title: Mashou no Honnou | The Evil’s Instinct
     author: azukiko
@@ -31,6 +31,13 @@ works:
     date: '2026-11-22'
     code: 434761
     url: /works/434761/
+  - title: Aietsu de Mitasu Seidou | A Sacred Sanctuary Overflowing with Affection
+    author: maruco
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/546723.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 546723
+    url: /works/546723/
   - title: Sono Karada de Sister wa Muri desho | No Way She's A Nun With THAT Bod
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/552548.jpg

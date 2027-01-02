@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "wholesome"
-work_count: 314
+work_count: 315
 works:
   - title: Suteki na Kanojo
     author: moketa
@@ -943,6 +943,14 @@ works:
     date: '2026-09-18'
     code: 608519
     url: /works/608519/
+  - title: Nichiya Eroge o Atsuku Katariatta Follower ni Atte mitara | When I Met My
+      Follower I’d Been Passionately Talking About Eroge With Day and Night
+    author: poni
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/609390.jpg
+    rating: 4.9
+    date: '2027-01-02'
+    code: 609390
+    url: /works/609390/
   - title: Kimi no E wo Egaku | The Portrait of You
     author: higeta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/609674.jpg

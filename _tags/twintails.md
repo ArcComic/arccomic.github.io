@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "twintails"
-work_count: 231
+work_count: 232
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -501,6 +501,14 @@ works:
     date: '2026-07-10'
     code: 608868
     url: /works/608868/
+  - title: Nichiya Eroge o Atsuku Katariatta Follower ni Atte mitara | When I Met My
+      Follower I’d Been Passionately Talking About Eroge With Day and Night
+    author: poni
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/609390.jpg
+    rating: 4.9
+    date: '2027-01-02'
+    code: 609390
+    url: /works/609390/
   - title: Onna Tomodachi Futari to Perochuu suru Hanashi | A Story About Kissing 2
       Female Friends
     author: mmchair

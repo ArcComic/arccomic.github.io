@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "masturbation"
-work_count: 300
+work_count: 301
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -795,6 +795,14 @@ works:
     date: '2026-09-12'
     code: 606563
     url: /works/606563/
+  - title: Nichiya Eroge o Atsuku Katariatta Follower ni Atte mitara | When I Met My
+      Follower I’d Been Passionately Talking About Eroge With Day and Night
+    author: poni
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/609390.jpg
+    rating: 4.9
+    date: '2027-01-02'
+    code: 609390
+    url: /works/609390/
   - title: 'Sono Bisque Doll wa H o Suru Soushuuhen II ＋ 9 ー  My Sexy Dress-Up Darling
       Anthology #2'
     author: yahiro-pochi

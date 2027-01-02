@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "doujinshi"
-work_count: 2454
+work_count: 2455
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -6370,6 +6370,14 @@ works:
     date: '2026-10-12'
     code: 609238
     url: /works/609238/
+  - title: Nichiya Eroge o Atsuku Katariatta Follower ni Atte mitara | When I Met My
+      Follower I’d Been Passionately Talking About Eroge With Day and Night
+    author: poni
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/609390.jpg
+    rating: 4.9
+    date: '2027-01-02'
+    code: 609390
+    url: /works/609390/
   - title: Tenkou Saki no Do-Inaka de Class no Kanojyo Kouho Tachi ga Zenin Hatsujyouki
       Sugiru | I was Transferred to a Countryside School where all my Female Classmates
       are in Heat for Me

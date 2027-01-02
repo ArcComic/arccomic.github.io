@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "glasses"
-work_count: 473
+work_count: 474
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -1411,6 +1411,14 @@ works:
     date: '2026-12-05'
     code: 607975
     url: /works/607975/
+  - title: Nichiya Eroge o Atsuku Katariatta Follower ni Atte mitara | When I Met My
+      Follower I’d Been Passionately Talking About Eroge With Day and Night
+    author: poni
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/609390.jpg
+    rating: 4.9
+    date: '2027-01-02'
+    code: 609390
+    url: /works/609390/
   - title: My Wife, On the Other Side of The Peep Room…
     author: nekome-koi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/609714.jpg

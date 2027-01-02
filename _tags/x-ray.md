@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 710
+work_count: 712
 works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
@@ -1077,6 +1077,13 @@ works:
     date: '2026-10-11'
     code: 546049
     url: /works/546049/
+  - title: Aietsu de Mitasu Seidou | A Sacred Sanctuary Overflowing with Affection
+    author: maruco
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/546723.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 546723
+    url: /works/546723/
   - title: Choukyou Zumi Hitozuma OL wa Joushi ni Dakare Futatabi Ochiru
     author: toono-suika
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/550164.jpg
@@ -1653,6 +1660,14 @@ works:
     date: '2026-10-12'
     code: 609238
     url: /works/609238/
+  - title: Nichiya Eroge o Atsuku Katariatta Follower ni Atte mitara | When I Met My
+      Follower I’d Been Passionately Talking About Eroge With Day and Night
+    author: poni
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/609390.jpg
+    rating: 4.9
+    date: '2027-01-02'
+    code: 609390
+    url: /works/609390/
   - title: Tenkou Saki no Do-Inaka de Class no Kanojyo Kouho Tachi ga Zenin Hatsujyouki
       Sugiru | I was Transferred to a Countryside School where all my Female Classmates
       are in Heat for Me
