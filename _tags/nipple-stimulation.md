@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nipple stimulation"
-work_count: 323
+work_count: 324
 works:
   - title: bust top secret
     author: plum
@@ -2447,4 +2447,12 @@ works:
     date: '2027-01-01'
     code: 710204
     url: /works/710204/
+  - title: 'A Domestic Wife Who Turns Out to Be a Total Slut: A Life of Cuckolding and
+      Constant Sex'
+    author: chanbara-kishidan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711170.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711170
+    url: /works/711170/
 ---

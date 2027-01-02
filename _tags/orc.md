@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "orc"
-work_count: 3
+work_count: 4
 works:
   - title: Monster Mother Exorcists 1
     author: drd
@@ -17,6 +17,13 @@ works:
     date: '2026-07-17'
     code: 547393
     url: /works/547393/
+  - title: Miryou Mahou no Chuui Jikou♡ | Precautions When Using Charm Magic♡
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/575397.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 575397
+    url: /works/575397/
   - title: Watashi no Anal wa Yowakunai!! ~Onna Kishi-sama ga Anal Jelly ni Kussuru
       made...~ | My anus isn't weak!!
     author: nadayui

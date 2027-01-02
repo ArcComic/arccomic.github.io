@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 746
+work_count: 749
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -954,6 +954,13 @@ works:
     date: '2026-09-26'
     code: 491312
     url: /works/491312/
+  - title: Swapping Story | Koukan Monogatari
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491624.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 491624
+    url: /works/491624/
   - title: NTRrare Onsen Ryokou ~Tsukari Tsukareru Shinkon Tsuma~
     author: yuuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491822.jpg
@@ -1754,6 +1761,13 @@ works:
     date: '2026-09-29'
     code: 575103
     url: /works/575103/
+  - title: Miryou Mahou no Chuui Jikou♡ | Precautions When Using Charm Magic♡
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/575397.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 575397
+    url: /works/575397/
   - title: Senpai ga Ore no Kanojo o Kanpeki ni Shitateageru!? | Senpai is Turning My
       Girlfriend Into His Ideal Woman!?
     author: gomu-gomu
@@ -5507,6 +5521,14 @@ works:
     date: '2026-12-31'
     code: 710810
     url: /works/710810/
+  - title: 'A Domestic Wife Who Turns Out to Be a Total Slut: A Life of Cuckolding and
+      Constant Sex'
+    author: chanbara-kishidan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711170.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711170
+    url: /works/711170/
   - title: Niizuma, Ochiru 2
     author: t-landolt
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg

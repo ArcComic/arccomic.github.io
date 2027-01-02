@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "monster"
-work_count: 17
+work_count: 18
 works:
   - title: Mashou no Honnou | The Evil’s Instinct
     author: azukiko
@@ -40,6 +40,13 @@ works:
     date: '2026-09-25'
     code: 561133
     url: /works/561133/
+  - title: Miryou Mahou no Chuui Jikou♡ | Precautions When Using Charm Magic♡
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/575397.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 575397
+    url: /works/575397/
   - title: CHOP STICK3
     author: kakutou-oukoku
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588075.jpg

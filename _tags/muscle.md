@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "muscle"
-work_count: 234
+work_count: 236
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -442,6 +442,13 @@ works:
     date: '2026-12-29'
     code: 574610
     url: /works/574610/
+  - title: Miryou Mahou no Chuui Jikou♡ | Precautions When Using Charm Magic♡
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/575397.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 575397
+    url: /works/575397/
   - title: Osananajimi no Himitsu 2 | My childhood friend's secret 2
     author: muripoyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/577519.jpg
@@ -1768,4 +1775,12 @@ works:
     date: '2026-12-31'
     code: 710810
     url: /works/710810/
+  - title: 'A Domestic Wife Who Turns Out to Be a Total Slut: A Life of Cuckolding and
+      Constant Sex'
+    author: chanbara-kishidan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711170.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711170
+    url: /works/711170/
 ---

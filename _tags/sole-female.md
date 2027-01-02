@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1768
+work_count: 1769
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -4341,6 +4341,13 @@ works:
     date: '2026-09-30'
     code: 575361
     url: /works/575361/
+  - title: Miryou Mahou no Chuui Jikou♡ | Precautions When Using Charm Magic♡
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/575397.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 575397
+    url: /works/575397/
   - title: Kimottama Kaa-chan to Kenka Bakari no Neet no Ore ga Kaa-san ni Nakadashi
       shite kara Nakayoku natta Hanashi - A story about How I, A NEET Who Always Fought
       with My Gutsy Mother,

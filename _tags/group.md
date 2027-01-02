@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 498
+work_count: 499
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -646,6 +646,13 @@ works:
     date: '2026-10-21'
     code: 490737
     url: /works/490737/
+  - title: Swapping Story | Koukan Monogatari
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491624.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 491624
+    url: /works/491624/
   - title: Bocchi de Shinda Ore ga Bishoujo Nurse ni Natta Hanashi | The Story of How
       I Died Alone and Became a Sexy Nurse
     author: testame

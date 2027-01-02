@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "humiliation"
-work_count: 86
+work_count: 87
 works:
   - title: Ningen Sandbag | Human Punching Bag
     author: yamahata-rian
@@ -88,6 +88,13 @@ works:
     date: '2026-09-30'
     code: 491622
     url: /works/491622/
+  - title: Swapping Story | Koukan Monogatari
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491624.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 491624
+    url: /works/491624/
   - title: Tsuma no Netorase | Wife’s Netorase
     author: muripoyo
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/494662.jpg

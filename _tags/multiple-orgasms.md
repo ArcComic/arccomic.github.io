@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multiple orgasms"
-work_count: 220
+work_count: 221
 works:
   - title: Rako Slip!
     author: bujidearu
@@ -125,6 +125,13 @@ works:
     date: '2026-10-11'
     code: 485876
     url: /works/485876/
+  - title: Swapping Story | Koukan Monogatari
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491624.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 491624
+    url: /works/491624/
   - title: Onozomi deshitara Saimin wo ~Maki-san Himitsu no Renai Therapy~ | If you
       wish, hypnosis ~Maki-san's secret love therapy~
     author: meeko

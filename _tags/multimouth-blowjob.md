@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multimouth blowjob"
-work_count: 61
+work_count: 62
 works:
   - title: Kouhai no Amai Ryouhou | My Kouhai's Lovey-Dovey Treatment
     author: zhen-lu
@@ -25,6 +25,13 @@ works:
     date: '2026-10-21'
     code: 490737
     url: /works/490737/
+  - title: Swapping Story | Koukan Monogatari
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491624.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 491624
+    url: /works/491624/
   - title: Nakayoku no Yu e Youkoso Ch. 2 & 3
     author: enomoto-heights
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/555849.jpg

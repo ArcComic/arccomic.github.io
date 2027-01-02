@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "blowjob"
-work_count: 1272
+work_count: 1274
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1608,6 +1608,13 @@ works:
     date: '2026-09-30'
     code: 491622
     url: /works/491622/
+  - title: Swapping Story | Koukan Monogatari
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491624.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 491624
+    url: /works/491624/
   - title: Boku no Chuugoku Bijin Slender Kyonyuu Tsuma ga Camera Model de Nugasarete
       Yarichin Tomo ni Netorareta Ken
     author: mitoreiyu
@@ -9448,6 +9455,14 @@ works:
     date: '2027-01-01'
     code: 711065
     url: /works/711065/
+  - title: 'A Domestic Wife Who Turns Out to Be a Total Slut: A Life of Cuckolding and
+      Constant Sex'
+    author: chanbara-kishidan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711170.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711170
+    url: /works/711170/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

@@ -1,7 +1,7 @@
 ---
 layout: artist
 artist_name: "group"
-work_count: 66
+work_count: 67
 works:
   - title: Pandemic ~ Hatsujou Virus ga Gakkou de Kakudai Shite Zen Joshi Seito ga Kansen
       Kanryou de Rankou Hamemakuri
@@ -49,6 +49,12 @@ works:
     date: '2026-11-21'
     code: 475829
     url: /works/475829/
+  - title: Swapping Story | Koukan Monogatari
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491624.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 491624
+    url: /works/491624/
   - title: Doukyuusei Joshi no Iinari | As my female classmates says
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/515185.jpg
     rating: 4.8

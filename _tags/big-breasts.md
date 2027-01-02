@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big breasts"
-work_count: 2104
+work_count: 2106
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -2461,6 +2461,13 @@ works:
     date: '2026-09-26'
     code: 491312
     url: /works/491312/
+  - title: Swapping Story | Koukan Monogatari
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491624.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 491624
+    url: /works/491624/
   - title: NTRrare Onsen Ryokou ~Tsukari Tsukareru Shinkon Tsuma~
     author: yuuma
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491822.jpg
@@ -15593,6 +15600,14 @@ works:
     date: '2027-01-01'
     code: 711065
     url: /works/711065/
+  - title: 'A Domestic Wife Who Turns Out to Be a Total Slut: A Life of Cuckolding and
+      Constant Sex'
+    author: chanbara-kishidan
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711170.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711170
+    url: /works/711170/
   - title: 'White Clover: The First Night'
     author: tirotata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg

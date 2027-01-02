@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "multi-work series"
-work_count: 748
+work_count: 749
 works:
   - title: Konna ni mo Itooshii Zero
     author: nohito
@@ -735,6 +735,13 @@ works:
     date: '2026-09-30'
     code: 491622
     url: /works/491622/
+  - title: Swapping Story | Koukan Monogatari
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491624.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 491624
+    url: /works/491624/
   - title: Ii kara Watashi o Dakinasai!! | Listen! Now You're Going To Sleep With Me!
     author: otemoto
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/492263.jpg

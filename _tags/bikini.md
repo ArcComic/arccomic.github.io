@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bikini"
-work_count: 165
+work_count: 166
 works:
   - title: Seifuku no Mama Aishinasai! – Love in school uniform
     author: sakagami-umi
@@ -176,6 +176,13 @@ works:
     date: '2026-11-08'
     code: 485499
     url: /works/485499/
+  - title: Swapping Story | Koukan Monogatari
+    author: group
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/491624.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 491624
+    url: /works/491624/
   - title: Osaka Shizuku no Houkago Secret Lesson | Osaka Shizuku's Secret After-School
       Lesson
     author: napo
