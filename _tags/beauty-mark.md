@@ -1132,7 +1132,7 @@ works:
       I Started Dating My Large Breasted Friend Part 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613865.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2027-01-01'
     code: 613865
     url: /works/613865/
@@ -1778,7 +1778,7 @@ works:
       Chapter
     author: aoyama-akira
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 665371
     url: /works/665371/
@@ -2604,7 +2604,7 @@ works:
   - title: Niizuma, Ochiru 2
     author: t-landolt
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2027-01-01'
     code: 711265
     url: /works/711265/

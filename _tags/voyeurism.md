@@ -107,7 +107,7 @@ works:
   - title: Netorase no Koukai tte Osoi Mitai yo?
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429013.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 429013
     url: /works/429013/

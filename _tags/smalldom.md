@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "smalldom"
-work_count: 57
+work_count: 58
 works:
   - title: Isekai no Onnatachi 2.0 [English] =LWB=
     author: butachang
@@ -10,6 +10,13 @@ works:
     date: '2026-11-29'
     code: 422644
     url: /works/422644/
+  - title: Y-kun Senyo ni Natta Tannin no Sensei | Y-kun's Dedicated Homeroom Teacher
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523326.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 523326
+    url: /works/523326/
   - title: Oshi ni Yowai Kanojo ni Netorase nante Tanomanakereba Yokatta... | I Wish
       I Had Never Begged My Pushover Girlfriend To Cuck Me...
     author: kasumi-kaori

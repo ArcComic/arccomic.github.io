@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "netorare"
-work_count: 743
+work_count: 744
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -578,7 +578,7 @@ works:
   - title: Netorase no Koukai tte Osoi Mitai yo?
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429013.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 429013
     url: /works/429013/
@@ -606,7 +606,7 @@ works:
   - title: Ryousai-chan Jou
     author: mappa-ninatta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432855.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 432855
     url: /works/432855/
@@ -803,7 +803,7 @@ works:
   - title: Swapping Story ~Day 2~ | Koukan Monogatari ~Day 2~
     author: babangida-yanagida
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466210.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 466210
     url: /works/466210/
@@ -1230,6 +1230,13 @@ works:
     date: '2026-08-18'
     code: 521812
     url: /works/521812/
+  - title: Y-kun Senyo ni Natta Tannin no Sensei | Y-kun's Dedicated Homeroom Teacher
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523326.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 523326
+    url: /works/523326/
   - title: Tsugunai Tsuma 1
     author: ren-suru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526024.jpg
@@ -3448,7 +3455,7 @@ works:
       Chapter
     author: aoyama-akira
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 665371
     url: /works/665371/
@@ -4681,7 +4688,7 @@ works:
       shite kite Gyaku NTR—'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689788.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 689788
     url: /works/689788/
@@ -5488,7 +5495,7 @@ works:
   - title: Niizuma, Ochiru 2
     author: t-landolt
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2027-01-01'
     code: 711265
     url: /works/711265/

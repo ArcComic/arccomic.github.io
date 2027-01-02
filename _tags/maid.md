@@ -243,7 +243,7 @@ works:
       an office worker.
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611268.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 611268
     url: /works/611268/
@@ -514,7 +514,7 @@ works:
       Shop Side-by-Side with Gensai
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691814.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2027-01-01'
     code: 691814
     url: /works/691814/

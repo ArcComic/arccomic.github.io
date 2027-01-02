@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "shotacon"
-work_count: 237
+work_count: 238
 works:
   - title: Okki na Kanojo ni Amaetai | I want to be pampered by a girl of generous girth
     author: higashino-mikan
@@ -487,6 +487,13 @@ works:
     date: '2026-08-18'
     code: 521812
     url: /works/521812/
+  - title: Y-kun Senyo ni Natta Tannin no Sensei | Y-kun's Dedicated Homeroom Teacher
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523326.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 523326
+    url: /works/523326/
   - title: Motto♥ Okki na Saori-chan wa Fukiyou ni Eroi
     author: aramaki-echizen
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524436.jpg
@@ -1083,7 +1090,7 @@ works:
       to Boys ~An Office Lady's Trouble~
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653686.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 653686
     url: /works/653686/

@@ -519,7 +519,7 @@ works:
   - title: Netorase no Koukai tte Osoi Mitai yo?
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429013.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 429013
     url: /works/429013/
@@ -533,7 +533,7 @@ works:
   - title: Ryousai-chan Jou
     author: mappa-ninatta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432855.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 432855
     url: /works/432855/
@@ -3020,7 +3020,7 @@ works:
       ~I Got a Fuck Buddy After Moving to the Big City~
     author: syunichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711065.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 711065
     url: /works/711065/

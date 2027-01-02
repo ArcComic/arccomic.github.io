@@ -20,7 +20,7 @@ works:
   - title: Ryousai-chan Jou
     author: mappa-ninatta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432855.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 432855
     url: /works/432855/

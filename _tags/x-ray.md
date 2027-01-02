@@ -1326,7 +1326,7 @@ works:
       me a lot of comfort through sweet sex.
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584394.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 584394
     url: /works/584394/
@@ -1726,7 +1726,7 @@ works:
       I Started Dating My Large Breasted Friend Part 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613865.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2027-01-01'
     code: 613865
     url: /works/613865/
@@ -3297,7 +3297,7 @@ works:
       Morgan
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676114.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2027-01-01'
     code: 676114
     url: /works/676114/
@@ -5301,7 +5301,7 @@ works:
   - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 710204
     url: /works/710204/
@@ -5337,7 +5337,7 @@ works:
       ~I Got a Fuck Buddy After Moving to the Big City~
     author: syunichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711065.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 711065
     url: /works/711065/

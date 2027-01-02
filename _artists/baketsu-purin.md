@@ -5,7 +5,7 @@ work_count: 8
 works:
   - title: Netorase no Koukai tte Osoi Mitai yo?
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429013.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 429013
     url: /works/429013/
@@ -13,7 +13,7 @@ works:
       Ippai Iyashite Kureru | My busty niece, a high school girl living with me, gives
       me a lot of comfort through sweet sex.
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584394.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 584394
     url: /works/584394/
@@ -22,7 +22,7 @@ works:
       with me, is a maid at the school festival and gives me sweet sex to soothe me,
       an office worker.
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611268.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 611268
     url: /works/611268/
@@ -30,7 +30,7 @@ works:
       Gravure Idol dazo? w" 3 —Kanojo no Iru Ore o Muchimuchi Bakunyuu Body de Yuuwaku
       shite kite Gyaku NTR—'
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689788.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 689788
     url: /works/689788/

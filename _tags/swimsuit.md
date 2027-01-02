@@ -176,7 +176,7 @@ works:
   - title: Swapping Story ~Day 2~ | Koukan Monogatari ~Day 2~
     author: babangida-yanagida
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466210.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 466210
     url: /works/466210/
@@ -370,7 +370,7 @@ works:
       Let Me Fuck Her 3
     author: ki-51
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588639.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 588639
     url: /works/588639/
@@ -506,7 +506,7 @@ works:
   - title: Shaku o Mechakucha ni Shite!! | Please, Make a Mess of Zhuo!!
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640196.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2027-01-01'
     code: 640196
     url: /works/640196/
@@ -1258,7 +1258,7 @@ works:
   - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 710204
     url: /works/710204/

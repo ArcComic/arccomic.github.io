@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 496
+work_count: 497
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -394,7 +394,7 @@ works:
   - title: Ryousai-chan Jou
     author: mappa-ninatta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432855.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 432855
     url: /works/432855/
@@ -735,6 +735,13 @@ works:
     date: '2026-11-23'
     code: 521185
     url: /works/521185/
+  - title: Y-kun Senyo ni Natta Tannin no Sensei | Y-kun's Dedicated Homeroom Teacher
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523326.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 523326
+    url: /works/523326/
   - title: Enkkou-chan no Papakatsu Nikki 2 ~Araki Nonoka no Baai~
     author: takano-tomohiro
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/524736.jpg
@@ -1830,7 +1837,7 @@ works:
       to Boys ~An Office Lady's Trouble~
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653686.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 653686
     url: /works/653686/
@@ -3620,7 +3627,7 @@ works:
   - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 710204
     url: /works/710204/
@@ -3641,7 +3648,7 @@ works:
   - title: Niizuma, Ochiru 2
     author: t-landolt
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2027-01-01'
     code: 711265
     url: /works/711265/

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "hair buns"
-work_count: 86
+work_count: 87
 works:
   - title: Yohane Mokushiroku
     author: napo
@@ -149,6 +149,13 @@ works:
     date: '2026-11-24'
     code: 514577
     url: /works/514577/
+  - title: Y-kun Senyo ni Natta Tannin no Sensei | Y-kun's Dedicated Homeroom Teacher
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523326.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 523326
+    url: /works/523326/
   - title: Cool-Dere Kinpatsu Hitozuma Zenra Kaseifu san ga Yanda Boku ni Yasashiku
       Shite Kureta Ohanashi 1| Naked Blonde Kuudere Housekeeper Wife Kindly Treats Broken
       Ol' Me 01

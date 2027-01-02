@@ -313,7 +313,7 @@ works:
   - title: Shaku o Mechakucha ni Shite!! | Please, Make a Mess of Zhuo!!
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640196.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2027-01-01'
     code: 640196
     url: /works/640196/
@@ -1237,7 +1237,7 @@ works:
   - title: Niizuma, Ochiru 2
     author: t-landolt
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2027-01-01'
     code: 711265
     url: /works/711265/

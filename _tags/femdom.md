@@ -2134,7 +2134,7 @@ works:
       shite kite Gyaku NTR—'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689788.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 689788
     url: /works/689788/

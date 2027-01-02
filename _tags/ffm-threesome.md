@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ffm threesome"
-work_count: 272
+work_count: 273
 works:
   - title: Hustle! Danchizuma Ch. 1-18 END
     author: hidemaru
@@ -312,6 +312,13 @@ works:
     date: '2026-11-13'
     code: 515185
     url: /works/515185/
+  - title: Y-kun Senyo ni Natta Tannin no Sensei | Y-kun's Dedicated Homeroom Teacher
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523326.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 523326
+    url: /works/523326/
   - title: MistakeR ~Jimi de Kyonyuu na Osananjimi wo Saimin Appli de Risou no Ero-gal
       ni Kaizou Shite Koibito ni Suru Keikaku~
     author: ueto-seri
@@ -2008,7 +2015,7 @@ works:
   - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 710204
     url: /works/710204/

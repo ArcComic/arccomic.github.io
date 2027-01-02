@@ -11,27 +11,27 @@ works:
     url: /works/601863/
   - title: Shaku o Mechakucha ni Shite!! | Please, Make a Mess of Zhuo!!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640196.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2027-01-01'
     code: 640196
     url: /works/640196/
   - title: Morgan Heika to Shinkon Shoya | Wedding Night with Her Majesty the Queen
       Morgan
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676114.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2027-01-01'
     code: 676114
     url: /works/676114/
   - title: Gensai-chan ni Nerawareteru!! | I'm being targeted by Gensai!!
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678114.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2027-01-01'
     code: 678114
     url: /works/678114/
   - title: Gensai-chan to Love Love Kissaten Keiei | Running a Sweet, Lovey-Dovey Coffee
       Shop Side-by-Side with Gensai
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691814.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2027-01-01'
     code: 691814
     url: /works/691814/

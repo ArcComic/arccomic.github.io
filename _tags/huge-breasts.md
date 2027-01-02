@@ -118,7 +118,7 @@ works:
   - title: Rio no Gouri wa Ikioi de Ose | Push Rio's Rationale With Your Enthusiam
     author: ijou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504087.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 504087
     url: /works/504087/
@@ -299,7 +299,7 @@ works:
       I Started Dating My Large Breasted Friend Part 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613865.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2027-01-01'
     code: 613865
     url: /works/613865/
@@ -2059,7 +2059,7 @@ works:
   - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 710204
     url: /works/710204/

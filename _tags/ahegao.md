@@ -327,7 +327,7 @@ works:
   - title: Ryousai-chan Jou
     author: mappa-ninatta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432855.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 432855
     url: /works/432855/
@@ -450,7 +450,7 @@ works:
   - title: Swapping Story ~Day 2~ | Koukan Monogatari ~Day 2~
     author: babangida-yanagida
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466210.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 466210
     url: /works/466210/
@@ -2478,7 +2478,7 @@ works:
       Chapter
     author: aoyama-akira
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 665371
     url: /works/665371/
@@ -3714,7 +3714,7 @@ works:
       Shop Side-by-Side with Gensai
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691814.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2027-01-01'
     code: 691814
     url: /works/691814/
@@ -5209,7 +5209,7 @@ works:
   - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 710204
     url: /works/710204/
@@ -5245,7 +5245,7 @@ works:
   - title: Niizuma, Ochiru 2
     author: t-landolt
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2027-01-01'
     code: 711265
     url: /works/711265/

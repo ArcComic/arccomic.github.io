@@ -51,7 +51,7 @@ works:
   - title: Otokonoko ni Nareru ni wa ~OL no Nayamigoto~ | What It Takes to Get Used
       to Boys ~An Office Lady's Trouble~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653686.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 653686
     url: /works/653686/

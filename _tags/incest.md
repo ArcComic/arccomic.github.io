@@ -1096,7 +1096,7 @@ works:
       me a lot of comfort through sweet sex.
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584394.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 584394
     url: /works/584394/
@@ -1322,7 +1322,7 @@ works:
       an office worker.
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611268.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 611268
     url: /works/611268/

@@ -802,7 +802,7 @@ works:
       I Started Dating My Large Breasted Friend Part 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613865.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2027-01-01'
     code: 613865
     url: /works/613865/
@@ -1288,7 +1288,7 @@ works:
       to Boys ~An Office Lady's Trouble~
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653686.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 653686
     url: /works/653686/
@@ -1572,7 +1572,7 @@ works:
   - title: Gensai-chan ni Nerawareteru!! | I'm being targeted by Gensai!!
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678114.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2027-01-01'
     code: 678114
     url: /works/678114/

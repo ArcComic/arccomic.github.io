@@ -5,7 +5,7 @@ work_count: 3
 works:
   - title: Swapping Story ~Day 2~ | Koukan Monogatari ~Day 2~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466210.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 466210
     url: /works/466210/

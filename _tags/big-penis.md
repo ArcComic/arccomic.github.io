@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "big penis"
-work_count: 561
+work_count: 562
 works:
   - title: Somerare - Mizu Yari 1-3
     author: etuzan-jakusui
@@ -233,7 +233,7 @@ works:
   - title: Swapping Story ~Day 2~ | Koukan Monogatari ~Day 2~
     author: babangida-yanagida
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466210.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 466210
     url: /works/466210/
@@ -427,6 +427,13 @@ works:
     date: '2026-09-24'
     code: 521674
     url: /works/521674/
+  - title: Y-kun Senyo ni Natta Tannin no Sensei | Y-kun's Dedicated Homeroom Teacher
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523326.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 523326
+    url: /works/523326/
   - title: Mesu no Ie - Married Woman's House ~Tsuma wa Midare Ubawareru~
     author: ame-arare
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/526431.jpg
@@ -1838,7 +1845,7 @@ works:
       Chapter
     author: aoyama-akira
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 665371
     url: /works/665371/
@@ -4154,7 +4161,7 @@ works:
   - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 710204
     url: /works/710204/

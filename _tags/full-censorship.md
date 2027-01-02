@@ -785,7 +785,7 @@ works:
   - title: Shaku o Mechakucha ni Shite!! | Please, Make a Mess of Zhuo!!
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/640196.jpg
-    rating: 0.0
+    rating: 4.7
     date: '2027-01-01'
     code: 640196
     url: /works/640196/
@@ -884,7 +884,7 @@ works:
       to Boys ~An Office Lady's Trouble~
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653686.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 653686
     url: /works/653686/
@@ -1036,7 +1036,7 @@ works:
       Morgan
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676114.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2027-01-01'
     code: 676114
     url: /works/676114/
@@ -1064,7 +1064,7 @@ works:
   - title: Gensai-chan ni Nerawareteru!! | I'm being targeted by Gensai!!
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678114.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2027-01-01'
     code: 678114
     url: /works/678114/
@@ -1308,7 +1308,7 @@ works:
       Shop Side-by-Side with Gensai
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/691814.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2027-01-01'
     code: 691814
     url: /works/691814/

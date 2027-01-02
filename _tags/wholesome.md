@@ -812,7 +812,7 @@ works:
       Let Me Fuck Her 3
     author: ki-51
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588639.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 588639
     url: /works/588639/
@@ -1970,7 +1970,7 @@ works:
       Morgan
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676114.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2027-01-01'
     code: 676114
     url: /works/676114/
@@ -2353,7 +2353,7 @@ works:
       ~I Got a Fuck Buddy After Moving to the Big City~
     author: syunichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711065.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 711065
     url: /works/711065/

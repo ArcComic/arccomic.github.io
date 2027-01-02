@@ -28,7 +28,7 @@ works:
   - title: Gensai-chan ni Nerawareteru!! | I'm being targeted by Gensai!!
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/678114.jpg
-    rating: 0.0
+    rating: 4.8
     date: '2027-01-01'
     code: 678114
     url: /works/678114/

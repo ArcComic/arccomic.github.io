@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1952
+work_count: 1953
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -1083,7 +1083,7 @@ works:
   - title: Netorase no Koukai tte Osoi Mitai yo?
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/429013.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 429013
     url: /works/429013/
@@ -1127,7 +1127,7 @@ works:
   - title: Ryousai-chan Jou
     author: mappa-ninatta
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/432855.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 432855
     url: /works/432855/
@@ -1526,7 +1526,7 @@ works:
   - title: Swapping Story ~Day 2~ | Koukan Monogatari ~Day 2~
     author: babangida-yanagida
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/466210.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 466210
     url: /works/466210/
@@ -2442,6 +2442,13 @@ works:
     date: '2026-10-18'
     code: 521894
     url: /works/521894/
+  - title: Y-kun Senyo ni Natta Tannin no Sensei | Y-kun's Dedicated Homeroom Teacher
+    author: mo
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/523326.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 523326
+    url: /works/523326/
   - title: Totsuzen Chinpo ga Haete Shimatta Majime Joshi, Tomodachi to Koubi Suru |
       The Serious girl Suddenly Grows a Dick and Fucks Her Friend
     author: fence-14
@@ -4090,7 +4097,7 @@ works:
       me a lot of comfort through sweet sex.
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/584394.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 584394
     url: /works/584394/
@@ -4202,7 +4209,7 @@ works:
       Let Me Fuck Her 3
     author: ki-51
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/588639.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 588639
     url: /works/588639/
@@ -4928,7 +4935,7 @@ works:
       an office worker.
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/611268.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 611268
     url: /works/611268/
@@ -5025,7 +5032,7 @@ works:
       I Started Dating My Large Breasted Friend Part 2
     author: fuguta-ke
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/613865.jpg
-    rating: 0.0
+    rating: 5.0
     date: '2027-01-01'
     code: 613865
     url: /works/613865/
@@ -7767,7 +7774,7 @@ works:
       to Boys ~An Office Lady's Trouble~
     author: naha-78
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/653686.jpg
-    rating: 0.0
+    rating: 4.4
     date: '2027-01-01'
     code: 653686
     url: /works/653686/
@@ -9074,7 +9081,7 @@ works:
       Chapter
     author: aoyama-akira
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 665371
     url: /works/665371/
@@ -12674,7 +12681,7 @@ works:
       shite kite Gyaku NTR—'
     author: baketsu-purin
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/689788.jpg
-    rating: 0.0
+    rating: 4.6
     date: '2027-01-01'
     code: 689788
     url: /works/689788/
@@ -14521,7 +14528,7 @@ works:
   - title: 鈴木と佐藤 2 [DL版] | [Sinistra (Eda)] Suzuki to Satou 2
     author: eda
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/710204.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 710204
     url: /works/710204/
@@ -14594,14 +14601,14 @@ works:
       ~I Got a Fuck Buddy After Moving to the Big City~
     author: syunichi
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711065.jpg
-    rating: 0.0
+    rating: 4.9
     date: '2027-01-01'
     code: 711065
     url: /works/711065/
   - title: Niizuma, Ochiru 2
     author: t-landolt
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg
-    rating: 0.0
+    rating: 4.1
     date: '2027-01-01'
     code: 711265
     url: /works/711265/

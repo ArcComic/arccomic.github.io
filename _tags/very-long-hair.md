@@ -86,7 +86,7 @@ works:
   - title: Rio no Gouri wa Ikioi de Ose | Push Rio's Rationale With Your Enthusiam
     author: ijou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/504087.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 504087
     url: /works/504087/
@@ -453,7 +453,7 @@ works:
       Chapter
     author: aoyama-akira
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/665371.jpg
-    rating: 0.0
+    rating: 4.2
     date: '2027-01-01'
     code: 665371
     url: /works/665371/
@@ -554,7 +554,7 @@ works:
       Morgan
     author: natsuzame
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/676114.jpg
-    rating: 0.0
+    rating: 4.5
     date: '2027-01-01'
     code: 676114
     url: /works/676114/
