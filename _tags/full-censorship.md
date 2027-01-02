@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "full censorship"
-work_count: 209
+work_count: 210
 works:
   - title: Kaisha de Iroiro | Gettin' Busy at the Office
     author: hara-shigeyuki
@@ -270,6 +270,13 @@ works:
     date: '2026-09-30'
     code: 437443
     url: /works/437443/
+  - title: Morgan Heika no Tokubetsu Ninmu | Her Majesty Morgan's Special Mission
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/440152.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 440152
+    url: /works/440152/
   - title: Yaoyorozu Sex – My Virginity Was Taken by Japanese Gods
     author: prhs
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/442084.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 278
+work_count: 279
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -250,6 +250,15 @@ works:
     date: '2026-10-11'
     code: 603141
     url: /works/603141/
+  - title: 'Gouriteki na Sei no Hassan ni Tsuite Aratame Chikubi Karikari Iraira Manko
+      | On the Topic of Rational Sex: Divergent Views, Scratching Nipples and Itchy
+      Pussies!'
+    author: kito-sakeru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606316.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 606316
+    url: /works/606316/
   - title: 'Moto Mahou Shoujo no Kazoku Banashi Tsuki | Former Magical Girl''s Family
       Story: Tsuki'
     author: zhen-lu

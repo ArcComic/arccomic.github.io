@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "dilf"
-work_count: 320
+work_count: 321
 works:
   - title: Adoration
     author: kishizuka-kenji
@@ -403,6 +403,13 @@ works:
     date: '2026-04-12'
     code: 432513
     url: /works/432513/
+  - title: Morgan Heika no Tokubetsu Ninmu | Her Majesty Morgan's Special Mission
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/440152.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 440152
+    url: /works/440152/
   - title: Boku no Netorase Seiheki ni Tsukiatte kureru Kanojo | A Girlfriend Who Plays
       Along with My Cuckold Fetish
     author: terasu-mc

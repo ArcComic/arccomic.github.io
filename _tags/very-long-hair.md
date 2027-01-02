@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "very long hair"
-work_count: 127
+work_count: 128
 works:
   - title: Otakuhime to Ichaicha Furo | Otakuhime and the Lovey-Dovey Bath
     author: hijiri-tsukasa
@@ -228,6 +228,15 @@ works:
     date: '2026-12-31'
     code: 601863
     url: /works/601863/
+  - title: 'Gouriteki na Sei no Hassan ni Tsuite Aratame Chikubi Karikari Iraira Manko
+      | On the Topic of Rational Sex: Divergent Views, Scratching Nipples and Itchy
+      Pussies!'
+    author: kito-sakeru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606316.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 606316
+    url: /works/606316/
   - title: Ningen Sousa RemoCon 3 | Human Remote Control 3
     author: kakuninii
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/607379.jpg

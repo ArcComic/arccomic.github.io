@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "ponytail"
-work_count: 348
+work_count: 349
 works:
   - title: Ami Mami Mind 5
     author: tsurui
@@ -298,6 +298,13 @@ works:
     date: '2026-12-05'
     code: 428027
     url: /works/428027/
+  - title: Morgan Heika no Tokubetsu Ninmu | Her Majesty Morgan's Special Mission
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/440152.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 440152
+    url: /works/440152/
   - title: Tonari no Onee-san no Shitagi o Nusundara Kiseki ga Okita Hanashi o Shiyou
       |  Let’s Talk About the Story of A Miracle that Happened When I Stole the Underwear
       of the Lady Next Door

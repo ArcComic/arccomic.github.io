@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "bald"
-work_count: 136
+work_count: 137
 works:
   - title: Overwrite
     author: ojo
@@ -117,6 +117,13 @@ works:
     date: '2026-02-28'
     code: 429669
     url: /works/429669/
+  - title: Morgan Heika no Tokubetsu Ninmu | Her Majesty Morgan's Special Mission
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/440152.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 440152
+    url: /works/440152/
   - title: Kokuhaku -Muteikou na Osananajimi- | Confession - A Childhood Friend Who
       Has No Resistance -
     author: group

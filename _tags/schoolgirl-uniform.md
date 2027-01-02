@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 644
+work_count: 645
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -675,6 +675,13 @@ works:
     date: '2026-12-17'
     code: 437036
     url: /works/437036/
+  - title: Morgan Heika no Tokubetsu Ninmu | Her Majesty Morgan's Special Mission
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/440152.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 440152
+    url: /works/440152/
   - title: Utsuru to Norinori de Nandemo Ukeirechau Video Camera | The Video Camera
       that Makes You Happily Accept Anything
     author: kakuninii

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "smell"
-work_count: 74
+work_count: 75
 works:
   - title: Natsu Jiru Ch. 1-2
     author: sena-youtarou
@@ -160,6 +160,15 @@ works:
     date: '2026-11-13'
     code: 598483
     url: /works/598483/
+  - title: 'Gouriteki na Sei no Hassan ni Tsuite Aratame Chikubi Karikari Iraira Manko
+      | On the Topic of Rational Sex: Divergent Views, Scratching Nipples and Itchy
+      Pussies!'
+    author: kito-sakeru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606316.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 606316
+    url: /works/606316/
   - title: Fuyu-san wa Sotsugyou Shitai | Fuyu-san Wants to Lose Her V-Card
     author: kurihara-kenshirou
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/619405.jpg

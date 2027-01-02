@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1594
+work_count: 1596
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -1402,6 +1402,13 @@ works:
     date: '2026-11-09'
     code: 438340
     url: /works/438340/
+  - title: Morgan Heika no Tokubetsu Ninmu | Her Majesty Morgan's Special Mission
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/440152.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 440152
+    url: /works/440152/
   - title: Boku no Netorase Seiheki ni Tsukiatte kureru Kanojo | A Girlfriend Who Plays
       Along with My Cuckold Fetish
     author: terasu-mc
@@ -4286,6 +4293,15 @@ works:
     date: '2026-12-05'
     code: 606248
     url: /works/606248/
+  - title: 'Gouriteki na Sei no Hassan ni Tsuite Aratame Chikubi Karikari Iraira Manko
+      | On the Topic of Rational Sex: Divergent Views, Scratching Nipples and Itchy
+      Pussies!'
+    author: kito-sakeru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606316.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 606316
+    url: /works/606316/
   - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | The Story About
       Masturbating Together With the Friend Who Sits Next to Me
     author: fuguta-ke

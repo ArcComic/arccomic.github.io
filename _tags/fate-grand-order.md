@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "fate grand order"
-work_count: 33
+work_count: 34
 works:
   - title: PERSONAL TRAINING
     author: mitsuki
@@ -73,6 +73,13 @@ works:
     date: '2026-09-28'
     code: 373952
     url: /works/373952/
+  - title: Morgan Heika no Tokubetsu Ninmu | Her Majesty Morgan's Special Mission
+    author: natsuzame
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/440152.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 440152
+    url: /works/440152/
   - title: Genkai Drake-san | Drake-san's Limit
     author: orita
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/451938.jpg

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "sole female"
-work_count: 1765
+work_count: 1766
 works:
   - title: Ranko-ppoi no! 2 | Ranko-Ish! 2
     author: napata
@@ -5237,6 +5237,15 @@ works:
     date: '2026-04-23'
     code: 606276
     url: /works/606276/
+  - title: 'Gouriteki na Sei no Hassan ni Tsuite Aratame Chikubi Karikari Iraira Manko
+      | On the Topic of Rational Sex: Divergent Views, Scratching Nipples and Itchy
+      Pussies!'
+    author: kito-sakeru
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/606316.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 606316
+    url: /works/606316/
   - title: Tonari no Seki no Tomodachi to Issho ni Onanii Suru Hanashi | The Story About
       Masturbating Together With the Friend Who Sits Next to Me
     author: fuguta-ke
