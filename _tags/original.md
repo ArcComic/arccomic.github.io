@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "original"
-work_count: 1954
+work_count: 1957
 works:
   - title: Gokuusu Mizugi de Okasaretagari ga Kakusenai
     author: kekemotsu
@@ -25,6 +25,13 @@ works:
     date: '2026-03-11'
     code: 237456
     url: /works/237456/
+  - title: Tainou Yachin wa Karada Barai de ~Kichiku Ooya ni Netorareru Bijin Oyako~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/239472.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 239472
+    url: /works/239472/
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/246753.jpg
@@ -3374,6 +3381,14 @@ works:
     date: '2026-03-04'
     code: 553903
     url: /works/553903/
+  - title: Kendou-bu Shushou no Watashi ga Netorase de Ochiru Wake ga Nai!! | There's
+      no way the captain of the kendo club like me could fall for a cuckoldry!!
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/554500.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 554500
+    url: /works/554500/
   - title: Boku no Kaa-chan | My Mom
     author: cammy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/555792.jpg
@@ -14613,6 +14628,13 @@ works:
     date: '2027-01-01'
     code: 711065
     url: /works/711065/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
   - title: Niizuma, Ochiru 2
     author: t-landolt
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg

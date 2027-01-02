@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "nakadashi"
-work_count: 1597
+work_count: 1600
 works:
   - title: Shiburin-ppoi no!
     author: napata
@@ -160,6 +160,13 @@ works:
     date: '2026-11-28'
     code: 236277
     url: /works/236277/
+  - title: Tainou Yachin wa Karada Barai de ~Kichiku Ooya ni Netorareru Bijin Oyako~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/239472.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 239472
+    url: /works/239472/
   - title: Somerare - Mizu Yari 1-3
     author: etuzan-jakusui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/258549.jpg
@@ -3131,6 +3138,14 @@ works:
     date: '2026-11-20'
     code: 554162
     url: /works/554162/
+  - title: Kendou-bu Shushou no Watashi ga Netorase de Ochiru Wake ga Nai!! | There's
+      no way the captain of the kendo club like me could fall for a cuckoldry!!
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/554500.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 554500
+    url: /works/554500/
   - title: + (SEIKO AYASE VARIOUS) +
     author: st-mya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/555816.jpg
@@ -11888,6 +11903,13 @@ works:
     date: '2027-01-01'
     code: 711065
     url: /works/711065/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
   - title: Inin Keiyaku | Lewd Pregnancy Contract
     author: yoshiura-kazuya
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/83595.jpg

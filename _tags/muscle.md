@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "muscle"
-work_count: 233
+work_count: 234
 works:
   - title: Kousa suru Osu to Mesu | Male and Female Crossing
     author: ootsuka-kotora
@@ -372,6 +372,14 @@ works:
     date: '2026-05-05'
     code: 553426
     url: /works/553426/
+  - title: Kendou-bu Shushou no Watashi ga Netorase de Ochiru Wake ga Nai!! | There's
+      no way the captain of the kendo club like me could fall for a cuckoldry!!
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/554500.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 554500
+    url: /works/554500/
   - title: Suki datta Onnanoko ga Hentai Kusuguri Choukyou de Maso ni Sareteita Hanashi
       | The girl who was trying to get him to come to her house was a hentai heroine
     author: avis

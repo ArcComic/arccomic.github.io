@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "very long hair"
-work_count: 128
+work_count: 129
 works:
   - title: Otakuhime to Ichaicha Furo | Otakuhime and the Lovey-Dovey Bath
     author: hijiri-tsukasa
@@ -959,4 +959,11 @@ works:
     date: '2026-12-31'
     code: 710830
     url: /works/710830/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
 ---

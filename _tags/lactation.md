@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lactation"
-work_count: 78
+work_count: 79
 works:
   - title: Torawareshi Hitomi | The captive eye
     author: kh
@@ -563,6 +563,13 @@ works:
     date: '2026-12-31'
     code: 710835
     url: /works/710835/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

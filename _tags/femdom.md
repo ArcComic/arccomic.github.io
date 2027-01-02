@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "femdom"
-work_count: 339
+work_count: 340
 works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
@@ -2482,6 +2482,13 @@ works:
     date: '2026-12-29'
     code: 708937
     url: /works/708937/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
   - title: Jokyoushi - Hot For Teachers | Female Teachers
     author: drill-murata
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/81375.jpg

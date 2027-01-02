@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "paizuri"
-work_count: 491
+work_count: 493
 works:
   - title: Kuroi Houshi Katsudou | Black Community Service
     author: blmanian
@@ -810,6 +810,14 @@ works:
     date: '2026-04-18'
     code: 549597
     url: /works/549597/
+  - title: Kendou-bu Shushou no Watashi ga Netorase de Ochiru Wake ga Nai!! | There's
+      no way the captain of the kendo club like me could fall for a cuckoldry!!
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/554500.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 554500
+    url: /works/554500/
   - title: Kaa-san no Umoretai Karada
     author: muronaga-chaashuu
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/554739.jpg
@@ -3686,4 +3694,11 @@ works:
     date: '2026-12-31'
     code: 710835
     url: /works/710835/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
 ---

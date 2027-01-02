@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "lingerie"
-work_count: 194
+work_count: 195
 works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
@@ -59,6 +59,13 @@ works:
     date: '2026-09-20'
     code: 238471
     url: /works/238471/
+  - title: Tainou Yachin wa Karada Barai de ~Kichiku Ooya ni Netorareru Bijin Oyako~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/239472.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 239472
+    url: /works/239472/
   - title: Uragiri no Ai wa Mitsu no Aji | Treacherous Love Tastes Like Honey
     author: cuzukago
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/244812.jpg

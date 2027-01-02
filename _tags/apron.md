@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "apron"
-work_count: 57
+work_count: 58
 works:
   - title: Life with Married Women Just Like a Manga 2 - Ch. 1-5
     author: hidemaru
@@ -24,6 +24,13 @@ works:
     date: '2026-10-09'
     code: 169587
     url: /works/169587/
+  - title: Tainou Yachin wa Karada Barai de ~Kichiku Ooya ni Netorareru Bijin Oyako~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/239472.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 239472
+    url: /works/239472/
   - title: Okorinbo Mama no Amayakashi Sex de Furyou Musuko ga Kousei Shita Hanashi
     author: spices
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/298945.jpg

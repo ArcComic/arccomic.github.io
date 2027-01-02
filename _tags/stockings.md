@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "stockings"
-work_count: 438
+work_count: 439
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -87,6 +87,13 @@ works:
     date: '2026-09-20'
     code: 238471
     url: /works/238471/
+  - title: Tainou Yachin wa Karada Barai de ~Kichiku Ooya ni Netorareru Bijin Oyako~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/239472.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 239472
+    url: /works/239472/
   - title: Ami Mami Mind 5
     author: tsurui
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/262169.jpg

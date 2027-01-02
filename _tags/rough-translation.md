@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "rough translation"
-work_count: 1096
+work_count: 1097
 works:
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
@@ -8052,6 +8052,13 @@ works:
     date: '2026-12-31'
     code: 710837
     url: /works/710837/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
   - title: Niizuma, Ochiru 2
     author: t-landolt
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711265.jpg

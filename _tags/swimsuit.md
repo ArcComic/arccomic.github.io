@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "swimsuit"
-work_count: 166
+work_count: 167
 works:
   - title: Kizashi
     author: yoshiura-kazuya
@@ -1262,4 +1262,11 @@ works:
     date: '2027-01-01'
     code: 710204
     url: /works/710204/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
 ---

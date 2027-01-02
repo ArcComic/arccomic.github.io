@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "x-ray"
-work_count: 712
+work_count: 714
 works:
   - title: Sena to Nakayoku Natta! | I Became Better Friends With Sena!
     author: zhen-lu
@@ -1113,6 +1113,14 @@ works:
     date: '2026-09-29'
     code: 551076
     url: /works/551076/
+  - title: Kendou-bu Shushou no Watashi ga Netorase de Ochiru Wake ga Nai!! | There's
+      no way the captain of the kendo club like me could fall for a cuckoldry!!
+    author: baketsu-purin
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/554500.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 554500
+    url: /works/554500/
   - title: Boku no Kaa-chan | My Mom
     author: cammy
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/555792.jpg
@@ -5356,4 +5364,11 @@ works:
     date: '2027-01-01'
     code: 711065
     url: /works/711065/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
 ---

@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "schoolgirl uniform"
-work_count: 645
+work_count: 646
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -94,6 +94,13 @@ works:
     date: '2026-09-24'
     code: 238110
     url: /works/238110/
+  - title: Tainou Yachin wa Karada Barai de ~Kichiku Ooya ni Netorareru Bijin Oyako~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/239472.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 239472
+    url: /works/239472/
   - title: Boku no Shiranai Kimi no Kao
     author: utsutsu-minoru
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/246449.jpg

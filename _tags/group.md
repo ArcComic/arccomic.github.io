@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "group"
-work_count: 497
+work_count: 498
 works:
   - title: Kurikyun 5! Chapter 1-6
     author: drill-murata
@@ -73,6 +73,13 @@ works:
     date: '2026-09-24'
     code: 238110
     url: /works/238110/
+  - title: Tainou Yachin wa Karada Barai de ~Kichiku Ooya ni Netorareru Bijin Oyako~
+    author: mappa-ninatta
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/239472.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 239472
+    url: /works/239472/
   - title: Yarimoku Kouen | Yarinookie Park [English] =TLL+mrwayne=
     author: sugi-g
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/246753.jpg

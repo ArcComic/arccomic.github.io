@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tall girl"
-work_count: 93
+work_count: 94
 works:
   - title: Dekoboko Complex
     author: saemon
@@ -694,4 +694,11 @@ works:
     date: '2026-12-29'
     code: 709181
     url: /works/709181/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
 ---

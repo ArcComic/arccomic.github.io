@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "tirotata"
-work_count: 2
+work_count: 3
 works:
   - title: Kakushi Tori - Hidden Camera
     author: tirotata
@@ -17,4 +17,11 @@ works:
     date: '2026-12-26'
     code: 709107
     url: /works/709107/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
 ---

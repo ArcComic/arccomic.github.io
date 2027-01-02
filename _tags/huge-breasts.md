@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "huge breasts"
-work_count: 279
+work_count: 280
 works:
   - title: Mama Naranai Onna-tachi Ch. 1-2
     author: otochichi
@@ -2100,4 +2100,11 @@ works:
     date: '2026-12-31'
     code: 710815
     url: /works/710815/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
 ---

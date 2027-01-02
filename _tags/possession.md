@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "possession"
-work_count: 27
+work_count: 28
 works:
   - title: Natsu no Hyoui
     author: yuniba
@@ -200,4 +200,11 @@ works:
     date: '2026-11-30'
     code: 701222
     url: /works/701222/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
 ---

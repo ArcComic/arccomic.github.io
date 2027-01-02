@@ -1,7 +1,7 @@
 ---
 layout: tag
 tag_name: "unusual teeth"
-work_count: 9
+work_count: 10
 works:
   - title: Shiro Gal A-ko to Kuro Gal B-ko no Bitch Nyuumon
     author: blmanian
@@ -67,4 +67,11 @@ works:
     date: '2026-10-13'
     code: 687230
     url: /works/687230/
+  - title: 'White Clover: The First Night'
+    author: tirotata
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/711184.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 711184
+    url: /works/711184/
 ---

@@ -1,8 +1,14 @@
 ---
 layout: artist
 artist_name: "mappa-ninatta"
-work_count: 3
+work_count: 4
 works:
+  - title: Tainou Yachin wa Karada Barai de ~Kichiku Ooya ni Netorareru Bijin Oyako~
+    cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/239472.jpg
+    rating: 0.0
+    date: '2027-01-02'
+    code: 239472
+    url: /works/239472/
   - title: Junai NTR ~Login Sabottara Yome ga Mesuinu Kaihatsu Sareteta~
     cover: https://pub-c16edc53b8164b78b06a38d95e8a4d3a.r2.dev/covers/293707.jpg
     rating: 0.0
